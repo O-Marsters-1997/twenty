@@ -44,7 +44,7 @@ type Workspace struct {
 	AIChatModelTier                   string
 	AIAgentModelTier                  string
 	IsAutoModelSelectionEnabled       bool
-	AIModelIDByTier                   map[string]any
+	AIModelIDByTier                   any
 	AIAdditionalInstructions          *string
 	IsTwoFactorAuthenticationEnforced bool
 	TrashRetentionDays                float64
