@@ -43,6 +43,70 @@ func (r *userResolver) OnboardingStatus(ctx context.Context, obj *user.User) (*s
 	return &status, nil
 }
 
+func (r *userResolver) PreviousOnboardingStatus(ctx context.Context, obj *user.User) (*string, error) {
+	principal, _ := auth.PrincipalFrom(ctx)
+	if principal.WorkspaceID == "" {
+		return nil, nil
+	}
+	return r.Users.PreviousOnboardingStatus(ctx, obj.ID, principal.WorkspaceID)
+}
+
+func (r *userResolver) IsWorkspaceCreator(ctx context.Context, obj *user.User) (*bool, error) {
+	principal, _ := auth.PrincipalFrom(ctx)
+	if principal.WorkspaceID == "" {
+		return nil, nil
+	}
+	creator, err := r.Users.IsWorkspaceCreator(ctx, obj.ID, principal.WorkspaceID)
+	if err != nil {
+		return nil, err
+	}
+	return &creator, nil
+}
+
+func (r *userResolver) WorkspaceMember(ctx context.Context, obj *user.User) (*user.WorkspaceMember, error) {
+	principal, _ := auth.PrincipalFrom(ctx)
+	if principal.WorkspaceID == "" {
+		return nil, nil
+	}
+	return r.Users.WorkspaceMember(ctx, principal.WorkspaceID, obj.ID)
+}
+
+func (r *userResolver) WorkspaceMembers(ctx context.Context, _ *user.User) ([]*user.WorkspaceMember, error) {
+	principal, _ := auth.PrincipalFrom(ctx)
+	if principal.WorkspaceID == "" {
+		return nil, nil
+	}
+	return r.Users.WorkspaceMembers(ctx, principal.WorkspaceID)
+}
+
+func (r *userResolver) DeletedWorkspaceMembers(ctx context.Context, _ *user.User) ([]*user.WorkspaceMember, error) {
+	principal, _ := auth.PrincipalFrom(ctx)
+	if principal.WorkspaceID == "" {
+		return nil, nil
+	}
+	return r.Users.DeletedWorkspaceMembers(ctx, principal.WorkspaceID)
+}
+
+func (r *userResolver) CurrentUserWorkspace(ctx context.Context, obj *user.User) (*user.UserWorkspace, error) {
+	principal, _ := auth.PrincipalFrom(ctx)
+	if principal.WorkspaceID == "" {
+		return nil, nil
+	}
+	return r.Users.UserWorkspace(ctx, obj.ID, principal.WorkspaceID)
+}
+
+func (r *userWorkspaceResolver) PermissionFlags(ctx context.Context, obj *user.UserWorkspace) ([]string, error) {
+	return r.Users.PermissionFlags(ctx, obj)
+}
+
+func (r *userWorkspaceResolver) ObjectsPermissions(ctx context.Context, obj *user.UserWorkspace) ([]*user.ObjectPermission, error) {
+	return r.Users.ObjectsPermissions(ctx, obj)
+}
+
+func (r *userWorkspaceResolver) TwoFactorAuthenticationMethodSummary(ctx context.Context, obj *user.UserWorkspace) ([]*user.TwoFactorMethodSummary, error) {
+	return r.Users.TwoFactorMethodSummaries(ctx, obj)
+}
+
 func (r *userResolver) CurrentWorkspace(ctx context.Context, _ *user.User) (*user.Workspace, error) {
 	return r.currentWorkspace(ctx)
 }
@@ -144,9 +208,13 @@ func availableWorkspacesFrom(workspaces []auth.AvailableWorkspace) []*AvailableW
 func (r *Resolver) Query() QueryResolver         { return &queryResolver{r} }
 func (r *Resolver) User() UserResolver           { return &userResolver{r} }
 func (r *Resolver) Workspace() WorkspaceResolver { return &workspaceResolver{r} }
+func (r *Resolver) UserWorkspace() UserWorkspaceResolver {
+	return &userWorkspaceResolver{r}
+}
 
 type (
-	queryResolver     struct{ *Resolver }
-	userResolver      struct{ *Resolver }
-	workspaceResolver struct{ *Resolver }
+	queryResolver         struct{ *Resolver }
+	userResolver          struct{ *Resolver }
+	userWorkspaceResolver struct{ *Resolver }
+	workspaceResolver     struct{ *Resolver }
 )

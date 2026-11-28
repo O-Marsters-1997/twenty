@@ -117,6 +117,8 @@ var InvitationOperations = []string{
 	"SendInvitations", "ResendWorkspaceInvitation", "CreateApprovedAccessDomain", "ValidateApprovedAccessDomain",
 }
 
+var UserOperations = []string{"GetCurrentUser"}
+
 var OnboardingOperations = []string{"GoBackToPreviousOnboardingStep", "SkipSyncEmailOnboardingStep"}
 
 var PageLayoutOperations = []string{
