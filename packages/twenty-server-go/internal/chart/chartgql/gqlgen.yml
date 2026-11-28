@@ -19,3 +19,9 @@ models:
     model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart.BarChartData
   BarChartSeries:
     model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart.BarChartSeries
+  LineChartData:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart.LineChartData
+  LineChartSeries:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart.LineChartSeries
+  LineChartDataPoint:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart.LineChartDataPoint

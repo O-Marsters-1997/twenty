@@ -54,6 +54,18 @@ func handler() http.Handler {
 	})
 }
 
+func TestLineChartData_MatchesGolden(t *testing.T) {
+	t.Parallel()
+	t.Run("one dimension", func(t *testing.T) {
+		t.Parallel()
+		golden.Assert(t, handler(), "testdata", "LineChartData", "data.lineChartData.series.*.key")
+	})
+	t.Run("two dimensions cumulative", func(t *testing.T) {
+		t.Parallel()
+		golden.Assert(t, handler(), "testdata", "LineChartDataTwoDimensionsCumulative")
+	})
+}
+
 func TestBarChartData_MatchesGolden(t *testing.T) {
 	t.Parallel()
 	for _, name := range []string{"BarChartData", "BarChartDataTwoDimensionsCumulative"} {

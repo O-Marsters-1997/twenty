@@ -29,6 +29,7 @@ type Config = graphql.Config[ResolverRoot, DirectiveRoot, ComplexityRoot]
 
 type ResolverRoot interface {
 	BarChartData() BarChartDataResolver
+	LineChartData() LineChartDataResolver
 	Query() QueryResolver
 }
 
@@ -56,8 +57,30 @@ type ComplexityRoot struct {
 		Label func(childComplexity int) int
 	}
 
+	LineChartData struct {
+		FormattedToRawLookup func(childComplexity int) int
+		HasTooManyGroups     func(childComplexity int) int
+		Series               func(childComplexity int) int
+		ShowDataLabels       func(childComplexity int) int
+		ShowLegend           func(childComplexity int) int
+		XAxisLabel           func(childComplexity int) int
+		YAxisLabel           func(childComplexity int) int
+	}
+
+	LineChartDataPoint struct {
+		X func(childComplexity int) int
+		Y func(childComplexity int) int
+	}
+
+	LineChartSeries struct {
+		Data  func(childComplexity int) int
+		Key   func(childComplexity int) int
+		Label func(childComplexity int) int
+	}
+
 	Query struct {
-		BarChartData func(childComplexity int, input BarChartDataInput) int
+		BarChartData  func(childComplexity int, input BarChartDataInput) int
+		LineChartData func(childComplexity int, input LineChartDataInput) int
 	}
 }
 
@@ -68,8 +91,12 @@ type ComplexityRoot struct {
 type BarChartDataResolver interface {
 	FormattedToRawLookup(ctx context.Context, obj *chart.BarChartData) (any, error)
 }
+type LineChartDataResolver interface {
+	FormattedToRawLookup(ctx context.Context, obj *chart.LineChartData) (any, error)
+}
 type QueryResolver interface {
 	BarChartData(ctx context.Context, input BarChartDataInput) (*chart.BarChartData, error)
+	LineChartData(ctx context.Context, input LineChartDataInput) (*chart.LineChartData, error)
 }
 
 // endregion ************************** generated!.gotpl **************************
@@ -176,6 +203,81 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 
 		return e.ComplexityRoot.BarChartSeries.Label(childComplexity), true
 
+	case "LineChartData.formattedToRawLookup":
+		if e.ComplexityRoot.LineChartData.FormattedToRawLookup == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartData.FormattedToRawLookup(childComplexity), true
+	case "LineChartData.hasTooManyGroups":
+		if e.ComplexityRoot.LineChartData.HasTooManyGroups == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartData.HasTooManyGroups(childComplexity), true
+	case "LineChartData.series":
+		if e.ComplexityRoot.LineChartData.Series == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartData.Series(childComplexity), true
+	case "LineChartData.showDataLabels":
+		if e.ComplexityRoot.LineChartData.ShowDataLabels == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartData.ShowDataLabels(childComplexity), true
+	case "LineChartData.showLegend":
+		if e.ComplexityRoot.LineChartData.ShowLegend == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartData.ShowLegend(childComplexity), true
+	case "LineChartData.xAxisLabel":
+		if e.ComplexityRoot.LineChartData.XAxisLabel == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartData.XAxisLabel(childComplexity), true
+	case "LineChartData.yAxisLabel":
+		if e.ComplexityRoot.LineChartData.YAxisLabel == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartData.YAxisLabel(childComplexity), true
+
+	case "LineChartDataPoint.x":
+		if e.ComplexityRoot.LineChartDataPoint.X == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartDataPoint.X(childComplexity), true
+	case "LineChartDataPoint.y":
+		if e.ComplexityRoot.LineChartDataPoint.Y == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartDataPoint.Y(childComplexity), true
+
+	case "LineChartSeries.data":
+		if e.ComplexityRoot.LineChartSeries.Data == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartSeries.Data(childComplexity), true
+	case "LineChartSeries.key":
+		if e.ComplexityRoot.LineChartSeries.Key == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartSeries.Key(childComplexity), true
+	case "LineChartSeries.label":
+		if e.ComplexityRoot.LineChartSeries.Label == nil {
+			break
+		}
+
+		return e.ComplexityRoot.LineChartSeries.Label(childComplexity), true
+
 	case "Query.barChartData":
 		if e.ComplexityRoot.Query.BarChartData == nil {
 			break
@@ -188,6 +290,18 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 
 		return e.ComplexityRoot.Query.BarChartData(childComplexity, args["input"].(BarChartDataInput)), true
 
+	case "Query.lineChartData":
+		if e.ComplexityRoot.Query.LineChartData == nil {
+			break
+		}
+
+		args, err := ec.field_Query_lineChartData_args(ctx, rawArgs)
+		if err != nil {
+			return 0, false
+		}
+
+		return e.ComplexityRoot.Query.LineChartData(childComplexity, args["input"].(LineChartDataInput)), true
+
 	}
 	return 0, false
 }
@@ -198,6 +312,7 @@ func (e *executableSchema) Exec(ctx context.Context) graphql.ResponseHandler {
 	inputUnmarshalers := func() *graphql.InputUnmarshalerIndex {
 		return graphql.NewInputUnmarshalerIndex(
 			graphql.NewInputUnmarshaler("BarChartDataInput", ec.unmarshalInputBarChartDataInput),
+			graphql.NewInputUnmarshaler("LineChartDataInput", ec.unmarshalInputLineChartDataInput),
 		)
 	}
 	first := true
@@ -316,6 +431,48 @@ func (ec *executionContext) childFields_BarChartSeries(ctx context.Context, fiel
 		return ec.fieldContext_BarChartSeries_label(ctx, field)
 	}
 	return nil, fmt.Errorf("no field named %q was found under type BarChartSeries", field.Name)
+}
+
+func (ec *executionContext) childFields_LineChartData(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "series":
+		return ec.fieldContext_LineChartData_series(ctx, field)
+	case "xAxisLabel":
+		return ec.fieldContext_LineChartData_xAxisLabel(ctx, field)
+	case "yAxisLabel":
+		return ec.fieldContext_LineChartData_yAxisLabel(ctx, field)
+	case "showLegend":
+		return ec.fieldContext_LineChartData_showLegend(ctx, field)
+	case "showDataLabels":
+		return ec.fieldContext_LineChartData_showDataLabels(ctx, field)
+	case "hasTooManyGroups":
+		return ec.fieldContext_LineChartData_hasTooManyGroups(ctx, field)
+	case "formattedToRawLookup":
+		return ec.fieldContext_LineChartData_formattedToRawLookup(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type LineChartData", field.Name)
+}
+
+func (ec *executionContext) childFields_LineChartDataPoint(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "x":
+		return ec.fieldContext_LineChartDataPoint_x(ctx, field)
+	case "y":
+		return ec.fieldContext_LineChartDataPoint_y(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type LineChartDataPoint", field.Name)
+}
+
+func (ec *executionContext) childFields_LineChartSeries(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "key":
+		return ec.fieldContext_LineChartSeries_key(ctx, field)
+	case "label":
+		return ec.fieldContext_LineChartSeries_label(ctx, field)
+	case "data":
+		return ec.fieldContext_LineChartSeries_data(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type LineChartSeries", field.Name)
 }
 
 func (ec *executionContext) childFields___Directive(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
@@ -454,6 +611,20 @@ func (ec *executionContext) field_Query_barChartData_args(ctx context.Context, r
 	arg0, err := graphql.ProcessArgField(ctx, rawArgs, "input",
 		func(ctx context.Context, v any) (BarChartDataInput, error) {
 			return ec.unmarshalNBarChartDataInput2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚋchartgqlᚐBarChartDataInput(ctx, v)
+		})
+	if err != nil {
+		return nil, err
+	}
+	args["input"] = arg0
+	return args, nil
+}
+
+func (ec *executionContext) field_Query_lineChartData_args(ctx context.Context, rawArgs map[string]any) (map[string]any, error) {
+	var err error
+	args := map[string]any{}
+	arg0, err := graphql.ProcessArgField(ctx, rawArgs, "input",
+		func(ctx context.Context, v any) (LineChartDataInput, error) {
+			return ec.unmarshalNLineChartDataInput2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚋchartgqlᚐLineChartDataInput(ctx, v)
 		})
 	if err != nil {
 		return nil, err
@@ -867,6 +1038,300 @@ func (ec *executionContext) fieldContext_BarChartSeries_label(_ context.Context,
 	return graphql.NewScalarFieldContext("BarChartSeries", field, false, false, "String")
 }
 
+func (ec *executionContext) _LineChartData_series(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartData) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartData_series(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Series, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []*chart.LineChartSeries) graphql.Marshaler {
+			return ec.marshalNLineChartSeries2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartSeriesᚄ(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartData_series(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "LineChartData",
+		Field:      field,
+		IsMethod:   false,
+		IsResolver: false,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_LineChartSeries(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _LineChartData_xAxisLabel(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartData) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartData_xAxisLabel(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.XAxisLabel, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartData_xAxisLabel(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartData", field, false, false, "String")
+}
+
+func (ec *executionContext) _LineChartData_yAxisLabel(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartData) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartData_yAxisLabel(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.YAxisLabel, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartData_yAxisLabel(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartData", field, false, false, "String")
+}
+
+func (ec *executionContext) _LineChartData_showLegend(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartData) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartData_showLegend(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ShowLegend, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartData_showLegend(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartData", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _LineChartData_showDataLabels(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartData) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartData_showDataLabels(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ShowDataLabels, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartData_showDataLabels(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartData", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _LineChartData_hasTooManyGroups(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartData) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartData_hasTooManyGroups(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.HasTooManyGroups, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartData_hasTooManyGroups(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartData", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _LineChartData_formattedToRawLookup(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartData) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartData_formattedToRawLookup(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.LineChartData().FormattedToRawLookup(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v any) graphql.Marshaler {
+			return ec.marshalNJSON2interface(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartData_formattedToRawLookup(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartData", field, true, true, "JSON")
+}
+
+func (ec *executionContext) _LineChartDataPoint_x(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartDataPoint) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartDataPoint_x(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.X, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartDataPoint_x(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartDataPoint", field, false, false, "String")
+}
+
+func (ec *executionContext) _LineChartDataPoint_y(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartDataPoint) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartDataPoint_y(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Y, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v float64) graphql.Marshaler {
+			return ec.marshalNFloat2float64(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartDataPoint_y(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartDataPoint", field, false, false, "Float")
+}
+
+func (ec *executionContext) _LineChartSeries_key(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartSeries) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartSeries_key(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Key, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartSeries_key(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartSeries", field, false, false, "String")
+}
+
+func (ec *executionContext) _LineChartSeries_label(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartSeries) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartSeries_label(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Label, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartSeries_label(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("LineChartSeries", field, false, false, "String")
+}
+
+func (ec *executionContext) _LineChartSeries_data(ctx context.Context, field graphql.CollectedField, obj *chart.LineChartSeries) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_LineChartSeries_data(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Data, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []*chart.LineChartDataPoint) graphql.Marshaler {
+			return ec.marshalNLineChartDataPoint2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartDataPointᚄ(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_LineChartSeries_data(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "LineChartSeries",
+		Field:      field,
+		IsMethod:   false,
+		IsResolver: false,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_LineChartDataPoint(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
 func (ec *executionContext) _Query_barChartData(ctx context.Context, field graphql.CollectedField) (ret graphql.Marshaler) {
 	return graphql.ResolveField(
 		ctx,
@@ -905,6 +1370,50 @@ func (ec *executionContext) fieldContext_Query_barChartData(ctx context.Context,
 	}()
 	ctx = graphql.WithFieldContext(ctx, fc)
 	if fc.Args, err = ec.field_Query_barChartData_args(ctx, field.ArgumentMap(ec.Variables)); err != nil {
+		ec.Error(ctx, err)
+		return fc, err
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _Query_lineChartData(ctx context.Context, field graphql.CollectedField) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_Query_lineChartData(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			fc := graphql.GetFieldContext(ctx)
+			return ec.Resolvers.Query().LineChartData(ctx, fc.Args["input"].(LineChartDataInput))
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *chart.LineChartData) graphql.Marshaler {
+			return ec.marshalNLineChartData2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartData(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_Query_lineChartData(ctx context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "Query",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_LineChartData(ctx, field)
+		},
+	}
+	defer func() {
+		if r := recover(); r != nil {
+			err = ec.Recover(ctx, r)
+			ec.Error(ctx, err)
+		}
+	}()
+	ctx = graphql.WithFieldContext(ctx, fc)
+	if fc.Args, err = ec.field_Query_lineChartData_args(ctx, field.ArgumentMap(ec.Variables)); err != nil {
 		ec.Error(ctx, err)
 		return fc, err
 	}
@@ -2109,6 +2618,55 @@ func UnmarshalBarChartDataInput(ctx context.Context, raw any) (BarChartDataInput
 	return out, err
 }
 
+func (ec *executionContext) unmarshalInputLineChartDataInput(ctx context.Context, obj any) (LineChartDataInput, error) {
+	var it LineChartDataInput
+	if obj == nil {
+		return it, nil
+	}
+
+	asMap := map[string]any{}
+	for k, v := range obj.(map[string]any) {
+		asMap[k] = v
+	}
+
+	fieldsInOrder := [...]string{"objectMetadataId", "configuration"}
+	for _, k := range fieldsInOrder {
+		v, ok := asMap[k]
+		if !ok {
+			continue
+		}
+		switch k {
+		case "objectMetadataId":
+			ctx := graphql.WithPathContext(ctx, graphql.NewPathWithField("objectMetadataId"))
+			data, err := ec.unmarshalNUUID2string(ctx, v)
+			if err != nil {
+				return it, err
+			}
+			it.ObjectMetadataID = data
+		case "configuration":
+			ctx := graphql.WithPathContext(ctx, graphql.NewPathWithField("configuration"))
+			data, err := ec.unmarshalNJSON2interface(ctx, v)
+			if err != nil {
+				return it, err
+			}
+			it.Configuration = data
+		}
+	}
+	return it, nil
+}
+
+// UnmarshalLineChartDataInput unmarshals raw into the LineChartDataInput input type, using the
+// unmarshaler bound to ctx's request. Call it from a resolver to decode an input
+// object that was not passed as a field argument.
+//
+// ctx must come from a gqlgen request; outside one there is no unmarshaler to use
+// and the returned error says so.
+func UnmarshalLineChartDataInput(ctx context.Context, raw any) (LineChartDataInput, error) {
+	var out LineChartDataInput
+	err := graphql.UnmarshalNamedInputFromContext(ctx, "LineChartDataInput", raw, &out)
+	return out, err
+}
+
 // endregion **************************** input.gotpl *****************************
 
 // region    ************************** interface.gotpl ***************************
@@ -2244,6 +2802,151 @@ func (ec *executionContext) _BarChartSeries(ctx context.Context, sel ast.Selecti
 	return out
 }
 
+var lineChartDataImplementors = []string{"LineChartData"}
+
+func (ec *executionContext) _LineChartData(ctx context.Context, sel ast.SelectionSet, obj *chart.LineChartData) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, lineChartDataImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("LineChartData")
+		case "series":
+			out.Values[i] = ec._LineChartData_series(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "xAxisLabel":
+			out.Values[i] = ec._LineChartData_xAxisLabel(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "yAxisLabel":
+			out.Values[i] = ec._LineChartData_yAxisLabel(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "showLegend":
+			out.Values[i] = ec._LineChartData_showLegend(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "showDataLabels":
+			out.Values[i] = ec._LineChartData_showDataLabels(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "hasTooManyGroups":
+			out.Values[i] = ec._LineChartData_hasTooManyGroups(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "formattedToRawLookup":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, true,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._LineChartData_formattedToRawLookup(ctx, field, obj)
+				})
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var lineChartDataPointImplementors = []string{"LineChartDataPoint"}
+
+func (ec *executionContext) _LineChartDataPoint(ctx context.Context, sel ast.SelectionSet, obj *chart.LineChartDataPoint) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, lineChartDataPointImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("LineChartDataPoint")
+		case "x":
+			out.Values[i] = ec._LineChartDataPoint_x(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "y":
+			out.Values[i] = ec._LineChartDataPoint_y(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var lineChartSeriesImplementors = []string{"LineChartSeries"}
+
+func (ec *executionContext) _LineChartSeries(ctx context.Context, sel ast.SelectionSet, obj *chart.LineChartSeries) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, lineChartSeriesImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("LineChartSeries")
+		case "key":
+			out.Values[i] = ec._LineChartSeries_key(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "label":
+			out.Values[i] = ec._LineChartSeries_label(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "data":
+			out.Values[i] = ec._LineChartSeries_data(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
 var queryImplementors = []string{"Query"}
 
 func (ec *executionContext) _Query(ctx context.Context, sel ast.SelectionSet) graphql.Marshaler {
@@ -2268,6 +2971,12 @@ func (ec *executionContext) _Query(ctx context.Context, sel ast.SelectionSet) gr
 				true, true,
 				func(ctx context.Context) graphql.Marshaler {
 					return ec._Query_barChartData(ctx, field)
+				})
+		case "lineChartData":
+			out.ResolveRootConcurrently(innerCtx, ec.OperationContext, i,
+				true, true,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._Query_lineChartData(ctx, field)
 				})
 		case "__type":
 			out.Values[i] = ec.OperationContext.RootResolverMiddleware(innerCtx, func(ctx context.Context) (res graphql.Marshaler) {
@@ -2741,6 +3450,20 @@ func (ec *executionContext) marshalNBoolean2bool(ctx context.Context, sel ast.Se
 	return res
 }
 
+func (ec *executionContext) unmarshalNFloat2float64(ctx context.Context, v any) (float64, error) {
+	res, err := graphql.UnmarshalFloatContext(ctx, v)
+	return res, graphql.ErrorOnPath(ctx, err)
+}
+
+func (ec *executionContext) marshalNFloat2float64(ctx context.Context, sel ast.SelectionSet, v float64) graphql.Marshaler {
+	_ = sel
+	res := graphql.MarshalFloatContext(v)
+	if res == graphql.Null {
+		graphql.AddInvalidNullFromMarshaler(ctx, "Float!")
+	}
+	return graphql.WrapContextMarshaler(ctx, res)
+}
+
 func (ec *executionContext) unmarshalNJSON2interface(ctx context.Context, v any) (any, error) {
 	res, err := graphql.UnmarshalAny(v)
 	return res, graphql.ErrorOnPath(ctx, err)
@@ -2786,6 +3509,67 @@ func (ec *executionContext) marshalNJSON2ᚕinterfaceᚄ(ctx context.Context, se
 	}
 
 	return ret
+}
+
+func (ec *executionContext) marshalNLineChartData2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartData(ctx context.Context, sel ast.SelectionSet, v *chart.LineChartData) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "LineChartData!")
+		return graphql.Null
+	}
+	return ec._LineChartData(ctx, sel, v)
+}
+
+func (ec *executionContext) unmarshalNLineChartDataInput2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚋchartgqlᚐLineChartDataInput(ctx context.Context, v any) (LineChartDataInput, error) {
+	res, err := ec.unmarshalInputLineChartDataInput(ctx, v)
+	return res, graphql.ErrorOnPath(ctx, err)
+}
+
+func (ec *executionContext) marshalNLineChartDataPoint2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartDataPointᚄ(ctx context.Context, sel ast.SelectionSet, v []*chart.LineChartDataPoint) graphql.Marshaler {
+	ret := graphql.MarshalSliceConcurrently(ctx, len(v), 0, false, func(ctx context.Context, i int) graphql.Marshaler {
+		fc := graphql.GetFieldContext(ctx)
+		fc.Result = &v[i]
+		return ec.marshalNLineChartDataPoint2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartDataPoint(ctx, sel, v[i])
+	})
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
+}
+
+func (ec *executionContext) marshalNLineChartDataPoint2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartDataPoint(ctx context.Context, sel ast.SelectionSet, v *chart.LineChartDataPoint) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "LineChartDataPoint!")
+		return graphql.Null
+	}
+	return ec._LineChartDataPoint(ctx, sel, v)
+}
+
+func (ec *executionContext) marshalNLineChartSeries2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartSeriesᚄ(ctx context.Context, sel ast.SelectionSet, v []*chart.LineChartSeries) graphql.Marshaler {
+	ret := graphql.MarshalSliceConcurrently(ctx, len(v), 0, false, func(ctx context.Context, i int) graphql.Marshaler {
+		fc := graphql.GetFieldContext(ctx)
+		fc.Result = &v[i]
+		return ec.marshalNLineChartSeries2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartSeries(ctx, sel, v[i])
+	})
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
+}
+
+func (ec *executionContext) marshalNLineChartSeries2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋchartᚐLineChartSeries(ctx context.Context, sel ast.SelectionSet, v *chart.LineChartSeries) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "LineChartSeries!")
+		return graphql.Null
+	}
+	return ec._LineChartSeries(ctx, sel, v)
 }
 
 func (ec *executionContext) unmarshalNString2string(ctx context.Context, v any) (string, error) {
