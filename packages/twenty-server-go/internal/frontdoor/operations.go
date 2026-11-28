@@ -131,7 +131,7 @@ var PageLayoutOperations = []string{
 
 var CommandMenuOperations = []string{"FindManyCommandMenuItems", "UpdateCommandMenuItem", "ResetCommandMenuItem"}
 
-var ChartOperations = []string{"BarChartData", "PieChartData"}
+var ChartOperations = []string{"BarChartData", "LineChartData", "PieChartData"}
 
 var ApplicationOperations = []string{"FindManyApplications", "FindManyApplicationsForToolTable", "FindManyTimelineActivityTypes"}
 
@@ -147,8 +147,11 @@ var blockedMetadataFields = []string{
 
 var PasswordLoginOperations = []string{
 	"GetLoginTokenFromCredentials", "SignIn", "EmailPasswordResetLink", "ValidatePasswordResetToken", "UpdatePasswordViaResetToken",
+	"ResendEmailVerificationToken", "VerifyEmailAndGetLoginToken", "VerifyEmailAndGetWorkspaceAgnosticToken",
 	"SignUp", "SignUpInWorkspace", "SignUpInNewWorkspace",
 }
+
+var AccountOperations = []string{"UpdateUserEmail"}
 
 var PublicWorkspaceOperations = []string{
 	"GetPublicWorkspaceDataByDomain", "GetPublicWorkspaceDataById", "GetWorkspaceFromInviteHash", "CheckUserExists",

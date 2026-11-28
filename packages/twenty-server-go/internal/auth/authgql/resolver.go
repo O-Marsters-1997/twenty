@@ -9,15 +9,16 @@ import (
 )
 
 type Resolver struct {
-	TwoFactor     *auth.TwoFactor
-	Exchange      *auth.SignIn
-	PasswordLogin *auth.PasswordLogin
-	SignUpFlow    *auth.SignUp
-	Sessions      *auth.UserSession
-	Login         *auth.TwoFactorLogin
-	Tokens        *auth.PGIssuer
-	Public        *auth.PublicData
-	PasswordReset *auth.PasswordReset
+	EmailVerification *auth.EmailVerification
+	TwoFactor         *auth.TwoFactor
+	Exchange          *auth.SignIn
+	PasswordLogin     *auth.PasswordLogin
+	SignUpFlow        *auth.SignUp
+	Sessions          *auth.UserSession
+	Login             *auth.TwoFactorLogin
+	Tokens            *auth.PGIssuer
+	Public            *auth.PublicData
+	PasswordReset     *auth.PasswordReset
 }
 
 func (r *mutationResolver) EmailPasswordResetLink(ctx context.Context, email string, workspaceID *string, _ *string) (*EmailPasswordResetLink, error) {
@@ -229,7 +230,7 @@ func deref(value *string) string {
 	return *value
 }
 
-func (r *mutationResolver) sessionPayload(ctx context.Context, w http.ResponseWriter, req *http.Request, result auth.SignInResult) (*AvailableWorkspacesAndAccessTokens, error) {
+func (r *Resolver) sessionPayload(ctx context.Context, w http.ResponseWriter, req *http.Request, result auth.SignInResult) (*AvailableWorkspacesAndAccessTokens, error) {
 	if err := r.Sessions.IssueForTokenPair(ctx, w, req, result.Pair, auth.SessionOriginSignIn); err != nil {
 		return nil, err
 	}
