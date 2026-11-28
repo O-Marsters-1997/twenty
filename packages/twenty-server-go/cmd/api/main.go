@@ -30,6 +30,7 @@ import (
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/auth/authgql"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart/chartgql"
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/clientconfig"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/config"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/eventstream"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/eventstream/eventstreamgql"
@@ -217,7 +218,19 @@ func run() error {
 
 	launcher := &workflow.Launcher{Store: workflowstore.New(pool), Queue: queue.Enqueue}
 
-	routes, err := googleRoutes(pool, cfg.AppSecret, fileSvc.Handler(webhookRoutes(launcher, handler, logger), logger), logger)
+	modelConfig, err := ai.ModelConfigFromEnv(os.Getenv)
+	if err != nil && !errors.Is(err, ai.ErrNoModelConfigured) {
+		return fmt.Errorf("select chat model: %w", err)
+	}
+	clientConfig, err := clientconfig.NewHandler(cfg, modelConfig, os.Getenv)
+	if err != nil {
+		return fmt.Errorf("build client config: %w", err)
+	}
+	app := http.NewServeMux()
+	app.Handle("/client-config", clientConfig)
+	app.Handle("/", fileSvc.Handler(webhookRoutes(launcher, handler, logger), logger))
+
+	routes, err := googleRoutes(pool, cfg.AppSecret, app, logger)
 	if err != nil {
 		return err
 	}

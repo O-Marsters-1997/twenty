@@ -1,12 +1,10 @@
 import { useOpenPlayground } from '@/settings/mcp-and-apis/hooks/useOpenPlayground';
 import { SETTINGS_PLAYGROUND_FORM_SCHEMA_SELECT_OPTIONS } from '@/settings/mcp-and-apis/constants/SettingsPlaygroundFormSchemaSelectOptions';
 import { PlaygroundSchemas } from '@/settings/mcp-and-apis/types/PlaygroundSchemas';
-import { PlaygroundTypes } from '@/settings/mcp-and-apis/types/PlaygroundTypes';
 import { Select } from '@/ui/input/components/Select';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useLingui } from '@lingui/react/macro';
 import { Controller, useForm } from 'react-hook-form';
-import { IconApi, IconBrandGraphql } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
 import { z } from 'zod';
 import * as stylex from '@stylexjs/stylex';
@@ -14,7 +12,6 @@ import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const playgroundSetupFormSchema = z.object({
   schema: z.enum(PlaygroundSchemas),
-  playgroundType: z.enum(PlaygroundTypes),
 });
 
 type PlaygroundSetupFormValues = z.infer<typeof playgroundSetupFormSchema>;
@@ -24,7 +21,7 @@ const styles = stylex.create({
     gap: spacing['--t-spacing-2'],
     alignItems: 'end',
     display: 'grid',
-    gridTemplateColumns: '1fr 1fr auto',
+    gridTemplateColumns: '1fr auto',
     width: '100%',
   },
 });
@@ -42,12 +39,11 @@ export const PlaygroundSetupForm = () => {
     resolver: zodResolver(playgroundSetupFormSchema),
     defaultValues: {
       schema: PlaygroundSchemas.CORE,
-      playgroundType: PlaygroundTypes.REST,
     },
   });
 
   const onSubmit = async (values: PlaygroundSetupFormValues) => {
-    await openPlayground(values.playgroundType, values.schema);
+    await openPlayground(values.schema);
   };
 
   return (
@@ -65,26 +61,6 @@ export const PlaygroundSetupForm = () => {
                 label: t(option.label),
               }),
             )}
-            value={value}
-            onChange={onChange}
-          />
-        )}
-      />
-      <Controller
-        name="playgroundType"
-        control={control}
-        render={({ field: { onChange, value } }) => (
-          <Select
-            dropdownId="apiPlaygroundType"
-            label={t`API`}
-            options={[
-              { value: PlaygroundTypes.REST, label: t`REST`, Icon: IconApi },
-              {
-                value: PlaygroundTypes.GRAPHQL,
-                label: t`GraphQL`,
-                Icon: IconBrandGraphql,
-              },
-            ]}
             value={value}
             onChange={onChange}
           />
