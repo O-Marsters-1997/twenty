@@ -145,8 +145,11 @@ var blockedMetadataFields = []string{
 
 var PasswordLoginOperations = []string{
 	"GetLoginTokenFromCredentials", "SignIn", "EmailPasswordResetLink", "ValidatePasswordResetToken", "UpdatePasswordViaResetToken",
+	"ResendEmailVerificationToken", "VerifyEmailAndGetLoginToken", "VerifyEmailAndGetWorkspaceAgnosticToken",
 	"SignUp", "SignUpInWorkspace", "SignUpInNewWorkspace",
 }
+
+var AccountOperations = []string{"UpdateUserEmail"}
 
 var PublicWorkspaceOperations = []string{
 	"GetPublicWorkspaceDataByDomain", "GetPublicWorkspaceDataById", "GetWorkspaceFromInviteHash", "CheckUserExists",
