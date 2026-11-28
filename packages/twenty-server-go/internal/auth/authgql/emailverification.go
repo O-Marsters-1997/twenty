@@ -26,7 +26,7 @@ func (r *mutationResolver) VerifyEmailAndGetWorkspaceAgnosticToken(ctx context.C
 	if err != nil {
 		return nil, err
 	}
-	return r.signedIn(ctx, w, req, result)
+	return r.sessionPayload(ctx, w, req, result)
 }
 
 func (r *mutationResolver) UpdateUserEmail(ctx context.Context, newEmail string, verifyEmailRedirectPath *string) (bool, error) {

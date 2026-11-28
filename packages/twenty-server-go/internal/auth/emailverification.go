@@ -75,7 +75,7 @@ func (e *EmailVerification) VerifyForWorkspaceAgnosticToken(ctx context.Context,
 	if err != nil {
 		return SignInResult{}, err
 	}
-	return e.login.workspaceAgnosticResult(ctx, user)
+	return e.login.sessionFor(ctx, user)
 }
 
 func (e *EmailVerification) UpdateEmail(ctx context.Context, principal Principal, newEmail, redirectPath string) error {
