@@ -1,11 +1,34 @@
 package frontdoor
 
+import (
+	"strings"
+
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/model"
+)
+
 type Endpoint string
 
 const (
 	EndpointWorkspace Endpoint = "/graphql"
 	EndpointMetadata  Endpoint = "/metadata"
 )
+
+var RuntimeBuiltObjects = []string{
+	"person", "company", "note", "task", "opportunity", "dashboard", "attachment", "timelineActivity", "workspaceMember",
+	"message", "messageCampaign", "messageChannelMessageAssociation", "messageChannelMessageAssociationMessageFolder",
+	"messageList", "messageListMember", "messageParticipant", "messageSuppression", "messageThread", "messageThreadTarget",
+}
+
+func RecordOperations(object model.Object) []string {
+	singular := strings.ToUpper(object.NameSingular[:1]) + object.NameSingular[1:]
+	plural := strings.ToUpper(object.NamePlural[:1]) + object.NamePlural[1:]
+	return []string{
+		"FindMany" + plural, "FindOne" + singular, "FindDuplicate" + singular,
+		"Create" + plural, "CreateOne" + singular, "UpdateOne" + singular, "UpdateMany" + plural,
+		"DeleteOne" + singular, "DeleteMany" + plural, "DestroyOne" + singular, "DestroyMany" + plural,
+		"RestoreMany" + plural, "Merge" + plural, "GroupBy" + plural,
+	}
+}
 
 var SkillOperations = []string{
 	"FindManySkills", "FindOneSkill", "FindManySkillsForSuggestion",
@@ -60,9 +83,14 @@ var MessagingOperations = []string{
 	"MyMessageChannels", "UpdateMessageChannel", "CreateEmailGroupChannel", "UpdateEmailGroupChannel", "DeleteEmailGroupChannel",
 	"MyCalendarChannels", "UpdateCalendarChannel",
 	"SendMessageCampaign", "CancelMessageCampaign", "SendMessageCampaignTest", "PreviewMessageCampaignAudience",
+	"GetEmailingDomains",
 	"MyMessageFolders", "UpdateMessageFolders", "MessageSuppressions", "StartChannelSync", "DuplicateMessageList",
 	"CreateUnsubscribeTopic", "UpdateUnsubscribeTopic", "DeleteUnsubscribeTopic", "UnsubscribeTopics", "CreateCalendarEvent",
 }
+
+var GeoOperations = []string{"GetAutoCompleteAddress", "GetAddressDetails"}
+
+var EventStreamOperations = []string{"AddQueryToEventStream", "RemoveQueryFromEventStream"}
 
 var LoginOperations = []string{"getAuthTokensFromOTP", "getAuthTokensFromTwoFactorAuthenticationRecoveryCode", "initiateOTPProvisioning"}
 var AccessOperations = []string{
@@ -86,7 +114,7 @@ var SessionManagementOperations = []string{"CurrentUserSessions", "RevokeUserSes
 
 var InvitationOperations = []string{
 	"GetWorkspaceInvitations", "DeleteWorkspaceInvitation", "GetApprovedAccessDomains", "DeleteApprovedAccessDomain",
-	"CreateApprovedAccessDomain", "ValidateApprovedAccessDomain",
+	"SendInvitations", "ResendWorkspaceInvitation", "CreateApprovedAccessDomain", "ValidateApprovedAccessDomain",
 }
 
 var OnboardingOperations = []string{"GoBackToPreviousOnboardingStep", "SkipSyncEmailOnboardingStep"}
@@ -98,7 +126,7 @@ var PageLayoutOperations = []string{
 
 var CommandMenuOperations = []string{"FindManyCommandMenuItems", "UpdateCommandMenuItem", "ResetCommandMenuItem"}
 
-var ChartOperations = []string{"BarChartData"}
+var ChartOperations = []string{"BarChartData", "PieChartData"}
 
 var ApplicationOperations = []string{"FindManyApplications", "FindManyApplicationsForToolTable", "FindManyTimelineActivityTypes"}
 
@@ -114,6 +142,7 @@ var blockedMetadataFields = []string{
 
 var PasswordLoginOperations = []string{
 	"GetLoginTokenFromCredentials", "SignIn", "EmailPasswordResetLink", "ValidatePasswordResetToken", "UpdatePasswordViaResetToken",
+	"SignUp", "SignUpInWorkspace", "SignUpInNewWorkspace",
 }
 
 var PublicWorkspaceOperations = []string{
