@@ -12,7 +12,7 @@ models:
   DateTime:
     model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/metadata.Timestamp
   JSON:
-    model: github.com/99designs/gqlgen/graphql.Map
+    model: github.com/99designs/gqlgen/graphql.Any
   JSONObject:
     model: github.com/99designs/gqlgen/graphql.Map
   OnboardingStatus:
@@ -29,6 +29,18 @@ models:
       supportUserHash:
         resolver: true
       onboardingStatus:
+        resolver: true
+      previousOnboardingStatus:
+        resolver: true
+      isWorkspaceCreator:
+        resolver: true
+      workspaceMember:
+        resolver: true
+      workspaceMembers:
+        resolver: true
+      deletedWorkspaceMembers:
+        resolver: true
+      currentUserWorkspace:
         resolver: true
       currentWorkspace:
         resolver: true
@@ -55,6 +67,29 @@ models:
         resolver: true
   FeatureFlag:
     model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/user.FeatureFlag
+  FullName:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/user.FullName
+  WorkspaceMember:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/user.WorkspaceMember
+  DeletedWorkspaceMember:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/user.WorkspaceMember
+  RowLevelPermissionPredicate:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/user.RowLevelPermissionPredicate
+  RowLevelPermissionPredicateGroup:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/user.RowLevelPermissionPredicateGroup
+  ObjectPermission:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/user.ObjectPermission
+  TwoFactorAuthenticationMethodSummary:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/user.TwoFactorMethodSummary
+  UserWorkspace:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/user.UserWorkspace
+    fields:
+      permissionFlags:
+        resolver: true
+      objectsPermissions:
+        resolver: true
+      twoFactorAuthenticationMethodSummary:
+        resolver: true
   Role:
     model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/workspace.Role
   Application:

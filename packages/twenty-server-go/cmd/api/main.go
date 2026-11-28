@@ -203,6 +203,7 @@ func run() error {
 				return store.NewGroupByEngine(pool, object, fields)
 			},
 		}}, logger),
+		userHandler(pool, cfg, passwordLogins, logger),
 		agentgql.Operations,
 	))
 
