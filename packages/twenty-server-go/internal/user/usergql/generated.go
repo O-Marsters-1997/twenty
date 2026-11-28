@@ -33,6 +33,7 @@ type Config = graphql.Config[ResolverRoot, DirectiveRoot, ComplexityRoot]
 type ResolverRoot interface {
 	Query() QueryResolver
 	User() UserResolver
+	UserWorkspace() UserWorkspaceResolver
 	Workspace() WorkspaceResolver
 }
 
@@ -66,9 +67,33 @@ type ComplexityRoot struct {
 		AvailableWorkspacesForSignUp func(childComplexity int) int
 	}
 
+	DeletedWorkspaceMember struct {
+		AvatarURL       func(childComplexity int) int
+		ID              func(childComplexity int) int
+		Name            func(childComplexity int) int
+		UserEmail       func(childComplexity int) int
+		UserWorkspaceID func(childComplexity int) int
+	}
+
 	FeatureFlag struct {
 		Key   func(childComplexity int) int
 		Value func(childComplexity int) int
+	}
+
+	FullName struct {
+		FirstName func(childComplexity int) int
+		LastName  func(childComplexity int) int
+	}
+
+	ObjectPermission struct {
+		CanDestroyObjectRecords           func(childComplexity int) int
+		CanReadObjectRecords              func(childComplexity int) int
+		CanSoftDeleteObjectRecords        func(childComplexity int) int
+		CanUpdateObjectRecords            func(childComplexity int) int
+		ObjectMetadataID                  func(childComplexity int) int
+		RestrictedFields                  func(childComplexity int) int
+		RowLevelPermissionPredicateGroups func(childComplexity int) int
+		RowLevelPermissionPredicates      func(childComplexity int) int
 	}
 
 	Query struct {
@@ -92,17 +117,59 @@ type ComplexityRoot struct {
 		Label                         func(childComplexity int) int
 	}
 
+	RowLevelPermissionPredicate struct {
+		FieldMetadataID                            func(childComplexity int) int
+		ID                                         func(childComplexity int) int
+		ObjectMetadataID                           func(childComplexity int) int
+		Operand                                    func(childComplexity int) int
+		PositionInRowLevelPermissionPredicateGroup func(childComplexity int) int
+		RoleID                                     func(childComplexity int) int
+		RowLevelPermissionPredicateGroupID         func(childComplexity int) int
+		SubFieldName                               func(childComplexity int) int
+		Value                                      func(childComplexity int) int
+		WorkspaceMemberFieldMetadataID             func(childComplexity int) int
+		WorkspaceMemberSubFieldName                func(childComplexity int) int
+	}
+
+	RowLevelPermissionPredicateGroup struct {
+		ID                                         func(childComplexity int) int
+		LogicalOperator                            func(childComplexity int) int
+		ObjectMetadataID                           func(childComplexity int) int
+		ParentRowLevelPermissionPredicateGroupID   func(childComplexity int) int
+		PositionInRowLevelPermissionPredicateGroup func(childComplexity int) int
+		RoleID                                     func(childComplexity int) int
+	}
+
+	TwoFactorAuthenticationMethodSummary struct {
+		Status                          func(childComplexity int) int
+		Strategy                        func(childComplexity int) int
+		TwoFactorAuthenticationMethodID func(childComplexity int) int
+	}
+
 	User struct {
-		AvailableWorkspaces func(childComplexity int) int
-		CurrentWorkspace    func(childComplexity int) int
-		Email               func(childComplexity int) int
-		FirstName           func(childComplexity int) int
-		HasPassword         func(childComplexity int) int
-		ID                  func(childComplexity int) int
-		LastName            func(childComplexity int) int
-		OnboardingStatus    func(childComplexity int) int
-		SupportUserHash     func(childComplexity int) int
-		UserVars            func(childComplexity int) int
+		AvailableWorkspaces      func(childComplexity int) int
+		CurrentUserWorkspace     func(childComplexity int) int
+		CurrentWorkspace         func(childComplexity int) int
+		DeletedWorkspaceMembers  func(childComplexity int) int
+		Email                    func(childComplexity int) int
+		FirstName                func(childComplexity int) int
+		HasPassword              func(childComplexity int) int
+		ID                       func(childComplexity int) int
+		IsWorkspaceCreator       func(childComplexity int) int
+		LastName                 func(childComplexity int) int
+		OnboardingStatus         func(childComplexity int) int
+		PreviousOnboardingStatus func(childComplexity int) int
+		SupportUserHash          func(childComplexity int) int
+		UserVars                 func(childComplexity int) int
+		WorkspaceMember          func(childComplexity int) int
+		WorkspaceMembers         func(childComplexity int) int
+	}
+
+	UserWorkspace struct {
+		ID                                   func(childComplexity int) int
+		ObjectsPermissions                   func(childComplexity int) int
+		PermissionFlags                      func(childComplexity int) int
+		TwoFactorAuthenticationMethodSummary func(childComplexity int) int
 	}
 
 	Workspace struct {
@@ -139,6 +206,24 @@ type ComplexityRoot struct {
 		WorkspaceUrls                     func(childComplexity int) int
 	}
 
+	WorkspaceMember struct {
+		AvatarURL        func(childComplexity int) int
+		CalendarStartDay func(childComplexity int) int
+		ColorScheme      func(childComplexity int) int
+		DateFormat       func(childComplexity int) int
+		ID               func(childComplexity int) int
+		Locale           func(childComplexity int) int
+		Name             func(childComplexity int) int
+		NumberFormat     func(childComplexity int) int
+		OpenRecordIn     func(childComplexity int) int
+		TimeFormat       func(childComplexity int) int
+		TimeZone         func(childComplexity int) int
+		UIScale          func(childComplexity int) int
+		UserEmail        func(childComplexity int) int
+		UserID           func(childComplexity int) int
+		UserWorkspaceID  func(childComplexity int) int
+	}
+
 	WorkspaceUrls struct {
 		SubdomainURL func(childComplexity int) int
 	}
@@ -154,9 +239,20 @@ type QueryResolver interface {
 type UserResolver interface {
 	SupportUserHash(ctx context.Context, obj *user.User) (*string, error)
 	OnboardingStatus(ctx context.Context, obj *user.User) (*string, error)
+	PreviousOnboardingStatus(ctx context.Context, obj *user.User) (*string, error)
+	IsWorkspaceCreator(ctx context.Context, obj *user.User) (*bool, error)
+	WorkspaceMember(ctx context.Context, obj *user.User) (*user.WorkspaceMember, error)
+	WorkspaceMembers(ctx context.Context, obj *user.User) ([]*user.WorkspaceMember, error)
+	DeletedWorkspaceMembers(ctx context.Context, obj *user.User) ([]*user.WorkspaceMember, error)
+	CurrentUserWorkspace(ctx context.Context, obj *user.User) (*user.UserWorkspace, error)
 	CurrentWorkspace(ctx context.Context, obj *user.User) (*user.Workspace, error)
 	AvailableWorkspaces(ctx context.Context, obj *user.User) (*AvailableWorkspaces, error)
 	UserVars(ctx context.Context, obj *user.User) (map[string]any, error)
+}
+type UserWorkspaceResolver interface {
+	PermissionFlags(ctx context.Context, obj *user.UserWorkspace) ([]string, error)
+	ObjectsPermissions(ctx context.Context, obj *user.UserWorkspace) ([]*user.ObjectPermission, error)
+	TwoFactorAuthenticationMethodSummary(ctx context.Context, obj *user.UserWorkspace) ([]*user.TwoFactorMethodSummary, error)
 }
 type WorkspaceResolver interface {
 	Logo(ctx context.Context, obj *user.Workspace) (*string, error)
@@ -292,6 +388,37 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 
 		return e.ComplexityRoot.AvailableWorkspaces.AvailableWorkspacesForSignUp(childComplexity), true
 
+	case "DeletedWorkspaceMember.avatarUrl":
+		if e.ComplexityRoot.DeletedWorkspaceMember.AvatarURL == nil {
+			break
+		}
+
+		return e.ComplexityRoot.DeletedWorkspaceMember.AvatarURL(childComplexity), true
+	case "DeletedWorkspaceMember.id":
+		if e.ComplexityRoot.DeletedWorkspaceMember.ID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.DeletedWorkspaceMember.ID(childComplexity), true
+	case "DeletedWorkspaceMember.name":
+		if e.ComplexityRoot.DeletedWorkspaceMember.Name == nil {
+			break
+		}
+
+		return e.ComplexityRoot.DeletedWorkspaceMember.Name(childComplexity), true
+	case "DeletedWorkspaceMember.userEmail":
+		if e.ComplexityRoot.DeletedWorkspaceMember.UserEmail == nil {
+			break
+		}
+
+		return e.ComplexityRoot.DeletedWorkspaceMember.UserEmail(childComplexity), true
+	case "DeletedWorkspaceMember.userWorkspaceId":
+		if e.ComplexityRoot.DeletedWorkspaceMember.UserWorkspaceID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.DeletedWorkspaceMember.UserWorkspaceID(childComplexity), true
+
 	case "FeatureFlag.key":
 		if e.ComplexityRoot.FeatureFlag.Key == nil {
 			break
@@ -304,6 +431,68 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.FeatureFlag.Value(childComplexity), true
+
+	case "FullName.firstName":
+		if e.ComplexityRoot.FullName.FirstName == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FullName.FirstName(childComplexity), true
+	case "FullName.lastName":
+		if e.ComplexityRoot.FullName.LastName == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FullName.LastName(childComplexity), true
+
+	case "ObjectPermission.canDestroyObjectRecords":
+		if e.ComplexityRoot.ObjectPermission.CanDestroyObjectRecords == nil {
+			break
+		}
+
+		return e.ComplexityRoot.ObjectPermission.CanDestroyObjectRecords(childComplexity), true
+	case "ObjectPermission.canReadObjectRecords":
+		if e.ComplexityRoot.ObjectPermission.CanReadObjectRecords == nil {
+			break
+		}
+
+		return e.ComplexityRoot.ObjectPermission.CanReadObjectRecords(childComplexity), true
+	case "ObjectPermission.canSoftDeleteObjectRecords":
+		if e.ComplexityRoot.ObjectPermission.CanSoftDeleteObjectRecords == nil {
+			break
+		}
+
+		return e.ComplexityRoot.ObjectPermission.CanSoftDeleteObjectRecords(childComplexity), true
+	case "ObjectPermission.canUpdateObjectRecords":
+		if e.ComplexityRoot.ObjectPermission.CanUpdateObjectRecords == nil {
+			break
+		}
+
+		return e.ComplexityRoot.ObjectPermission.CanUpdateObjectRecords(childComplexity), true
+	case "ObjectPermission.objectMetadataId":
+		if e.ComplexityRoot.ObjectPermission.ObjectMetadataID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.ObjectPermission.ObjectMetadataID(childComplexity), true
+	case "ObjectPermission.restrictedFields":
+		if e.ComplexityRoot.ObjectPermission.RestrictedFields == nil {
+			break
+		}
+
+		return e.ComplexityRoot.ObjectPermission.RestrictedFields(childComplexity), true
+	case "ObjectPermission.rowLevelPermissionPredicateGroups":
+		if e.ComplexityRoot.ObjectPermission.RowLevelPermissionPredicateGroups == nil {
+			break
+		}
+
+		return e.ComplexityRoot.ObjectPermission.RowLevelPermissionPredicateGroups(childComplexity), true
+	case "ObjectPermission.rowLevelPermissionPredicates":
+		if e.ComplexityRoot.ObjectPermission.RowLevelPermissionPredicates == nil {
+			break
+		}
+
+		return e.ComplexityRoot.ObjectPermission.RowLevelPermissionPredicates(childComplexity), true
 
 	case "Query.currentUser":
 		if e.ComplexityRoot.Query.CurrentUser == nil {
@@ -397,18 +586,153 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 
 		return e.ComplexityRoot.Role.Label(childComplexity), true
 
+	case "RowLevelPermissionPredicate.fieldMetadataId":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.FieldMetadataID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.FieldMetadataID(childComplexity), true
+	case "RowLevelPermissionPredicate.id":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.ID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.ID(childComplexity), true
+	case "RowLevelPermissionPredicate.objectMetadataId":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.ObjectMetadataID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.ObjectMetadataID(childComplexity), true
+	case "RowLevelPermissionPredicate.operand":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.Operand == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.Operand(childComplexity), true
+	case "RowLevelPermissionPredicate.positionInRowLevelPermissionPredicateGroup":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.PositionInRowLevelPermissionPredicateGroup == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.PositionInRowLevelPermissionPredicateGroup(childComplexity), true
+	case "RowLevelPermissionPredicate.roleId":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.RoleID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.RoleID(childComplexity), true
+	case "RowLevelPermissionPredicate.rowLevelPermissionPredicateGroupId":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.RowLevelPermissionPredicateGroupID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.RowLevelPermissionPredicateGroupID(childComplexity), true
+	case "RowLevelPermissionPredicate.subFieldName":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.SubFieldName == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.SubFieldName(childComplexity), true
+	case "RowLevelPermissionPredicate.value":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.Value == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.Value(childComplexity), true
+	case "RowLevelPermissionPredicate.workspaceMemberFieldMetadataId":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.WorkspaceMemberFieldMetadataID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.WorkspaceMemberFieldMetadataID(childComplexity), true
+	case "RowLevelPermissionPredicate.workspaceMemberSubFieldName":
+		if e.ComplexityRoot.RowLevelPermissionPredicate.WorkspaceMemberSubFieldName == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicate.WorkspaceMemberSubFieldName(childComplexity), true
+
+	case "RowLevelPermissionPredicateGroup.id":
+		if e.ComplexityRoot.RowLevelPermissionPredicateGroup.ID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicateGroup.ID(childComplexity), true
+	case "RowLevelPermissionPredicateGroup.logicalOperator":
+		if e.ComplexityRoot.RowLevelPermissionPredicateGroup.LogicalOperator == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicateGroup.LogicalOperator(childComplexity), true
+	case "RowLevelPermissionPredicateGroup.objectMetadataId":
+		if e.ComplexityRoot.RowLevelPermissionPredicateGroup.ObjectMetadataID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicateGroup.ObjectMetadataID(childComplexity), true
+	case "RowLevelPermissionPredicateGroup.parentRowLevelPermissionPredicateGroupId":
+		if e.ComplexityRoot.RowLevelPermissionPredicateGroup.ParentRowLevelPermissionPredicateGroupID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicateGroup.ParentRowLevelPermissionPredicateGroupID(childComplexity), true
+	case "RowLevelPermissionPredicateGroup.positionInRowLevelPermissionPredicateGroup":
+		if e.ComplexityRoot.RowLevelPermissionPredicateGroup.PositionInRowLevelPermissionPredicateGroup == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicateGroup.PositionInRowLevelPermissionPredicateGroup(childComplexity), true
+	case "RowLevelPermissionPredicateGroup.roleId":
+		if e.ComplexityRoot.RowLevelPermissionPredicateGroup.RoleID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.RowLevelPermissionPredicateGroup.RoleID(childComplexity), true
+
+	case "TwoFactorAuthenticationMethodSummary.status":
+		if e.ComplexityRoot.TwoFactorAuthenticationMethodSummary.Status == nil {
+			break
+		}
+
+		return e.ComplexityRoot.TwoFactorAuthenticationMethodSummary.Status(childComplexity), true
+	case "TwoFactorAuthenticationMethodSummary.strategy":
+		if e.ComplexityRoot.TwoFactorAuthenticationMethodSummary.Strategy == nil {
+			break
+		}
+
+		return e.ComplexityRoot.TwoFactorAuthenticationMethodSummary.Strategy(childComplexity), true
+	case "TwoFactorAuthenticationMethodSummary.twoFactorAuthenticationMethodId":
+		if e.ComplexityRoot.TwoFactorAuthenticationMethodSummary.TwoFactorAuthenticationMethodID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.TwoFactorAuthenticationMethodSummary.TwoFactorAuthenticationMethodID(childComplexity), true
+
 	case "User.availableWorkspaces":
 		if e.ComplexityRoot.User.AvailableWorkspaces == nil {
 			break
 		}
 
 		return e.ComplexityRoot.User.AvailableWorkspaces(childComplexity), true
+	case "User.currentUserWorkspace":
+		if e.ComplexityRoot.User.CurrentUserWorkspace == nil {
+			break
+		}
+
+		return e.ComplexityRoot.User.CurrentUserWorkspace(childComplexity), true
 	case "User.currentWorkspace":
 		if e.ComplexityRoot.User.CurrentWorkspace == nil {
 			break
 		}
 
 		return e.ComplexityRoot.User.CurrentWorkspace(childComplexity), true
+	case "User.deletedWorkspaceMembers":
+		if e.ComplexityRoot.User.DeletedWorkspaceMembers == nil {
+			break
+		}
+
+		return e.ComplexityRoot.User.DeletedWorkspaceMembers(childComplexity), true
 	case "User.email":
 		if e.ComplexityRoot.User.Email == nil {
 			break
@@ -433,6 +757,12 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.User.ID(childComplexity), true
+	case "User.isWorkspaceCreator":
+		if e.ComplexityRoot.User.IsWorkspaceCreator == nil {
+			break
+		}
+
+		return e.ComplexityRoot.User.IsWorkspaceCreator(childComplexity), true
 	case "User.lastName":
 		if e.ComplexityRoot.User.LastName == nil {
 			break
@@ -445,6 +775,12 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.User.OnboardingStatus(childComplexity), true
+	case "User.previousOnboardingStatus":
+		if e.ComplexityRoot.User.PreviousOnboardingStatus == nil {
+			break
+		}
+
+		return e.ComplexityRoot.User.PreviousOnboardingStatus(childComplexity), true
 	case "User.supportUserHash":
 		if e.ComplexityRoot.User.SupportUserHash == nil {
 			break
@@ -457,6 +793,43 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.User.UserVars(childComplexity), true
+	case "User.workspaceMember":
+		if e.ComplexityRoot.User.WorkspaceMember == nil {
+			break
+		}
+
+		return e.ComplexityRoot.User.WorkspaceMember(childComplexity), true
+	case "User.workspaceMembers":
+		if e.ComplexityRoot.User.WorkspaceMembers == nil {
+			break
+		}
+
+		return e.ComplexityRoot.User.WorkspaceMembers(childComplexity), true
+
+	case "UserWorkspace.id":
+		if e.ComplexityRoot.UserWorkspace.ID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.UserWorkspace.ID(childComplexity), true
+	case "UserWorkspace.objectsPermissions":
+		if e.ComplexityRoot.UserWorkspace.ObjectsPermissions == nil {
+			break
+		}
+
+		return e.ComplexityRoot.UserWorkspace.ObjectsPermissions(childComplexity), true
+	case "UserWorkspace.permissionFlags":
+		if e.ComplexityRoot.UserWorkspace.PermissionFlags == nil {
+			break
+		}
+
+		return e.ComplexityRoot.UserWorkspace.PermissionFlags(childComplexity), true
+	case "UserWorkspace.twoFactorAuthenticationMethodSummary":
+		if e.ComplexityRoot.UserWorkspace.TwoFactorAuthenticationMethodSummary == nil {
+			break
+		}
+
+		return e.ComplexityRoot.UserWorkspace.TwoFactorAuthenticationMethodSummary(childComplexity), true
 
 	case "Workspace.aiAdditionalInstructions":
 		if e.ComplexityRoot.Workspace.AIAdditionalInstructions == nil {
@@ -645,6 +1018,97 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 
 		return e.ComplexityRoot.Workspace.WorkspaceUrls(childComplexity), true
 
+	case "WorkspaceMember.avatarUrl":
+		if e.ComplexityRoot.WorkspaceMember.AvatarURL == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.AvatarURL(childComplexity), true
+	case "WorkspaceMember.calendarStartDay":
+		if e.ComplexityRoot.WorkspaceMember.CalendarStartDay == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.CalendarStartDay(childComplexity), true
+	case "WorkspaceMember.colorScheme":
+		if e.ComplexityRoot.WorkspaceMember.ColorScheme == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.ColorScheme(childComplexity), true
+	case "WorkspaceMember.dateFormat":
+		if e.ComplexityRoot.WorkspaceMember.DateFormat == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.DateFormat(childComplexity), true
+	case "WorkspaceMember.id":
+		if e.ComplexityRoot.WorkspaceMember.ID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.ID(childComplexity), true
+	case "WorkspaceMember.locale":
+		if e.ComplexityRoot.WorkspaceMember.Locale == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.Locale(childComplexity), true
+	case "WorkspaceMember.name":
+		if e.ComplexityRoot.WorkspaceMember.Name == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.Name(childComplexity), true
+	case "WorkspaceMember.numberFormat":
+		if e.ComplexityRoot.WorkspaceMember.NumberFormat == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.NumberFormat(childComplexity), true
+	case "WorkspaceMember.openRecordIn":
+		if e.ComplexityRoot.WorkspaceMember.OpenRecordIn == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.OpenRecordIn(childComplexity), true
+	case "WorkspaceMember.timeFormat":
+		if e.ComplexityRoot.WorkspaceMember.TimeFormat == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.TimeFormat(childComplexity), true
+	case "WorkspaceMember.timeZone":
+		if e.ComplexityRoot.WorkspaceMember.TimeZone == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.TimeZone(childComplexity), true
+	case "WorkspaceMember.uiScale":
+		if e.ComplexityRoot.WorkspaceMember.UIScale == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.UIScale(childComplexity), true
+	case "WorkspaceMember.userEmail":
+		if e.ComplexityRoot.WorkspaceMember.UserEmail == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.UserEmail(childComplexity), true
+	case "WorkspaceMember.userId":
+		if e.ComplexityRoot.WorkspaceMember.UserID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.UserID(childComplexity), true
+	case "WorkspaceMember.userWorkspaceId":
+		if e.ComplexityRoot.WorkspaceMember.UserWorkspaceID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.WorkspaceMember.UserWorkspaceID(childComplexity), true
+
 	case "WorkspaceUrls.subdomainUrl":
 		if e.ComplexityRoot.WorkspaceUrls.SubdomainURL == nil {
 			break
@@ -792,6 +1256,22 @@ func (ec *executionContext) childFields_AvailableWorkspaces(ctx context.Context,
 	return nil, fmt.Errorf("no field named %q was found under type AvailableWorkspaces", field.Name)
 }
 
+func (ec *executionContext) childFields_DeletedWorkspaceMember(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "id":
+		return ec.fieldContext_DeletedWorkspaceMember_id(ctx, field)
+	case "name":
+		return ec.fieldContext_DeletedWorkspaceMember_name(ctx, field)
+	case "avatarUrl":
+		return ec.fieldContext_DeletedWorkspaceMember_avatarUrl(ctx, field)
+	case "userEmail":
+		return ec.fieldContext_DeletedWorkspaceMember_userEmail(ctx, field)
+	case "userWorkspaceId":
+		return ec.fieldContext_DeletedWorkspaceMember_userWorkspaceId(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type DeletedWorkspaceMember", field.Name)
+}
+
 func (ec *executionContext) childFields_FeatureFlag(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
 	switch field.Name {
 	case "key":
@@ -800,6 +1280,38 @@ func (ec *executionContext) childFields_FeatureFlag(ctx context.Context, field g
 		return ec.fieldContext_FeatureFlag_value(ctx, field)
 	}
 	return nil, fmt.Errorf("no field named %q was found under type FeatureFlag", field.Name)
+}
+
+func (ec *executionContext) childFields_FullName(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "firstName":
+		return ec.fieldContext_FullName_firstName(ctx, field)
+	case "lastName":
+		return ec.fieldContext_FullName_lastName(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type FullName", field.Name)
+}
+
+func (ec *executionContext) childFields_ObjectPermission(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "objectMetadataId":
+		return ec.fieldContext_ObjectPermission_objectMetadataId(ctx, field)
+	case "canReadObjectRecords":
+		return ec.fieldContext_ObjectPermission_canReadObjectRecords(ctx, field)
+	case "canUpdateObjectRecords":
+		return ec.fieldContext_ObjectPermission_canUpdateObjectRecords(ctx, field)
+	case "canSoftDeleteObjectRecords":
+		return ec.fieldContext_ObjectPermission_canSoftDeleteObjectRecords(ctx, field)
+	case "canDestroyObjectRecords":
+		return ec.fieldContext_ObjectPermission_canDestroyObjectRecords(ctx, field)
+	case "restrictedFields":
+		return ec.fieldContext_ObjectPermission_restrictedFields(ctx, field)
+	case "rowLevelPermissionPredicates":
+		return ec.fieldContext_ObjectPermission_rowLevelPermissionPredicates(ctx, field)
+	case "rowLevelPermissionPredicateGroups":
+		return ec.fieldContext_ObjectPermission_rowLevelPermissionPredicateGroups(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type ObjectPermission", field.Name)
 }
 
 func (ec *executionContext) childFields_Role(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
@@ -836,6 +1348,64 @@ func (ec *executionContext) childFields_Role(ctx context.Context, field graphql.
 	return nil, fmt.Errorf("no field named %q was found under type Role", field.Name)
 }
 
+func (ec *executionContext) childFields_RowLevelPermissionPredicate(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "id":
+		return ec.fieldContext_RowLevelPermissionPredicate_id(ctx, field)
+	case "fieldMetadataId":
+		return ec.fieldContext_RowLevelPermissionPredicate_fieldMetadataId(ctx, field)
+	case "objectMetadataId":
+		return ec.fieldContext_RowLevelPermissionPredicate_objectMetadataId(ctx, field)
+	case "operand":
+		return ec.fieldContext_RowLevelPermissionPredicate_operand(ctx, field)
+	case "subFieldName":
+		return ec.fieldContext_RowLevelPermissionPredicate_subFieldName(ctx, field)
+	case "workspaceMemberFieldMetadataId":
+		return ec.fieldContext_RowLevelPermissionPredicate_workspaceMemberFieldMetadataId(ctx, field)
+	case "workspaceMemberSubFieldName":
+		return ec.fieldContext_RowLevelPermissionPredicate_workspaceMemberSubFieldName(ctx, field)
+	case "rowLevelPermissionPredicateGroupId":
+		return ec.fieldContext_RowLevelPermissionPredicate_rowLevelPermissionPredicateGroupId(ctx, field)
+	case "positionInRowLevelPermissionPredicateGroup":
+		return ec.fieldContext_RowLevelPermissionPredicate_positionInRowLevelPermissionPredicateGroup(ctx, field)
+	case "roleId":
+		return ec.fieldContext_RowLevelPermissionPredicate_roleId(ctx, field)
+	case "value":
+		return ec.fieldContext_RowLevelPermissionPredicate_value(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type RowLevelPermissionPredicate", field.Name)
+}
+
+func (ec *executionContext) childFields_RowLevelPermissionPredicateGroup(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "id":
+		return ec.fieldContext_RowLevelPermissionPredicateGroup_id(ctx, field)
+	case "parentRowLevelPermissionPredicateGroupId":
+		return ec.fieldContext_RowLevelPermissionPredicateGroup_parentRowLevelPermissionPredicateGroupId(ctx, field)
+	case "logicalOperator":
+		return ec.fieldContext_RowLevelPermissionPredicateGroup_logicalOperator(ctx, field)
+	case "positionInRowLevelPermissionPredicateGroup":
+		return ec.fieldContext_RowLevelPermissionPredicateGroup_positionInRowLevelPermissionPredicateGroup(ctx, field)
+	case "roleId":
+		return ec.fieldContext_RowLevelPermissionPredicateGroup_roleId(ctx, field)
+	case "objectMetadataId":
+		return ec.fieldContext_RowLevelPermissionPredicateGroup_objectMetadataId(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type RowLevelPermissionPredicateGroup", field.Name)
+}
+
+func (ec *executionContext) childFields_TwoFactorAuthenticationMethodSummary(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "twoFactorAuthenticationMethodId":
+		return ec.fieldContext_TwoFactorAuthenticationMethodSummary_twoFactorAuthenticationMethodId(ctx, field)
+	case "status":
+		return ec.fieldContext_TwoFactorAuthenticationMethodSummary_status(ctx, field)
+	case "strategy":
+		return ec.fieldContext_TwoFactorAuthenticationMethodSummary_strategy(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type TwoFactorAuthenticationMethodSummary", field.Name)
+}
+
 func (ec *executionContext) childFields_User(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
 	switch field.Name {
 	case "id":
@@ -852,6 +1422,18 @@ func (ec *executionContext) childFields_User(ctx context.Context, field graphql.
 		return ec.fieldContext_User_supportUserHash(ctx, field)
 	case "onboardingStatus":
 		return ec.fieldContext_User_onboardingStatus(ctx, field)
+	case "previousOnboardingStatus":
+		return ec.fieldContext_User_previousOnboardingStatus(ctx, field)
+	case "isWorkspaceCreator":
+		return ec.fieldContext_User_isWorkspaceCreator(ctx, field)
+	case "workspaceMember":
+		return ec.fieldContext_User_workspaceMember(ctx, field)
+	case "workspaceMembers":
+		return ec.fieldContext_User_workspaceMembers(ctx, field)
+	case "deletedWorkspaceMembers":
+		return ec.fieldContext_User_deletedWorkspaceMembers(ctx, field)
+	case "currentUserWorkspace":
+		return ec.fieldContext_User_currentUserWorkspace(ctx, field)
 	case "currentWorkspace":
 		return ec.fieldContext_User_currentWorkspace(ctx, field)
 	case "availableWorkspaces":
@@ -860,6 +1442,20 @@ func (ec *executionContext) childFields_User(ctx context.Context, field graphql.
 		return ec.fieldContext_User_userVars(ctx, field)
 	}
 	return nil, fmt.Errorf("no field named %q was found under type User", field.Name)
+}
+
+func (ec *executionContext) childFields_UserWorkspace(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "id":
+		return ec.fieldContext_UserWorkspace_id(ctx, field)
+	case "permissionFlags":
+		return ec.fieldContext_UserWorkspace_permissionFlags(ctx, field)
+	case "objectsPermissions":
+		return ec.fieldContext_UserWorkspace_objectsPermissions(ctx, field)
+	case "twoFactorAuthenticationMethodSummary":
+		return ec.fieldContext_UserWorkspace_twoFactorAuthenticationMethodSummary(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type UserWorkspace", field.Name)
 }
 
 func (ec *executionContext) childFields_Workspace(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
@@ -928,6 +1524,42 @@ func (ec *executionContext) childFields_Workspace(ctx context.Context, field gra
 		return ec.fieldContext_Workspace_isInternalMessagesImportEnabled(ctx, field)
 	}
 	return nil, fmt.Errorf("no field named %q was found under type Workspace", field.Name)
+}
+
+func (ec *executionContext) childFields_WorkspaceMember(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "id":
+		return ec.fieldContext_WorkspaceMember_id(ctx, field)
+	case "name":
+		return ec.fieldContext_WorkspaceMember_name(ctx, field)
+	case "colorScheme":
+		return ec.fieldContext_WorkspaceMember_colorScheme(ctx, field)
+	case "uiScale":
+		return ec.fieldContext_WorkspaceMember_uiScale(ctx, field)
+	case "openRecordIn":
+		return ec.fieldContext_WorkspaceMember_openRecordIn(ctx, field)
+	case "avatarUrl":
+		return ec.fieldContext_WorkspaceMember_avatarUrl(ctx, field)
+	case "locale":
+		return ec.fieldContext_WorkspaceMember_locale(ctx, field)
+	case "userEmail":
+		return ec.fieldContext_WorkspaceMember_userEmail(ctx, field)
+	case "userId":
+		return ec.fieldContext_WorkspaceMember_userId(ctx, field)
+	case "userWorkspaceId":
+		return ec.fieldContext_WorkspaceMember_userWorkspaceId(ctx, field)
+	case "timeZone":
+		return ec.fieldContext_WorkspaceMember_timeZone(ctx, field)
+	case "dateFormat":
+		return ec.fieldContext_WorkspaceMember_dateFormat(ctx, field)
+	case "timeFormat":
+		return ec.fieldContext_WorkspaceMember_timeFormat(ctx, field)
+	case "calendarStartDay":
+		return ec.fieldContext_WorkspaceMember_calendarStartDay(ctx, field)
+	case "numberFormat":
+		return ec.fieldContext_WorkspaceMember_numberFormat(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type WorkspaceMember", field.Name)
 }
 
 func (ec *executionContext) childFields_WorkspaceUrls(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
@@ -1560,6 +2192,130 @@ func (ec *executionContext) fieldContext_AvailableWorkspaces_availableWorkspaces
 	return fc, nil
 }
 
+func (ec *executionContext) _DeletedWorkspaceMember_id(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_DeletedWorkspaceMember_id(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNUUID2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_DeletedWorkspaceMember_id(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("DeletedWorkspaceMember", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _DeletedWorkspaceMember_name(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_DeletedWorkspaceMember_name(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Name, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v user.FullName) graphql.Marshaler {
+			return ec.marshalNFullName2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐFullName(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_DeletedWorkspaceMember_name(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "DeletedWorkspaceMember",
+		Field:      field,
+		IsMethod:   false,
+		IsResolver: false,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_FullName(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _DeletedWorkspaceMember_avatarUrl(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_DeletedWorkspaceMember_avatarUrl(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.AvatarURL, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_DeletedWorkspaceMember_avatarUrl(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("DeletedWorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _DeletedWorkspaceMember_userEmail(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_DeletedWorkspaceMember_userEmail(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UserEmail, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_DeletedWorkspaceMember_userEmail(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("DeletedWorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _DeletedWorkspaceMember_userWorkspaceId(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_DeletedWorkspaceMember_userWorkspaceId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UserWorkspaceID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOUUID2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_DeletedWorkspaceMember_userWorkspaceId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("DeletedWorkspaceMember", field, false, false, "UUID")
+}
+
 func (ec *executionContext) _FeatureFlag_key(ctx context.Context, field graphql.CollectedField, obj *user.FeatureFlag) (ret graphql.Marshaler) {
 	return graphql.ResolveField(
 		ctx,
@@ -1604,6 +2360,254 @@ func (ec *executionContext) _FeatureFlag_value(ctx context.Context, field graphq
 }
 func (ec *executionContext) fieldContext_FeatureFlag_value(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
 	return graphql.NewScalarFieldContext("FeatureFlag", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _FullName_firstName(ctx context.Context, field graphql.CollectedField, obj *user.FullName) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FullName_firstName(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.FirstName, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FullName_firstName(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FullName", field, false, false, "String")
+}
+
+func (ec *executionContext) _FullName_lastName(ctx context.Context, field graphql.CollectedField, obj *user.FullName) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FullName_lastName(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.LastName, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FullName_lastName(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FullName", field, false, false, "String")
+}
+
+func (ec *executionContext) _ObjectPermission_objectMetadataId(ctx context.Context, field graphql.CollectedField, obj *user.ObjectPermission) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_ObjectPermission_objectMetadataId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ObjectMetadataID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNUUID2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_ObjectPermission_objectMetadataId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("ObjectPermission", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _ObjectPermission_canReadObjectRecords(ctx context.Context, field graphql.CollectedField, obj *user.ObjectPermission) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_ObjectPermission_canReadObjectRecords(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.CanReadObjectRecords, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *bool) graphql.Marshaler {
+			return ec.marshalOBoolean2ᚖbool(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_ObjectPermission_canReadObjectRecords(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("ObjectPermission", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _ObjectPermission_canUpdateObjectRecords(ctx context.Context, field graphql.CollectedField, obj *user.ObjectPermission) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_ObjectPermission_canUpdateObjectRecords(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.CanUpdateObjectRecords, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *bool) graphql.Marshaler {
+			return ec.marshalOBoolean2ᚖbool(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_ObjectPermission_canUpdateObjectRecords(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("ObjectPermission", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _ObjectPermission_canSoftDeleteObjectRecords(ctx context.Context, field graphql.CollectedField, obj *user.ObjectPermission) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_ObjectPermission_canSoftDeleteObjectRecords(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.CanSoftDeleteObjectRecords, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *bool) graphql.Marshaler {
+			return ec.marshalOBoolean2ᚖbool(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_ObjectPermission_canSoftDeleteObjectRecords(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("ObjectPermission", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _ObjectPermission_canDestroyObjectRecords(ctx context.Context, field graphql.CollectedField, obj *user.ObjectPermission) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_ObjectPermission_canDestroyObjectRecords(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.CanDestroyObjectRecords, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *bool) graphql.Marshaler {
+			return ec.marshalOBoolean2ᚖbool(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_ObjectPermission_canDestroyObjectRecords(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("ObjectPermission", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _ObjectPermission_restrictedFields(ctx context.Context, field graphql.CollectedField, obj *user.ObjectPermission) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_ObjectPermission_restrictedFields(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.RestrictedFields, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v any) graphql.Marshaler {
+			return ec.marshalOJSON2interface(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_ObjectPermission_restrictedFields(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("ObjectPermission", field, false, false, "JSON")
+}
+
+func (ec *executionContext) _ObjectPermission_rowLevelPermissionPredicates(ctx context.Context, field graphql.CollectedField, obj *user.ObjectPermission) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_ObjectPermission_rowLevelPermissionPredicates(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.RowLevelPermissionPredicates, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []*user.RowLevelPermissionPredicate) graphql.Marshaler {
+			return ec.marshalORowLevelPermissionPredicate2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐRowLevelPermissionPredicateᚄ(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_ObjectPermission_rowLevelPermissionPredicates(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "ObjectPermission",
+		Field:      field,
+		IsMethod:   false,
+		IsResolver: false,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_RowLevelPermissionPredicate(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _ObjectPermission_rowLevelPermissionPredicateGroups(ctx context.Context, field graphql.CollectedField, obj *user.ObjectPermission) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_ObjectPermission_rowLevelPermissionPredicateGroups(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.RowLevelPermissionPredicateGroups, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []*user.RowLevelPermissionPredicateGroup) graphql.Marshaler {
+			return ec.marshalORowLevelPermissionPredicateGroup2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐRowLevelPermissionPredicateGroupᚄ(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_ObjectPermission_rowLevelPermissionPredicateGroups(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "ObjectPermission",
+		Field:      field,
+		IsMethod:   false,
+		IsResolver: false,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_RowLevelPermissionPredicateGroup(ctx, field)
+		},
+	}
+	return fc, nil
 }
 
 func (ec *executionContext) _Query_currentUser(ctx context.Context, field graphql.CollectedField) (ret graphql.Marshaler) {
@@ -2036,6 +3040,466 @@ func (ec *executionContext) fieldContext_Role_canBeAssignedToApiKeys(_ context.C
 	return graphql.NewScalarFieldContext("Role", field, false, false, "Boolean")
 }
 
+func (ec *executionContext) _RowLevelPermissionPredicate_id(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_id(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_id(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_fieldMetadataId(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_fieldMetadataId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.FieldMetadataID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_fieldMetadataId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_objectMetadataId(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_objectMetadataId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ObjectMetadataID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_objectMetadataId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_operand(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_operand(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Operand, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_operand(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_subFieldName(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_subFieldName(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.SubFieldName, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_subFieldName(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_workspaceMemberFieldMetadataId(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_workspaceMemberFieldMetadataId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.WorkspaceMemberFieldMetadataID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_workspaceMemberFieldMetadataId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_workspaceMemberSubFieldName(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_workspaceMemberSubFieldName(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.WorkspaceMemberSubFieldName, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_workspaceMemberSubFieldName(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_rowLevelPermissionPredicateGroupId(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_rowLevelPermissionPredicateGroupId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.RowLevelPermissionPredicateGroupID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_rowLevelPermissionPredicateGroupId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_positionInRowLevelPermissionPredicateGroup(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_positionInRowLevelPermissionPredicateGroup(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.PositionInRowLevelPermissionPredicateGroup, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *float64) graphql.Marshaler {
+			return ec.marshalOFloat2ᚖfloat64(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_positionInRowLevelPermissionPredicateGroup(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "Float")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_roleId(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_roleId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.RoleID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_roleId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicate_value(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicate) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicate_value(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Value, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v any) graphql.Marshaler {
+			return ec.marshalOJSON2interface(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicate_value(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicate", field, false, false, "JSON")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicateGroup_id(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicateGroup) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicateGroup_id(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicateGroup_id(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicateGroup", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicateGroup_parentRowLevelPermissionPredicateGroupId(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicateGroup) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicateGroup_parentRowLevelPermissionPredicateGroupId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ParentRowLevelPermissionPredicateGroupID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicateGroup_parentRowLevelPermissionPredicateGroupId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicateGroup", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicateGroup_logicalOperator(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicateGroup) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicateGroup_logicalOperator(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.LogicalOperator, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicateGroup_logicalOperator(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicateGroup", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicateGroup_positionInRowLevelPermissionPredicateGroup(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicateGroup) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicateGroup_positionInRowLevelPermissionPredicateGroup(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.PositionInRowLevelPermissionPredicateGroup, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *float64) graphql.Marshaler {
+			return ec.marshalOFloat2ᚖfloat64(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicateGroup_positionInRowLevelPermissionPredicateGroup(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicateGroup", field, false, false, "Float")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicateGroup_roleId(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicateGroup) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicateGroup_roleId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.RoleID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicateGroup_roleId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicateGroup", field, false, false, "String")
+}
+
+func (ec *executionContext) _RowLevelPermissionPredicateGroup_objectMetadataId(ctx context.Context, field graphql.CollectedField, obj *user.RowLevelPermissionPredicateGroup) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_RowLevelPermissionPredicateGroup_objectMetadataId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ObjectMetadataID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_RowLevelPermissionPredicateGroup_objectMetadataId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("RowLevelPermissionPredicateGroup", field, false, false, "String")
+}
+
+func (ec *executionContext) _TwoFactorAuthenticationMethodSummary_twoFactorAuthenticationMethodId(ctx context.Context, field graphql.CollectedField, obj *user.TwoFactorMethodSummary) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_TwoFactorAuthenticationMethodSummary_twoFactorAuthenticationMethodId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.TwoFactorAuthenticationMethodID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNUUID2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_TwoFactorAuthenticationMethodSummary_twoFactorAuthenticationMethodId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("TwoFactorAuthenticationMethodSummary", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _TwoFactorAuthenticationMethodSummary_status(ctx context.Context, field graphql.CollectedField, obj *user.TwoFactorMethodSummary) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_TwoFactorAuthenticationMethodSummary_status(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Status, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_TwoFactorAuthenticationMethodSummary_status(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("TwoFactorAuthenticationMethodSummary", field, false, false, "String")
+}
+
+func (ec *executionContext) _TwoFactorAuthenticationMethodSummary_strategy(ctx context.Context, field graphql.CollectedField, obj *user.TwoFactorMethodSummary) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_TwoFactorAuthenticationMethodSummary_strategy(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Strategy, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_TwoFactorAuthenticationMethodSummary_strategy(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("TwoFactorAuthenticationMethodSummary", field, false, false, "String")
+}
+
 func (ec *executionContext) _User_id(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
 	return graphql.ResolveField(
 		ctx,
@@ -2197,6 +3661,180 @@ func (ec *executionContext) fieldContext_User_onboardingStatus(_ context.Context
 	return graphql.NewScalarFieldContext("User", field, true, true, "OnboardingStatus")
 }
 
+func (ec *executionContext) _User_previousOnboardingStatus(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_User_previousOnboardingStatus(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.User().PreviousOnboardingStatus(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOOnboardingStatus2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_User_previousOnboardingStatus(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("User", field, true, true, "OnboardingStatus")
+}
+
+func (ec *executionContext) _User_isWorkspaceCreator(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_User_isWorkspaceCreator(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.User().IsWorkspaceCreator(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *bool) graphql.Marshaler {
+			return ec.marshalOBoolean2ᚖbool(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_User_isWorkspaceCreator(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("User", field, true, true, "Boolean")
+}
+
+func (ec *executionContext) _User_workspaceMember(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_User_workspaceMember(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.User().WorkspaceMember(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *user.WorkspaceMember) graphql.Marshaler {
+			return ec.marshalOWorkspaceMember2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMember(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_User_workspaceMember(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "User",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_WorkspaceMember(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _User_workspaceMembers(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_User_workspaceMembers(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.User().WorkspaceMembers(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []*user.WorkspaceMember) graphql.Marshaler {
+			return ec.marshalOWorkspaceMember2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMemberᚄ(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_User_workspaceMembers(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "User",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_WorkspaceMember(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _User_deletedWorkspaceMembers(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_User_deletedWorkspaceMembers(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.User().DeletedWorkspaceMembers(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []*user.WorkspaceMember) graphql.Marshaler {
+			return ec.marshalODeletedWorkspaceMember2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMemberᚄ(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_User_deletedWorkspaceMembers(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "User",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_DeletedWorkspaceMember(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _User_currentUserWorkspace(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_User_currentUserWorkspace(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.User().CurrentUserWorkspace(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *user.UserWorkspace) graphql.Marshaler {
+			return ec.marshalOUserWorkspace2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐUserWorkspace(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_User_currentUserWorkspace(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "User",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_UserWorkspace(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
 func (ec *executionContext) _User_currentWorkspace(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
 	return graphql.ResolveField(
 		ctx,
@@ -2282,6 +3920,116 @@ func (ec *executionContext) _User_userVars(ctx context.Context, field graphql.Co
 }
 func (ec *executionContext) fieldContext_User_userVars(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
 	return graphql.NewScalarFieldContext("User", field, true, true, "JSONObject")
+}
+
+func (ec *executionContext) _UserWorkspace_id(ctx context.Context, field graphql.CollectedField, obj *user.UserWorkspace) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_UserWorkspace_id(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNUUID2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_UserWorkspace_id(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("UserWorkspace", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _UserWorkspace_permissionFlags(ctx context.Context, field graphql.CollectedField, obj *user.UserWorkspace) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_UserWorkspace_permissionFlags(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.UserWorkspace().PermissionFlags(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []string) graphql.Marshaler {
+			return ec.marshalOString2ᚕstringᚄ(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_UserWorkspace_permissionFlags(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("UserWorkspace", field, true, true, "String")
+}
+
+func (ec *executionContext) _UserWorkspace_objectsPermissions(ctx context.Context, field graphql.CollectedField, obj *user.UserWorkspace) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_UserWorkspace_objectsPermissions(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.UserWorkspace().ObjectsPermissions(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []*user.ObjectPermission) graphql.Marshaler {
+			return ec.marshalOObjectPermission2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐObjectPermissionᚄ(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_UserWorkspace_objectsPermissions(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "UserWorkspace",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_ObjectPermission(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _UserWorkspace_twoFactorAuthenticationMethodSummary(ctx context.Context, field graphql.CollectedField, obj *user.UserWorkspace) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_UserWorkspace_twoFactorAuthenticationMethodSummary(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.UserWorkspace().TwoFactorAuthenticationMethodSummary(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []*user.TwoFactorMethodSummary) graphql.Marshaler {
+			return ec.marshalOTwoFactorAuthenticationMethodSummary2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐTwoFactorMethodSummaryᚄ(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_UserWorkspace_twoFactorAuthenticationMethodSummary(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "UserWorkspace",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_TwoFactorAuthenticationMethodSummary(ctx, field)
+		},
+	}
+	return fc, nil
 }
 
 func (ec *executionContext) _Workspace_id(ctx context.Context, field graphql.CollectedField, obj *user.Workspace) (ret graphql.Marshaler) {
@@ -2893,8 +4641,8 @@ func (ec *executionContext) _Workspace_aiModelIdByTier(ctx context.Context, fiel
 			return obj.AIModelIDByTier, nil
 		},
 		nil,
-		func(ctx context.Context, selections ast.SelectionSet, v map[string]any) graphql.Marshaler {
-			return ec.marshalNJSON2map(ctx, selections, v)
+		func(ctx context.Context, selections ast.SelectionSet, v any) graphql.Marshaler {
+			return ec.marshalNJSON2interface(ctx, selections, v)
 		},
 		true,
 		true,
@@ -3040,6 +4788,360 @@ func (ec *executionContext) _Workspace_isInternalMessagesImportEnabled(ctx conte
 }
 func (ec *executionContext) fieldContext_Workspace_isInternalMessagesImportEnabled(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
 	return graphql.NewScalarFieldContext("Workspace", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _WorkspaceMember_id(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_id(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNUUID2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_id(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _WorkspaceMember_name(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_name(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Name, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v user.FullName) graphql.Marshaler {
+			return ec.marshalNFullName2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐFullName(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_name(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "WorkspaceMember",
+		Field:      field,
+		IsMethod:   false,
+		IsResolver: false,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_FullName(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _WorkspaceMember_colorScheme(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_colorScheme(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ColorScheme, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_colorScheme(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _WorkspaceMember_uiScale(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_uiScale(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UIScale, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_uiScale(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _WorkspaceMember_openRecordIn(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_openRecordIn(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.OpenRecordIn, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_openRecordIn(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _WorkspaceMember_avatarUrl(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_avatarUrl(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.AvatarURL, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_avatarUrl(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _WorkspaceMember_locale(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_locale(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Locale, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_locale(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _WorkspaceMember_userEmail(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_userEmail(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UserEmail, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_userEmail(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _WorkspaceMember_userId(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_userId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UserID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNUUID2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_userId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _WorkspaceMember_userWorkspaceId(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_userWorkspaceId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UserWorkspaceID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOUUID2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_userWorkspaceId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _WorkspaceMember_timeZone(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_timeZone(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.TimeZone, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_timeZone(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _WorkspaceMember_dateFormat(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_dateFormat(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.DateFormat, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_dateFormat(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _WorkspaceMember_timeFormat(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_timeFormat(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.TimeFormat, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_timeFormat(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
+}
+
+func (ec *executionContext) _WorkspaceMember_calendarStartDay(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_calendarStartDay(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.CalendarStartDay, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *int) graphql.Marshaler {
+			return ec.marshalOInt2ᚖint(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_calendarStartDay(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "Int")
+}
+
+func (ec *executionContext) _WorkspaceMember_numberFormat(ctx context.Context, field graphql.CollectedField, obj *user.WorkspaceMember) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_WorkspaceMember_numberFormat(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.NumberFormat, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_WorkspaceMember_numberFormat(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("WorkspaceMember", field, false, false, "String")
 }
 
 func (ec *executionContext) _WorkspaceUrls_subdomainUrl(ctx context.Context, field graphql.CollectedField, obj *WorkspaceUrls) (ret graphql.Marshaler) {
@@ -4315,6 +6417,59 @@ func (ec *executionContext) _AvailableWorkspaces(ctx context.Context, sel ast.Se
 	return out
 }
 
+var deletedWorkspaceMemberImplementors = []string{"DeletedWorkspaceMember"}
+
+func (ec *executionContext) _DeletedWorkspaceMember(ctx context.Context, sel ast.SelectionSet, obj *user.WorkspaceMember) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, deletedWorkspaceMemberImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("DeletedWorkspaceMember")
+		case "id":
+			out.Values[i] = ec._DeletedWorkspaceMember_id(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "name":
+			out.Values[i] = ec._DeletedWorkspaceMember_name(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "avatarUrl":
+			out.Values[i] = ec._DeletedWorkspaceMember_avatarUrl(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "userEmail":
+			out.Values[i] = ec._DeletedWorkspaceMember_userEmail(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "userWorkspaceId":
+			out.Values[i] = ec._DeletedWorkspaceMember_userWorkspaceId(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
 var featureFlagImplementors = []string{"FeatureFlag"}
 
 func (ec *executionContext) _FeatureFlag(ctx context.Context, sel ast.SelectionSet, obj *user.FeatureFlag) graphql.Marshaler {
@@ -4334,6 +6489,112 @@ func (ec *executionContext) _FeatureFlag(ctx context.Context, sel ast.SelectionS
 		case "value":
 			out.Values[i] = ec._FeatureFlag_value(ctx, field, obj)
 			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var fullNameImplementors = []string{"FullName"}
+
+func (ec *executionContext) _FullName(ctx context.Context, sel ast.SelectionSet, obj *user.FullName) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, fullNameImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("FullName")
+		case "firstName":
+			out.Values[i] = ec._FullName_firstName(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "lastName":
+			out.Values[i] = ec._FullName_lastName(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var objectPermissionImplementors = []string{"ObjectPermission"}
+
+func (ec *executionContext) _ObjectPermission(ctx context.Context, sel ast.SelectionSet, obj *user.ObjectPermission) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, objectPermissionImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("ObjectPermission")
+		case "objectMetadataId":
+			out.Values[i] = ec._ObjectPermission_objectMetadataId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "canReadObjectRecords":
+			out.Values[i] = ec._ObjectPermission_canReadObjectRecords(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "canUpdateObjectRecords":
+			out.Values[i] = ec._ObjectPermission_canUpdateObjectRecords(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "canSoftDeleteObjectRecords":
+			out.Values[i] = ec._ObjectPermission_canSoftDeleteObjectRecords(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "canDestroyObjectRecords":
+			out.Values[i] = ec._ObjectPermission_canDestroyObjectRecords(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "restrictedFields":
+			out.Values[i] = ec._ObjectPermission_restrictedFields(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "rowLevelPermissionPredicates":
+			out.Values[i] = ec._ObjectPermission_rowLevelPermissionPredicates(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "rowLevelPermissionPredicateGroups":
+			out.Values[i] = ec._ObjectPermission_rowLevelPermissionPredicateGroups(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
 				out.Invalids++
 			}
 		default:
@@ -4507,6 +6768,190 @@ func (ec *executionContext) _Role(ctx context.Context, sel ast.SelectionSet, obj
 	return out
 }
 
+var rowLevelPermissionPredicateImplementors = []string{"RowLevelPermissionPredicate"}
+
+func (ec *executionContext) _RowLevelPermissionPredicate(ctx context.Context, sel ast.SelectionSet, obj *user.RowLevelPermissionPredicate) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, rowLevelPermissionPredicateImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("RowLevelPermissionPredicate")
+		case "id":
+			out.Values[i] = ec._RowLevelPermissionPredicate_id(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "fieldMetadataId":
+			out.Values[i] = ec._RowLevelPermissionPredicate_fieldMetadataId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "objectMetadataId":
+			out.Values[i] = ec._RowLevelPermissionPredicate_objectMetadataId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "operand":
+			out.Values[i] = ec._RowLevelPermissionPredicate_operand(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "subFieldName":
+			out.Values[i] = ec._RowLevelPermissionPredicate_subFieldName(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "workspaceMemberFieldMetadataId":
+			out.Values[i] = ec._RowLevelPermissionPredicate_workspaceMemberFieldMetadataId(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "workspaceMemberSubFieldName":
+			out.Values[i] = ec._RowLevelPermissionPredicate_workspaceMemberSubFieldName(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "rowLevelPermissionPredicateGroupId":
+			out.Values[i] = ec._RowLevelPermissionPredicate_rowLevelPermissionPredicateGroupId(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "positionInRowLevelPermissionPredicateGroup":
+			out.Values[i] = ec._RowLevelPermissionPredicate_positionInRowLevelPermissionPredicateGroup(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "roleId":
+			out.Values[i] = ec._RowLevelPermissionPredicate_roleId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "value":
+			out.Values[i] = ec._RowLevelPermissionPredicate_value(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var rowLevelPermissionPredicateGroupImplementors = []string{"RowLevelPermissionPredicateGroup"}
+
+func (ec *executionContext) _RowLevelPermissionPredicateGroup(ctx context.Context, sel ast.SelectionSet, obj *user.RowLevelPermissionPredicateGroup) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, rowLevelPermissionPredicateGroupImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("RowLevelPermissionPredicateGroup")
+		case "id":
+			out.Values[i] = ec._RowLevelPermissionPredicateGroup_id(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "parentRowLevelPermissionPredicateGroupId":
+			out.Values[i] = ec._RowLevelPermissionPredicateGroup_parentRowLevelPermissionPredicateGroupId(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "logicalOperator":
+			out.Values[i] = ec._RowLevelPermissionPredicateGroup_logicalOperator(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "positionInRowLevelPermissionPredicateGroup":
+			out.Values[i] = ec._RowLevelPermissionPredicateGroup_positionInRowLevelPermissionPredicateGroup(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "roleId":
+			out.Values[i] = ec._RowLevelPermissionPredicateGroup_roleId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "objectMetadataId":
+			out.Values[i] = ec._RowLevelPermissionPredicateGroup_objectMetadataId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var twoFactorAuthenticationMethodSummaryImplementors = []string{"TwoFactorAuthenticationMethodSummary"}
+
+func (ec *executionContext) _TwoFactorAuthenticationMethodSummary(ctx context.Context, sel ast.SelectionSet, obj *user.TwoFactorMethodSummary) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, twoFactorAuthenticationMethodSummaryImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("TwoFactorAuthenticationMethodSummary")
+		case "twoFactorAuthenticationMethodId":
+			out.Values[i] = ec._TwoFactorAuthenticationMethodSummary_twoFactorAuthenticationMethodId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "status":
+			out.Values[i] = ec._TwoFactorAuthenticationMethodSummary_status(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "strategy":
+			out.Values[i] = ec._TwoFactorAuthenticationMethodSummary_strategy(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
 var userImplementors = []string{"User"}
 
 func (ec *executionContext) _User(ctx context.Context, sel ast.SelectionSet, obj *user.User) graphql.Marshaler {
@@ -4555,6 +7000,42 @@ func (ec *executionContext) _User(ctx context.Context, sel ast.SelectionSet, obj
 				func(ctx context.Context) graphql.Marshaler {
 					return ec._User_onboardingStatus(ctx, field, obj)
 				})
+		case "previousOnboardingStatus":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._User_previousOnboardingStatus(ctx, field, obj)
+				})
+		case "isWorkspaceCreator":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._User_isWorkspaceCreator(ctx, field, obj)
+				})
+		case "workspaceMember":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._User_workspaceMember(ctx, field, obj)
+				})
+		case "workspaceMembers":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._User_workspaceMembers(ctx, field, obj)
+				})
+		case "deletedWorkspaceMembers":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._User_deletedWorkspaceMembers(ctx, field, obj)
+				})
+		case "currentUserWorkspace":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._User_currentUserWorkspace(ctx, field, obj)
+				})
 		case "currentWorkspace":
 			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
 				true, false,
@@ -4572,6 +7053,57 @@ func (ec *executionContext) _User(ctx context.Context, sel ast.SelectionSet, obj
 				true, false,
 				func(ctx context.Context) graphql.Marshaler {
 					return ec._User_userVars(ctx, field, obj)
+				})
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var userWorkspaceImplementors = []string{"UserWorkspace"}
+
+func (ec *executionContext) _UserWorkspace(ctx context.Context, sel ast.SelectionSet, obj *user.UserWorkspace) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, userWorkspaceImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("UserWorkspace")
+		case "id":
+			out.Values[i] = ec._UserWorkspace_id(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "permissionFlags":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._UserWorkspace_permissionFlags(ctx, field, obj)
+				})
+		case "objectsPermissions":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._UserWorkspace_objectsPermissions(ctx, field, obj)
+				})
+		case "twoFactorAuthenticationMethodSummary":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._UserWorkspace_twoFactorAuthenticationMethodSummary(ctx, field, obj)
 				})
 		default:
 			panic("unknown field " + strconv.Quote(field.Name))
@@ -4762,6 +7294,109 @@ func (ec *executionContext) _Workspace(ctx context.Context, sel ast.SelectionSet
 			out.Values[i] = ec._Workspace_isInternalMessagesImportEnabled(ctx, field, obj)
 			if out.Values[i] == graphql.Null {
 				atomic.AddUint32(&out.Invalids, 1)
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var workspaceMemberImplementors = []string{"WorkspaceMember"}
+
+func (ec *executionContext) _WorkspaceMember(ctx context.Context, sel ast.SelectionSet, obj *user.WorkspaceMember) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, workspaceMemberImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("WorkspaceMember")
+		case "id":
+			out.Values[i] = ec._WorkspaceMember_id(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "name":
+			out.Values[i] = ec._WorkspaceMember_name(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "colorScheme":
+			out.Values[i] = ec._WorkspaceMember_colorScheme(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "uiScale":
+			out.Values[i] = ec._WorkspaceMember_uiScale(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "openRecordIn":
+			out.Values[i] = ec._WorkspaceMember_openRecordIn(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "avatarUrl":
+			out.Values[i] = ec._WorkspaceMember_avatarUrl(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "locale":
+			out.Values[i] = ec._WorkspaceMember_locale(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "userEmail":
+			out.Values[i] = ec._WorkspaceMember_userEmail(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "userId":
+			out.Values[i] = ec._WorkspaceMember_userId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "userWorkspaceId":
+			out.Values[i] = ec._WorkspaceMember_userWorkspaceId(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "timeZone":
+			out.Values[i] = ec._WorkspaceMember_timeZone(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "dateFormat":
+			out.Values[i] = ec._WorkspaceMember_dateFormat(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "timeFormat":
+			out.Values[i] = ec._WorkspaceMember_timeFormat(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "calendarStartDay":
+			out.Values[i] = ec._WorkspaceMember_calendarStartDay(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "numberFormat":
+			out.Values[i] = ec._WorkspaceMember_numberFormat(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
 			}
 		default:
 			panic("unknown field " + strconv.Quote(field.Name))
@@ -5269,6 +7904,14 @@ func (ec *executionContext) marshalNDateTime2githubᚗcomᚋtwentyhqᚋtwentyᚋ
 	return v
 }
 
+func (ec *executionContext) marshalNDeletedWorkspaceMember2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMember(ctx context.Context, sel ast.SelectionSet, v *user.WorkspaceMember) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "DeletedWorkspaceMember!")
+		return graphql.Null
+	}
+	return ec._DeletedWorkspaceMember(ctx, sel, v)
+}
+
 func (ec *executionContext) marshalNFeatureFlag2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐFeatureFlag(ctx context.Context, sel ast.SelectionSet, v *user.FeatureFlag) graphql.Marshaler {
 	if v == nil {
 		graphql.AddInvalidNullError(ctx, "FeatureFlag!")
@@ -5291,22 +7934,50 @@ func (ec *executionContext) marshalNFloat2float64(ctx context.Context, sel ast.S
 	return graphql.WrapContextMarshaler(ctx, res)
 }
 
-func (ec *executionContext) unmarshalNJSON2map(ctx context.Context, v any) (map[string]any, error) {
-	res, err := graphql.UnmarshalMap(v)
+func (ec *executionContext) marshalNFullName2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐFullName(ctx context.Context, sel ast.SelectionSet, v user.FullName) graphql.Marshaler {
+	return ec._FullName(ctx, sel, &v)
+}
+
+func (ec *executionContext) unmarshalNJSON2interface(ctx context.Context, v any) (any, error) {
+	res, err := graphql.UnmarshalAny(v)
 	return res, graphql.ErrorOnPath(ctx, err)
 }
 
-func (ec *executionContext) marshalNJSON2map(ctx context.Context, sel ast.SelectionSet, v map[string]any) graphql.Marshaler {
+func (ec *executionContext) marshalNJSON2interface(ctx context.Context, sel ast.SelectionSet, v any) graphql.Marshaler {
 	if v == nil {
 		graphql.AddInvalidNullError(ctx, "JSON!")
 		return graphql.Null
 	}
 	_ = sel
-	res := graphql.MarshalMap(v)
+	res := graphql.MarshalAny(v)
 	if res == graphql.Null {
 		graphql.AddInvalidNullFromMarshaler(ctx, "JSON!")
 	}
 	return res
+}
+
+func (ec *executionContext) marshalNObjectPermission2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐObjectPermission(ctx context.Context, sel ast.SelectionSet, v *user.ObjectPermission) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "ObjectPermission!")
+		return graphql.Null
+	}
+	return ec._ObjectPermission(ctx, sel, v)
+}
+
+func (ec *executionContext) marshalNRowLevelPermissionPredicate2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐRowLevelPermissionPredicate(ctx context.Context, sel ast.SelectionSet, v *user.RowLevelPermissionPredicate) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "RowLevelPermissionPredicate!")
+		return graphql.Null
+	}
+	return ec._RowLevelPermissionPredicate(ctx, sel, v)
+}
+
+func (ec *executionContext) marshalNRowLevelPermissionPredicateGroup2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐRowLevelPermissionPredicateGroup(ctx context.Context, sel ast.SelectionSet, v *user.RowLevelPermissionPredicateGroup) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "RowLevelPermissionPredicateGroup!")
+		return graphql.Null
+	}
+	return ec._RowLevelPermissionPredicateGroup(ctx, sel, v)
 }
 
 func (ec *executionContext) unmarshalNString2string(ctx context.Context, v any) (string, error) {
@@ -5321,6 +7992,14 @@ func (ec *executionContext) marshalNString2string(ctx context.Context, sel ast.S
 		graphql.AddInvalidNullFromMarshaler(ctx, "String!")
 	}
 	return res
+}
+
+func (ec *executionContext) marshalNTwoFactorAuthenticationMethodSummary2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐTwoFactorMethodSummary(ctx context.Context, sel ast.SelectionSet, v *user.TwoFactorMethodSummary) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "TwoFactorAuthenticationMethodSummary!")
+		return graphql.Null
+	}
+	return ec._TwoFactorAuthenticationMethodSummary(ctx, sel, v)
 }
 
 func (ec *executionContext) unmarshalNUUID2string(ctx context.Context, v any) (string, error) {
@@ -5371,6 +8050,14 @@ func (ec *executionContext) marshalNWorkspaceDiscoverability2string(ctx context.
 		graphql.AddInvalidNullFromMarshaler(ctx, "WorkspaceDiscoverability!")
 	}
 	return res
+}
+
+func (ec *executionContext) marshalNWorkspaceMember2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMember(ctx context.Context, sel ast.SelectionSet, v *user.WorkspaceMember) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "WorkspaceMember!")
+		return graphql.Null
+	}
+	return ec._WorkspaceMember(ctx, sel, v)
 }
 
 func (ec *executionContext) marshalNWorkspaceUrls2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚋusergqlᚐWorkspaceUrls(ctx context.Context, sel ast.SelectionSet, v *WorkspaceUrls) graphql.Marshaler {
@@ -5560,6 +8247,25 @@ func (ec *executionContext) marshalOBoolean2ᚖbool(ctx context.Context, sel ast
 	return res
 }
 
+func (ec *executionContext) marshalODeletedWorkspaceMember2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMemberᚄ(ctx context.Context, sel ast.SelectionSet, v []*user.WorkspaceMember) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	ret := graphql.MarshalSliceConcurrently(ctx, len(v), 0, false, func(ctx context.Context, i int) graphql.Marshaler {
+		fc := graphql.GetFieldContext(ctx)
+		fc.Result = &v[i]
+		return ec.marshalNDeletedWorkspaceMember2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMember(ctx, sel, v[i])
+	})
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
+}
+
 func (ec *executionContext) marshalOFeatureFlag2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐFeatureFlagᚄ(ctx context.Context, sel ast.SelectionSet, v []*user.FeatureFlag) graphql.Marshaler {
 	if v == nil {
 		return graphql.Null
@@ -5596,6 +8302,42 @@ func (ec *executionContext) marshalOFloat2ᚖfloat64(ctx context.Context, sel as
 	return graphql.WrapContextMarshaler(ctx, res)
 }
 
+func (ec *executionContext) unmarshalOInt2ᚖint(ctx context.Context, v any) (*int, error) {
+	if v == nil {
+		return nil, nil
+	}
+	res, err := graphql.UnmarshalInt(v)
+	return &res, graphql.ErrorOnPath(ctx, err)
+}
+
+func (ec *executionContext) marshalOInt2ᚖint(ctx context.Context, sel ast.SelectionSet, v *int) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	_ = sel
+	_ = ctx
+	res := graphql.MarshalInt(*v)
+	return res
+}
+
+func (ec *executionContext) unmarshalOJSON2interface(ctx context.Context, v any) (any, error) {
+	if v == nil {
+		return nil, nil
+	}
+	res, err := graphql.UnmarshalAny(v)
+	return res, graphql.ErrorOnPath(ctx, err)
+}
+
+func (ec *executionContext) marshalOJSON2interface(ctx context.Context, sel ast.SelectionSet, v any) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	_ = sel
+	_ = ctx
+	res := graphql.MarshalAny(v)
+	return res
+}
+
 func (ec *executionContext) unmarshalOJSONObject2map(ctx context.Context, v any) (map[string]any, error) {
 	if v == nil {
 		return nil, nil
@@ -5612,6 +8354,25 @@ func (ec *executionContext) marshalOJSONObject2map(ctx context.Context, sel ast.
 	_ = ctx
 	res := graphql.MarshalMap(v)
 	return res
+}
+
+func (ec *executionContext) marshalOObjectPermission2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐObjectPermissionᚄ(ctx context.Context, sel ast.SelectionSet, v []*user.ObjectPermission) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	ret := graphql.MarshalSliceConcurrently(ctx, len(v), 0, false, func(ctx context.Context, i int) graphql.Marshaler {
+		fc := graphql.GetFieldContext(ctx)
+		fc.Result = &v[i]
+		return ec.marshalNObjectPermission2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐObjectPermission(ctx, sel, v[i])
+	})
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
 }
 
 func (ec *executionContext) unmarshalOOnboardingStatus2ᚖstring(ctx context.Context, v any) (*string, error) {
@@ -5637,6 +8398,44 @@ func (ec *executionContext) marshalORole2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋp
 		return graphql.Null
 	}
 	return ec._Role(ctx, sel, v)
+}
+
+func (ec *executionContext) marshalORowLevelPermissionPredicate2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐRowLevelPermissionPredicateᚄ(ctx context.Context, sel ast.SelectionSet, v []*user.RowLevelPermissionPredicate) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	ret := graphql.MarshalSliceConcurrently(ctx, len(v), 0, false, func(ctx context.Context, i int) graphql.Marshaler {
+		fc := graphql.GetFieldContext(ctx)
+		fc.Result = &v[i]
+		return ec.marshalNRowLevelPermissionPredicate2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐRowLevelPermissionPredicate(ctx, sel, v[i])
+	})
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
+}
+
+func (ec *executionContext) marshalORowLevelPermissionPredicateGroup2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐRowLevelPermissionPredicateGroupᚄ(ctx context.Context, sel ast.SelectionSet, v []*user.RowLevelPermissionPredicateGroup) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	ret := graphql.MarshalSliceConcurrently(ctx, len(v), 0, false, func(ctx context.Context, i int) graphql.Marshaler {
+		fc := graphql.GetFieldContext(ctx)
+		fc.Result = &v[i]
+		return ec.marshalNRowLevelPermissionPredicateGroup2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐRowLevelPermissionPredicateGroup(ctx, sel, v[i])
+	})
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
 }
 
 func (ec *executionContext) unmarshalOString2ᚕstringᚄ(ctx context.Context, v any) ([]string, error) {
@@ -5692,11 +8491,81 @@ func (ec *executionContext) marshalOString2ᚖstring(ctx context.Context, sel as
 	return res
 }
 
+func (ec *executionContext) marshalOTwoFactorAuthenticationMethodSummary2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐTwoFactorMethodSummaryᚄ(ctx context.Context, sel ast.SelectionSet, v []*user.TwoFactorMethodSummary) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	ret := graphql.MarshalSliceConcurrently(ctx, len(v), 0, false, func(ctx context.Context, i int) graphql.Marshaler {
+		fc := graphql.GetFieldContext(ctx)
+		fc.Result = &v[i]
+		return ec.marshalNTwoFactorAuthenticationMethodSummary2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐTwoFactorMethodSummary(ctx, sel, v[i])
+	})
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
+}
+
+func (ec *executionContext) unmarshalOUUID2ᚖstring(ctx context.Context, v any) (*string, error) {
+	if v == nil {
+		return nil, nil
+	}
+	res, err := graphql.UnmarshalString(v)
+	return &res, graphql.ErrorOnPath(ctx, err)
+}
+
+func (ec *executionContext) marshalOUUID2ᚖstring(ctx context.Context, sel ast.SelectionSet, v *string) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	_ = sel
+	_ = ctx
+	res := graphql.MarshalString(*v)
+	return res
+}
+
+func (ec *executionContext) marshalOUserWorkspace2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐUserWorkspace(ctx context.Context, sel ast.SelectionSet, v *user.UserWorkspace) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	return ec._UserWorkspace(ctx, sel, v)
+}
+
 func (ec *executionContext) marshalOWorkspace2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspace(ctx context.Context, sel ast.SelectionSet, v *user.Workspace) graphql.Marshaler {
 	if v == nil {
 		return graphql.Null
 	}
 	return ec._Workspace(ctx, sel, v)
+}
+
+func (ec *executionContext) marshalOWorkspaceMember2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMemberᚄ(ctx context.Context, sel ast.SelectionSet, v []*user.WorkspaceMember) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	ret := graphql.MarshalSliceConcurrently(ctx, len(v), 0, false, func(ctx context.Context, i int) graphql.Marshaler {
+		fc := graphql.GetFieldContext(ctx)
+		fc.Result = &v[i]
+		return ec.marshalNWorkspaceMember2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMember(ctx, sel, v[i])
+	})
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
+}
+
+func (ec *executionContext) marshalOWorkspaceMember2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋuserᚐWorkspaceMember(ctx context.Context, sel ast.SelectionSet, v *user.WorkspaceMember) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	return ec._WorkspaceMember(ctx, sel, v)
 }
 
 func (ec *executionContext) marshalO__EnumValue2ᚕgithubᚗcomᚋ99designsᚋgqlgenᚋgraphqlᚋintrospectionᚐEnumValueᚄ(ctx context.Context, sel ast.SelectionSet, v []introspection.EnumValue) graphql.Marshaler {

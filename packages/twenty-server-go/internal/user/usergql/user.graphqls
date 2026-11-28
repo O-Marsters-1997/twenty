@@ -119,6 +119,84 @@ type Workspace {
   isInternalMessagesImportEnabled: Boolean!
 }
 
+type FullName {
+  firstName: String!
+  lastName: String!
+}
+
+type WorkspaceMember {
+  id: UUID!
+  name: FullName!
+  colorScheme: String!
+  uiScale: String!
+  openRecordIn: String!
+  avatarUrl: String
+  locale: String
+  userEmail: String!
+  userId: UUID!
+  userWorkspaceId: UUID
+  timeZone: String
+  dateFormat: String
+  timeFormat: String
+  calendarStartDay: Int
+  numberFormat: String
+}
+
+type DeletedWorkspaceMember {
+  id: UUID!
+  name: FullName!
+  avatarUrl: String
+  userEmail: String!
+  userWorkspaceId: UUID
+}
+
+type RowLevelPermissionPredicate {
+  id: String!
+  fieldMetadataId: String!
+  objectMetadataId: String!
+  operand: String!
+  subFieldName: String
+  workspaceMemberFieldMetadataId: String
+  workspaceMemberSubFieldName: String
+  rowLevelPermissionPredicateGroupId: String
+  positionInRowLevelPermissionPredicateGroup: Float
+  roleId: String!
+  value: JSON
+}
+
+type RowLevelPermissionPredicateGroup {
+  id: String!
+  parentRowLevelPermissionPredicateGroupId: String
+  logicalOperator: String!
+  positionInRowLevelPermissionPredicateGroup: Float
+  roleId: String!
+  objectMetadataId: String!
+}
+
+type ObjectPermission {
+  objectMetadataId: UUID!
+  canReadObjectRecords: Boolean
+  canUpdateObjectRecords: Boolean
+  canSoftDeleteObjectRecords: Boolean
+  canDestroyObjectRecords: Boolean
+  restrictedFields: JSON
+  rowLevelPermissionPredicates: [RowLevelPermissionPredicate!]
+  rowLevelPermissionPredicateGroups: [RowLevelPermissionPredicateGroup!]
+}
+
+type TwoFactorAuthenticationMethodSummary {
+  twoFactorAuthenticationMethodId: UUID!
+  status: String!
+  strategy: String!
+}
+
+type UserWorkspace {
+  id: UUID!
+  permissionFlags: [String!]
+  objectsPermissions: [ObjectPermission!]
+  twoFactorAuthenticationMethodSummary: [TwoFactorAuthenticationMethodSummary!]
+}
+
 type User {
   id: UUID!
   firstName: String!
@@ -127,6 +205,12 @@ type User {
   hasPassword: Boolean!
   supportUserHash: String
   onboardingStatus: OnboardingStatus
+  previousOnboardingStatus: OnboardingStatus
+  isWorkspaceCreator: Boolean
+  workspaceMember: WorkspaceMember
+  workspaceMembers: [WorkspaceMember!]
+  deletedWorkspaceMembers: [DeletedWorkspaceMember!]
+  currentUserWorkspace: UserWorkspace
   currentWorkspace: Workspace
   availableWorkspaces: AvailableWorkspaces!
   userVars: JSONObject
