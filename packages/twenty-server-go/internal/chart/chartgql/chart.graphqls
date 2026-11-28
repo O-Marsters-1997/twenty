@@ -36,6 +36,34 @@ input BarChartDataInput {
   configuration: JSON!
 }
 
+type LineChartDataPoint {
+  x: String!
+  y: Float!
+}
+
+type LineChartSeries {
+  key: String!
+  label: String!
+  data: [LineChartDataPoint!]!
+}
+
+type LineChartData {
+  series: [LineChartSeries!]!
+  xAxisLabel: String!
+  yAxisLabel: String!
+  showLegend: Boolean!
+  showDataLabels: Boolean!
+  hasTooManyGroups: Boolean!
+  formattedToRawLookup: JSON!
+}
+
+input LineChartDataInput {
+  objectMetadataId: UUID!
+  configuration: JSON!
+}
+
+
+
 type PieChartDataItem {
   key: String!
   value: Float!
@@ -57,5 +85,6 @@ input PieChartDataInput {
 
 type Query {
   barChartData(input: BarChartDataInput!): BarChartData!
+  lineChartData(input: LineChartDataInput!): LineChartData!
   pieChartData(input: PieChartDataInput!): PieChartData!
 }
