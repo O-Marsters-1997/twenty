@@ -33,7 +33,25 @@ const (
 	standardAppID   = "c2000000-0000-4000-8000-000000000002"
 	roleID          = "d0000000-0000-4000-8000-000000000001"
 	otherRoleID     = "d0000000-0000-4000-8000-000000000002"
+	timMemberID     = "e1000000-0000-4000-8000-000000000001"
+	adaMemberID     = "e1000000-0000-4000-8000-000000000002"
+	bobMemberID     = "e1000000-0000-4000-8000-000000000003"
+	adaUserID       = "a1000000-0000-4000-8000-000000000002"
+	bobUserID       = "a1000000-0000-4000-8000-000000000003"
+	personObjectID  = "f1000000-0000-4000-8000-000000000001"
+	companyObjectID = "f1000000-0000-4000-8000-000000000002"
+	fieldID         = "f2000000-0000-4000-8000-000000000001"
+	groupID         = "f3000000-0000-4000-8000-000000000001"
+	predicateID     = "f4000000-0000-4000-8000-000000000001"
+	roleFlagID      = "f5000000-0000-4000-8000-000000000001"
+	dataFlagID      = "f5000000-0000-4000-8000-000000000002"
+	twoFactorID     = "f6000000-0000-4000-8000-000000000001"
 )
+
+func member(id, firstName, lastName, email, userID, avatarURL, deletedAt, createdAt string) string {
+	return `INSERT INTO ` + workspace.SchemaName() + `."workspaceMember" (id, "nameFirstName", "nameLastName", "userEmail", "userId", "avatarUrl", "deletedAt", "createdAt")
+		VALUES ('` + id + `', '` + firstName + `', '` + lastName + `', '` + email + `', '` + userID + `', ` + avatarURL + `, ` + deletedAt + `, '` + createdAt + `')`
+}
 
 func newPool(t *testing.T) *pgxpool.Pool {
 	t.Helper()
@@ -58,6 +76,28 @@ func newPool(t *testing.T) *pgxpool.Pool {
 		keyValue(`'`+userID+`'`, "SOME_PRIVATE_KEY", `'"secret"'`),
 		keyValue(`'`+userID+`'`, "ONBOARDING_CONNECT_ACCOUNT_PENDING", `'true'`),
 		keyValue("NULL", "ONBOARDING_INVITE_TEAM_PENDING", `'true'`),
+		keyValue(`'`+userID+`'`, "ONBOARDING_REVERSIBLE_STEP_HISTORY", `'["INVITE_TEAM","SYNC_EMAIL"]'`),
+		member(timMemberID, "Tim", "Apple", "tim@apple.dev", userID, "NULL", "NULL", "2026-01-01"),
+		member(adaMemberID, "Ada", "Lovelace", "ada@example.com", adaUserID, "'ada.png'", "NULL", "2026-01-02"),
+		member(bobMemberID, "Bob", "Builder", "bob@example.com", bobUserID, "'bob.png'", "'2026-02-01'", "2026-01-03"),
+		`INSERT INTO core."objectMetadata" (id, "nameSingular", "namePlural", "labelSingular", "labelPlural", "targetTableName", "workspaceId", "applicationId", "universalIdentifier", "createdAt")
+			VALUES ('` + personObjectID + `', 'person', 'people', 'Person', 'People', 'person', '` + workspaceID + `', '` + standardAppID + `', gen_random_uuid(), '2026-01-01'),
+			('` + companyObjectID + `', 'company', 'companies', 'Company', 'Companies', 'company', '` + workspaceID + `', '` + standardAppID + `', gen_random_uuid(), '2026-01-02')`,
+		`INSERT INTO core."objectPermission" ("roleId", "objectMetadataId", "canReadObjectRecords", "canUpdateObjectRecords", "workspaceId", "universalIdentifier", "applicationId")
+			VALUES ('` + roleID + `', '` + personObjectID + `', true, true, '` + workspaceID + `', gen_random_uuid(), '` + customAppID + `')`,
+		`INSERT INTO core."fieldPermission" ("roleId", "objectMetadataId", "fieldMetadataId", "canReadFieldValue", "workspaceId", "universalIdentifier", "applicationId")
+			VALUES ('` + roleID + `', '` + personObjectID + `', '` + fieldID + `', false, '` + workspaceID + `', gen_random_uuid(), '` + customAppID + `')`,
+		`INSERT INTO core."rowLevelPermissionPredicateGroup" (id, "logicalOperator", "positionInRowLevelPermissionPredicateGroup", "roleId", "objectMetadataId", "workspaceId", "universalIdentifier", "applicationId")
+			VALUES ('` + groupID + `', 'OR', 1, '` + roleID + `', '` + personObjectID + `', '` + workspaceID + `', gen_random_uuid(), '` + customAppID + `')`,
+		`INSERT INTO core."rowLevelPermissionPredicate" (id, "fieldMetadataId", "objectMetadataId", operand, value, "rowLevelPermissionPredicateGroupId", "positionInRowLevelPermissionPredicateGroup", "roleId", "workspaceId", "universalIdentifier", "applicationId")
+			VALUES ('` + predicateID + `', '` + fieldID + `', '` + personObjectID + `', 'IS', '"acme"', '` + groupID + `', 2, '` + roleID + `', '` + workspaceID + `', gen_random_uuid(), '` + customAppID + `')`,
+		`INSERT INTO core."permissionFlag" (id, "workspaceId", "applicationId", "universalIdentifier", key, label, "permissionType", "createdAt")
+			VALUES ('` + roleFlagID + `', '` + workspaceID + `', '` + customAppID + `', gen_random_uuid(), 'ROLES', 'Roles', 'SETTING', '2026-01-01'),
+			('` + dataFlagID + `', '` + workspaceID + `', '` + customAppID + `', gen_random_uuid(), 'DATA_MODEL', 'Data model', 'SETTING', '2026-01-02')`,
+		`INSERT INTO core."roleTarget" ("workspaceId", "roleId", "userWorkspaceId", "universalIdentifier", "applicationId")
+			VALUES ('` + workspaceID + `', '` + roleID + `', '` + userWorkspaceID + `', gen_random_uuid(), '` + customAppID + `')`,
+		`INSERT INTO core."twoFactorAuthenticationMethod" (id, "userWorkspaceId", secret, status, strategy, "workspaceId")
+			VALUES ('` + twoFactorID + `', '` + userWorkspaceID + `', 'enc:v2:secret', 'VERIFIED', 'TOTP', '` + workspaceID + `')`,
 	}
 	tx, err := pool.Begin(t.Context())
 	if err != nil {
@@ -163,5 +203,27 @@ func TestCurrentUser_RequiresUser(t *testing.T) {
 				t.Errorf("errors = %v, want one UNAUTHENTICATED", got["errors"])
 			}
 		})
+	}
+}
+
+func TestCurrentUser_PermissionFlagsFollowRoleGrants(t *testing.T) {
+	t.Parallel()
+	pool := newPool(t)
+	for _, statement := range []string{
+		`UPDATE core.role SET "canUpdateAllSettings" = false WHERE id = '` + roleID + `'`,
+		`INSERT INTO core."rolePermissionFlag" ("roleId", "workspaceId", "permissionFlagId", "universalIdentifier", "applicationId")
+			VALUES ('` + roleID + `', '` + workspaceID + `', '` + dataFlagID + `', gen_random_uuid(), '` + customAppID + `')`,
+	} {
+		if _, err := pool.Exec(t.Context(), statement); err != nil {
+			t.Fatalf("seed %q: %v", statement, err)
+		}
+	}
+	principal := auth.Principal{UserID: userID, WorkspaceID: workspaceID, UserWorkspaceID: userWorkspaceID}
+	got := send(t, newHandler(t, pool, &principal, ""), `{ currentUser { currentUserWorkspace { permissionFlags } } }`)
+	want := map[string]any{"data": map[string]any{"currentUser": map[string]any{
+		"currentUserWorkspace": map[string]any{"permissionFlags": []any{"DATA_MODEL"}},
+	}}}
+	if diff := cmp.Diff(want, got); diff != "" {
+		t.Errorf("permissionFlags differ (-want +got):\n%s", diff)
 	}
 }
