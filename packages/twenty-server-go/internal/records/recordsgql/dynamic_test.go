@@ -190,6 +190,39 @@ func TestDynamic_ServesAnyRegisteredObject(t *testing.T) {
 	}
 }
 
+func TestDynamic_ServesAgentAndWorkflowObjects(t *testing.T) {
+	t.Parallel()
+	server := newDynamicServer(t, "workflow", "workflowVersion", "workflowRun", "agentChatThread")
+
+	workflowID := dataOf(t, call(t, server, `mutation CreateOneWorkflow($data: WorkflowCreateInput!) { createWorkflow(data: $data) { id } }`,
+		map[string]any{"data": map[string]any{"name": "Welcome", "statuses": []any{"DRAFT"}}}))["createWorkflow"].(map[string]any)["id"].(string)
+	call(t, server, `mutation CreateOneWorkflowVersion($data: WorkflowVersionCreateInput!) { createWorkflowVersion(data: $data) { id } }`,
+		map[string]any{"data": map[string]any{"name": "v1", "status": "DRAFT", "workflowId": workflowID}})
+	dataOf(t, call(t, server, `mutation CreateOneWorkflowRun($data: WorkflowRunCreateInput!) { createWorkflowRun(data: $data) { id } }`,
+		map[string]any{"data": map[string]any{"name": "run", "status": "NOT_STARTED", "state": map[string]any{}, "workflowId": workflowID}}))
+	dataOf(t, call(t, server, `mutation CreateOneAgentChatThread($data: AgentChatThreadCreateInput!) { createAgentChatThread(data: $data) { id } }`,
+		map[string]any{"data": map[string]any{"title": "Hello"}}))
+
+	workflows := dataOf(t, call(t, server,
+		`query FindManyWorkflows { workflows { edges { node { name statuses versions { edges { node { name status workflow { id } } } } runs { totalCount } __typename } } totalCount } }`, nil))["workflows"]
+	wantWorkflows := map[string]any{
+		"edges": []any{map[string]any{"node": map[string]any{
+			"name": "Welcome", "statuses": []any{"DRAFT"}, "__typename": "Workflow",
+			"versions": map[string]any{"edges": []any{map[string]any{"node": map[string]any{"name": "v1", "status": "DRAFT", "workflow": map[string]any{"id": workflowID}}}}},
+			"runs":     map[string]any{"totalCount": float64(1)},
+		}}},
+		"totalCount": float64(1),
+	}
+	if diff := cmp.Diff(wantWorkflows, workflows); diff != "" {
+		t.Errorf("workflows mismatch (-want +got):\n%s", diff)
+	}
+	threads := dataOf(t, call(t, server, `query FindManyAgentChatThreads { agentChatThreads { edges { node { title __typename } } } }`, nil))["agentChatThreads"]
+	wantThreads := map[string]any{"edges": []any{map[string]any{"node": map[string]any{"title": "Hello", "__typename": "AgentChatThread"}}}}
+	if diff := cmp.Diff(wantThreads, threads); diff != "" {
+		t.Errorf("agentChatThreads mismatch (-want +got):\n%s", diff)
+	}
+}
+
 func TestDynamic_RejectsUnknownFields(t *testing.T) {
 	t.Parallel()
 	server := newDynamicServer(t, "person")

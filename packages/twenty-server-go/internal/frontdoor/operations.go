@@ -15,6 +15,8 @@ const (
 
 var RuntimeBuiltObjects = []string{
 	"person", "company", "note", "task", "opportunity", "dashboard", "attachment", "timelineActivity", "workspaceMember",
+	"agentChatThread", "agentChatThreadParticipant", "agentChatThreadTarget", "agentMessage", "agentMessagePart", "agentTurn",
+	"workflow", "workflowAutomatedTrigger", "workflowRun", "workflowVersion",
 }
 
 func RecordOperations(object model.Object) []string {
