@@ -15,6 +15,11 @@ const (
 
 var RuntimeBuiltObjects = []string{
 	"person", "company", "note", "task", "opportunity", "dashboard", "attachment", "timelineActivity", "workspaceMember",
+	"campaignDelivery", "blocklist", "recordShare", "shortLink", "noteTarget", "taskTarget",
+	"calendarEvent", "calendarEventParticipant", "calendarEventTarget", "calendarChannelEventAssociation",
+	"message", "messageCampaign", "messageChannelMessageAssociation", "messageChannelMessageAssociationMessageFolder", "messageList", "messageListMember",
+	"messageParticipant", "messageSuppression", "messageThread", "messageThreadTarget",
+	"workflow", "workflowAutomatedTrigger", "workflowRun", "workflowVersion",
 }
 
 func RecordOperations(object model.Object) []string {
@@ -81,9 +86,14 @@ var MessagingOperations = []string{
 	"MyMessageChannels", "UpdateMessageChannel", "CreateEmailGroupChannel", "UpdateEmailGroupChannel", "DeleteEmailGroupChannel",
 	"MyCalendarChannels", "UpdateCalendarChannel",
 	"SendMessageCampaign", "CancelMessageCampaign", "SendMessageCampaignTest", "PreviewMessageCampaignAudience",
+	"GetEmailingDomains",
 	"MyMessageFolders", "UpdateMessageFolders", "MessageSuppressions", "StartChannelSync", "DuplicateMessageList",
 	"CreateUnsubscribeTopic", "UpdateUnsubscribeTopic", "DeleteUnsubscribeTopic", "UnsubscribeTopics", "CreateCalendarEvent",
 }
+
+var GeoOperations = []string{"GetAutoCompleteAddress", "GetAddressDetails"}
+
+var EventStreamOperations = []string{"AddQueryToEventStream", "RemoveQueryFromEventStream"}
 
 var LoginOperations = []string{"getAuthTokensFromOTP", "getAuthTokensFromTwoFactorAuthenticationRecoveryCode", "initiateOTPProvisioning"}
 var AccessOperations = []string{
@@ -107,7 +117,7 @@ var SessionManagementOperations = []string{"CurrentUserSessions", "RevokeUserSes
 
 var InvitationOperations = []string{
 	"GetWorkspaceInvitations", "DeleteWorkspaceInvitation", "GetApprovedAccessDomains", "DeleteApprovedAccessDomain",
-	"CreateApprovedAccessDomain", "ValidateApprovedAccessDomain",
+	"SendInvitations", "ResendWorkspaceInvitation", "CreateApprovedAccessDomain", "ValidateApprovedAccessDomain",
 }
 
 var OnboardingOperations = []string{"GoBackToPreviousOnboardingStep", "SkipSyncEmailOnboardingStep"}
@@ -117,7 +127,7 @@ var PageLayoutOperations = []string{
 	"UpdatePageLayoutWidgetIsActive", "UpdatePageLayoutWithTabsAndWidgets", "DuplicateDashboard",
 }
 
-var ChartOperations = []string{"BarChartData", "LineChartData"}
+var ChartOperations = []string{"BarChartData", "LineChartData", "PieChartData"}
 
 var ApplicationOperations = []string{"FindManyApplications", "FindManyApplicationsForToolTable", "FindManyTimelineActivityTypes"}
 
@@ -133,6 +143,7 @@ var blockedMetadataFields = []string{
 
 var PasswordLoginOperations = []string{
 	"GetLoginTokenFromCredentials", "SignIn", "EmailPasswordResetLink", "ValidatePasswordResetToken", "UpdatePasswordViaResetToken",
+	"SignUp", "SignUpInWorkspace", "SignUpInNewWorkspace",
 }
 
 var PublicWorkspaceOperations = []string{

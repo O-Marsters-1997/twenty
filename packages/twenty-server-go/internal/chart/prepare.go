@@ -11,7 +11,7 @@ import (
 )
 
 type prepared struct {
-	config         chartConfiguration
+	config         barChartConfiguration
 	grouper        Grouper
 	primary        axis
 	secondary      *axis
@@ -21,11 +21,7 @@ type prepared struct {
 	scale          float64
 }
 
-func (s *Service) prepare(ctx context.Context, objectMetadataID string, configuration map[string]any) (prepared, error) {
-	config, err := decodeConfiguration(configuration)
-	if err != nil {
-		return prepared{}, err
-	}
+func (s *Service) prepare(ctx context.Context, objectMetadataID string, config barChartConfiguration) (prepared, error) {
 	objects, err := s.Metadata.Objects(ctx)
 	if err != nil {
 		return prepared{}, fmt.Errorf("read object metadata: %w", err)

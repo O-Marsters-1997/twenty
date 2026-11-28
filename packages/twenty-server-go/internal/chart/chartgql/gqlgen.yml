@@ -25,3 +25,7 @@ models:
     model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart.LineChartSeries
   LineChartDataPoint:
     model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart.LineChartDataPoint
+  PieChartData:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart.PieChartData
+  PieChartDataItem:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart.PieChartDataItem

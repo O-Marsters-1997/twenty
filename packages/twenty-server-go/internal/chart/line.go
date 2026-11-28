@@ -34,7 +34,11 @@ type LineChartData struct {
 }
 
 func (s *Service) LineChartData(ctx context.Context, objectMetadataID string, configuration map[string]any) (LineChartData, error) {
-	p, err := s.prepare(ctx, objectMetadataID, configuration)
+	config, err := decodeConfiguration[barChartConfiguration](configuration)
+	if err != nil {
+		return LineChartData{}, err
+	}
+	p, err := s.prepare(ctx, objectMetadataID, config)
 	if err != nil {
 		return LineChartData{}, err
 	}

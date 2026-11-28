@@ -67,7 +67,7 @@ type BarChartData struct {
 	FormattedToRawLookup map[string]any
 }
 
-type chartConfiguration struct {
+type barChartConfiguration struct {
 	AggregateFieldMetadataID string         `json:"aggregateFieldMetadataId"`
 	AggregateOperation       string         `json:"aggregateOperation"`
 	DisplayDataLabel         bool           `json:"displayDataLabel"`
@@ -109,11 +109,19 @@ type group struct {
 }
 
 func (s *Service) BarChartData(ctx context.Context, objectMetadataID string, configuration map[string]any) (BarChartData, error) {
-	p, err := s.prepare(ctx, objectMetadataID, configuration)
+	config, err := decodeConfiguration[barChartConfiguration](configuration)
 	if err != nil {
 		return BarChartData{}, err
 	}
-	config, grouper, base, primary, secondary := p.config, p.grouper, p.base, p.primary, p.secondary
+	return s.barChart(ctx, objectMetadataID, config)
+}
+
+func (s *Service) barChart(ctx context.Context, objectMetadataID string, config barChartConfiguration) (BarChartData, error) {
+	p, err := s.prepare(ctx, objectMetadataID, config)
+	if err != nil {
+		return BarChartData{}, err
+	}
+	grouper, base, primary, secondary := p.grouper, p.base, p.primary, p.secondary
 	aggregateLabel := aggregateLabels[p.operation]
 	if p.operation != "count" || p.aggregateField.Name != "id" {
 		aggregateLabel += " of " + p.aggregateField.Label
@@ -227,8 +235,8 @@ func orDefault(value, fallback string) string {
 	return value
 }
 
-func decodeConfiguration(configuration map[string]any) (chartConfiguration, error) {
-	var config chartConfiguration
+func decodeConfiguration[TConfiguration any](configuration map[string]any) (TConfiguration, error) {
+	var config TConfiguration
 	raw, err := json.Marshal(configuration)
 	if err != nil {
 		return config, fmt.Errorf("%w: %w", ErrInvalidConfiguration, err)
