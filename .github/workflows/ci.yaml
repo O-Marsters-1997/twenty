@@ -36,6 +36,7 @@ jobs:
               - .github/**
             go:
               - packages/twenty-server-go/**
+              - packages/twenty-front/src/**
             front:
               - package.json
               - bun.lock

@@ -1,0 +1,16 @@
+# Front-end operations with no route in operations.go. One name per line.
+# Pending: still to be served by Go. Remove the line when the operation is routed.
+CreateManyNavigationMenuItems
+DeleteManyNavigationMenuItems
+ExportRecords
+FindManyNavigationMenuItems
+ResetPageLayoutTabToDefault
+ResetPageLayoutToDefault
+ResetPageLayoutWidgetToDefault
+RunCoreWorkflowVersion
+SendEmail
+TriggerAddPeopleToMessageListJob
+UpdateManyNavigationMenuItems
+# Cut: placeholder documents the front end never sends.
+EmptyMutation
+EmptyQuery
