@@ -30,6 +30,8 @@ import (
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/auth/authgql"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/chart/chartgql"
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/commandmenu"
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/commandmenu/commandmenugql"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/config"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/eventstream"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/eventstream/eventstreamgql"
@@ -202,6 +204,7 @@ func run() error {
 				return store.NewGroupByEngine(pool, object, fields)
 			},
 		}}, logger),
+		commandmenugql.NewHandler(&commandmenugql.Resolver{Store: commandmenu.New(pool), Permissions: pagelayoutstore.New(pool)}, logger),
 		userHandler(pool, cfg, passwordLogins, logger),
 		agentgql.Operations,
 	))
