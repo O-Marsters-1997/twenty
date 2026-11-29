@@ -19,6 +19,7 @@ var RuntimeBuiltObjects = []string{
 	"calendarEvent", "calendarEventParticipant", "calendarEventTarget", "calendarChannelEventAssociation",
 	"message", "messageCampaign", "messageChannelMessageAssociation", "messageChannelMessageAssociationMessageFolder", "messageList", "messageListMember",
 	"messageParticipant", "messageSuppression", "messageThread", "messageThreadTarget",
+	"agentChatThread", "agentChatThreadParticipant", "agentChatThreadTarget", "agentMessage", "agentMessagePart", "agentTurn",
 	"workflow", "workflowAutomatedTrigger", "workflowRun", "workflowVersion",
 }
 
