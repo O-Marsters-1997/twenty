@@ -10,8 +10,6 @@ import (
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/frontdoor"
 )
 
-var objectOperations = []string{"ObjectMetadataItems", "GetToolIndex", "GetToolInputSchema", "ObjectRecordCounts", "MostlyEmptyFieldMetadataIds", "FindMinimalMetadata"}
-
 func metadataHandler(objects, chat, skills, views, agents, messaging, access, twoFactor, workspace, invitations, pageLayouts, applications, geo, eventStream, files, onboarding, charts, commandMenu, users http.Handler, agentOperations []string) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		body, err := io.ReadAll(r.Body)
@@ -28,7 +26,7 @@ func metadataHandler(objects, chat, skills, views, agents, messaging, access, tw
 			return
 		}
 		switch {
-		case slices.Contains(objectOperations, request.OperationName):
+		case slices.Contains(frontdoor.ObjectOperations, request.OperationName):
 			objects.ServeHTTP(w, r)
 		case slices.Contains(agentOperations, request.OperationName):
 			agents.ServeHTTP(w, r)

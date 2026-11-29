@@ -59,6 +59,12 @@ var TimelineOperations = []string{
 
 const AnswerToolCallOperation = "AnswerToolCall"
 
+const EventSubscriptionOperation = "OnEventSubscription"
+
+var ObjectOperations = []string{"ObjectMetadataItems", "GetToolIndex", "GetToolInputSchema", "ObjectRecordCounts", "MostlyEmptyFieldMetadataIds", "FindMinimalMetadata"}
+
+var RecordQueryOperations = []string{"Search", "CombinedFindManyRecords"}
+
 var viewOperations = []string{
 	"FindManyViews", "FindAllViews", "FindFieldsWidgetViews", "FindTableWidgetViews",
 	"CreateView", "UpdateView", "DestroyView",
