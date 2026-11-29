@@ -19,6 +19,7 @@ var RuntimeBuiltObjects = []string{
 	"calendarEvent", "calendarEventParticipant", "calendarEventTarget", "calendarChannelEventAssociation",
 	"message", "messageCampaign", "messageChannelMessageAssociation", "messageChannelMessageAssociationMessageFolder", "messageList", "messageListMember",
 	"messageParticipant", "messageSuppression", "messageThread", "messageThreadTarget",
+	"agentChatThread", "agentChatThreadParticipant", "agentChatThreadTarget", "agentMessage", "agentMessagePart", "agentTurn",
 	"workflow", "workflowAutomatedTrigger", "workflowRun", "workflowVersion",
 }
 
@@ -129,7 +130,7 @@ var PageLayoutOperations = []string{
 	"UpdatePageLayoutWidgetIsActive", "UpdatePageLayoutWithTabsAndWidgets", "DuplicateDashboard",
 }
 
-var ChartOperations = []string{"BarChartData", "PieChartData"}
+var ChartOperations = []string{"BarChartData", "LineChartData", "PieChartData"}
 
 var ApplicationOperations = []string{"FindManyApplications", "FindManyApplicationsForToolTable", "FindManyTimelineActivityTypes"}
 
@@ -145,8 +146,11 @@ var blockedMetadataFields = []string{
 
 var PasswordLoginOperations = []string{
 	"GetLoginTokenFromCredentials", "SignIn", "EmailPasswordResetLink", "ValidatePasswordResetToken", "UpdatePasswordViaResetToken",
+	"ResendEmailVerificationToken", "VerifyEmailAndGetLoginToken", "VerifyEmailAndGetWorkspaceAgnosticToken",
 	"SignUp", "SignUpInWorkspace", "SignUpInNewWorkspace",
 }
+
+var AccountOperations = []string{"UpdateUserEmail"}
 
 var PublicWorkspaceOperations = []string{
 	"GetPublicWorkspaceDataByDomain", "GetPublicWorkspaceDataById", "GetWorkspaceFromInviteHash", "CheckUserExists",

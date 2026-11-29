@@ -1,0 +1,37 @@
+{
+  "name": "LineChartData",
+  "operation": "LineChartData",
+  "fixture": "opportunities grouped by stage, count of id",
+  "endpoint": "/metadata",
+  "query": "query LineChartData($input: LineChartDataInput!) { lineChartData(input: $input) { series { key label data { x y } } xAxisLabel yAxisLabel showLegend showDataLabels hasTooManyGroups formattedToRawLookup } }",
+  "variables": {
+    "input": {
+      "objectMetadataId": "o-opportunity",
+      "configuration": {
+        "configurationType": "LINE_CHART",
+        "aggregateFieldMetadataId": "f-id",
+        "aggregateOperation": "COUNT",
+        "primaryAxisGroupByFieldMetadataId": "f-stage"
+      }
+    }
+  },
+  "response": {
+    "data": {
+      "lineChartData": {
+        "series": [
+          {
+            "key": "lc_masked:id",
+            "label": "Id",
+            "data": [{"x": "New", "y": 3}, {"x": "Won", "y": 2}]
+          }
+        ],
+        "xAxisLabel": "Stage",
+        "yAxisLabel": "Count of Id",
+        "showLegend": true,
+        "showDataLabels": false,
+        "hasTooManyGroups": false,
+        "formattedToRawLookup": {"New": "NEW", "Won": "WON"}
+      }
+    }
+  }
+}

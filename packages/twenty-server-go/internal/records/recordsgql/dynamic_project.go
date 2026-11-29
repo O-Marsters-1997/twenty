@@ -275,7 +275,7 @@ func (r *dynamicRun) relation(ctx context.Context, object model.Object, field mo
 		if len(selected.SelectionSet) == 0 || id == nil {
 			return id, nil
 		}
-		target, ok := relationTarget(field.Name)
+		target, ok := relationTarget(object, field.Name)
 		if !ok {
 			return nil, fmt.Errorf("%w: relation %s.%s has no known target object", records.ErrUnknownField, object.NameSingular, field.Name)
 		}
@@ -286,11 +286,11 @@ func (r *dynamicRun) relation(ctx context.Context, object model.Object, field mo
 		return r.record(ctx, target, related, selected.SelectionSet)
 	}
 	for _, target := range model.Objects {
-		if target.NamePlural != field.Name {
+		if !isChildRelation(object, field.Name, target) {
 			continue
 		}
 		for _, back := range target.Fields {
-			if owner, ok := relationTarget(back.Name); ok && owner.NameSingular == object.NameSingular && back.Type == model.TypeRelation && isScalarField(&back) {
+			if owner, ok := relationTarget(target, back.Name); ok && owner.NameSingular == object.NameSingular && back.Type == model.TypeRelation && isScalarField(&back) {
 				scope := records.Filter{Field: &records.FieldFilter{Field: back.Name, Operand: "eq", Value: row["id"]}}
 				args, err := r.args(selected)
 				if err != nil {
