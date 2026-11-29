@@ -43,8 +43,27 @@ func objectSingular(singular string) (model.Object, bool) {
 	return model.Objects[index], true
 }
 
-func relationTarget(fieldName string) (model.Object, bool) {
-	if alias, ok := relationTargetAliases[fieldName]; ok {
+var objectRelationTargets = map[string]string{"agentMessagePart.message": "agentMessage"}
+
+var childRelationTargets = map[string]string{
+	"workflow.versions": "workflowVersion", "workflow.runs": "workflowRun", "workflow.automatedTriggers": "workflowAutomatedTrigger",
+	"workflowVersion.runs":     "workflowRun",
+	"agentChatThread.messages": "agentMessage", "agentChatThread.participants": "agentChatThreadParticipant",
+	"agentChatThread.recordTargets": "agentChatThreadTarget", "agentChatThread.turns": "agentTurn",
+	"agentMessage.parts": "agentMessagePart", "agentTurn.messages": "agentMessage",
+}
+
+func isChildRelation(owner model.Object, fieldName string, target model.Object) bool {
+	if singular, ok := childRelationTargets[owner.NameSingular+"."+fieldName]; ok {
+		return singular == target.NameSingular
+	}
+	return target.NamePlural == fieldName
+}
+
+func relationTarget(owner model.Object, fieldName string) (model.Object, bool) {
+	if qualified, ok := objectRelationTargets[owner.NameSingular+"."+fieldName]; ok {
+		fieldName = qualified
+	} else if alias, ok := relationTargetAliases[fieldName]; ok {
 		fieldName = alias
 	}
 	if rest, ok := strings.CutPrefix(fieldName, "target"); ok && rest != "" {
