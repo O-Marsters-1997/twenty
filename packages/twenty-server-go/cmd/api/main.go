@@ -232,7 +232,8 @@ func run() error {
 	}
 	app := http.NewServeMux()
 	app.Handle("/client-config", clientConfig)
-	app.Handle("/", fileSvc.Handler(webhookRoutes(launcher, handler, logger), logger))
+	app.HandleFunc("/healthz", healthz)
+	app.Handle("/", frontHandler(valueOrDefault(os.Getenv("FRONT_DIR"), "/app/front"), fileSvc.Handler(webhookRoutes(launcher, handler, logger), logger)))
 
 	routes, err := googleRoutes(pool, cfg.AppSecret, app, logger)
 	if err != nil {

@@ -4,44 +4,48 @@ import (
 	"testing"
 	"time"
 
-	"github.com/alicebob/miniredis/v2"
-	"github.com/redis/go-redis/v9"
+	"github.com/jackc/pgx/v5/pgxpool"
 
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/auth"
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/pgtest"
 )
 
-func TestRedisCache(t *testing.T) {
+func TestPGCache(t *testing.T) {
 	t.Parallel()
-	server := miniredis.RunT(t)
-	client := redis.NewClient(&redis.Options{Addr: server.Addr()})
-	t.Cleanup(func() {
-		if err := client.Close(); err != nil {
-			t.Errorf("close redis client: %v", err)
+	pool, err := pgxpool.New(t.Context(), pgtest.New(t))
+	if err != nil {
+		t.Fatalf("connect: %v", err)
+	}
+	t.Cleanup(pool.Close)
+	cache := auth.NewPGCache(pool)
+
+	setIfAbsent := func(key string, ttl time.Duration) bool {
+		t.Helper()
+		created, err := cache.SetIfAbsent(t.Context(), key, ttl)
+		if err != nil {
+			t.Fatalf("SetIfAbsent(%q) error = %v", key, err)
 		}
-	})
-	cache := auth.NewRedisCache(client, "prod")
-
-	first, err := cache.SetIfAbsent(t.Context(), "login-token:consumed:abc", time.Minute)
-	if err != nil || !first {
-		t.Fatalf("SetIfAbsent() = %v, %v, want true, nil", first, err)
-	}
-	second, err := cache.SetIfAbsent(t.Context(), "login-token:consumed:abc", time.Minute)
-	if err != nil || second {
-		t.Fatalf("SetIfAbsent() again = %v, %v, want false, nil", second, err)
+		return created
 	}
 
-	const nodeKey = "prod:engine:auth-session:login-token:consumed:abc"
-	if got, err := server.Get(nodeKey); err != nil || got != "true" {
-		t.Errorf("redis %s = %q, %v, want JSON true as Node writes it", nodeKey, got, err)
+	if !setIfAbsent("a", time.Minute) {
+		t.Error("first SetIfAbsent() = false, want true")
 	}
-	if ttl := server.TTL(nodeKey); ttl != time.Minute {
-		t.Errorf("redis %s ttl = %v, want 1m", nodeKey, ttl)
+	if setIfAbsent("a", time.Minute) {
+		t.Error("second SetIfAbsent() = true, want false")
 	}
 
-	if err := cache.Delete(t.Context(), "login-token:consumed:abc"); err != nil {
+	if err := cache.Delete(t.Context(), "a"); err != nil {
 		t.Fatalf("Delete() error = %v", err)
 	}
-	if server.Exists(nodeKey) {
-		t.Errorf("redis %s exists after Delete()", nodeKey)
+	if !setIfAbsent("a", time.Minute) {
+		t.Error("SetIfAbsent() after Delete() = false, want true")
+	}
+
+	if !setIfAbsent("expired", -time.Second) {
+		t.Fatal("SetIfAbsent(expired) = false, want true")
+	}
+	if !setIfAbsent("expired", time.Minute) {
+		t.Error("SetIfAbsent() after expiry = false, want true")
 	}
 }

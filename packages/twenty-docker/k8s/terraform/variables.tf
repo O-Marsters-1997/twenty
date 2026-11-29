@@ -99,18 +99,6 @@ variable "twentycrm_namespace" {
   description = "Namespace for all TwentyCRM resources"
 }
 
-variable "twentycrm_redis_replicas" {
-  type        = number
-  default     = 1
-  description = "Number of replicas for the TwentyCRM Redis deployment. This defaults to 1."
-}
-
-variable "twentycrm_redis_image" {
-  type        = string
-  default     = "redis/redis-stack-server:latest"
-  description = "TwentyCRM image for Redis deployment. This defaults to latest."
-}
-
 variable "twentycrm_docker_data_mount_path" {
   type        = string
   default     = "/app/docker-data"
