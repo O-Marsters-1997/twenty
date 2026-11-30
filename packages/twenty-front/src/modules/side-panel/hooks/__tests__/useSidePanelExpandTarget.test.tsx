@@ -47,12 +47,9 @@ vi.mock('twenty-ui/utilities', async () => ({
   useIsMobile: () => mockIsMobile,
 }));
 
-vi.mock(
-  '@/side-panel/pages/ask-ai/hooks/useExpandAskAiSidePanelPage',
-  () => ({
-    useExpandAskAiSidePanelPage: () => mockAskAiExpandTarget,
-  }),
-);
+vi.mock('@/side-panel/pages/ask-ai/hooks/useExpandAskAiSidePanelPage', () => ({
+  useExpandAskAiSidePanelPage: () => mockAskAiExpandTarget,
+}));
 
 vi.mock('@/side-panel/routing/hooks/useExpandRecordSidePanelPage', () => ({
   useExpandRecordSidePanelPage: () => mockRecordExpandTarget,

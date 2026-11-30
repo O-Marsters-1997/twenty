@@ -4,14 +4,11 @@ import { act, renderHook } from '@testing-library/react';
 const mockUpdateWorkflowVersionStep = vi.fn();
 const mockGetUpdatableWorkflowVersion = vi.fn();
 
-vi.mock(
-  '@/workflow/workflow-steps/hooks/useUpdateWorkflowVersionStep',
-  () => ({
-    useUpdateWorkflowVersionStep: () => ({
-      updateWorkflowVersionStep: mockUpdateWorkflowVersionStep,
-    }),
+vi.mock('@/workflow/workflow-steps/hooks/useUpdateWorkflowVersionStep', () => ({
+  useUpdateWorkflowVersionStep: () => ({
+    updateWorkflowVersionStep: mockUpdateWorkflowVersionStep,
   }),
-);
+}));
 
 vi.mock('@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow', () => ({
   useGetUpdatableWorkflowVersionOrThrow: () => ({

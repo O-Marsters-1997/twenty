@@ -26,9 +26,7 @@ import {
 } from '~/generated-metadata/graphql';
 
 vi.mock('@/side-panel/hooks/useSidePanelMenu');
-vi.mock(
-  '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel',
-);
+vi.mock('@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel');
 
 describe('useOpenWidgetSettingsInSidePanel', () => {
   const mockCloseSidePanelMenu = vi.fn();

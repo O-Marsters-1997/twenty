@@ -17,8 +17,11 @@ vi.mock('@/object-record/hooks/useObjectRecordSearchRecords', () => ({
 describe('navigation record search empty state', () => {
   beforeEach(() => {
     vi.useFakeTimers();
-    vi.mocked(useObjectRecordSearchRecords)
-      .mockReturnValue({ loading: false, searchRecords: [], error: undefined });
+    vi.mocked(useObjectRecordSearchRecords).mockReturnValue({
+      loading: false,
+      searchRecords: [],
+      error: undefined,
+    });
   });
   afterEach(() => vi.useRealTimers());
 

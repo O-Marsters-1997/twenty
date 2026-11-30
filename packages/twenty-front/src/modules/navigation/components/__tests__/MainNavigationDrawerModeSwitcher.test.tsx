@@ -115,8 +115,9 @@ describe('MainNavigationDrawerModeSwitcher', () => {
         mode: NAVIGATION_DRAWER_TABS.SETTINGS,
       },
     ]);
-    vi.mocked(useActiveNavigationDrawerMode)
-      .mockReturnValue(NAVIGATION_DRAWER_TABS.NAVIGATION_MENU);
+    vi.mocked(useActiveNavigationDrawerMode).mockReturnValue(
+      NAVIGATION_DRAWER_TABS.NAVIGATION_MENU,
+    );
     vi.mocked(useSwitchNavigationDrawerMode).mockReturnValue({
       switchNavigationDrawerMode: mockSwitchNavigationDrawerMode,
     });
@@ -155,8 +156,9 @@ describe('MainNavigationDrawerModeSwitcher', () => {
   ] as const)(
     'disables navigation while editing layout with expanded=%s and mode=%s and restores it afterward',
     async (isExpanded, label, mode) => {
-      vi.mocked(useIsNavigationDrawerContentExpanded)
-        .mockReturnValue(isExpanded);
+      vi.mocked(useIsNavigationDrawerContentExpanded).mockReturnValue(
+        isExpanded,
+      );
       const { store } = renderModeSwitcher({
         isLayoutCustomizationModeEnabled: true,
       });
@@ -211,8 +213,9 @@ describe('MainNavigationDrawerModeSwitcher', () => {
   });
 
   it('does not mark the inbox while it is open', async () => {
-    vi.mocked(useActiveNavigationDrawerMode)
-      .mockReturnValue(NAVIGATION_DRAWER_TABS.AI_CHAT_HISTORY);
+    vi.mocked(useActiveNavigationDrawerMode).mockReturnValue(
+      NAVIGATION_DRAWER_TABS.AI_CHAT_HISTORY,
+    );
     renderModeSwitcher({ hasUnreadOpenThread: true });
     await waitForOpenThreadsSummary();
 

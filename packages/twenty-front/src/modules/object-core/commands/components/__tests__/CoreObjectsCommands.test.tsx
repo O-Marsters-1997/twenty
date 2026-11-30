@@ -22,15 +22,12 @@ vi.mock('@/object-core/commands/hooks/useCoreObjectsCommands', () => ({
   }),
 }));
 
-vi.mock(
-  '@/object-core/workflows/hooks/useDeleteSelectedCoreWorkflows',
-  () => ({
-    useDeleteSelectedCoreWorkflows: () => ({
-      deleteSelectedCoreWorkflows: mockDeleteSelectedCoreWorkflows,
-      selectedCoreWorkflowIds: mockSelectedCoreWorkflowIds,
-    }),
+vi.mock('@/object-core/workflows/hooks/useDeleteSelectedCoreWorkflows', () => ({
+  useDeleteSelectedCoreWorkflows: () => ({
+    deleteSelectedCoreWorkflows: mockDeleteSelectedCoreWorkflows,
+    selectedCoreWorkflowIds: mockSelectedCoreWorkflowIds,
   }),
-);
+}));
 
 vi.mock(
   '@/object-core/workflows/hooks/useOpenCoreWorkflowFiltersSidePanel',

@@ -22,7 +22,10 @@ const mockProviderStats = { current: 0, max: 0 };
 const mockSeenParams: Record<string, string | undefined>[] = [];
 
 vi.mock('@/context-store/components/RouteContextStoreProvider', async () => {
-  const { useParams } = (await vi.importActual('react-router-dom'));
+  const { useParams } =
+    await vi.importActual<typeof import('react-router-dom')>(
+      'react-router-dom',
+    );
 
   return {
     RouteContextStoreProvider: () => {

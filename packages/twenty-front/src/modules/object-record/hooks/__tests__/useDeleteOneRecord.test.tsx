@@ -179,7 +179,7 @@ describe('useDeleteOneRecord', () => {
       await act(async () => {
         try {
           await result.current.deleteOneRecord(personRecord.id);
-          fail('Should have thrown an error');
+          expect.unreachable('Should have thrown an error');
         } catch {
           assertCachedRecordIsNull({
             recordId: personRecord.id,
@@ -319,7 +319,7 @@ describe('useDeleteOneRecord', () => {
       await act(async () => {
         try {
           await result.current.deleteOneRecord(personRecord.id);
-          fail('Should have thrown an error');
+          expect.unreachable('Should have thrown an error');
         } catch {
           assertCachedRecordMatchSnapshot({
             recordId: personRecord.id,

@@ -64,8 +64,9 @@ const renderSidePanelToggleButton = ({
 describe('SidePanelToggleButton', () => {
   beforeEach(() => {
     mockIsMobile = false;
-    vi.spyOn(window.navigator, 'userAgent', 'get')
-      .mockReturnValue('Macintosh; Intel Mac OS X');
+    vi.spyOn(window.navigator, 'userAgent', 'get').mockReturnValue(
+      'Macintosh; Intel Mac OS X',
+    );
   });
 
   afterEach(() => vi.restoreAllMocks());

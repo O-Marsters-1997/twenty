@@ -9,14 +9,11 @@ const mockGetUpdatableWorkflowVersion = vi.fn();
 const mockDeleteStepsOutputSchema = vi.fn();
 const mockCloseSidePanel = vi.fn();
 
-vi.mock(
-  '@/workflow/workflow-steps/hooks/useDeleteWorkflowVersionStep',
-  () => ({
-    useDeleteWorkflowVersionStep: () => ({
-      deleteWorkflowVersionStep: mockDeleteWorkflowVersionStep,
-    }),
+vi.mock('@/workflow/workflow-steps/hooks/useDeleteWorkflowVersionStep', () => ({
+  useDeleteWorkflowVersionStep: () => ({
+    deleteWorkflowVersionStep: mockDeleteWorkflowVersionStep,
   }),
-);
+}));
 
 vi.mock('@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow', () => ({
   useGetUpdatableWorkflowVersionOrThrow: () => ({

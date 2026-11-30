@@ -21,14 +21,11 @@ vi.mock('@/activities/calendar/hooks/useCreateCalendarEvent', () => ({
   }),
 }));
 
-vi.mock(
-  '@/activities/calendar/hooks/useRefetchTimelineCalendarEvents',
-  () => ({
-    useRefetchTimelineCalendarEvents: () => ({
-      refetchTimelineCalendarEvents: mockRefetchTimelineCalendarEvents,
-    }),
+vi.mock('@/activities/calendar/hooks/useRefetchTimelineCalendarEvents', () => ({
+  useRefetchTimelineCalendarEvents: () => ({
+    refetchTimelineCalendarEvents: mockRefetchTimelineCalendarEvents,
   }),
-);
+}));
 
 vi.mock('@/activities/calendar/hooks/useCreateCalendarEventTargets', () => ({
   useCreateCalendarEventTargets: () => ({

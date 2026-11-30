@@ -200,7 +200,7 @@ describe('useDeleteManyRecords', () => {
           await result.current.deleteManyRecords({
             recordIdsToDelete: personIds,
           });
-          fail('Should have thrown an error');
+          expect.unreachable('Should have thrown an error');
         } catch (e) {
           expect(e).toMatchInlineSnapshot(`[Error: Internal server error]`);
           assertCachedRecordsMatch(personRecords);

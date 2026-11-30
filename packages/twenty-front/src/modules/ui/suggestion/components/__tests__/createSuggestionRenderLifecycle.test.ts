@@ -1,3 +1,4 @@
+import type { Mock } from 'vitest';
 import { type Editor, type Range } from '@tiptap/core';
 
 const mockUpdateProps = vi.fn();
@@ -5,7 +6,7 @@ const mockDestroy = vi.fn();
 let mockElement: HTMLElement;
 
 vi.mock('@tiptap/react', () => ({
-  ReactRenderer: vi.fn().mockImplementation(() => {
+  ReactRenderer: vi.fn().mockImplementation(function () {
     mockElement = document.createElement('div');
     return {
       element: mockElement,
@@ -70,7 +71,8 @@ describe('createSuggestionRenderLifecycle', () => {
 
       lifecycle.onStart(createMockCallbackProps({ clientRect: undefined }));
 
-      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
+      const { ReactRenderer } =
+        await vi.importMock<Record<string, Mock>>('@tiptap/react');
       expect(ReactRenderer).not.toHaveBeenCalled();
     });
 
@@ -79,7 +81,8 @@ describe('createSuggestionRenderLifecycle', () => {
 
       lifecycle.onStart(createMockCallbackProps({ items: [] }));
 
-      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
+      const { ReactRenderer } =
+        await vi.importMock<Record<string, Mock>>('@tiptap/react');
       expect(ReactRenderer).not.toHaveBeenCalled();
     });
 
@@ -88,7 +91,8 @@ describe('createSuggestionRenderLifecycle', () => {
 
       lifecycle.onStart(createMockCallbackProps());
 
-      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
+      const { ReactRenderer } =
+        await vi.importMock<Record<string, Mock>>('@tiptap/react');
       expect(ReactRenderer).toHaveBeenCalledTimes(1);
       expect(document.body.contains(mockElement)).toBe(true);
 
@@ -169,7 +173,8 @@ describe('createSuggestionRenderLifecycle', () => {
 
       lifecycle.onStart(createMockCallbackProps({ command: originalCommand }));
 
-      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
+      const { ReactRenderer } =
+        await vi.importMock<Record<string, Mock>>('@tiptap/react');
       const constructorCall = ReactRenderer.mock.calls[0];
       const menuProps = constructorCall[1].props;
 
@@ -187,7 +192,8 @@ describe('createSuggestionRenderLifecycle', () => {
     it('opens with the local items while searched items load, then lists them first', async () => {
       const localItem = { id: 'local', label: 'Local' };
       const searchedItem = { id: 'searched', label: 'Searched' };
-      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
+      const { ReactRenderer } =
+        await vi.importMock<Record<string, Mock>>('@tiptap/react');
       const lifecycle = createSuggestionRenderLifecycle<
         TestItem,
         TestMenuProps

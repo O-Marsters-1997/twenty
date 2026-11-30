@@ -113,50 +113,44 @@ vi.mock('@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement', () => ({
   useHotkeysOnFocusedElement: () => undefined,
 }));
 
-vi.mock(
-  '@/object-record/record-form/components/RecordFormFieldInputs',
-  () => {
-    const ReactForMock = require('react') as {
-      createElement: typeof createElement;
-      Fragment: typeof Fragment;
-    };
+vi.mock('@/object-record/record-form/components/RecordFormFieldInputs', () => {
+  const ReactForMock = require('react') as {
+    createElement: typeof createElement;
+    Fragment: typeof Fragment;
+  };
 
-    return {
-      RecordFormFieldInputs: ({
-        fieldMetadataItems,
-        draftRecord,
-        onFieldValueChange,
-      }: {
-        fieldMetadataItems: { id: string; name: string; label: string }[];
-        draftRecord: Record<string, unknown>;
-        onFieldValueChange: (gqlFieldName: string, value: string) => void;
-      }) =>
-        ReactForMock.createElement(
-          ReactForMock.Fragment,
-          null,
-          fieldMetadataItems.map((fieldMetadataItem) =>
-            ReactForMock.createElement(
-              'div',
-              {
-                key: fieldMetadataItem.id,
-                role: 'group',
-                'aria-label': `${fieldMetadataItem.label} field`,
-              },
-              ReactForMock.createElement('input', {
-                'aria-label': fieldMetadataItem.label,
-                value: (draftRecord[fieldMetadataItem.name] as string) ?? '',
-                onChange: (event: { target: { value: string } }) =>
-                  onFieldValueChange(
-                    fieldMetadataItem.name,
-                    event.target.value,
-                  ),
-              }),
-            ),
+  return {
+    RecordFormFieldInputs: ({
+      fieldMetadataItems,
+      draftRecord,
+      onFieldValueChange,
+    }: {
+      fieldMetadataItems: { id: string; name: string; label: string }[];
+      draftRecord: Record<string, unknown>;
+      onFieldValueChange: (gqlFieldName: string, value: string) => void;
+    }) =>
+      ReactForMock.createElement(
+        ReactForMock.Fragment,
+        null,
+        fieldMetadataItems.map((fieldMetadataItem) =>
+          ReactForMock.createElement(
+            'div',
+            {
+              key: fieldMetadataItem.id,
+              role: 'group',
+              'aria-label': `${fieldMetadataItem.label} field`,
+            },
+            ReactForMock.createElement('input', {
+              'aria-label': fieldMetadataItem.label,
+              value: (draftRecord[fieldMetadataItem.name] as string) ?? '',
+              onChange: (event: { target: { value: string } }) =>
+                onFieldValueChange(fieldMetadataItem.name, event.target.value),
+            }),
           ),
         ),
-    };
-  },
-);
+      ),
+  };
+});
 
 const buildFormFieldWidget = (
   fieldMetadataId: string,

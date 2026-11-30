@@ -17,9 +17,7 @@ import { createStore } from 'jotai';
 import { type ReactNode } from 'react';
 import { SidePanelPages } from 'twenty-shared/types';
 
-vi.mock(
-  '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel',
-);
+vi.mock('@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel');
 
 describe('useOpenReplaceWidgetPicker', () => {
   it('clears an insertion context before opening the replacement picker', () => {

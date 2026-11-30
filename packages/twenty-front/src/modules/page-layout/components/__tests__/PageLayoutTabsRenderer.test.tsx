@@ -108,15 +108,12 @@ vi.mock('@/ui/layout/contexts/LayoutRenderingContext', () => ({
   }),
 }));
 
-vi.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({
-    useAtomComponentStateValue: (componentState: { key: string }) =>
-      componentState.key === 'pageLayoutPrerenderedTabIdsComponentState'
-        ? mockPrerenderedTabIds
-        : mockActiveTabId,
-  }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: (componentState: { key: string }) =>
+    componentState.key === 'pageLayoutPrerenderedTabIdsComponentState'
+      ? mockPrerenderedTabIds
+      : mockActiveTabId,
+}));
 
 vi.mock('@/ui/utilities/state/jotai/hooks/useSetAtomComponentState', () => ({
   useSetAtomComponentState: () => mockSetPrerenderedTabIds,

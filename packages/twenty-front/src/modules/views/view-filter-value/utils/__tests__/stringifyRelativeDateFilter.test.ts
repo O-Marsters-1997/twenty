@@ -7,10 +7,9 @@ import { type RelativeDateFilter } from 'twenty-shared/utils';
 vi.mock('@/localization/utils/detection/detectCalendarStartDay');
 
 describe('stringifyRelativeDateFilter', () => {
-  const mockDetectCalendarStartDay =
-    detectCalendarStartDay as MockedFunction<
-      typeof detectCalendarStartDay
-    >;
+  const mockDetectCalendarStartDay = detectCalendarStartDay as MockedFunction<
+    typeof detectCalendarStartDay
+  >;
 
   beforeEach(() => {
     vi.clearAllMocks();

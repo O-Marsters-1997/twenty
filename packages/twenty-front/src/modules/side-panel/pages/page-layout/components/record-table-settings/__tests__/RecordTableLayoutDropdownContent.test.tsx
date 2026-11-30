@@ -61,12 +61,9 @@ vi.mock(
     useAvailableComponentInstanceIdOrThrow: vi.fn(() => 'dropdown-id'),
   }),
 );
-vi.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({
-    useAtomComponentStateValue: vi.fn(() => null),
-  }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: vi.fn(() => null),
+}));
 vi.mock('twenty-ui/components/navigation', () => ({
   ListItemButton: ({
     description,

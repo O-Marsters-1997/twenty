@@ -141,9 +141,7 @@ describe('updateWidgetMinimumSizeForGraphType', () => {
     };
 
     (getWidgetSize as Mock).mockReturnValue({ w: 4, h: 3 });
-    (updateLayoutItemConstraints as Mock).mockReturnValue(
-      updatedTab2Layouts,
-    );
+    (updateLayoutItemConstraints as Mock).mockReturnValue(updatedTab2Layouts);
 
     const result = updateWidgetMinimumSizeForGraphType({
       configurationType: WidgetConfigurationType.LINE_CHART,
@@ -211,9 +209,7 @@ describe('updateWidgetMinimumSizeForGraphType', () => {
     const unchangedLayouts = mockLayouts['tab-1'];
 
     (getWidgetSize as Mock).mockReturnValue({ w: 3, h: 2 });
-    (updateLayoutItemConstraints as Mock).mockReturnValue(
-      unchangedLayouts,
-    );
+    (updateLayoutItemConstraints as Mock).mockReturnValue(unchangedLayouts);
 
     const result = updateWidgetMinimumSizeForGraphType({
       configurationType: WidgetConfigurationType.PIE_CHART,

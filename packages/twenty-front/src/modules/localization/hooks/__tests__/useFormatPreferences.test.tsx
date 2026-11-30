@@ -48,8 +48,9 @@ const mockDetectTimeFormat = detectTimeFormat as MockedFunction<
 const mockDetectNumberFormat = detectNumberFormat as MockedFunction<
   typeof detectNumberFormat
 >;
-const mockDetectCalendarStartDay =
-  detectCalendarStartDay as MockedFunction<typeof detectCalendarStartDay>;
+const mockDetectCalendarStartDay = detectCalendarStartDay as MockedFunction<
+  typeof detectCalendarStartDay
+>;
 const mockGetWorkspaceMemberUpdateFromFormatPreferences =
   getWorkspaceMemberUpdateFromFormatPreferences as MockedFunction<
     typeof getWorkspaceMemberUpdateFromFormatPreferences

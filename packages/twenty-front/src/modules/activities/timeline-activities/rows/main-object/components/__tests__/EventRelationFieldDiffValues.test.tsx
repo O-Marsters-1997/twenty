@@ -1,3 +1,4 @@
+import type { Mock } from 'vitest';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
@@ -22,15 +23,15 @@ vi.mock('@/object-metadata/utils/getObjectRecordIdentifier', () => ({
   getObjectRecordIdentifier: vi.fn(),
 }));
 
-const { useFindManyRecords } = (await vi.importMock(
+const { useFindManyRecords } = await vi.importMock<Record<string, Mock>>(
   '@/object-record/hooks/useFindManyRecords',
-));
-const { useObjectMetadataItem } = (await vi.importMock(
+);
+const { useObjectMetadataItem } = await vi.importMock<Record<string, Mock>>(
   '@/object-metadata/hooks/useObjectMetadataItem',
-));
-const { getObjectRecordIdentifier } = (await vi.importMock(
+);
+const { getObjectRecordIdentifier } = await vi.importMock<Record<string, Mock>>(
   '@/object-metadata/utils/getObjectRecordIdentifier',
-));
+);
 
 const WORKSPACE_MEMBER_RECORDS = [
   { id: 'before-id', name: 'Tim A' },

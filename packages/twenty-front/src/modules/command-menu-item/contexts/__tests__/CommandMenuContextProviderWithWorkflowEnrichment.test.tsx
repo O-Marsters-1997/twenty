@@ -47,7 +47,9 @@ vi.mock('@/command-menu-item/edit/states/commandMenuItemsDraftState', () => ({
 }));
 vi.mock('@/page-layout/states/currentPageLayoutIdState', async () => ({
   currentPageLayoutIdState: {},
-  PageLayoutIdContext: (await vi.importActual('react')).createContext(undefined),
+  PageLayoutIdContext: (
+    await vi.importActual<typeof import('react')>('react')
+  ).createContext(undefined),
 }));
 
 const REQUIRES_UPDATE =

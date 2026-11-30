@@ -23,23 +23,20 @@ const secondRecord: ObjectRecord = {
 
 let mockRecordsByGroupId: Record<string, ObjectRecord[]> = {};
 
-vi.mock(
-  '@/object-record/record-index/hooks/useRecordIndexTableQuery',
-  () => ({
-    useRecordIndexTableQuery: async () => {
-      const { useCurrentRecordGroupId } = (await vi.importActual(
-        '@/object-record/record-group/hooks/useCurrentRecordGroupId',
-      ));
+vi.mock('@/object-record/record-index/hooks/useRecordIndexTableQuery', () => ({
+  useRecordIndexTableQuery: async () => {
+    const { useCurrentRecordGroupId } = await vi.importActual<
+      typeof import('@/object-record/record-group/hooks/useCurrentRecordGroupId')
+    >('@/object-record/record-group/hooks/useCurrentRecordGroupId');
 
-      return {
-        records: mockRecordsByGroupId[useCurrentRecordGroupId()] ?? [],
-        loading: false,
-        hasNextPage: false,
-        fetchMoreRecords: vi.fn(),
-      };
-    },
-  }),
-);
+    return {
+      records: mockRecordsByGroupId[useCurrentRecordGroupId()] ?? [],
+      loading: false,
+      hasNextPage: false,
+      fetchMoreRecords: vi.fn(),
+    };
+  },
+}));
 
 vi.mock('@/object-record/record-index/contexts/RecordIndexContext', () => ({
   useRecordIndexContextOrThrow: () => ({
@@ -51,9 +48,9 @@ vi.mock(
   '@/object-record/record-list/components/RecordListRecordGroupSection',
   () => ({
     RecordListRecordGroupSection: async () => {
-      const { useCurrentRecordGroupId } = (await vi.importActual(
-        '@/object-record/record-group/hooks/useCurrentRecordGroupId',
-      ));
+      const { useCurrentRecordGroupId } = await vi.importActual<
+        typeof import('@/object-record/record-group/hooks/useCurrentRecordGroupId')
+      >('@/object-record/record-group/hooks/useCurrentRecordGroupId');
 
       return <div>{`Group ${useCurrentRecordGroupId()}`}</div>;
     },

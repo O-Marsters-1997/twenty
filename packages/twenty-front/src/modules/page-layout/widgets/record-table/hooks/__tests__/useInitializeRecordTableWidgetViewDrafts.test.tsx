@@ -28,7 +28,7 @@ const view = constructViewFromRecordTableWidgetViewSnapshot(
 );
 
 vi.mock('@/views/states/selectors/viewsSelector', async () => {
-  const { atom } = (await vi.importActual('jotai'));
+  const { atom } = await vi.importActual<typeof import('jotai')>('jotai');
   return {
     viewsSelector: {
       type: 'Selector',

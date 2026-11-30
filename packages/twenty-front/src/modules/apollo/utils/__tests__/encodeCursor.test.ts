@@ -67,7 +67,7 @@ describe('encodeCursor', () => {
 
   it('should only use encodings the browser Buffer polyfill implements', async () => {
     vi.resetModules();
-    vi.doMock('buffer', async () => (await vi.importActual('buffer/')));
+    vi.doMock('buffer', async () => await vi.importActual('buffer/'));
 
     const { encodeCursor: encodeCursorWithPolyfill } =
       await import('@/apollo/utils/encodeCursor');

@@ -12,11 +12,7 @@ vi.mock('twenty-ui/components/feedback', () => ({
   useToast: () => ({ enqueueToast: vi.fn() }),
 }));
 
-const expectRenamedTo = (
-  updateOneRecord: Mock,
-  id: string,
-  title: string,
-) =>
+const expectRenamedTo = (updateOneRecord: Mock, id: string, title: string) =>
   expect(updateOneRecord).toHaveBeenCalledWith({
     objectNameSingular: 'agentChatThread',
     idToUpdate: id,

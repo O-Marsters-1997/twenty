@@ -1,3 +1,4 @@
+import type { Mock } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { Temporal } from 'temporal-polyfill';
 import { recordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/recordCalendarSelectedDateComponentState';
@@ -74,7 +75,8 @@ vi.mock(
   }),
 );
 vi.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', async () => {
-  const { enUS } = (await vi.importActual('date-fns/locale'));
+  const { enUS } =
+    await vi.importActual<typeof import('date-fns/locale')>('date-fns/locale');
   return {
     useAtomStateValue: () => ({ calendarStartDay: 1, localeCatalog: enUS }),
   };
@@ -99,16 +101,15 @@ vi.mock(
 vi.mock('@/ui/utilities/pointer-event/hooks/useListenClickOutside', () => ({
   useListenClickOutside: vi.fn(),
 }));
-vi.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({
-    useAtomComponentStateValue: vi.fn(),
-  }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: vi.fn(),
+}));
 
-const useAtomComponentStateValueMock = (await vi.importMock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-)).useAtomComponentStateValue;
+const useAtomComponentStateValueMock = (
+  await vi.importMock<Record<string, Mock>>(
+    '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
+  )
+).useAtomComponentStateValue;
 
 describe('RecordCalendar', () => {
   const renderCalendar = (calendarLayout: ViewCalendarLayout) => {

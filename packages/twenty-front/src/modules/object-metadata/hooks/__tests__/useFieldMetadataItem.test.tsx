@@ -51,21 +51,20 @@ vi.mock('@/object-metadata/hooks/useCreateOneFieldMetadataItem', () => ({
 
 vi.mock('@/object-metadata/hooks/useDeleteOneFieldMetadataItem', () => ({
   useDeleteOneFieldMetadataItem: () => ({
-    deleteOneFieldMetadataItem: vi.fn()
-      .mockImplementation(({ idToDelete }) => {
-        const data =
-          idToDelete === FIELD_RELATION_METADATA_ID
-            ? responseData.fieldRelation
-            : responseData.default;
-        return Promise.resolve({
-          status: 'successful',
-          response: {
-            data: {
-              deleteOneField: data,
-            },
+    deleteOneFieldMetadataItem: vi.fn().mockImplementation(({ idToDelete }) => {
+      const data =
+        idToDelete === FIELD_RELATION_METADATA_ID
+          ? responseData.fieldRelation
+          : responseData.default;
+      return Promise.resolve({
+        status: 'successful',
+        response: {
+          data: {
+            deleteOneField: data,
           },
-        });
-      }),
+        },
+      });
+    }),
   }),
 }));
 

@@ -44,15 +44,12 @@ vi.mock('twenty-ui/primitives/layout', async () => ({
   ResizeHandle: () => null,
 }));
 
-vi.mock(
-  '@/side-panel/hooks/useSidePanelCloseAnimationCompleteCleanup',
-  () => ({
-    useSidePanelCloseAnimationCompleteCleanup: () => ({
-      sidePanelCloseAnimationCompleteCleanup:
-        sidePanelCloseAnimationCompleteCleanupMock,
-    }),
+vi.mock('@/side-panel/hooks/useSidePanelCloseAnimationCompleteCleanup', () => ({
+  useSidePanelCloseAnimationCompleteCleanup: () => ({
+    sidePanelCloseAnimationCompleteCleanup:
+      sidePanelCloseAnimationCompleteCleanupMock,
   }),
-);
+}));
 
 vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({ closeSidePanelMenu: vi.fn() }),

@@ -48,9 +48,9 @@ vi.mock('@/ui/layout/page/components/WorkspaceRouteUnavailable', () => ({
 }));
 
 vi.mock('@/error-handler/components/AppErrorBoundary', async () => {
-  const { ErrorBoundary: MockErrorBoundary } = (await vi.importActual(
-    'react-error-boundary',
-  ));
+  const { ErrorBoundary: MockErrorBoundary } = await vi.importActual<
+    typeof import('react-error-boundary')
+  >('react-error-boundary');
 
   return {
     AppErrorBoundary: ({

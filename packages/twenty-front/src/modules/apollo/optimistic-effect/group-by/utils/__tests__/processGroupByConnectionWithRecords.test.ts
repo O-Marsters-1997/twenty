@@ -27,14 +27,12 @@ describe('processGroupByConnectionWithRecords', () => {
     __ref: 'Person:123',
   };
 
-  const mockReadField = vi.fn(
-    (fieldName: any, from: any, ..._args: any[]) => {
-      if (fieldName === 'id' && from === mockReference) {
-        return '123';
-      }
-      return undefined;
-    },
-  ) as unknown as ReadFieldFunction;
+  const mockReadField = vi.fn((fieldName: any, from: any, ..._args: any[]) => {
+    if (fieldName === 'id' && from === mockReference) {
+      return '123';
+    }
+    return undefined;
+  }) as unknown as ReadFieldFunction;
 
   const mockToReference: ToReferenceFunction = vi.fn(() => mockReference);
 

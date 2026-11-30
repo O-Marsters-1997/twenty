@@ -29,7 +29,7 @@ describe('NavigationMenuItemFolderSubItem', () => {
   });
 
   it('opens a link item in a new tab instead of routing to its absolute URL', async () => {
-    const windowOpen = vi.spyOn(window, 'open').mockImplementation();
+    const windowOpen = vi.spyOn(window, 'open').mockImplementation(() => null);
 
     render(
       <I18nProvider i18n={i18n}>

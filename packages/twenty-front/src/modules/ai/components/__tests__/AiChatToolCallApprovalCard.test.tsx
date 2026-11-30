@@ -22,13 +22,10 @@ vi.mock('@/ai/hooks/useAnswerAgentChatToolCall', () => ({
 const mockRecordFields = vi.fn(
   (_props: RecordFieldsStubProps): ReactNode => null,
 );
-vi.mock(
-  '@/ai/components/internal/AiChatToolCallApprovalRecordFields',
-  () => ({
-    AiChatToolCallApprovalRecordFields: (props: RecordFieldsStubProps) =>
-      mockRecordFields(props),
-  }),
-);
+vi.mock('@/ai/components/internal/AiChatToolCallApprovalRecordFields', () => ({
+  AiChatToolCallApprovalRecordFields: (props: RecordFieldsStubProps) =>
+    mockRecordFields(props),
+}));
 vi.mock('@/ai/components/internal/AiChatToolCallApprovalRecord', () => ({
   AiChatToolCallApprovalRecord: () => null,
 }));

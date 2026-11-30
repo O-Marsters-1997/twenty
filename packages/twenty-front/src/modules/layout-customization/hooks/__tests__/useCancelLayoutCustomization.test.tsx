@@ -14,14 +14,11 @@ import { PageLayoutType, WidgetType } from '~/generated-metadata/graphql';
 
 const mockExitLayoutCustomizationMode = vi.fn();
 
-vi.mock(
-  '@/layout-customization/hooks/useExitLayoutCustomizationMode',
-  () => ({
-    useExitLayoutCustomizationMode: () => ({
-      exitLayoutCustomizationMode: mockExitLayoutCustomizationMode,
-    }),
+vi.mock('@/layout-customization/hooks/useExitLayoutCustomizationMode', () => ({
+  useExitLayoutCustomizationMode: () => ({
+    exitLayoutCustomizationMode: mockExitLayoutCustomizationMode,
   }),
-);
+}));
 
 const PAGE_LAYOUT_ID = 'page-layout-id';
 

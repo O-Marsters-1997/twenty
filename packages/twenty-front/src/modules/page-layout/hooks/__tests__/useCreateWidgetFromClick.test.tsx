@@ -13,9 +13,7 @@ import {
   PageLayoutTestWrapper,
 } from './PageLayoutTestWrapper';
 
-vi.mock(
-  '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel',
-);
+vi.mock('@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel');
 
 describe('useCreateWidgetFromClick', () => {
   const mockNavigatePageLayoutSidePanel = vi.fn();

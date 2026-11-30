@@ -64,12 +64,9 @@ vi.mock('@/settings/components/layout/SettingsTabBar', () => ({
   SettingsTabBar: () => null,
 }));
 
-vi.mock(
-  '@/settings/roles/role/components/SettingsRoleLabelContainer',
-  () => ({
-    SettingsRoleLabelContainer: () => null,
-  }),
-);
+vi.mock('@/settings/roles/role/components/SettingsRoleLabelContainer', () => ({
+  SettingsRoleLabelContainer: () => null,
+}));
 
 vi.mock(
   '@/settings/roles/role-assignment/components/SettingsRoleAssignment',

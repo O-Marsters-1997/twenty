@@ -42,7 +42,8 @@ describe('createRecordExportConnection', () => {
   afterEach(() => vi.restoreAllMocks());
 
   it('reports server progress and automatically downloads the completed file once', async () => {
-    const click = vi.spyOn(HTMLAnchorElement.prototype, 'click')
+    const click = vi
+      .spyOn(HTMLAnchorElement.prototype, 'click')
       .mockImplementation(() => {});
     const onProgress = vi.fn();
     const connection = createRecordExportConnection();
@@ -85,7 +86,8 @@ describe('createRecordExportConnection', () => {
     'downloads through the authenticated API at $serverBaseUrl',
     async ({ serverBaseUrl, expectedBaseUrl }) => {
       mockServerBaseUrl = serverBaseUrl;
-      const click = vi.spyOn(HTMLAnchorElement.prototype, 'click')
+      const click = vi
+        .spyOn(HTMLAnchorElement.prototype, 'click')
         .mockImplementation(() => {});
       const finished = createRecordExportConnection().exportRecords({ input });
 
@@ -114,7 +116,8 @@ describe('createRecordExportConnection', () => {
     '/downloads/generated/company%20export.csv',
   ])('uses the server-provided download path %s', async (downloadPath) => {
     mockServerBaseUrl = 'https://workspace.example.test/twenty/';
-    const click = vi.spyOn(HTMLAnchorElement.prototype, 'click')
+    const click = vi
+      .spyOn(HTMLAnchorElement.prototype, 'click')
       .mockImplementation(() => {});
     const finished = createRecordExportConnection().exportRecords({ input });
 
@@ -156,7 +159,8 @@ describe('createRecordExportConnection', () => {
   );
 
   it('ignores late completion after cancellation', async () => {
-    const click = vi.spyOn(HTMLAnchorElement.prototype, 'click')
+    const click = vi
+      .spyOn(HTMLAnchorElement.prototype, 'click')
       .mockImplementation(() => {});
     const connection = createRecordExportConnection();
     const finished = connection.exportRecords({ input });

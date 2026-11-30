@@ -15,7 +15,7 @@ fetchMock.enableMocks();
 const mockNavigate = vi.fn();
 
 vi.mock('react-router-dom', async () => {
-  const initialRouter = (await vi.importActual('react-router-dom'));
+  const initialRouter = await vi.importActual('react-router-dom');
 
   return {
     ...initialRouter,

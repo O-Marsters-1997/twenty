@@ -16,9 +16,7 @@ import {
   PageLayoutTestWrapper,
 } from './PageLayoutTestWrapper';
 
-vi.mock(
-  '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel',
-);
+vi.mock('@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel');
 vi.mock('../../utils/calculateGridBoundsFromSelectedCells');
 
 const createTestStore = (
@@ -218,9 +216,7 @@ describe('useEndPageLayoutDragSelection', () => {
 
   it('should navigate to widget selection when bounds are valid', () => {
     const mockBounds = { x: 0, y: 0, w: 2, h: 2 };
-    (calculateGridBoundsFromSelectedCells as Mock).mockReturnValue(
-      mockBounds,
-    );
+    (calculateGridBoundsFromSelectedCells as Mock).mockReturnValue(mockBounds);
 
     const store = createTestStore(new Set(['0-0']));
 
@@ -252,9 +248,7 @@ describe('useEndPageLayoutDragSelection', () => {
 
   it('should clear selected cells after successful navigation', () => {
     const mockBounds = { x: 0, y: 0, w: 1, h: 1 };
-    (calculateGridBoundsFromSelectedCells as Mock).mockReturnValue(
-      mockBounds,
-    );
+    (calculateGridBoundsFromSelectedCells as Mock).mockReturnValue(mockBounds);
 
     const store = createTestStore(new Set(['0-0']));
 

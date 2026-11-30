@@ -1,3 +1,4 @@
+import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
 
 import { useAttachments } from '@/activities/files/hooks/useAttachments';
@@ -24,12 +25,12 @@ describe('useAttachments', () => {
       targetObjectNameSingular: 'SomeObject',
     };
 
-    const useFindManyRecordsMock = (await vi.importMock(
+    const useFindManyRecordsMock = await vi.importMock<Record<string, Mock>>(
       '@/object-record/hooks/useFindManyRecords',
-    ));
-    const useIsFeatureEnabledMock = (await vi.importMock(
+    );
+    const useIsFeatureEnabledMock = await vi.importMock<Record<string, Mock>>(
       '@/workspace/hooks/useIsFeatureEnabled',
-    ));
+    );
     useFindManyRecordsMock.useFindManyRecords.mockReturnValue({
       records: mockAttachments,
     });
@@ -46,12 +47,12 @@ describe('useAttachments', () => {
       targetObjectNameSingular: 'SomeObject',
     };
 
-    const useFindManyRecordsMock = (await vi.importMock(
+    const useFindManyRecordsMock = await vi.importMock<Record<string, Mock>>(
       '@/object-record/hooks/useFindManyRecords',
-    ));
-    const useIsFeatureEnabledMock = (await vi.importMock(
+    );
+    const useIsFeatureEnabledMock = await vi.importMock<Record<string, Mock>>(
       '@/workspace/hooks/useIsFeatureEnabled',
-    ));
+    );
     useFindManyRecordsMock.useFindManyRecords.mockReturnValue({ records: [] });
     useIsFeatureEnabledMock.useIsFeatureEnabled.mockReturnValue(false);
 

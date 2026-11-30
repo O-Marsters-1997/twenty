@@ -68,20 +68,17 @@ vi.mock('@/ui/layout/selectable-list/components/SelectableList', () => ({
 vi.mock('@/ui/layout/selectable-list/components/SelectableListItem', () => ({
   SelectableListItem: ({ children }: { children: React.ReactNode }) => children,
 }));
-vi.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({
-    useAtomComponentStateValue: async (state: unknown) => {
-      const { recordIndexCalendarLayoutComponentState } = (await vi.importActual(
-        '@/object-record/record-index/states/recordIndexCalendarLayoutComponentState',
-      ));
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: async (state: unknown) => {
+    const { recordIndexCalendarLayoutComponentState } = await vi.importActual(
+      '@/object-record/record-index/states/recordIndexCalendarLayoutComponentState',
+    );
 
-      return state === recordIndexCalendarLayoutComponentState
-        ? mockUseCalendarLayoutValue()
-        : null;
-    },
-  }),
-);
+    return state === recordIndexCalendarLayoutComponentState
+      ? mockUseCalendarLayoutValue()
+      : null;
+  },
+}));
 vi.mock('@/ui/utilities/state/jotai/hooks/useSetAtomComponentState', () => ({
   useSetAtomComponentState: vi.fn(() => mockSetRecordIndexCalendarLayout),
 }));

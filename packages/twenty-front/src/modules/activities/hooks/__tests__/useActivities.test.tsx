@@ -1,3 +1,4 @@
+import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
 import { useActivities } from '@/activities/hooks/useActivities';
 import { type Task } from '@/activities/types/Task';
@@ -42,9 +43,9 @@ describe('useActivities', () => {
   });
 
   it('fetches activities', async () => {
-    const useActivityTargetsForTargetableObjectsMock = (await vi.importMock(
-      '@/activities/hooks/useActivityTargetsForTargetableObjects',
-    ));
+    const useActivityTargetsForTargetableObjectsMock = await vi.importMock<
+      Record<string, Mock>
+    >('@/activities/hooks/useActivityTargetsForTargetableObjects');
     useActivityTargetsForTargetableObjectsMock.useActivityTargetsForTargetableObjects.mockReturnValue(
       {
         activityTargets: [{ ...mockActivityTarget, task: mockActivity }],

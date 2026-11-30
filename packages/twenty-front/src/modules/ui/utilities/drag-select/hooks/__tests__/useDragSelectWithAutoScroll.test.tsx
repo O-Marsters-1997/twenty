@@ -26,7 +26,8 @@ describe('useDragSelectWithAutoScroll', () => {
     };
 
     const element = {
-      getBoundingClientRect: vi.fn()
+      getBoundingClientRect: vi
+        .fn()
         .mockReturnValue({ ...defaultBounds, ...bounds }),
       scrollTo: vi.fn(),
       scrollTop: 50,
@@ -50,7 +51,8 @@ describe('useDragSelectWithAutoScroll', () => {
       });
 
       const mockElement = createMockScrollElement();
-      document.getElementById = vi.fn()
+      document.getElementById = vi
+        .fn()
         .mockImplementation((id) =>
           id === 'scroll-wrapper-context-instance' ? mockElement : null,
         );

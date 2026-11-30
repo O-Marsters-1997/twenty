@@ -13,16 +13,15 @@ vi.mock('twenty-ui/utilities', async () => ({
   useIsMobile: vi.fn().mockReturnValue(false),
 }));
 
-vi.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue',
-  () => ({
-    useAtomFamilySelectorValue: vi.fn(),
-  }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue', () => ({
+  useAtomFamilySelectorValue: vi.fn(),
+}));
 
-const mockUseAtomFamilySelectorValue = (await vi.importMock(
-  '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue',
-)).useAtomFamilySelectorValue as Mock;
+const mockUseAtomFamilySelectorValue = (
+  await vi.importMock(
+    '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue',
+  )
+).useAtomFamilySelectorValue as Mock;
 
 const setObjectOpenRecordIn = (
   openRecordIn: ObjectOpenRecordIn | undefined,

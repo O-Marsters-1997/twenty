@@ -113,23 +113,20 @@ vi.mock('@/page-layout/widgets/components/WidgetRenderer', async () => {
   };
 });
 
-vi.mock(
-  '@/page-layout/widgets/components/RecordPageAddWidgetSection',
-  () => ({
-    RecordPageAddWidgetSection: ({
-      insertionContext = null,
-    }: {
-      insertionContext?: WidgetInsertionContext;
-    }) => (
-      <div>
-        <span>Add widget</span>
-        <button onClick={() => mockNavigateToMoreWidgets(insertionContext)}>
-          More widgets
-        </button>
-      </div>
-    ),
-  }),
-);
+vi.mock('@/page-layout/widgets/components/RecordPageAddWidgetSection', () => ({
+  RecordPageAddWidgetSection: ({
+    insertionContext = null,
+  }: {
+    insertionContext?: WidgetInsertionContext;
+  }) => (
+    <div>
+      <span>Add widget</span>
+      <button onClick={() => mockNavigateToMoreWidgets(insertionContext)}>
+        More widgets
+      </button>
+    </div>
+  ),
+}));
 
 vi.mock(
   '@/ui/utilities/drag-and-drop/components/DragDropItemDropTarget',

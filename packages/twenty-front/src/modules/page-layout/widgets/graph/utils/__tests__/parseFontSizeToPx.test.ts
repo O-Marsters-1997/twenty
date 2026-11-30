@@ -17,7 +17,8 @@ describe('parseFontSizeToPx', () => {
   });
 
   it('parses rem/em using root font size', () => {
-    const computedStyleSpy = vi.spyOn(window, 'getComputedStyle')
+    const computedStyleSpy = vi
+      .spyOn(window, 'getComputedStyle')
       .mockReturnValue({ fontSize: '20px' } as CSSStyleDeclaration);
 
     expect(parseFontSizeToPx('1.5rem', 10)).toBe(30);
@@ -32,7 +33,8 @@ describe('parseFontSizeToPx', () => {
   });
 
   it('falls back when root font size is invalid', () => {
-    const computedStyleSpy = vi.spyOn(window, 'getComputedStyle')
+    const computedStyleSpy = vi
+      .spyOn(window, 'getComputedStyle')
       .mockReturnValue({ fontSize: 'oops' } as CSSStyleDeclaration);
 
     expect(parseFontSizeToPx('1rem', 10)).toBe(

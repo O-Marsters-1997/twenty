@@ -33,10 +33,9 @@ describe('getInitialClientConfig', () => {
   });
 
   it('uses the compatibility endpoint for static HTML and Vite', async () => {
-    vi.mocked(getClientConfig)
-      .mockResolvedValueOnce(
-        config as Awaited<ReturnType<typeof getClientConfig>>,
-      );
+    vi.mocked(getClientConfig).mockResolvedValueOnce(
+      config as Awaited<ReturnType<typeof getClientConfig>>,
+    );
 
     expect(await getInitialClientConfig()).toEqual(config);
     expect(getClientConfig).toHaveBeenCalledTimes(1);

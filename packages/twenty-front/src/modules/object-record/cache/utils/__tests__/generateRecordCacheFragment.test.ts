@@ -53,7 +53,8 @@ describe('generateRecordCacheFragment', () => {
   });
 
   it('should build distinct documents for different selections without warning', () => {
-    const consoleWarnSpy = vi.spyOn(console, 'warn')
+    const consoleWarnSpy = vi
+      .spyOn(console, 'warn')
       .mockImplementation(() => undefined);
 
     const cityFragment = generatePersonFragment({ id: true, city: true });

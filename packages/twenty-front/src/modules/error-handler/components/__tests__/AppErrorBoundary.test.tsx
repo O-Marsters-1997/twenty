@@ -8,7 +8,7 @@ vi.mock('~/utils/reloadWindow', () => ({
   reloadWindow: vi.fn(),
 }));
 
-const { reloadWindow } = (await vi.importMock('~/utils/reloadWindow'));
+const { reloadWindow } = await vi.importMock('~/utils/reloadWindow');
 
 const STALE_CHUNK_ERROR_MESSAGE =
   'Failed to fetch dynamically imported module: /assets/Page.js';

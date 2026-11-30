@@ -1,3 +1,4 @@
+import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
 
 import { getTimelineThreadsFromObjectRecord } from '@/activities/emails/graphql/queries/getTimelineThreadsFromObjectRecord';
@@ -11,7 +12,9 @@ vi.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
   useApolloCoreClient: vi.fn(() => ({})),
 }));
 
-const useQueryMock = (await vi.importMock('@apollo/client/react')).useQuery;
+const useQueryMock = (
+  await vi.importMock<Record<string, Mock>>('@apollo/client/react')
+).useQuery;
 
 describe('useCustomResolver', () => {
   beforeEach(() => {

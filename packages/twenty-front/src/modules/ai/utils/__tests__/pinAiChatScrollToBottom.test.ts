@@ -60,17 +60,19 @@ describe('pinAiChatScrollToBottom', () => {
 
     vi.spyOn(performance, 'now').mockImplementation(() => currentTimeInMs);
 
-    vi.spyOn(globalThis, 'requestAnimationFrame')
-      .mockImplementation((frameCallback: FrameRequestCallback) => {
+    vi.spyOn(globalThis, 'requestAnimationFrame').mockImplementation(
+      (frameCallback: FrameRequestCallback) => {
         nextFrameId++;
         pendingFrameCallbacksById.set(nextFrameId, frameCallback);
         return nextFrameId;
-      });
+      },
+    );
 
-    vi.spyOn(globalThis, 'cancelAnimationFrame')
-      .mockImplementation((frameId: number) => {
+    vi.spyOn(globalThis, 'cancelAnimationFrame').mockImplementation(
+      (frameId: number) => {
         pendingFrameCallbacksById.delete(frameId);
-      });
+      },
+    );
   });
 
   afterEach(() => {

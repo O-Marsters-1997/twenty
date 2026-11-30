@@ -53,7 +53,7 @@ const mockPinScrollToBottom = vi.fn();
 vi.mock(
   '@/ai/components/AgentChatScrollToBottomOnDisplayedThreadChangeLayoutEffect',
   async () => {
-    const { useLayoutEffect } = (await vi.importActual<typeof React>('react'));
+    const { useLayoutEffect } = await vi.importActual<typeof React>('react');
     return {
       AgentChatScrollToBottomOnDisplayedThreadChangeLayoutEffect: () => {
         useLayoutEffect(mockPinScrollToBottom, []);

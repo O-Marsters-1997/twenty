@@ -1,3 +1,4 @@
+import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
 
 import { useTimelineActivities } from '@/activities/timeline-activities/hooks/useTimelineActivities';
@@ -51,9 +52,9 @@ describe('useTimelineActivities', () => {
       targetObjectNameSingular: 'Opportunity',
     };
 
-    const useFindManyRecordsMock = (await vi.importMock(
+    const useFindManyRecordsMock = await vi.importMock<Record<string, Mock>>(
       '@/object-record/hooks/useFindManyRecords',
-    ));
+    );
 
     useFindManyRecordsMock.useFindManyRecords.mockReturnValue({
       records: mockedTimelineActivities,

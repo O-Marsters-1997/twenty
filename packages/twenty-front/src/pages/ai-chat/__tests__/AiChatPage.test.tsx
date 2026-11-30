@@ -21,10 +21,10 @@ i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
 vi.mock('@/ai/components/AiChatTab', async () => {
-  const { useContext } = (await vi.importActual('react'));
-  const { AiChatSurfaceContext } = (await vi.importActual(
-    '@/ai/contexts/AiChatSurfaceContext',
-  ));
+  const { useContext } = await vi.importActual<typeof import('react')>('react');
+  const { AiChatSurfaceContext } = await vi.importActual<
+    typeof import('@/ai/contexts/AiChatSurfaceContext')
+  >('@/ai/contexts/AiChatSurfaceContext');
   return {
     AiChatTab: () => (
       <div data-testid="ai-chat-tab">{useContext(AiChatSurfaceContext)}</div>
@@ -47,7 +47,9 @@ vi.mock('@/ai/components/AiChatPageCloseSidePanelChatEffect', () => ({
 let mockIsMobile = false;
 
 vi.mock('twenty-ui/utilities', async () => ({
-  ...(await vi.importActual('twenty-ui/utilities')),
+  ...(await vi.importActual<typeof import('twenty-ui/utilities')>(
+    'twenty-ui/utilities',
+  )),
   useIsMobile: () => mockIsMobile,
 }));
 

@@ -39,12 +39,9 @@ vi.mock('@/object-record/record-show/hooks/useRecordShowPage', () => ({
   }),
 }));
 
-vi.mock(
-  '@/object-record/record-show/hooks/useRecordShowPageResource',
-  () => ({
-    useRecordShowPageResource: () => mockRecordResource,
-  }),
-);
+vi.mock('@/object-record/record-show/hooks/useRecordShowPageResource', () => ({
+  useRecordShowPageResource: () => mockRecordResource,
+}));
 
 vi.mock('@/object-metadata/hooks/useObjectMetadataItems', () => ({
   useObjectMetadataItems: () => ({

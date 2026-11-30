@@ -31,10 +31,14 @@ import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectM
 
 // The full page configs pull in the BlockNote editor, which the unit environment cannot parse
 vi.mock('@/side-panel/constants/SidePanelPagesConfig', async () => {
-  const { SidePanelPages: Pages } = (await vi.importActual('twenty-shared/types'));
-  const { SidePanelDashboardRecordTableSettings } = (await vi.importActual(
+  const { SidePanelPages: Pages } = await vi.importActual<
+    typeof import('twenty-shared/types')
+  >('twenty-shared/types');
+  const { SidePanelDashboardRecordTableSettings } = await vi.importActual<
+    typeof import('@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings')
+  >(
     '@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings',
-  ));
+  );
 
   return {
     SIDE_PANEL_PAGES_CONFIG: new Map([

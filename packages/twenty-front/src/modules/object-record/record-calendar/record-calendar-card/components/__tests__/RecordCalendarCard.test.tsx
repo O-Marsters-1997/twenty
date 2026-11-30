@@ -16,10 +16,9 @@ vi.mock(
     }),
   }),
 );
-vi.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({ useAtomComponentStateValue: () => false }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: () => false,
+}));
 vi.mock(
   '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow',
   () => ({ useAvailableComponentInstanceIdOrThrow: () => 'calendar-id' }),

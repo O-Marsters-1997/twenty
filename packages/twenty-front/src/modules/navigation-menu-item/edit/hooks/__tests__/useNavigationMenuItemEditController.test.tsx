@@ -49,12 +49,15 @@ describe('useNavigationMenuItemEditController', () => {
     const createManyNavigationMenuItems = vi.fn().mockResolvedValue([]);
     const updateManyNavigationMenuItems = vi.fn().mockResolvedValue([]);
     const deleteManyNavigationMenuItems = vi.fn().mockResolvedValue([]);
-    vi.mocked(useCreateManyNavigationMenuItems)
-      .mockReturnValue({ createManyNavigationMenuItems });
-    vi.mocked(useUpdateManyNavigationMenuItems)
-      .mockReturnValue({ updateManyNavigationMenuItems });
-    vi.mocked(useDeleteManyNavigationMenuItems)
-      .mockReturnValue({ deleteManyNavigationMenuItems });
+    vi.mocked(useCreateManyNavigationMenuItems).mockReturnValue({
+      createManyNavigationMenuItems,
+    });
+    vi.mocked(useUpdateManyNavigationMenuItems).mockReturnValue({
+      updateManyNavigationMenuItems,
+    });
+    vi.mocked(useDeleteManyNavigationMenuItems).mockReturnValue({
+      deleteManyNavigationMenuItems,
+    });
     const store = createStore();
     store.set(navigationMenuItemsDraftState.atom, []);
     const { result } = renderHook(

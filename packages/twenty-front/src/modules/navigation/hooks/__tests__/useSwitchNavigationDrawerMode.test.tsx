@@ -86,8 +86,9 @@ describe('useSwitchNavigationDrawerMode', () => {
     vi.mocked(useSwitchToNewAiChat).mockReturnValue({
       switchToNewChat: mockSwitchToNewChat,
     });
-    vi.mocked(useReturnFromExpandedAiChat)
-      .mockReturnValue(mockReturnFromExpandedAiChat);
+    vi.mocked(useReturnFromExpandedAiChat).mockReturnValue(
+      mockReturnFromExpandedAiChat,
+    );
     vi.mocked(useDefaultHomePagePath).mockReturnValue({
       defaultHomePagePath: DEFAULT_HOME_PAGE_PATH,
     });
@@ -248,14 +249,18 @@ describe('useSwitchNavigationDrawerMode', () => {
 
   it('stays collapsed through Home → Settings → AI → Home', async () => {
     vi.mocked(useSwitchToNewAiChat).mockImplementation(
-      (await vi.importActual<{
-        useSwitchToNewAiChat: typeof useSwitchToNewAiChat;
-      }>('@/ai/hooks/useSwitchToNewAiChat')).useSwitchToNewAiChat,
+      (
+        await vi.importActual<{
+          useSwitchToNewAiChat: typeof useSwitchToNewAiChat;
+        }>('@/ai/hooks/useSwitchToNewAiChat')
+      ).useSwitchToNewAiChat,
     );
     vi.mocked(useReturnFromExpandedAiChat).mockImplementation(
-      (await vi.importActual<{
-        useReturnFromExpandedAiChat: typeof useReturnFromExpandedAiChat;
-      }>('@/ai/hooks/useReturnFromExpandedAiChat')).useReturnFromExpandedAiChat,
+      (
+        await vi.importActual<{
+          useReturnFromExpandedAiChat: typeof useReturnFromExpandedAiChat;
+        }>('@/ai/hooks/useReturnFromExpandedAiChat')
+      ).useReturnFromExpandedAiChat,
     );
     const { result, store } = renderSwitchNavigationDrawerMode({
       pathname: DEFAULT_HOME_PAGE_PATH,

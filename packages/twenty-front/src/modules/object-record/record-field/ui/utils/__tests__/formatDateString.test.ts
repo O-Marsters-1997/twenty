@@ -51,8 +51,7 @@ describe('formatDateString', () => {
     const mockFormattedDate = '1 Jan, 2023';
 
     vi.mock('@/localization/utils/formatDateISOStringToDateTime', () => ({
-      formatDateISOStringToDateTime: vi.fn()
-        .mockReturnValue(mockFormattedDate),
+      formatDateISOStringToDateTime: vi.fn().mockReturnValue(mockFormattedDate),
     }));
 
     const result = formatDateString({
@@ -74,7 +73,8 @@ describe('formatDateString', () => {
     vi.mock(
       '@/localization/utils/formatDateISOStringToCustomUnicodeFormat',
       () => ({
-        formatDateISOStringToCustomUnicodeFormat: vi.fn()
+        formatDateISOStringToCustomUnicodeFormat: vi
+          .fn()
           .mockReturnValue(mockFormattedDate),
       }),
     );
@@ -97,8 +97,7 @@ describe('formatDateString', () => {
     const mockFormattedDate = '1 Jan, 2023';
 
     vi.mock('@/localization/utils/formatDateISOStringToDateTime', () => ({
-      formatDateISOStringToDateTime: vi.fn()
-        .mockReturnValue(mockFormattedDate),
+      formatDateISOStringToDateTime: vi.fn().mockReturnValue(mockFormattedDate),
     }));
 
     const result = formatDateString({

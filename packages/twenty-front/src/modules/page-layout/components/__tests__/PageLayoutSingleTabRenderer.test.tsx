@@ -28,12 +28,9 @@ vi.mock(
   }),
 );
 
-vi.mock(
-  '@/page-layout/components/PageLayoutInitializationQueryEffect',
-  () => ({
-    PageLayoutInitializationQueryEffect: () => null,
-  }),
-);
+vi.mock('@/page-layout/components/PageLayoutInitializationQueryEffect', () => ({
+  PageLayoutInitializationQueryEffect: () => null,
+}));
 
 vi.mock(
   '@/page-layout/components/PageLayoutRecordPageCustomizationSessionRegistrationEffect',

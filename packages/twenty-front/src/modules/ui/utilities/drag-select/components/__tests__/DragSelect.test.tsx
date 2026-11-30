@@ -21,9 +21,7 @@ vi.mock('@/ui/utilities/pointer-event/hooks/useTrackPointer', () => ({
   },
 }));
 
-const mockUseDragSelect = useDragSelect as MockedFunction<
-  typeof useDragSelect
->;
+const mockUseDragSelect = useDragSelect as MockedFunction<typeof useDragSelect>;
 
 describe('DragSelect', () => {
   const mockOnDragSelectionChange = vi.fn();
@@ -127,7 +125,8 @@ describe('DragSelect', () => {
     const mockBoundaryElement = document.createElement('div');
     mockBoundaryElement.className = selectionBoundaryClass;
 
-    mockSelectableContainer.closest = vi.fn()
+    mockSelectableContainer.closest = vi
+      .fn()
       .mockReturnValue(mockBoundaryElement);
     mockBoundaryElement.contains = vi.fn().mockReturnValue(true);
 

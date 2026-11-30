@@ -17,14 +17,11 @@ const mockCreateWorkflowVersionStep = vi.fn().mockResolvedValue({
   },
 });
 
-vi.mock(
-  '@/workflow/workflow-steps/hooks/useCreateWorkflowVersionStep',
-  () => ({
-    useCreateWorkflowVersionStep: () => ({
-      createWorkflowVersionStep: mockCreateWorkflowVersionStep,
-    }),
+vi.mock('@/workflow/workflow-steps/hooks/useCreateWorkflowVersionStep', () => ({
+  useCreateWorkflowVersionStep: () => ({
+    createWorkflowVersionStep: mockCreateWorkflowVersionStep,
   }),
-);
+}));
 
 vi.mock('@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow', () => ({
   useGetUpdatableWorkflowVersionOrThrow: () => ({

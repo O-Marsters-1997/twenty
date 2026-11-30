@@ -10,12 +10,9 @@ vi.mock('react-router-dom', async () => ({
   useParams: () => ({ objectNamePlural: mockObjectNamePlural }),
 }));
 
-vi.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({
-    useAtomComponentStateValue: () => mockCurrentObjectMetadataItemId,
-  }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: () => mockCurrentObjectMetadataItemId,
+}));
 
 vi.mock('@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue', () => ({
   useAtomFamilyStateValue: () => ({ status: 'up-to-date' }),
@@ -93,12 +90,9 @@ vi.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', () => ({
   useAtomStateValue: () => ({}),
 }));
 
-vi.mock(
-  '@/object-core/workflows/hooks/useListenToCoreWorkflowEvents',
-  () => ({
-    useListenToCoreWorkflowEvents: () => undefined,
-  }),
-);
+vi.mock('@/object-core/workflows/hooks/useListenToCoreWorkflowEvents', () => ({
+  useListenToCoreWorkflowEvents: () => undefined,
+}));
 
 vi.mock('@/object-core/components/CoreObjectTable', () => ({
   CoreObjectTable: () => <div data-testid="workflow-core-index" />,

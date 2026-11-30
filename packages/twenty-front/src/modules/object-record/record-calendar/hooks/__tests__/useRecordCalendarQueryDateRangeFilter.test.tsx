@@ -33,19 +33,16 @@ vi.mock(
     useFilterValueDependencies: () => ({ filterValueDependencies: {} }),
   }),
 );
-vi.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({
-    useAtomComponentStateValue: (state: unknown) => {
-      if (state === recordIndexCalendarFieldMetadataIdComponentState)
-        return mockCalendarField.id;
-      if (state === recordIndexCalendarLayoutComponentState) return mockLayout;
-      return [];
-    },
-  }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: (state: unknown) => {
+    if (state === recordIndexCalendarFieldMetadataIdComponentState)
+      return mockCalendarField.id;
+    if (state === recordIndexCalendarLayoutComponentState) return mockLayout;
+    return [];
+  },
+}));
 vi.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', async () => {
-  const { enUS } = (await vi.importActual('date-fns/locale'));
+  const { enUS } = await vi.importActual('date-fns/locale');
   return {
     useAtomStateValue: () => ({ calendarStartDay: 1, localeCatalog: enUS }),
   };

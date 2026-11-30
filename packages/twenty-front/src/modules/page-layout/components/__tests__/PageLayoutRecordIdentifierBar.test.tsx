@@ -42,12 +42,9 @@ vi.mock('twenty-ui/components/input', () => ({
   ),
 }));
 
-vi.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue',
-  () => ({
-    useAtomFamilySelectorValue: () => mockRecordCreatedAt,
-  }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue', () => ({
+  useAtomFamilySelectorValue: () => mockRecordCreatedAt,
+}));
 
 const Wrapper = ({ children }: { children: ReactNode }) => (
   <I18nProvider i18n={i18n}>{children}</I18nProvider>
