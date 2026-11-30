@@ -28,14 +28,6 @@ const SettingsGraphQLPlayground = lazy(() =>
   ),
 );
 
-const SettingsRestPlayground = lazy(() =>
-  import('~/pages/settings/developers/playground/SettingsRestPlayground').then(
-    (module) => ({
-      default: module.SettingsRestPlayground,
-    }),
-  ),
-);
-
 // TODO: remove these legacy /api-webhooks redirects after 2026-08-04.
 const LEGACY_API_WEBHOOKS_SETTINGS_PATHS = {
   ApiWebhooks: 'api-webhooks',
@@ -234,12 +226,6 @@ const SettingsLayout = lazy(() =>
 const SettingsSkillForm = lazy(() =>
   import('~/pages/settings/ai/SettingsSkillForm').then((module) => ({
     default: module.SettingsSkillForm,
-  })),
-);
-
-const SettingsAiPrompts = lazy(() =>
-  import('~/pages/settings/ai/SettingsAiPrompts').then((module) => ({
-    default: module.SettingsAiPrompts,
   })),
 );
 
@@ -485,7 +471,6 @@ const createSettingsRouteElements = () => (
       }
     >
       <Route path={SettingsPath.AI} element={<SettingsAI />} />
-      <Route path={SettingsPath.AiPrompts} element={<SettingsAiPrompts />} />
       <Route
         path={SettingsPath.AiNewSkill}
         element={<SettingsSkillForm mode="create" />}
@@ -552,7 +537,6 @@ const createSettingsRouteElements = () => (
         SettingsPath.ObjectNewFieldSelect,
         SettingsPath.ObjectNewFieldConfigure,
         SettingsPath.ObjectNewIndex,
-        SettingsPath.ObjectValidationRuleEdit,
         SettingsPath.ObjectFieldEdit,
         SettingsPath.ObjectTranslations,
         SettingsPath.ObjectFieldTranslations,
@@ -632,10 +616,6 @@ const createSettingsRouteElements = () => (
       <Route
         path={`${SettingsPath.GraphQLPlayground}`}
         element={<SettingsGraphQLPlayground />}
-      />
-      <Route
-        path={`${SettingsPath.RestPlayground}/*`}
-        element={<SettingsRestPlayground />}
       />
       <Route
         path={SettingsPath.NewApiKey}

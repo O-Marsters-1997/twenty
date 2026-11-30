@@ -2,19 +2,49 @@ package authgql
 
 import (
 	"context"
+	"net/http"
 
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/auth"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/metadata"
 )
 
 type Resolver struct {
-	TwoFactor     *auth.TwoFactor
-	Exchange      *auth.SignIn
-	PasswordLogin *auth.PasswordLogin
-	Sessions      *auth.UserSession
-	Login         *auth.TwoFactorLogin
-	Tokens        *auth.PGIssuer
-	Public        *auth.PublicData
+	EmailVerification *auth.EmailVerification
+	TwoFactor         *auth.TwoFactor
+	Exchange          *auth.SignIn
+	PasswordLogin     *auth.PasswordLogin
+	SignUpFlow        *auth.SignUp
+	Sessions          *auth.UserSession
+	Login             *auth.TwoFactorLogin
+	Tokens            *auth.PGIssuer
+	Public            *auth.PublicData
+	PasswordReset     *auth.PasswordReset
+}
+
+func (r *mutationResolver) EmailPasswordResetLink(ctx context.Context, email string, workspaceID *string, _ *string) (*EmailPasswordResetLink, error) {
+	var workspace string
+	if workspaceID != nil {
+		workspace = *workspaceID
+	}
+	if err := r.PasswordReset.RequestLink(ctx, email, workspace); err != nil {
+		return nil, err
+	}
+	return &EmailPasswordResetLink{Success: true}, nil
+}
+
+func (r *mutationResolver) UpdatePasswordViaResetToken(ctx context.Context, passwordResetToken string, newPassword string) (*InvalidatePassword, error) {
+	if err := r.PasswordReset.UpdatePassword(ctx, passwordResetToken, newPassword); err != nil {
+		return nil, err
+	}
+	return &InvalidatePassword{Success: true}, nil
+}
+
+func (r *queryResolver) ValidatePasswordResetToken(ctx context.Context, passwordResetToken string) (*ValidatePasswordResetToken, error) {
+	user, err := r.PasswordReset.Validate(ctx, passwordResetToken)
+	if err != nil {
+		return nil, err
+	}
+	return &ValidatePasswordResetToken{ID: user.ID, Email: user.Email, HasPassword: user.HasPassword}, nil
 }
 
 func (r *mutationResolver) InitiateOTPProvisioning(ctx context.Context, loginToken string, origin string) (*InitiateTwoFactorAuthenticationProvisioning, error) {
@@ -154,6 +184,53 @@ func (r *mutationResolver) SignIn(ctx context.Context, email string, password st
 	if err != nil {
 		return nil, err
 	}
+	return r.sessionPayload(ctx, w, req, result)
+}
+
+func (r *mutationResolver) SignUp(ctx context.Context, email string, password string, _ *string, locale *string, _ *string) (*AvailableWorkspacesAndAccessTokens, error) {
+	w, req := exchangeFrom(ctx)
+	result, err := r.SignUpFlow.WithoutWorkspace(ctx, email, password, deref(locale))
+	if err != nil {
+		return nil, err
+	}
+	return r.sessionPayload(ctx, w, req, result)
+}
+
+func (r *mutationResolver) SignUpInWorkspace(ctx context.Context, email string, password string, workspaceInviteHash *string, workspacePersonalInviteToken *string, _ *string, workspaceID *string, locale *string, _ *string) (*SignUpOutput, error) {
+	_, req := exchangeFrom(ctx)
+	result, err := r.SignUpFlow.InWorkspace(ctx, auth.SignUpInWorkspaceInput{
+		Email:               email,
+		Password:            password,
+		Locale:              deref(locale),
+		WorkspaceID:         deref(workspaceID),
+		WorkspaceInviteHash: deref(workspaceInviteHash),
+		PersonalInviteToken: deref(workspacePersonalInviteToken),
+		Origin:              req.Header.Get("Origin"),
+	})
+	if err != nil {
+		return nil, err
+	}
+	return &SignUpOutput{
+		LoginToken: authTokenFrom(result.LoginToken),
+		Workspace:  &SignUpWorkspace{ID: result.WorkspaceID, WorkspaceUrls: &WorkspaceUrls{SubdomainURL: result.SubdomainURL}},
+	}, nil
+}
+
+func (r *mutationResolver) SignUpInNewWorkspace(ctx context.Context, _ *SignUpInNewWorkspaceInput) (*SignUpOutput, error) {
+	if _, err := principalFrom(ctx); err != nil {
+		return nil, err
+	}
+	return nil, r.SignUpFlow.InNewWorkspace()
+}
+
+func deref(value *string) string {
+	if value == nil {
+		return ""
+	}
+	return *value
+}
+
+func (r *Resolver) sessionPayload(ctx context.Context, w http.ResponseWriter, req *http.Request, result auth.SignInResult) (*AvailableWorkspacesAndAccessTokens, error) {
 	if err := r.Sessions.IssueForTokenPair(ctx, w, req, result.Pair, auth.SessionOriginSignIn); err != nil {
 		return nil, err
 	}

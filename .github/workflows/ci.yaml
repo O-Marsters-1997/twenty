@@ -47,13 +47,17 @@ jobs:
             affected=$(npx moon query projects --affected --downstream deep --json | jq -r '.projects[].id')
           fi
           emit() {
-            if [ "$everything" = true ] || printf '%s\n' "$affected" | grep -qx "$2"; then
-              echo "$1=true"
-            else
-              echo "$1=false"
-            fi >> "$GITHUB_OUTPUT"
+            output=$1
+            shift
+            result=false
+            for project in "$@"; do
+              if [ "$everything" = true ] || printf '%s\n' "$affected" | grep -qx "$project"; then
+                result=true
+              fi
+            done
+            echo "$output=$result" >> "$GITHUB_OUTPUT"
           }
-          emit go twenty-server-go
+          emit go twenty-server-go twenty-front
           emit front twenty-front
           emit ui twenty-ui
           emit shared twenty-shared

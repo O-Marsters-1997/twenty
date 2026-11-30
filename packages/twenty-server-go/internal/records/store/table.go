@@ -12,6 +12,7 @@ import (
 	"time"
 
 	"github.com/jackc/pgx/v5"
+	"github.com/jackc/pgx/v5/pgtype"
 	"github.com/jackc/pgx/v5/pgxpool"
 
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/model"
@@ -97,14 +98,15 @@ func (t *table[TRow, TRecord]) create(ctx context.Context, actor records.Actor, 
 	if err != nil {
 		return zero, err
 	}
-	var position float64
-	if err := t.pool.QueryRow(ctx, `SELECT COALESCE(MIN("position") - 1, 0) FROM `+t.name).Scan(&position); err != nil {
-		return zero, fmt.Errorf("compute position: %w", err)
+	if t.hasColumn("position") {
+		var position float64
+		if err := t.pool.QueryRow(ctx, `SELECT COALESCE(MIN("position") - 1, 0) FROM `+t.name).Scan(&position); err != nil {
+			return zero, fmt.Errorf("compute position: %w", err)
+		}
+		values["position"] = position
 	}
-	values["position"] = position
-	values["createdBySource"], values["updatedBySource"] = actor.Source, actor.Source
-	values["createdByWorkspaceMemberId"], values["updatedByWorkspaceMemberId"] = memberID, memberID
-	values["createdByName"], values["updatedByName"] = actor.Name, actor.Name
+	t.setAudit(values, "created", actor, memberID)
+	t.setAudit(values, "updated", actor, memberID)
 
 	columns := sortedColumns(values)
 	args := make([]any, len(columns))
@@ -130,7 +132,7 @@ func (t *table[TRow, TRecord]) update(ctx context.Context, actor records.Actor, 
 	if err != nil {
 		return zero, err
 	}
-	values["updatedBySource"], values["updatedByWorkspaceMemberId"], values["updatedByName"] = actor.Source, memberID, actor.Name
+	t.setAudit(values, "updated", actor, memberID)
 
 	columns := sortedColumns(values)
 	args := make([]any, 0, len(columns)+1)
@@ -149,6 +151,18 @@ func (t *table[TRow, TRecord]) update(ctx context.Context, actor records.Actor, 
 		return zero, fmt.Errorf("update %s: %w", t.object.NameSingular, err)
 	}
 	return t.decode(raw)
+}
+
+func (t *table[TRow, TRecord]) hasColumn(name string) bool {
+	return slices.ContainsFunc(t.object.Fields, func(field model.Field) bool {
+		return slices.ContainsFunc(field.Columns, func(column model.Column) bool { return column.Name == name })
+	})
+}
+
+func (t *table[TRow, TRecord]) setAudit(values map[string]any, prefix string, actor records.Actor, memberID pgtype.UUID) {
+	if t.hasColumn(prefix + "BySource") {
+		values[prefix+"BySource"], values[prefix+"ByWorkspaceMemberId"], values[prefix+"ByName"] = actor.Source, memberID, actor.Name
+	}
 }
 
 func sortedColumns(values map[string]any) []string {
