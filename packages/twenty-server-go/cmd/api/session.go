@@ -9,7 +9,6 @@ import (
 	"os"
 
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/redis/go-redis/v9"
 
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/auth"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/auth/authgql"
@@ -29,13 +28,6 @@ type authStack struct {
 }
 
 func newAuthStack(pool *pgxpool.Pool, cfg config.Config, logger *slog.Logger) (authStack, error) {
-	if cfg.RedisURL == "" {
-		return authStack{}, errors.New("REDIS_URL is required")
-	}
-	redisOptions, err := redis.ParseURL(cfg.RedisURL)
-	if err != nil {
-		return authStack{}, fmt.Errorf("parse REDIS_URL: %w", err)
-	}
 	sameSite, err := parseSameSite(cfg.CookieSameSite)
 	if err != nil {
 		return authStack{}, err
@@ -52,7 +44,7 @@ func newAuthStack(pool *pgxpool.Pool, cfg config.Config, logger *slog.Logger) (a
 	if err != nil {
 		return authStack{}, err
 	}
-	cache := auth.NewRedisCache(redis.NewClient(redisOptions), cfg.RedisCachePrefix)
+	cache := auth.NewPGCache(pool)
 
 	issuer := auth.NewPGIssuer(pool, auth.IssuerConfig{
 		AppSecret:             cfg.AppSecret,
