@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type ThemeProvider } from '../src/theme/ThemeProvider';
+import type { ThemeProvider } from '../src/theme/ThemeProvider';
 
 export const THEME_PROVIDER_PROP_DESCRIPTIONS = {
   children: 'Components that share this theme.',

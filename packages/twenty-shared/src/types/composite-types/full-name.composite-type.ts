@@ -1,5 +1,5 @@
+import type { CompositeType } from '../composite-types/composite-type.interface';
 import { FieldMetadataType } from '../FieldMetadataType';
-import { type CompositeType } from '../composite-types/composite-type.interface';
 
 export const fullNameCompositeType: CompositeType = {
   type: FieldMetadataType.FULL_NAME,

@@ -1,6 +1,6 @@
-import { type ContextStorePageType } from './ContextStorePageType';
-import { type ObjectPermissions } from './ObjectPermissions';
-import { type ObjectRecord } from './ObjectRecord';
+import type { ContextStorePageType } from './ContextStorePageType';
+import type { ObjectPermissions } from './ObjectPermissions';
+import type { ObjectRecord } from './ObjectRecord';
 
 export type CommandMenuContextApi = {
   pageType: ContextStorePageType;

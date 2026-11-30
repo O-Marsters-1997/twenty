@@ -1,5 +1,5 @@
-import { ViewSortDirection } from '~/generated-metadata/graphql';
 import z from 'zod';
+import { ViewSortDirection } from '~/generated-metadata/graphql';
 
 export const sortUrlQueryParamsSchema = z.object({
   sort: z

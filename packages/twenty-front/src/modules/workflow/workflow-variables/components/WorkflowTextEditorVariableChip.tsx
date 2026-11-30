@@ -1,7 +1,7 @@
-import { VariableChip } from '@/object-record/record-field/ui/form-types/components/VariableChip';
-import { NodeViewWrapper, type NodeViewProps } from '@tiptap/react';
 import * as stylex from '@stylexjs/stylex';
+import { type NodeViewProps, NodeViewWrapper } from '@tiptap/react';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { VariableChip } from '@/object-record/record-field/ui/form-types/components/VariableChip';
 
 const styles = stylex.create({
   wrapper: {

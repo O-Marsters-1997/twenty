@@ -1,7 +1,7 @@
-import { type OutputSchemaField } from '@/ai/types/OutputSchemaField';
-import { type AgentResponseSchema } from 'twenty-shared/ai';
+import type { AgentResponseSchema } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { v4 } from 'uuid';
+import type { OutputSchemaField } from '@/ai/types/OutputSchemaField';
 
 export const schemaToFields = (
   schema: AgentResponseSchema,

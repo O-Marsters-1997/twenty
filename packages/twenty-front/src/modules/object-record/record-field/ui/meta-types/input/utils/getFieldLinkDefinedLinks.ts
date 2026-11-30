@@ -1,6 +1,6 @@
-import { type FieldLinksValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isNonEmptyString } from '@sniptt/guards';
 import { isDefined, isValidUrl } from 'twenty-shared/utils';
+import type { FieldLinksValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const getFieldLinkDefinedLinks = (fieldValue: FieldLinksValue) => {
   if (!isDefined(fieldValue)) {

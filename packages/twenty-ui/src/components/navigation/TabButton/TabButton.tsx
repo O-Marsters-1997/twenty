@@ -1,13 +1,11 @@
-import { useContext } from 'react';
-
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ButtonGroupContext } from '@ui/primitives/input/ButtonGroup/internal/ButtonGroupContext';
-import { TabsTabContent } from '@ui/primitives/navigation/internal/tab/TabsTabContent';
-
 import { tabMarker } from '@ui/primitives/navigation/internal/tab/Tab.stylex';
 import { tabStyles } from '@ui/primitives/navigation/internal/tab/TabStyles.stylex';
+import { TabsTabContent } from '@ui/primitives/navigation/internal/tab/TabsTabContent';
+import { useContext } from 'react';
 import { tabButtonStyles } from './TabButton.stylex';
-import { type TabButtonProps } from './types/TabButtonProps';
+import type { TabButtonProps } from './types/TabButtonProps';
 
 export const TabButton = ({
   active = false,

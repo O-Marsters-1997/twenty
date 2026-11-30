@@ -1,5 +1,5 @@
-import { MultiSelectDisplay } from '@/ui/field/display/components/MultiSelectDisplay';
 import { useCoreWorkflowStatusOptions } from '@/object-core/workflows/hooks/useCoreWorkflowStatusOptions';
+import { MultiSelectDisplay } from '@/ui/field/display/components/MultiSelectDisplay';
 
 type CoreWorkflowStatusesCellProps = {
   statuses: string[];

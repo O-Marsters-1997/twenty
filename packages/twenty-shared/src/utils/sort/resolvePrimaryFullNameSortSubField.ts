@@ -1,5 +1,5 @@
 import { ALLOWED_FULL_NAME_SORT_SUBFIELDS } from '@/constants';
-import { type AllowedFullNameSortSubField } from '@/types';
+import type { AllowedFullNameSortSubField } from '@/types';
 import { isDefined } from '@/utils';
 
 const DEFAULT_PRIMARY_SUB_FIELD: AllowedFullNameSortSubField = 'firstName';

@@ -1,10 +1,10 @@
-import { useCurrentWidget } from '@/page-layout/widgets/hooks/useCurrentWidget';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { t } from '@lingui/core/macro';
-import { type FallbackProps } from 'react-error-boundary';
+import * as stylex from '@stylexjs/stylex';
+import type { FallbackProps } from 'react-error-boundary';
 import { Status } from 'twenty-ui/primitives/data-display';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import * as stylex from '@stylexjs/stylex';
+import { useCurrentWidget } from '@/page-layout/widgets/hooks/useCurrentWidget';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 
 type PageLayoutWidgetInvalidConfigDisplayProps = FallbackProps;
 

@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { type SearchFieldMetadataItem } from '@/object-metadata/types/SearchFieldMetadataItem';
+import type { SearchFieldMetadataItem } from '@/object-metadata/types/SearchFieldMetadataItem';
 
 export const searchFieldMetadataItemSchema = z.object({
   __typename: z.literal('SearchField').optional(),

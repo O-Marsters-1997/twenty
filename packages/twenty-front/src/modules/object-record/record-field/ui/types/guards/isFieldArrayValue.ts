@@ -1,4 +1,4 @@
-import { type FieldArrayValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldArrayValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { arrayFieldValueSchema } from '@/object-record/record-field/ui/validation-schemas/arrayFieldValueSchema';
 
 export const isFieldArrayValue = (

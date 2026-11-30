@@ -1,4 +1,4 @@
-import { type CombinedGraphQLErrors } from '@apollo/client/errors';
+import type { CombinedGraphQLErrors } from '@apollo/client/errors';
 import {
   type AllMetadataName,
   type MetadataValidationErrorResponse,

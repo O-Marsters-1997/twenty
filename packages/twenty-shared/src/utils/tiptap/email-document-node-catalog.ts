@@ -1,4 +1,4 @@
-import { type EmailDocumentStringContext } from './email-document-string-context';
+import type { EmailDocumentStringContext } from './email-document-string-context';
 import { TIPTAP_NODE_TYPES, type TipTapNodeType } from './tiptap-node-types';
 
 type EmailDocumentNodeDefinition = {
@@ -89,9 +89,7 @@ export const EMAIL_DOCUMENT_NODE_CATALOG = {
 export type EmailDocumentNodeType = keyof typeof EMAIL_DOCUMENT_NODE_CATALOG;
 
 export type RenderedEmailDocumentNodeType = {
-  [
-    TNodeType in EmailDocumentNodeType
-  ]: (typeof EMAIL_DOCUMENT_NODE_CATALOG)[TNodeType]['renderMode'] extends 'node'
+  [TNodeType in EmailDocumentNodeType]: (typeof EMAIL_DOCUMENT_NODE_CATALOG)[TNodeType]['renderMode'] extends 'node'
     ? TNodeType
     : never;
 }[EmailDocumentNodeType];

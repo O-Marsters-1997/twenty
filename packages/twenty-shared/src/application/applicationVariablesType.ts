@@ -1,4 +1,4 @@
-import { type SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
+import type { SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
 import { FieldMetadataType } from '@/types/FieldMetadataType';
 
 export const APPLICATION_VARIABLE_FIELD_METADATA_TYPES = [

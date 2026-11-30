@@ -2,7 +2,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { enUS } from 'date-fns/locale';
 import { Temporal } from 'temporal-polyfill';
-import { type ButtonProps } from 'twenty-ui/primitives/input';
+import type { ButtonProps } from 'twenty-ui/primitives/input';
 
 import { RecordCalendarTopBar } from '@/object-record/record-calendar/components/RecordCalendarTopBar';
 import { recordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/recordCalendarSelectedDateComponentState';

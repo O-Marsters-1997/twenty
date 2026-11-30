@@ -1,6 +1,6 @@
 import { FieldMetadataType } from 'twenty-shared/types';
 
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { getTargetObjectMetadataIdsFromField } from '@/object-record/record-field/ui/utils/junction/getTargetObjectMetadataIdsFromField';
 
 describe('getTargetObjectMetadataIdsFromField', () => {

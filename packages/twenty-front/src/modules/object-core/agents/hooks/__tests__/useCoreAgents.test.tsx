@@ -1,7 +1,7 @@
 import { MockedProvider } from '@apollo/client/testing/react';
 import { renderHook, waitFor } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { useCoreAgents } from '@/object-core/agents/hooks/useCoreAgents';
 import { isAdvancedModeEnabledState } from '@/ui/navigation/navigation-drawer/states/isAdvancedModeEnabledState';

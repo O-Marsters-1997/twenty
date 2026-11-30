@@ -1,7 +1,7 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { isDefined, isFieldMetadataDateKind } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { isFieldRelation } from '@/object-record/record-field/ui/types/guards/isFieldRelation';
 import { isRelationNestedFieldDateKind } from '@/page-layout/widgets/graph/utils/isRelationNestedFieldDateKind';
-import { isDefined, isFieldMetadataDateKind } from 'twenty-shared/utils';
 
 export const isFieldOrRelationNestedFieldDateKind = ({
   fieldId,

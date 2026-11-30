@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useRef, useState } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Field } from '@ui/primitives/input/Field/Field';
 import { Input } from '@ui/primitives/input/Input/Input';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { ComponentDecorator } from '@ui/testing';
+import { useRef, useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { SearchInput } from '../SearchInput';
 import { SearchInputExample } from './SearchInputExample';

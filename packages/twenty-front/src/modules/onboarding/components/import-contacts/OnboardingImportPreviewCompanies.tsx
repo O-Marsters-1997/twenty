@@ -1,21 +1,20 @@
-import { IMPORT_CONTACTS_PREVIEW_COMPANIES } from '@/onboarding/constants/ImportContactsPreviewCompanies';
-import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { getLogoUrlFromDomainName } from 'twenty-shared/utils';
+import { IconBuildingSkyscraper, IconPlus } from 'twenty-ui/icon';
 import { Avatar, Chip } from 'twenty-ui/primitives/data-display';
 import { Checkbox } from 'twenty-ui/primitives/input';
-import { IconBuildingSkyscraper, IconPlus } from 'twenty-ui/icon';
-
 import { themeCssVariables, useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
-  spacing,
   borderColor,
   fontColor,
   fontSize,
   fontWeight,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { IMPORT_CONTACTS_PREVIEW_COMPANIES } from '@/onboarding/constants/ImportContactsPreviewCompanies';
+import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 const PREVIEW_ROW_HEIGHT = 32;
 

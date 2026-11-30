@@ -1,11 +1,11 @@
+import { useLingui } from '@lingui/react/macro';
+import type {
+  WorkflowConversation,
+  WorkflowConversationScope,
+} from 'twenty-shared/workflow';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
 import { Select } from '@/ui/input/components/Select';
 import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
-import { useLingui } from '@lingui/react/macro';
-import {
-  type WorkflowConversation,
-  type WorkflowConversationScope,
-} from 'twenty-shared/workflow';
 
 type WorkflowConversationFieldsProps = {
   dropdownId: string;

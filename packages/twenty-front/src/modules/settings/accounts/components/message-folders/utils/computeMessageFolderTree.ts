@@ -1,5 +1,5 @@
-import { type MessageFolder } from '@/accounts/types/MessageFolder';
 import { isDefined } from 'twenty-shared/utils';
+import type { MessageFolder } from '@/accounts/types/MessageFolder';
 
 export type MessageFolderTreeNode = {
   folder: MessageFolder;

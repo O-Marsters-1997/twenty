@@ -3,13 +3,13 @@ import { useCallback } from 'react';
 
 import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
 import { draggedRecordIdsComponentState } from '@/object-record/record-drag/states/draggedRecordIdsComponentState';
-import { type RecordDragDropResult } from '@/object-record/record-drag/types/RecordDragDropResult';
+import type { RecordDragDropResult } from '@/object-record/record-drag/types/RecordDragDropResult';
 import { computeDroppedRecordPositions } from '@/object-record/record-drag/utils/computeDroppedRecordPositions';
 import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
 import { allRecordIdsWithoutGroupsComponentSelector } from '@/object-record/record-index/states/selectors/allRecordIdsWithoutGroupsComponentSelector';
 import { getRecordIndexRemoveSortingModalId } from '@/object-record/record-index/utils/getRecordIndexRemoveSortingModalId';
 import { currentRecordSortsComponentState } from '@/object-record/record-sort/states/currentRecordSortsComponentState';
-import { type RecordWithPosition } from '@/object-record/utils/computeNewPositionOfDraggedRecord';
+import type { RecordWithPosition } from '@/object-record/utils/computeNewPositionOfDraggedRecord';
 import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { useAtomComponentSelectorCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorCallbackState';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';

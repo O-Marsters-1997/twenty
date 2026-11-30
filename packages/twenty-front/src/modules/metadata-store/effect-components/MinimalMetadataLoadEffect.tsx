@@ -1,3 +1,6 @@
+import { useEffect, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { isWorkspaceProvisioned } from 'twenty-shared/workspace';
 import { useIsLogged } from '@/auth/hooks/useIsLogged';
 import { useIsOnAuthOrOnboardingPage } from '@/auth/hooks/useIsOnAuthOrOnboardingPage';
 import { currentUserState } from '@/auth/states/currentUserState';
@@ -7,9 +10,6 @@ import { useLoadMinimalMetadata } from '@/metadata-store/hooks/useLoadMinimalMet
 import { useLoadStaleMetadataEntities } from '@/metadata-store/hooks/useLoadStaleMetadataEntities';
 import { metadataLoadedVersionState } from '@/metadata-store/states/metadataLoadedVersionState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useEffect, useState } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { isWorkspaceProvisioned } from 'twenty-shared/workspace';
 
 export const MinimalMetadataLoadEffect = () => {
   const isLogged = useIsLogged();

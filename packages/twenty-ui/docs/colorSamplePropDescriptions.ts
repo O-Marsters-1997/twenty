@@ -1,4 +1,4 @@
-import { type ColorSampleProps } from '../src/primitives/data-display/ColorSample/types/ColorSampleProps';
+import type { ColorSampleProps } from '../src/primitives/data-display/ColorSample/types/ColorSampleProps';
 
 export const COLOR_SAMPLE_PROP_DESCRIPTIONS = {
   colorName:

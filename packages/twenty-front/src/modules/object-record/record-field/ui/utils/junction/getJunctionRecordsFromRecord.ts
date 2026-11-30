@@ -1,6 +1,6 @@
-import { isObjectWithId } from '@/object-record/record-field/ui/utils/junction/isObjectWithId';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { safeGetNestedProperty } from 'twenty-shared/utils';
+import { isObjectWithId } from '@/object-record/record-field/ui/utils/junction/isObjectWithId';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const getJunctionRecordsFromRecord = ({
   record,

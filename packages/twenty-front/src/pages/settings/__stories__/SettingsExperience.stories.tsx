@@ -1,13 +1,11 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { within } from 'storybook/test';
+import { SettingsExperience } from '~/pages/settings/profile/appearance/components/SettingsExperience';
 import {
   PageDecorator,
   type PageDecoratorArgs,
 } from '~/testing/decorators/PageDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
-
-import { within } from 'storybook/test';
-import { SettingsExperience } from '~/pages/settings/profile/appearance/components/SettingsExperience';
 
 const meta: Meta<PageDecoratorArgs> = {
   title: 'Pages/Settings/SettingsExperience',

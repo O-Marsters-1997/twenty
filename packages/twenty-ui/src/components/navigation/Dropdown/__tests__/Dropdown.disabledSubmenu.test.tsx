@@ -1,8 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { type ReactElement } from 'react';
-
 import { Button } from '@ui/primitives/input/Button/Button';
+import type { ReactElement } from 'react';
 
 import { Dropdown } from '../Dropdown';
 

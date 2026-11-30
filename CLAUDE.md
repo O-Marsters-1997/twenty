@@ -29,8 +29,9 @@ npx jest path/to/file.spec.ts --config=packages/<pkg>/jest.config.mjs   # single
 npx vitest run --root packages/twenty-ui --project unit <file>          # twenty-ui runs on vitest, not jest
 npx moon run twenty-front:storybook-build
 
-npx moon run twenty-front:lint-diff           # diff-based lint (fast); run with typecheck after changes
-npx moon run <pkg>:fmt                        # format check
+npx moon run twenty-front:lint-diff           # Biome check on files changed since main (fast); run with typecheck after changes
+npx moon run <pkg>:fmt                        # biome check --write: format and apply safe fixes
+npx moon run <pkg>:lint                       # biome check, no writes
 npx moon run twenty-shared:build              # required before building/testing packages that depend on it
 npx moon run twenty-front:graphql-generate    # after GraphQL schema changes
 ```

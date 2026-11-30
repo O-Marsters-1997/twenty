@@ -1,16 +1,16 @@
+import * as stylex from '@stylexjs/stylex';
+import { background, borderColor } from 'twenty-ui/theme/tokens.stylex';
 import { hasRecordGroupsComponentSelector } from '@/object-record/record-group/states/selectors/hasRecordGroupsComponentSelector';
 import { RECORD_TABLE_COLUMN_ADD_COLUMN_BUTTON_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnAddColumnButtonWidthClassName';
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 import { isRecordTableRowActiveComponentFamilyState } from '@/object-record/record-table/states/isRecordTableRowActiveComponentFamilyState';
 import { isRecordTableRowFocusActiveComponentState } from '@/object-record/record-table/states/isRecordTableRowFocusActiveComponentState';
 import { isRecordTableRowFocusedComponentFamilyState } from '@/object-record/record-table/states/isRecordTableRowFocusedComponentFamilyState';
 import { isRecordTableScrolledVerticallyComponentState } from '@/object-record/record-table/states/isRecordTableScrolledVerticallyComponentState';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import { useAtomComponentFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateValue';
 import { useAtomComponentSelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorValue';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import * as stylex from '@stylexjs/stylex';
-import { background, borderColor } from 'twenty-ui/theme/tokens.stylex';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 export const RecordTableHeaderEmptyLastColumn = () => {
   const isRecordTableRowActive = useAtomComponentFamilyStateValue(

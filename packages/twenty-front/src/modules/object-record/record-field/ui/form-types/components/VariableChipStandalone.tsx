@@ -1,6 +1,6 @@
-import { VariableChip } from '@/object-record/record-field/ui/form-types/components/VariableChip';
 import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { VariableChip } from '@/object-record/record-field/ui/form-types/components/VariableChip';
 
 const styles = stylex.create({
   container: {

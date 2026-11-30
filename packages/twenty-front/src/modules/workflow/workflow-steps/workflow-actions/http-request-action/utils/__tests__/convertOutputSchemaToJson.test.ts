@@ -1,4 +1,4 @@
-import { type BaseOutputSchemaV2 } from 'twenty-shared/workflow';
+import type { BaseOutputSchemaV2 } from 'twenty-shared/workflow';
 import { convertOutputSchemaToJson } from '@/workflow/workflow-steps/workflow-actions/http-request-action/utils/convertOutputSchemaToJson';
 
 describe('convertOutputSchemaToJson', () => {

@@ -1,9 +1,9 @@
-import { type RecordGqlFields } from 'twenty-shared/types';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordGqlFields } from 'twenty-shared/types';
 import { getEdgeTypename } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getRecordNodeFromRecord } from '@/object-record/cache/utils/getRecordNodeFromRecord';
-import { type RecordGqlEdge } from '@/object-record/graphql/types/RecordGqlEdge';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { RecordGqlEdge } from '@/object-record/graphql/types/RecordGqlEdge';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const getRecordEdgeFromRecord = <T extends ObjectRecord>({
   objectMetadataItems,

@@ -1,6 +1,6 @@
-import {
-  type PieChartConfiguration,
-  type WidgetConfigurationType,
+import type {
+  PieChartConfiguration,
+  WidgetConfigurationType,
 } from '~/generated-metadata/graphql';
 
 export type TypedPieChartConfiguration = PieChartConfiguration & {

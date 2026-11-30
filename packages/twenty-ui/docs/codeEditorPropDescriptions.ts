@@ -1,4 +1,4 @@
-import { type CodeEditorProps } from '../src/components/code-editor/CodeEditor/types/CodeEditorProps';
+import type { CodeEditorProps } from '../src/components/code-editor/CodeEditor/types/CodeEditorProps';
 
 export const CODE_EDITOR_PROP_DESCRIPTIONS = {
   defaultValue: 'Initial content for a model created by Monaco React.',

@@ -1,8 +1,8 @@
-import { StyledAuthContent } from '@/auth/components/StyledAuthContent';
-import { type VerifyEmail } from '@/auth/components/VerifyEmail';
-import { EmailVerificationSent } from '@/auth/sign-in-up/components/EmailVerificationSent';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
+import { StyledAuthContent } from '@/auth/components/StyledAuthContent';
+import type { VerifyEmail } from '@/auth/components/VerifyEmail';
+import { EmailVerificationSent } from '@/auth/sign-in-up/components/EmailVerificationSent';
 
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
 

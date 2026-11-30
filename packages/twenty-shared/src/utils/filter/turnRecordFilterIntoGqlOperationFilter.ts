@@ -2,31 +2,50 @@ import { isNonEmptyString } from '@sniptt/guards';
 import { Temporal } from 'temporal-polyfill';
 
 import {
-  FieldActorSource,
-  FieldMetadataType,
-  ViewFilterOperand as RecordFilterOperand,
   type ActorFilter,
   type AddressFilter,
   type ArrayFilter,
   type BooleanFilter,
   type CurrencyFilter,
   type DateFilter,
+  FieldActorSource,
+  FieldMetadataType,
   type FilesFilter,
   type FloatFilter,
   type MultiSelectFilter,
   type PhonesFilter,
   type RatingFilter,
   type RawJsonFilter,
+  ViewFilterOperand as RecordFilterOperand,
   type RecordFilterValueDependencies,
   type RecordGqlOperationFilter,
-  type RelationType,
   type RelationFilter,
+  type RelationType,
   type SelectFilter,
   type StringFilter,
   type TSVectorFilter,
   type UUIDFilter,
 } from '@/types';
-
+import type { DateTimeFilter } from '@/types/RecordGqlOperationFilter';
+import {
+  CustomError,
+  checkIfShouldComputeEmptinessFilter,
+  getFilterTypeFromFieldType,
+  getNextPeriodStart,
+  getPeriodStart,
+  isDefined,
+  isRecordFilterValueValid,
+  type RecordFilter,
+  resolveDateFilter,
+  resolveDateTimeFilter,
+  resolveRelativeDateFilterStringified,
+} from '@/utils';
+import { convertCurrencyAmountToCurrencyMicros } from '@/utils/currency/convertCurrencyAmountToCurrencyMicros';
+import { computeMorphRelationGqlFieldName } from '@/utils/fieldMetadata/compute-morph-relation-gql-field-name';
+import {
+  computeMorphRelationGqlFieldJoinColumnName,
+  computeRelationGqlFieldJoinColumnName,
+} from '@/utils/fieldMetadata/compute-relation-gql-field-join-column-name';
 import {
   computeGqlOperationFilterForEmails,
   computeGqlOperationFilterForLinks,
@@ -37,23 +56,8 @@ import {
   getEmptyRecordGqlOperationFilter,
   isExpectedSubFieldName,
 } from '@/utils/filter';
-
-import { type DateTimeFilter } from '@/types/RecordGqlOperationFilter';
-import {
-  checkIfShouldComputeEmptinessFilter,
-  CustomError,
-  getFilterTypeFromFieldType,
-  getNextPeriodStart,
-  getPeriodStart,
-  isDefined,
-  isRecordFilterValueValid,
-  resolveDateFilter,
-  resolveDateTimeFilter,
-  resolveRelativeDateFilterStringified,
-  type RecordFilter,
-} from '@/utils';
-import { convertCurrencyAmountToCurrencyMicros } from '@/utils/currency/convertCurrencyAmountToCurrencyMicros';
 import { arrayOfStringsOrVariablesSchema } from '@/utils/filter/utils/validation-schemas/arrayOfStringsOrVariablesSchema';
+import { arrayOfUuidOrVariableSchema } from '@/utils/filter/utils/validation-schemas/arrayOfUuidsOrVariablesSchema';
 import {
   actorSourceFilterValueSchema,
   booleanFilterValueSchema,
@@ -61,13 +65,7 @@ import {
   numericFilterValueSchema,
   plainDateOrInstantFilterValueSchema,
 } from '@/utils/filter/utils/validation-schemas/filterValueScalarSchemas';
-import { arrayOfUuidOrVariableSchema } from '@/utils/filter/utils/validation-schemas/arrayOfUuidsOrVariablesSchema';
 import { jsonRelationFilterValueSchema } from '@/utils/filter/utils/validation-schemas/jsonRelationFilterValueSchema';
-import { computeMorphRelationGqlFieldName } from '@/utils/fieldMetadata/compute-morph-relation-gql-field-name';
-import {
-  computeMorphRelationGqlFieldJoinColumnName,
-  computeRelationGqlFieldJoinColumnName,
-} from '@/utils/fieldMetadata/compute-relation-gql-field-join-column-name';
 
 const PHONE_FILTER_NON_SIGNIFICANT_CHARS = /(?!^)\+|[^0-9+]/g;
 

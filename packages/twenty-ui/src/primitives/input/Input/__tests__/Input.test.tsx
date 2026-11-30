@@ -1,11 +1,9 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { Field } from '@ui/primitives/input/Field/Field';
 import { createRef } from 'react';
 import { vi } from 'vitest';
-
-import { Field } from '@ui/primitives/input/Field/Field';
-
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 
 import { Input } from '../Input';
 

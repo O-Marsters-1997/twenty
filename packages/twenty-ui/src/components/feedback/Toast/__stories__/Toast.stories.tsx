@@ -1,19 +1,18 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconBell } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
-  ComponentDecorator,
   type CatalogStory,
+  ComponentDecorator,
 } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { Toast } from '../Toast';
-import { type ToastProps } from '../types/ToastProps';
-import { type ToastStatus } from '../types/ToastStatus';
+import type { ToastProps } from '../types/ToastProps';
+import type { ToastStatus } from '../types/ToastStatus';
 
 const meta: Meta<typeof Toast> = {
   id: 'ui-feedback-toast',

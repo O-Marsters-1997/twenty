@@ -4,7 +4,7 @@ import { IconChevronLeft } from '@ui/icon';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 
 import { dropdownStyles } from '../Dropdown.stylex';
-import { type DropdownActionItemProps } from '../types/DropdownActionItemProps';
+import type { DropdownActionItemProps } from '../types/DropdownActionItemProps';
 import { DropdownActionItem } from './DropdownActionItem';
 import { useDropdownContext } from './useDropdownContext';
 

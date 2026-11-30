@@ -1,7 +1,6 @@
-import { type ReactNode, useRef } from 'react';
-
-import { NavigationDrawerModeTransitionEffect } from '@/navigation/components/NavigationDrawerModeTransitionEffect';
 import * as stylex from '@stylexjs/stylex';
+import { type ReactNode, useRef } from 'react';
+import { NavigationDrawerModeTransitionEffect } from '@/navigation/components/NavigationDrawerModeTransitionEffect';
 
 const styles = stylex.create({
   container: {

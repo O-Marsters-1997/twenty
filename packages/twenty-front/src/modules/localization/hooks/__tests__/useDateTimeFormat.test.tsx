@@ -1,13 +1,12 @@
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
-
+import type { ReactNode } from 'react';
+import { CalendarStartDay } from 'twenty-shared/constants';
 import { DateFormat } from '@/localization/constants/DateFormat';
 import { TimeFormat } from '@/localization/constants/TimeFormat';
 import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
 import { workspaceMemberFormatPreferencesState } from '@/localization/states/workspaceMemberFormatPreferencesState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { CalendarStartDay } from 'twenty-shared/constants';
 
 const mockPreferences = {
   timeZone: 'America/New_York',

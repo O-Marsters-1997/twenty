@@ -1,17 +1,16 @@
+import { useCallback, useMemo } from 'react';
+import type { Nullable } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordGqlEdge } from '@/object-record/graphql/types/RecordGqlEdge';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { RecordGqlEdge } from '@/object-record/graphql/types/RecordGqlEdge';
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
 import { generateGroupsRecordsGroupByQuery } from '@/object-record/record-aggregate/utils/generateGroupsRecordsGroupByQuery';
-
 import { useRecordIndexGroupCommonQueryVariables } from '@/object-record/record-index/hooks/useRecordIndexGroupCommonQueryVariables';
 import { buildGroupByFieldObject } from '@/page-layout/widgets/graph/utils/buildGroupByFieldObject';
-import { useCallback, useMemo } from 'react';
-import { type Nullable } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import { type PageInfo } from '~/generated-metadata/graphql';
+import type { PageInfo } from '~/generated-metadata/graphql';
 
 export type GroupsRecordsGroupByLazyResult = {
   [queryGqlFieldName: string]: Array<{

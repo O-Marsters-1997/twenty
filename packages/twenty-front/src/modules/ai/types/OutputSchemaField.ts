@@ -1,4 +1,4 @@
-import { type AgentResponseFieldType } from 'twenty-shared/ai';
+import type { AgentResponseFieldType } from 'twenty-shared/ai';
 
 export type OutputSchemaField = {
   id: string;

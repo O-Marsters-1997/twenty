@@ -1,4 +1,4 @@
-import { type MessageFolderPendingSyncAction } from 'twenty-shared/types';
+import type { MessageFolderPendingSyncAction } from 'twenty-shared/types';
 
 export type MessageFolder = {
   id: string;

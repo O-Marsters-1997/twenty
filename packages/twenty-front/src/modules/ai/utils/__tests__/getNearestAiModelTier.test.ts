@@ -1,6 +1,6 @@
-import { type ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
+import type { ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
 import { getNearestAiModelTier } from '@/ai/utils/getNearestAiModelTier';
-import { type ClientAiModelConfig } from '~/generated-metadata/graphql';
+import type { ClientAiModelConfig } from '~/generated-metadata/graphql';
 
 const buildModel = (
   modelId: string,

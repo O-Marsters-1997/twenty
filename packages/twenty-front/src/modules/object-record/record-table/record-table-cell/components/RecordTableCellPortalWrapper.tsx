@@ -1,9 +1,9 @@
-import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
-import { RecordTableCellPortalContexts } from '@/object-record/record-table/record-table-cell/components/RecordTableCellPortalContexts';
-import { type TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
-import { getRecordTableCellId } from '@/object-record/record-table/utils/getRecordTableCellId';
 import { createPortal } from 'react-dom';
 import { isDefined } from 'twenty-shared/utils';
+import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
+import { RecordTableCellPortalContexts } from '@/object-record/record-table/record-table-cell/components/RecordTableCellPortalContexts';
+import type { TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
+import { getRecordTableCellId } from '@/object-record/record-table/utils/getRecordTableCellId';
 
 export const RecordTableCellPortalWrapper = ({
   position,

@@ -1,14 +1,12 @@
+import { useLingui } from '@lingui/react/macro';
 import { useMemo } from 'react';
 
-import { useLingui } from '@lingui/react/macro';
-
 import { IconArrowMerge, IconSettings } from 'twenty-ui/icon';
-
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 import { MergeRecordsTabId } from '@/object-record/record-merge/types/MergeRecordsTabId';
 import { getPositionNumberIcon } from '@/object-record/record-merge/utils/getPositionNumberIcon';
 import { getPositionWordLabel } from '@/object-record/record-merge/utils/getPositionWordLabel';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 
 export const useMergeRecordsContainerTabs = (
   selectedRecords: ObjectRecord[],

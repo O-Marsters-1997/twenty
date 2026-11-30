@@ -1,5 +1,5 @@
-import { type PageLayoutSidePanelPage } from '@/side-panel/pages/page-layout/types/PageLayoutSidePanelPage';
-import { type SidePanelPages } from 'twenty-shared/types';
+import type { SidePanelPages } from 'twenty-shared/types';
+import type { PageLayoutSidePanelPage } from '@/side-panel/pages/page-layout/types/PageLayoutSidePanelPage';
 
 type LegacySidePanelPage =
   | SidePanelPages.ViewRecord

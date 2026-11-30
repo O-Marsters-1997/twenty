@@ -1,16 +1,15 @@
 import { useRender } from '@base-ui/react/use-render';
 import { isBoolean, isString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { type CSSProperties } from 'react';
-
 import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { CSSProperties } from 'react';
 
 import './Chip.css';
 import { chipStyles } from './Chip.stylex';
-import { type ChipProps } from './types/ChipProps';
+import type { ChipProps } from './types/ChipProps';
 
 const variantStyles = {
   ghost: null,

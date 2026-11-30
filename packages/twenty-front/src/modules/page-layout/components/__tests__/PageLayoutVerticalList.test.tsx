@@ -1,9 +1,9 @@
-import { PageLayoutVerticalList } from '@/page-layout/components/PageLayoutVerticalList';
-import { makeWidget as makePageLayoutWidget } from '@/page-layout/testing/pageLayoutDraftFixtures';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { WorkflowDiagramAllowPageScrollContext } from '@/workflow/workflow-diagram/contexts/WorkflowDiagramAllowPageScrollContext';
 import { render, screen } from '@testing-library/react';
 import { type ReactNode, useContext } from 'react';
+import { PageLayoutVerticalList } from '@/page-layout/components/PageLayoutVerticalList';
+import { makeWidget as makePageLayoutWidget } from '@/page-layout/testing/pageLayoutDraftFixtures';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { WorkflowDiagramAllowPageScrollContext } from '@/workflow/workflow-diagram/contexts/WorkflowDiagramAllowPageScrollContext';
 import {
   PageLayoutTabLayoutMode,
   PageLayoutWidgetVerticalListHeightBehavior,

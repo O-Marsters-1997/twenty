@@ -1,7 +1,7 @@
 import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type PinnableAiModel } from '@/ai/types/PinnableAiModel';
+import type { PinnableAiModel } from '@/ai/types/PinnableAiModel';
 import { getDataResidencyDisplay } from '@/ai/utils/getDataResidencyDisplay';
 import { getModelIcon } from '@/ai/utils/getModelIcon';
 

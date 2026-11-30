@@ -1,10 +1,10 @@
-import { useGetPlaceApiData } from '@/geo-map/hooks/useGetPlaceApiData';
-import { type PlaceDetailsResult } from '@/geo-map/types/PlaceApi';
-import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
-import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
 import { act, renderHook } from '@testing-library/react';
+import { useGetPlaceApiData } from '@/geo-map/hooks/useGetPlaceApiData';
+import type { PlaceDetailsResult } from '@/geo-map/types/PlaceApi';
 import { useAddressAutocomplete } from '@/ui/field/input/hooks/useAddressAutocomplete';
 import { useCountryUtils } from '@/ui/field/input/hooks/useCountryUtils';
+import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
+import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
 
 jest.mock('@/geo-map/hooks/useGetPlaceApiData');
 jest.mock('../useCountryUtils');

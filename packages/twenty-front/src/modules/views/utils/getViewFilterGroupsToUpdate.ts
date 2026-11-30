@@ -1,7 +1,7 @@
-import { type ViewFilterGroup } from '@/views/types/ViewFilterGroup';
+import { isDefined } from 'twenty-shared/utils';
+import type { ViewFilterGroup } from '@/views/types/ViewFilterGroup';
 import { areViewFilterGroupsEqual } from '@/views/utils/areViewFilterGroupsEqual';
 import { compareStrictlyExceptForNullAndUndefined } from '~/utils/compareStrictlyExceptForNullAndUndefined';
-import { isDefined } from 'twenty-shared/utils';
 
 export const getViewFilterGroupsToUpdate = (
   currentViewFilterGroups: ViewFilterGroup[],

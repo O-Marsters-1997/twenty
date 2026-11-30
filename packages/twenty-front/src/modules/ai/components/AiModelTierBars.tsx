@@ -1,14 +1,13 @@
 import { useRender } from '@base-ui/react/use-render';
-import { type ComponentProps } from 'react';
-import { type AiModelTier } from 'twenty-shared/ai';
-
-import { AiModelTierIndicator } from '@/ai/components/AiModelTierIndicator';
 import * as stylex from '@stylexjs/stylex';
+import type { ComponentProps } from 'react';
+import type { AiModelTier } from 'twenty-shared/ai';
 import {
   backgroundTransparent,
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AiModelTierIndicator } from '@/ai/components/AiModelTierIndicator';
 
 const styles = stylex.create({
   button: {

@@ -1,7 +1,7 @@
-import {
-  type FieldMetadataType,
-  type FilterableAndTSVectorFieldType,
-  type ViewFilterOperand,
+import type {
+  FieldMetadataType,
+  FilterableAndTSVectorFieldType,
+  ViewFilterOperand,
 } from '@/types';
 import { isRecordFilterValueValid } from '@/utils/filter/isRecordFilterValueValid';
 import { convertViewFilterValueToString } from '@/utils/filter/utils/convertViewFilterValueToString';

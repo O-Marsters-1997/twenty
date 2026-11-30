@@ -1,27 +1,26 @@
-import { getOperationName } from '~/utils/getOperationName';
+import { useMutation } from '@apollo/client/react';
 import { useLingui } from '@lingui/react/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { Section } from 'twenty-ui/components/layout';
+import { IconPlus } from 'twenty-ui/icon';
+import { Button } from 'twenty-ui/primitives/input';
+import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { v4 } from 'uuid';
-
+import type { CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
 import { GET_ROLES } from '@/settings/roles/graphql/queries/getRolesQuery';
 import { SettingsRolePermissions } from '@/settings/roles/role-permissions/components/SettingsRolePermissions';
 import { settingsDraftRoleFamilyState } from '@/settings/roles/states/settingsDraftRoleFamilyState';
 import { settingsPersistedRoleFamilyState } from '@/settings/roles/states/settingsPersistedRoleFamilyState';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
 import { useSetAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomFamilyState';
-import { isNonEmptyString } from '@sniptt/guards';
-import { isDefined } from 'twenty-shared/utils';
-import { Section } from 'twenty-ui/components/layout';
-import { IconPlus } from 'twenty-ui/icon';
-import { Button } from 'twenty-ui/primitives/input';
-import { useMutation } from '@apollo/client/react';
 import {
   AssignRoleToAgentDocument,
   CreateOneRoleDocument,
 } from '~/generated-metadata/graphql';
-import { type CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { getOperationName } from '~/utils/getOperationName';
 
 const styles = stylex.create({
   warningText: {

@@ -1,6 +1,6 @@
-import { type CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
-import { type FeatureFlagKey } from '~/generated-metadata/graphql';
 import { isDefined } from 'twenty-shared/utils';
+import type { CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
+import type { FeatureFlagKey } from '~/generated-metadata/graphql';
 
 export const checkIfFeatureFlagIsEnabledOnWorkspace = (
   featureKey: FeatureFlagKey | null | undefined,

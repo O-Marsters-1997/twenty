@@ -1,4 +1,4 @@
-import { type UIMessageChunk } from 'ai';
+import type { UIMessageChunk } from 'ai';
 
 type StreamChunkSequencer = {
   push: (chunk: UIMessageChunk, seq: number | undefined) => void;

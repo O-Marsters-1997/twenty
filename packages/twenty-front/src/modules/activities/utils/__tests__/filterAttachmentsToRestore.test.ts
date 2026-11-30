@@ -1,4 +1,4 @@
-import { type Attachment } from '@/activities/files/types/Attachment';
+import type { Attachment } from '@/activities/files/types/Attachment';
 import { filterAttachmentsToRestore } from '@/activities/utils/filterAttachmentsToRestore';
 
 describe('filterAttachmentsToRestore', () => {

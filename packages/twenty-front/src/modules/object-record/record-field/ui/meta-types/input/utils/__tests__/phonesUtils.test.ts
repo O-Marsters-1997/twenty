@@ -1,5 +1,5 @@
-import { type FieldPhonesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { createPhonesFromFieldValue } from '@/object-record/record-field/ui/meta-types/input/utils/phonesUtils';
+import type { FieldPhonesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 describe('createPhonesFromFieldValue test suite', () => {
   it('should return an empty array if fieldValue is undefined', () => {

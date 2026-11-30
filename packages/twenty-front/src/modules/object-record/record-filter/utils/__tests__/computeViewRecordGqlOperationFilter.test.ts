@@ -1,14 +1,14 @@
-import { type FieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
 import {
-  ViewFilterOperand,
   type RecordFilterValueDependencies,
+  ViewFilterOperand,
 } from 'twenty-shared/types';
 import {
   computeRecordGqlOperationFilter,
   isDefined,
 } from 'twenty-shared/utils';
+import type { FieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import { RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 import { mockedCompanyRecords } from '~/testing/mock-data/generated/data/companies/mock-companies-data';
 

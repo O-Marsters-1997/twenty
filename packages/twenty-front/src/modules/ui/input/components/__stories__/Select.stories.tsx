@@ -1,15 +1,14 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { type ReactNode, useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
+import { IconPlus } from 'twenty-ui/icon';
+import { Button } from 'twenty-ui/primitives/input';
+import { ComponentDecorator } from 'twenty-ui/testing';
+import { Select } from '@/ui/input/components/Select';
+import type { SelectProps } from '@/ui/input/types/SelectProps';
 import { ClickOutsideListenerContext } from '@/ui/utilities/pointer-event/contexts/ClickOutsideListenerContext';
 import { ParentClickOutsideIdContext } from '@/ui/utilities/pointer-event/contexts/ParentClickOutsideIdContext';
 import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState, type ReactNode } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-import { Button } from 'twenty-ui/primitives/input';
-
-import { Select } from '@/ui/input/components/Select';
-import { type SelectProps } from '@/ui/input/types/SelectProps';
-import { IconPlus } from 'twenty-ui/icon';
-import { ComponentDecorator } from 'twenty-ui/testing';
 
 type RenderProps = SelectProps<string | number | boolean | null>;
 
@@ -20,7 +19,6 @@ const Render = (args: RenderProps) => {
     setValue(value);
   };
 
-  // oxlint-disable-next-line react/jsx-props-no-spreading
   return <Select {...args} value={value} onChange={handleChange} />;
 };
 

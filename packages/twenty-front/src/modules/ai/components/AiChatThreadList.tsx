@@ -1,16 +1,15 @@
-import { type MouseEvent } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-
-import { AiChatThreadListItem } from '@/ai/components/AiChatThreadListItem';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
-import { groupThreadsByDate } from '@/ai/utils/groupThreadsByDate';
 import * as stylex from '@stylexjs/stylex';
+import type { MouseEvent } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AiChatThreadListItem } from '@/ai/components/AiChatThreadListItem';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import { groupThreadsByDate } from '@/ai/utils/groupThreadsByDate';
 
 const styles = stylex.create({
   groupTitle: {

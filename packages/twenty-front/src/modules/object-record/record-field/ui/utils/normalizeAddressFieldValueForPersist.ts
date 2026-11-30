@@ -1,5 +1,5 @@
 import { isNonEmptyString } from '@sniptt/guards';
-import { type FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 // When every user-editable text part of the address is empty, clear coordinates
 // so DB columns for addressLat/addressLng are updated.

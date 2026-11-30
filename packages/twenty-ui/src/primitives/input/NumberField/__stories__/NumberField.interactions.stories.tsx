@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
 import { expect, fireEvent, fn, userEvent, within } from 'storybook/test';
 
-import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
-
 import { NumberField } from '../NumberField';
-import { type NumberFieldRootProps } from '../types/NumberFieldRootProps';
+import type { NumberFieldRootProps } from '../types/NumberFieldRootProps';
 import { ControlledNumberFieldInteractionExample } from './ControlledNumberFieldInteractionExample';
 import { NumberFieldFormInteractionExample } from './NumberFieldFormInteractionExample';
 import { NumberFieldInteractionExample } from './NumberFieldInteractionExample';

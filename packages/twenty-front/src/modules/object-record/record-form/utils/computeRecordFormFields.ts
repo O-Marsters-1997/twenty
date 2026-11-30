@@ -1,12 +1,12 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
-import { type RecordFormField } from '@/object-record/record-form/types/RecordFormField';
-import { isFieldMetadataItemEligibleForRecordForm } from '@/object-record/record-form/utils/isFieldMetadataItemEligibleForRecordForm';
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import groupBy from 'lodash.groupby';
 import uniqBy from 'lodash.uniqby';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
+import type { RecordFormField } from '@/object-record/record-form/types/RecordFormField';
+import { isFieldMetadataItemEligibleForRecordForm } from '@/object-record/record-form/utils/isFieldMetadataItemEligibleForRecordForm';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import {
   PageLayoutTabLayoutMode,
   WidgetConfigurationType,

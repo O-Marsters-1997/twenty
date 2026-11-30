@@ -1,9 +1,8 @@
+import { isDefined } from 'twenty-shared/utils';
 import { useDebounce } from 'use-debounce';
-
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
 import { useObjectRecordSearchRecords } from '@/object-record/hooks/useObjectRecordSearchRecords';
 import { useSearchableObjectNameSingulars } from '@/side-panel/hooks/useSearchableObjectNameSingulars';
-import { isDefined } from 'twenty-shared/utils';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 const DEFAULT_RECORD_SUGGESTION_LIMIT = 10;
 const SEARCH_DEBOUNCE_DELAY = 300;

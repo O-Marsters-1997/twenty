@@ -1,8 +1,8 @@
-import { useListenToQueueJob } from '@/queue-job/hooks/useListenToQueueJob';
-import { type TrackedJobStatus } from '@/queue-job/types/TrackedJobStatus';
-import { isTerminalJobState } from '@/queue-job/utils/isTerminalJobState';
 import { useCallback, useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { useListenToQueueJob } from '@/queue-job/hooks/useListenToQueueJob';
+import type { TrackedJobStatus } from '@/queue-job/types/TrackedJobStatus';
+import { isTerminalJobState } from '@/queue-job/utils/isTerminalJobState';
 
 type TrackedQueueJob<TContext> = {
   jobId: string;

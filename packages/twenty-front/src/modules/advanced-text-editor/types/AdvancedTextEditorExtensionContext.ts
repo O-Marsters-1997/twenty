@@ -1,4 +1,4 @@
-import { type UploadedImage } from '@/advanced-text-editor/types/UploadedImage';
+import type { UploadedImage } from '@/advanced-text-editor/types/UploadedImage';
 
 export type AdvancedTextEditorExtensionContext = {
   onImageUpload?: (file: File) => Promise<UploadedImage>;

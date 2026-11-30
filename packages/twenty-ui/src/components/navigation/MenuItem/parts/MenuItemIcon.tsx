@@ -1,6 +1,6 @@
-import { MenuItemIconBoxContainer } from '@ui/components/navigation/MenuItem/parts/MenuItemIconBoxContainer';
 import { TintedIconTile } from '@ui/components/data-display/TintedIconTile/TintedIconTile';
-import { type IconComponent } from '@ui/icon';
+import { MenuItemIconBoxContainer } from '@ui/components/navigation/MenuItem/parts/MenuItemIconBoxContainer';
+import type { IconComponent } from '@ui/icon';
 import { type ThemeColor, useTheme } from '@ui/theme';
 
 import { isDefined } from '@ui/utilities/utils/isDefined';

@@ -1,6 +1,4 @@
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
 import { isDefined } from 'twenty-shared/utils';
-
 import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/states/isLayoutCustomizationModeEnabledState';
 import { isNavigationMenuItemFolder } from '@/navigation-menu-item/common/utils/isNavigationMenuItemFolder';
 import { isNavigationMenuItemReadable } from '@/navigation-menu-item/common/utils/isNavigationMenuItemReadable';
@@ -8,6 +6,7 @@ import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMeta
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { viewsSelector } from '@/views/states/selectors/viewsSelector';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 type UseReadableNavigationMenuItemsArgs = {
   topLevelItems: NavigationMenuItem[];

@@ -1,9 +1,8 @@
-import { AppPath } from 'twenty-shared/types';
 import { isValidElement, type ReactElement } from 'react';
 import { createMemoryRouter, matchRoutes } from 'react-router-dom';
-
-import { getWorkspaceRouteObjectsForSurface } from '@/app/routing/utils/getWorkspaceRouteObjectsForSurface';
+import { AppPath } from 'twenty-shared/types';
 import { createWorkspaceRouteObjects } from '@/app/routing/utils/createWorkspaceRouteObjects';
+import { getWorkspaceRouteObjectsForSurface } from '@/app/routing/utils/getWorkspaceRouteObjectsForSurface';
 import {
   isWorkspaceLocationAvailableOnSurface,
   isWorkspaceLocationExpandableFromSidePanel,

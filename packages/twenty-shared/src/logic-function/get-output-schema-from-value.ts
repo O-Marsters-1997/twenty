@@ -1,9 +1,9 @@
-import { isDefined } from '@/utils';
-import {
-  type BaseOutputSchemaV2,
-  type LeafType,
-} from '@/workflow/workflow-schema/types/BaseOutputSchema';
 import { isObject } from '@sniptt/guards';
+import { isDefined } from '@/utils';
+import type {
+  BaseOutputSchemaV2,
+  LeafType,
+} from '@/workflow/workflow-schema/types/BaseOutputSchema';
 
 const getValueType = (value: any): LeafType => {
   if (!isDefined(value) || value === null) {

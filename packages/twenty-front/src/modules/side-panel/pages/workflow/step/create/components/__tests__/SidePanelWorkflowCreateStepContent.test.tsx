@@ -1,14 +1,14 @@
-import { SidePanelWorkflowCreateStepContent } from '@/side-panel/pages/workflow/step/create/components/SidePanelWorkflowCreateStepContent';
-import { type WorkflowActionSelection } from '@/side-panel/pages/workflow/action/components/SidePanelWorkflowSelectAction';
-import { flowComponentState } from '@/workflow/states/flowComponentState';
-import { workflowVisualizerWorkflowIdComponentState } from '@/workflow/states/workflowVisualizerWorkflowIdComponentState';
-import { type WorkflowIfElseAction } from '@/workflow/types/Workflow';
-import { WorkflowVisualizerComponentInstanceContext } from '@/workflow/workflow-diagram/states/contexts/WorkflowVisualizerComponentInstanceContext';
-import { type StartNodeCreationParams } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
-import { workflowInsertStepIdsComponentState } from '@/workflow/workflow-steps/states/workflowInsertStepIdsComponentState';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createStore, Provider as JotaiProvider } from 'jotai';
+import type { WorkflowActionSelection } from '@/side-panel/pages/workflow/action/components/SidePanelWorkflowSelectAction';
+import { SidePanelWorkflowCreateStepContent } from '@/side-panel/pages/workflow/step/create/components/SidePanelWorkflowCreateStepContent';
+import { flowComponentState } from '@/workflow/states/flowComponentState';
+import { workflowVisualizerWorkflowIdComponentState } from '@/workflow/states/workflowVisualizerWorkflowIdComponentState';
+import type { WorkflowIfElseAction } from '@/workflow/types/Workflow';
+import { WorkflowVisualizerComponentInstanceContext } from '@/workflow/workflow-diagram/states/contexts/WorkflowVisualizerComponentInstanceContext';
+import type { StartNodeCreationParams } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
+import { workflowInsertStepIdsComponentState } from '@/workflow/workflow-steps/states/workflowInsertStepIdsComponentState';
 
 const mockCreateStep = jest.fn();
 const mockUpdateStep = jest.fn();

@@ -1,27 +1,26 @@
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import * as stylex from '@stylexjs/stylex';
 import { useContext } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { borderColor, fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { TimelineActivityContext } from '@/activities/timeline-activities/contexts/TimelineActivityContext';
-
-import { timelineIconSlot } from '../constants/TimelineIconSlotSize.stylex';
+import { useTimelineActivityTypes } from '@/activities/timeline-activities/hooks/useTimelineActivityTypes';
 import { EventIconDynamicComponent } from '@/activities/timeline-activities/rows/components/EventIconDynamicComponent';
 import { EventRowDynamicComponent } from '@/activities/timeline-activities/rows/components/EventRowDynamicComponent';
 import { getStandardTimelineActivityRenderer } from '@/activities/timeline-activities/rows/components/StandardTimelineActivityRenderer';
-import { type TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
-import { useTimelineActivityTypes } from '@/activities/timeline-activities/hooks/useTimelineActivityTypes';
+import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
 import { getTimelineActivityAction } from '@/activities/timeline-activities/utils/getTimelineActivityAction';
-import { getTimelineActivityType } from '@/activities/timeline-activities/utils/getTimelineActivityType';
-import { getTimelineActivityLinkedObjectMetadataItem } from '@/activities/timeline-activities/utils/getTimelineActivityLinkedObjectMetadataItem';
 import { getTimelineActivityAuthorFullName } from '@/activities/timeline-activities/utils/getTimelineActivityAuthorFullName';
+import { getTimelineActivityLinkedObjectMetadataItem } from '@/activities/timeline-activities/utils/getTimelineActivityLinkedObjectMetadataItem';
+import { getTimelineActivityType } from '@/activities/timeline-activities/utils/getTimelineActivityType';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { allowRequestsToTwentyIconsState } from '@/client-config/states/allowRequestsToTwentyIcons';
+import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getObjectRecordIdentifier } from '@/object-metadata/utils/getObjectRecordIdentifier';
 import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
-import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { allowRequestsToTwentyIconsState } from '@/client-config/states/allowRequestsToTwentyIcons';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { timelineIconSlot } from '../constants/TimelineIconSlotSize.stylex';
 
 const styles = stylex.create({
   leftContainer: {

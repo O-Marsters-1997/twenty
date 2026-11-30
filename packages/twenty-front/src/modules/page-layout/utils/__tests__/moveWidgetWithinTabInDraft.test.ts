@@ -1,11 +1,11 @@
-import { moveWidgetWithinTabInDraft } from '@/page-layout/utils/moveWidgetWithinTabInDraft';
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import {
   makeDraft as makeDraftFromTabs,
   makeTab,
   makeWidget,
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { moveWidgetWithinTabInDraft } from '@/page-layout/utils/moveWidgetWithinTabInDraft';
 
 const makeDraft = (widgets: PageLayoutWidget[]): DraftPageLayout =>
   makeDraftFromTabs([makeTab('tab-1', widgets)]);

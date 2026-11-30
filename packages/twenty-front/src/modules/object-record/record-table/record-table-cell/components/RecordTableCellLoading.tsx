@@ -1,8 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
+import { SKELETON_HEIGHT_SIZES, Skeleton } from 'twenty-ui/primitives/feedback';
+import { borderRadius, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { RecordTableCellStyleWrapper } from '@/object-record/record-table/record-table-cell/components/RecordTableCellStyleWrapper';
 import { getRecordTableColumnFieldWidthClassName } from '@/object-record/record-table/utils/getRecordTableColumnFieldWidthClassName';
-import * as stylex from '@stylexjs/stylex';
-import { Skeleton, SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
-import { borderRadius, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 export const RecordTableCellLoading = ({
   recordFieldIndex,

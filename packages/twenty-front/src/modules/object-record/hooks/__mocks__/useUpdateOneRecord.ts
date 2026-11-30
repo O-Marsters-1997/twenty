@@ -1,5 +1,5 @@
-import { PERSON_FRAGMENT_WITH_DEPTH_ONE_RELATIONS } from '@/object-record/hooks/__mocks__/personFragments';
 import { gql } from '@apollo/client';
+import { PERSON_FRAGMENT_WITH_DEPTH_ONE_RELATIONS } from '@/object-record/hooks/__mocks__/personFragments';
 
 export const query = gql`
   mutation UpdateOnePerson($idToUpdate: UUID!, $input: PersonUpdateInput!) {

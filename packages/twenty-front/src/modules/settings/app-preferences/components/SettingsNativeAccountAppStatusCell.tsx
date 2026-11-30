@@ -1,8 +1,8 @@
-import { useMyAccountGroups } from '@/settings/app-preferences/hooks/useMyAccountGroups';
-import { type NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
-import { getNativeAccountAppsUsingAccount } from '@/settings/app-preferences/utils/getNativeAccountAppsUsingAccount';
 import { useLingui } from '@lingui/react/macro';
 import { Status } from 'twenty-ui/primitives/data-display';
+import { useMyAccountGroups } from '@/settings/app-preferences/hooks/useMyAccountGroups';
+import type { NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
+import { getNativeAccountAppsUsingAccount } from '@/settings/app-preferences/utils/getNativeAccountAppsUsingAccount';
 
 type SettingsNativeAccountAppStatusCellProps = {
   item: NativeAccountApp;

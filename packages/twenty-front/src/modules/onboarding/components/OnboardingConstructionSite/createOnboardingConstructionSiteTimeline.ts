@@ -1,7 +1,7 @@
 import { isDefined } from 'twenty-shared/utils';
 
 import { ONBOARDING_CONSTRUCTION_SITE_FINAL_STAGE_INDEX } from '@/onboarding/components/OnboardingConstructionSite/buildOnboardingConstructionSiteScene';
-import { type OnboardingConstructionSiteConstruction } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteConstruction';
+import type { OnboardingConstructionSiteConstruction } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteConstruction';
 
 const INITIAL_STAGE_INDEX = -1;
 const TRANSITION_SECONDS_PER_STEP = 1.6;
@@ -17,7 +17,7 @@ type Transition = {
 const clampToUnitRange = (value: number) => Math.max(0, Math.min(1, value));
 
 const easeInOutCubic = (ratio: number) =>
-  ratio < 0.5 ? 4 * ratio * ratio * ratio : 1 - Math.pow(-2 * ratio + 2, 3) / 2;
+  ratio < 0.5 ? 4 * ratio * ratio * ratio : 1 - (-2 * ratio + 2) ** 3 / 2;
 
 export type OnboardingConstructionSiteTimeline = {
   setTargetStageIndex: (stageIndex: number) => void;
@@ -177,7 +177,7 @@ export const createOnboardingConstructionSiteTimeline = ({
       isDefined(transition) &&
       getUpperStageIndex(transition) ===
         ONBOARDING_CONSTRUCTION_SITE_FINAL_STAGE_INDEX
-        ? Math.pow(Math.sin(Math.PI * getGrowth()), 2)
+        ? Math.sin(Math.PI * getGrowth()) ** 2
         : 0,
   };
 };

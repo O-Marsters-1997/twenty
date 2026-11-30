@@ -1,4 +1,4 @@
-import { type ChipProps } from '../src/primitives/data-display/Chip/types/ChipProps';
+import type { ChipProps } from '../src/primitives/data-display/Chip/types/ChipProps';
 
 export const CHIP_PROP_DESCRIPTIONS = {
   children:

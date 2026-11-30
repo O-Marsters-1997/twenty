@@ -1,4 +1,3 @@
-import { useIsNavigationDrawerContentExpanded } from '@/ui/navigation/navigation-drawer/hooks/useIsNavigationDrawerContentExpanded';
 import * as stylex from '@stylexjs/stylex';
 import {
   type AnimationControls,
@@ -6,6 +5,7 @@ import {
   type TargetAndTransition,
 } from 'framer-motion';
 import { useTheme } from 'twenty-ui/theme';
+import { useIsNavigationDrawerContentExpanded } from '@/ui/navigation/navigation-drawer/hooks/useIsNavigationDrawerContentExpanded';
 
 const styles = stylex.create({
   container: {

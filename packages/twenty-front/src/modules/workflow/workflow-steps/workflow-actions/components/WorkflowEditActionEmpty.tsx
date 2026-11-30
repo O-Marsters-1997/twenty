@@ -1,6 +1,6 @@
 import { SidePanelWorkflowSelectAction } from '@/side-panel/pages/workflow/action/components/SidePanelWorkflowSelectAction';
 import { SidePanelWorkflowEditStepType } from '@/side-panel/pages/workflow/step/edit/components/SidePanelWorkflowEditStepType';
-import { type WorkflowEmptyAction } from '@/workflow/types/Workflow';
+import type { WorkflowEmptyAction } from '@/workflow/types/Workflow';
 
 type WorkflowEditActionEmptyProps = {
   actionOptions:

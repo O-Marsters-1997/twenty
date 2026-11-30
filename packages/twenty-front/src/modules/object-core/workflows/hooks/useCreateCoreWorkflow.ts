@@ -4,15 +4,14 @@ import { useCallback, useState } from 'react';
 import { PermissionFlagType } from 'twenty-shared/constants';
 import { AppPath } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-
+import { useToast } from 'twenty-ui/components/feedback';
 import { CREATE_CORE_WORKFLOW } from '@/object-core/workflows/graphql/mutations/createCoreWorkflow';
 import { invalidateCoreWorkflowQueries } from '@/object-core/workflows/utils/invalidateCoreWorkflowQueries';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
-import { useToast } from 'twenty-ui/components/feedback';
-import {
-  type CreateCoreWorkflowMutation,
-  type CreateCoreWorkflowMutationVariables,
+import type {
+  CreateCoreWorkflowMutation,
+  CreateCoreWorkflowMutationVariables,
 } from '~/generated/graphql';
 import { useNavigateApp } from '~/hooks/useNavigateApp';
 import { logError } from '~/utils/logError';

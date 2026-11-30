@@ -1,5 +1,5 @@
 import { type ReactNode, useMemo } from 'react';
-import { type DataRouter } from 'react-router-dom';
+import type { DataRouter } from 'react-router-dom';
 
 import {
   type AppNavigator,

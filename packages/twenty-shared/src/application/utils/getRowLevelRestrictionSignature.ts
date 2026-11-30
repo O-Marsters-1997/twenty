@@ -1,6 +1,6 @@
-import {
-  type RoleManifest,
-  type RowLevelPermissionPredicateGroupManifest,
+import type {
+  RoleManifest,
+  RowLevelPermissionPredicateGroupManifest,
 } from '@/application/roleManifestType';
 import { isPlainObject } from '@/utils/typeguard/isPlainObject';
 import { isDefined } from '@/utils/validation/isDefined';

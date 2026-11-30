@@ -1,7 +1,5 @@
 import { isNonEmptyString, isString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
-
 import { MenuItemIcon } from '@ui/components/navigation/MenuItem/parts/MenuItemIcon';
 import { MenuItemIconBoxContainer } from '@ui/components/navigation/MenuItem/parts/MenuItemIconBoxContainer';
 import { MenuItemIconWithGripSwap } from '@ui/components/navigation/MenuItem/parts/MenuItemIconWithGripSwap';
@@ -12,11 +10,12 @@ import {
   StyledMenuItemLeftContent,
   StyledRightMenuItemContextualText,
 } from '@ui/components/navigation/MenuItem/parts/StyledMenuItemBase';
-import { type MenuItemDraggableGripMode } from '@ui/components/navigation/MenuItem/types/MenuItemDraggableGripMode';
+import type { MenuItemDraggableGripMode } from '@ui/components/navigation/MenuItem/types/MenuItemDraggableGripMode';
+import { type IconComponent, IconGripVertical } from '@ui/icon';
 import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
-import { IconGripVertical, type IconComponent } from '@ui/icon';
 import { type ThemeColor, themeCssVariables, useTheme } from '@ui/theme';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { ReactNode } from 'react';
 
 import { fontSize, fontWeight } from '../../../../theme/tokens.stylex';
 

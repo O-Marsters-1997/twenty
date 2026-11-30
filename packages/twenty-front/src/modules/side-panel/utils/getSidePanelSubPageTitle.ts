@@ -1,6 +1,6 @@
-import { SidePanelSubPages } from '@/side-panel/types/SidePanelSubPages';
 import { t } from '@lingui/core/macro';
 import { assertUnreachable } from 'twenty-shared/utils';
+import { SidePanelSubPages } from '@/side-panel/types/SidePanelSubPages';
 
 export const getSidePanelSubPageTitle = (
   subPage: SidePanelSubPages,

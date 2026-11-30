@@ -1,7 +1,7 @@
 import { isPlainObject } from '@/utils/typeguard/isPlainObject';
 
 import { isTipTapNode } from './parse-tiptap-json-document';
-import { type TipTapDocument } from './tiptap-document';
+import type { TipTapDocument } from './tiptap-document';
 import { tipTapDocumentToMarkdown } from './tiptap-document-to-markdown';
 import { TIPTAP_NODE_TYPES } from './tiptap-node-types';
 

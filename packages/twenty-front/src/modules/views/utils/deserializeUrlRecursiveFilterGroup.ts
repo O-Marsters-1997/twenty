@@ -1,11 +1,11 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { type UrlFilterDeserializationResult } from '@/views/types/UrlFilterDeserializationResult';
-import { type UrlRecursiveFilterGroup } from '@/views/types/UrlRecursiveFilterGroup';
-import { convertUrlSingleFilterToRecordFilter } from '@/views/utils/convertUrlSingleFilterToRecordFilter';
 import { isDefined } from 'twenty-shared/utils';
 import { v4 as uuidv4 } from 'uuid';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
+import type { UrlFilterDeserializationResult } from '@/views/types/UrlFilterDeserializationResult';
+import type { UrlRecursiveFilterGroup } from '@/views/types/UrlRecursiveFilterGroup';
+import { convertUrlSingleFilterToRecordFilter } from '@/views/utils/convertUrlSingleFilterToRecordFilter';
 
 export const deserializeUrlRecursiveFilterGroup = ({
   urlRecursiveFilterGroup,

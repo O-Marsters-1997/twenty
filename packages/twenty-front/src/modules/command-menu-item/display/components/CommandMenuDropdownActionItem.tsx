@@ -1,10 +1,10 @@
+import { Dropdown } from 'twenty-ui/components/navigation';
 import { AppMenuItemIcon } from '@/applications/components/AppMenuItemIcon';
 import { useApplicationChipData } from '@/applications/hooks/useApplicationChipData';
 import { useIsThirdPartyApplication } from '@/applications/hooks/useIsThirdPartyApplication';
 import { CommandListItemLoader } from '@/command-menu-item/display/components/CommandListItemLoader';
 import { useCommandMenuItemDisplay } from '@/command-menu-item/display/hooks/useCommandMenuItemDisplay';
-import { type CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
-import { Dropdown } from 'twenty-ui/components/navigation';
+import type { CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
 
 export const CommandMenuDropdownActionItem = ({
   item,

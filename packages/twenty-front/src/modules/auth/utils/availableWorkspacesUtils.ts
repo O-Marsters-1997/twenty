@@ -1,9 +1,9 @@
 import { generatePath } from 'react-router-dom';
 import { AppPath } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-import {
-  type AvailableWorkspace,
-  type AvailableWorkspaces,
+import type {
+  AvailableWorkspace,
+  AvailableWorkspaces,
 } from '~/generated-metadata/graphql';
 
 export const countAvailableWorkspaces = ({

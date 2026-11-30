@@ -1,14 +1,14 @@
+import { Editor } from '@tiptap/core';
+import { Document } from '@tiptap/extension-document';
+import { Paragraph } from '@tiptap/extension-paragraph';
+import { Text } from '@tiptap/extension-text';
+import { NodeSelection, TextSelection } from '@tiptap/pm/state';
 import { ButtonNode } from '@/advanced-text-editor/extensions/blocks/ButtonNode';
 import { ColumnNode } from '@/advanced-text-editor/extensions/blocks/ColumnNode';
 import { ColumnsNode } from '@/advanced-text-editor/extensions/blocks/ColumnsNode';
 import { DividerNode } from '@/advanced-text-editor/extensions/blocks/DividerNode';
 import { SectionNode } from '@/advanced-text-editor/extensions/blocks/SectionNode';
 import { getBlockSelectionTarget } from '@/advanced-text-editor/utils/getBlockSelectionTarget';
-import { Editor } from '@tiptap/core';
-import { Document } from '@tiptap/extension-document';
-import { Paragraph } from '@tiptap/extension-paragraph';
-import { Text } from '@tiptap/extension-text';
-import { NodeSelection, TextSelection } from '@tiptap/pm/state';
 
 const createEditor = (content: object) =>
   new Editor({

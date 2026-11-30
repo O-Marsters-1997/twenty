@@ -1,4 +1,4 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 
 export type GridLayoutWidgetItem = {
   id: string;

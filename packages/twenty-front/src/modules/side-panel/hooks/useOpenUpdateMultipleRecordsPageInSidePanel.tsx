@@ -1,9 +1,8 @@
-import { useNavigateSidePanel } from '@/side-panel/hooks/useNavigateSidePanel';
-import { SidePanelPages } from 'twenty-shared/types';
-
 import { msg, t } from '@lingui/core/macro';
 import { useCallback } from 'react';
+import { SidePanelPages } from 'twenty-shared/types';
 import { IconBoxMultiple } from 'twenty-ui/icon';
+import { useNavigateSidePanel } from '@/side-panel/hooks/useNavigateSidePanel';
 
 type UseOpenUpdateMultipleRecordsPageInSidePanelProps = {
   contextStoreInstanceId: string;

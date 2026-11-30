@@ -1,11 +1,11 @@
 import { useLingui } from '@lingui/react/macro';
 import { useContext } from 'react';
-import { ViewFilterOperand, type StepFilter } from 'twenty-shared/types';
+import { type StepFilter, ViewFilterOperand } from 'twenty-shared/types';
 import {
   isDefined,
   isRecordFilterOperandExpectingValue,
-  safeParseRelativeDateFilterJsonStringified,
   type RelativeDateFilter,
+  safeParseRelativeDateFilterJsonStringified,
 } from 'twenty-shared/utils';
 
 import { findCoreWorkflowFilterField } from '@/object-core/workflows/utils/findCoreWorkflowFilterField';

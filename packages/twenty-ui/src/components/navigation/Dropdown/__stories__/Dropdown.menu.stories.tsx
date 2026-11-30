@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type ReactNode } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
 import { ComponentDecorator } from '@ui/testing';
+import type { ReactNode } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { Dropdown } from '../Dropdown';
 import { DROPDOWN_STORY_A11Y_PARAMETERS } from './dropdownStoryA11yParameters';

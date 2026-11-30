@@ -1,7 +1,7 @@
 import * as idb from 'idb-keyval';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type JotaiSyncStorage } from '@/ui/utilities/state/jotai/types/JotaiSyncStorage';
+import type { JotaiSyncStorage } from '@/ui/utilities/state/jotai/types/JotaiSyncStorage';
 import { isIndexedDbAvailable } from '@/ui/utilities/state/jotai/utils/isIndexedDbAvailable';
 import { logError } from '~/utils/logError';
 

@@ -1,12 +1,13 @@
 import { renderHook } from '@testing-library/react';
 import { useAtomValue } from 'jotai';
-import React, { act } from 'react';
+import type React from 'react';
+import { act } from 'react';
 
 import { RecordTableComponentInstance } from '@/object-record/record-table/components/RecordTableComponentInstance';
 import { useSetIsRecordTableCellFocusActive } from '@/object-record/record-table/record-table-cell/hooks/useSetIsRecordTableCellFocusActive';
 import { isRecordTableCellFocusActiveComponentState } from '@/object-record/record-table/states/isRecordTableCellFocusActiveComponentState';
 import { recordTableFocusPositionComponentState } from '@/object-record/record-table/states/recordTableFocusPositionComponentState';
-import { type TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
+import type { TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
 const mockClassList = {

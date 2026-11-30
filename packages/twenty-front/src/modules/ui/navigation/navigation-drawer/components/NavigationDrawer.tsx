@@ -1,13 +1,16 @@
-import { type ReactNode, useRef, useState } from 'react';
-
-import { useNavigationDrawerExpanded } from '@/ui/navigation/navigation-drawer/hooks/useNavigationDrawerExpanded';
-import { isResizablePanelDraggingState } from '@/ui/layout/resizable-panel/states/isResizablePanelDraggingState';
-import { ResizeHandle } from 'twenty-ui/primitives/layout';
 import { useLingui } from '@lingui/react/macro';
-import { getUiZoom } from '@/ui/theme/utils/getUiZoom';
-import { NAVIGATION_DRAWER_CONSTRAINTS } from '@/ui/navigation/navigation-drawer/constants/NavigationDrawerConstraints';
+import * as stylex from '@stylexjs/stylex';
+import { type ReactNode, useRef, useState } from 'react';
+import { ResizeHandle } from 'twenty-ui/primitives/layout';
+import { media } from 'twenty-ui/theme/constants.stylex';
+import { animationDuration, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { isResizablePanelDraggingState } from '@/ui/layout/resizable-panel/states/isResizablePanelDraggingState';
 import { NavigationDrawerWidthEffect } from '@/ui/navigation/components/NavigationDrawerWidthEffect';
 import { NAVIGATION_DRAWER_CLICK_OUTSIDE_ID } from '@/ui/navigation/navigation-drawer/constants/NavigationDrawerClickOutsideId';
+import { NAVIGATION_DRAWER_CONSTRAINTS } from '@/ui/navigation/navigation-drawer/constants/NavigationDrawerConstraints';
+import { useNavigationDrawerExpanded } from '@/ui/navigation/navigation-drawer/hooks/useNavigationDrawerExpanded';
+import { shouldFocusNavigationDrawerExpandButtonState } from '@/ui/navigation/navigation-drawer/states/shouldFocusNavigationDrawerExpandButtonState';
 import { isNavigationDrawerExpandedState } from '@/ui/navigation/states/isNavigationDrawerExpanded';
 import { navigationDrawerActiveTabState } from '@/ui/navigation/states/navigationDrawerActiveTabState';
 import { NAVIGATION_DRAWER_TABS } from '@/ui/navigation/states/navigationDrawerTabs';
@@ -15,13 +18,9 @@ import {
   NAVIGATION_DRAWER_WIDTH_VAR,
   navigationDrawerWidthState,
 } from '@/ui/navigation/states/navigationDrawerWidthState';
-import { shouldFocusNavigationDrawerExpandButtonState } from '@/ui/navigation/navigation-drawer/states/shouldFocusNavigationDrawerExpandButtonState';
-import { useIsMobile } from 'twenty-ui/utilities';
+import { getUiZoom } from '@/ui/theme/utils/getUiZoom';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import * as stylex from '@stylexjs/stylex';
-import { animationDuration, spacing } from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
 
 export type NavigationDrawerProps = {
   children?: ReactNode;

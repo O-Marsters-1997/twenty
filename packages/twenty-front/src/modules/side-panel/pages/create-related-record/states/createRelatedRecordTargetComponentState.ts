@@ -1,4 +1,4 @@
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 import { SidePanelPageComponentInstanceContext } from '@/side-panel/states/contexts/SidePanelPageComponentInstanceContext';
 import { createAtomComponentState } from '@/ui/utilities/state/jotai/utils/createAtomComponentState';
 

@@ -25,7 +25,7 @@
     padding: var(--t-spacing-1) var(--t-spacing-2);
   }
 
-  [data-advanced-text-editor][data-readonly='true'] .tiptap {
+  [data-advanced-text-editor][data-readonly="true"] .tiptap {
     color: var(--t-font-color-secondary);
   }
 

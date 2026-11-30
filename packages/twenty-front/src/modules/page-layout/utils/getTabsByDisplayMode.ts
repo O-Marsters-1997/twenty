@@ -1,4 +1,4 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import { sortTabsByPosition } from '@/page-layout/utils/sortTabsByPosition';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 

@@ -1,5 +1,5 @@
-import { type InputSchemaPropertyType } from 'twenty-shared/workflow';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { InputSchemaPropertyType } from 'twenty-shared/workflow';
 
 export const getStepItemIcon = ({
   itemType,

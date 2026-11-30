@@ -1,10 +1,9 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
+import { isDefined, normalizePartner } from 'twenty-shared/utils';
 import { partnerCookieState } from '@/auth/states/partnerCookieState';
 import { returnToPathState } from '@/auth/states/returnToPathState';
 import { isValidReturnToPath } from '@/auth/utils/isValidReturnToPath';
-import { useStore } from 'jotai';
-import { isDefined, normalizePartner } from 'twenty-shared/utils';
 
 export const useInitializeQueryParamState = () => {
   const store = useStore();

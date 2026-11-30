@@ -1,4 +1,4 @@
-import { type WorkflowActionType } from '@/workflow/types/Workflow';
+import type { WorkflowActionType } from '@/workflow/types/Workflow';
 import { FORM_ACTION } from '@/workflow/workflow-steps/workflow-actions/constants/actions/FormAction';
 import { SEND_CHAT_MESSAGE_ACTION } from '@/workflow/workflow-steps/workflow-actions/constants/actions/SendChatMessageAction';
 

@@ -1,7 +1,7 @@
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
 import { NumberFormat } from '@/localization/constants/NumberFormat';
 import { detectNumberFormat } from '@/localization/utils/detection/detectNumberFormat';
-import { type WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
+import type { WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
 import { WorkspaceMemberNumberFormatEnum } from '~/generated-metadata/graphql';
 
 export const getNumberFormatFromWorkspaceMember = (

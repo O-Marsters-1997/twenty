@@ -1,20 +1,13 @@
 import { t } from '@lingui/core/macro';
-import { type ReactNode } from 'react';
-
-import { NavigationDrawerCollapseButton } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerCollapseButton';
-
-import { useIsSettingsPage } from '@/navigation/hooks/useIsSettingsPage';
-import { useNavigationDrawerExpanded } from '@/ui/navigation/navigation-drawer/hooks/useNavigationDrawerExpanded';
-import { PAGE_ACTION_CONTAINER_CLICK_OUTSIDE_ID } from '@/ui/layout/page/constants/PageActionContainerClickOutsideId';
-import { layoutSize } from '@/ui/layout/constants/layout.stylex';
-import { useIsMobile } from 'twenty-ui/utilities';
+import * as stylex from '@stylexjs/stylex';
 import { AnimatePresence } from 'framer-motion';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { LightIconButton } from 'twenty-ui/components/input';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { type IconComponent, IconX } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
+import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   background,
   fontColor,
@@ -22,7 +15,12 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { useIsSettingsPage } from '@/navigation/hooks/useIsSettingsPage';
+import { layoutSize } from '@/ui/layout/constants/layout.stylex';
+import { PAGE_ACTION_CONTAINER_CLICK_OUTSIDE_ID } from '@/ui/layout/page/constants/PageActionContainerClickOutsideId';
+import { NavigationDrawerCollapseButton } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerCollapseButton';
+import { useNavigationDrawerExpanded } from '@/ui/navigation/navigation-drawer/hooks/useNavigationDrawerExpanded';
 
 const styles = stylex.create({
   topBarContainer: {

@@ -1,23 +1,23 @@
-import { FormCountryMultiSelectInput } from '@/object-record/record-field/ui/form-types/components/FormCountryMultiSelectInput';
-import { FormMultiSelectFieldInput } from '@/object-record/record-field/ui/form-types/components/FormMultiSelectFieldInput';
-import { FormNumberFieldInput } from '@/object-record/record-field/ui/form-types/components/FormNumberFieldInput';
-import { FormRelationToOneFieldInput } from '@/object-record/record-field/ui/form-types/components/FormRelationToOneFieldInput';
-import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
-import {
-  type FieldRelationToOneValue,
-  type FieldRelationValue,
-} from '@/object-record/record-field/ui/types/FieldMetadata';
-import { CURRENCIES } from '@/ui/input/components/internal/currency/constants/Currencies';
-import { WorkflowStepFilterContext } from '@/workflow/workflow-steps/filters/states/context/WorkflowStepFilterContext';
-import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
 import { useContext } from 'react';
 import {
   CoreObjectNameSingular,
   FieldActorSource,
   type StepFilter,
 } from 'twenty-shared/types';
-import { type SelectOption } from 'twenty-ui/primitives/input';
-import { type JsonValue } from 'type-fest';
+import type { SelectOption } from 'twenty-ui/primitives/input';
+import type { JsonValue } from 'type-fest';
+import { FormCountryMultiSelectInput } from '@/object-record/record-field/ui/form-types/components/FormCountryMultiSelectInput';
+import { FormMultiSelectFieldInput } from '@/object-record/record-field/ui/form-types/components/FormMultiSelectFieldInput';
+import { FormNumberFieldInput } from '@/object-record/record-field/ui/form-types/components/FormNumberFieldInput';
+import { FormRelationToOneFieldInput } from '@/object-record/record-field/ui/form-types/components/FormRelationToOneFieldInput';
+import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
+import type {
+  FieldRelationToOneValue,
+  FieldRelationValue,
+} from '@/object-record/record-field/ui/types/FieldMetadata';
+import { CURRENCIES } from '@/ui/input/components/internal/currency/constants/Currencies';
+import { WorkflowStepFilterContext } from '@/workflow/workflow-steps/filters/states/context/WorkflowStepFilterContext';
+import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
 
 const ACTOR_SOURCE_OPTIONS: SelectOption[] = Object.values(
   FieldActorSource,

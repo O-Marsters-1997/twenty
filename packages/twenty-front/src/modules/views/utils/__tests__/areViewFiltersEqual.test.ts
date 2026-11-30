@@ -1,6 +1,6 @@
-import { type ViewFilter } from '@/views/types/ViewFilter';
-import { areViewFiltersEqual } from '@/views/utils/areViewFiltersEqual';
 import { ViewFilterOperand } from 'twenty-shared/types';
+import type { ViewFilter } from '@/views/types/ViewFilter';
+import { areViewFiltersEqual } from '@/views/utils/areViewFiltersEqual';
 
 describe('areViewFiltersEqual', () => {
   const baseFilter: ViewFilter = {

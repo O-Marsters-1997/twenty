@@ -1,5 +1,5 @@
 import IconTwentyStarFilledRaw from '@assets/icons/twenty-star-filled.svg?react';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IconTwentyStarFilledProps = Pick<IconComponentProps, 'size' | 'stroke'>;

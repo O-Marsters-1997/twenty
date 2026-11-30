@@ -1,4 +1,4 @@
-import { type CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
+import type { CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
 import { groupCommandMenuItemsBySection } from '@/command-menu-item/utils/groupCommandMenuItemsBySection';
 import {
   CommandMenuItemAvailabilityType,

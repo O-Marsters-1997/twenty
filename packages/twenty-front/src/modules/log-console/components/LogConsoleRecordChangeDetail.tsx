@@ -1,4 +1,5 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useId } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 import { FieldMetadataType } from 'twenty-shared/types';
@@ -6,22 +7,20 @@ import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
 import { Section } from 'twenty-ui/components/layout';
 import { IconArrowUpRight, useIcons } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { EventFieldDiffValue } from '@/activities/timeline-activities/rows/main-object/components/EventFieldDiffValue';
 import { EventFieldDiffValueEffect } from '@/activities/timeline-activities/rows/main-object/components/EventFieldDiffValueEffect';
 import { EventRelationFieldDiffValues } from '@/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues';
+import { LogConsoleFieldRow } from '@/log-console/components/LogConsoleFieldRow';
 import { StyledLogConsoleFieldsCard } from '@/log-console/components/StyledLogConsoleFieldsCard';
 import { LOG_CONSOLE_RECORD_ACTIONS } from '@/log-console/constants/LogConsoleRecordActions';
 import { getLogConsoleRecordChangeFieldDiffs } from '@/log-console/utils/getLogConsoleRecordChangeFieldDiffs';
 import { isLogConsoleFieldValueEmpty } from '@/log-console/utils/isLogConsoleFieldValueEmpty';
 import { objectMetadataItemsByIdMapSelector } from '@/object-metadata/states/objectMetadataItemsByIdMapSelector';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { LogConsoleFieldRow } from '@/log-console/components/LogConsoleFieldRow';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   recordChange: {

@@ -1,16 +1,15 @@
-import { useCallback } from 'react';
-
-import { type FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
-import { usePerformViewEntityApiPersistOperation } from '@/views/hooks/internal/usePerformViewEntityApiPersistOperation';
 import { useMutation } from '@apollo/client/react';
 import { isNonEmptyArray } from '@sniptt/guards';
+import { useCallback } from 'react';
 import { CrudOperationType } from 'twenty-shared/types';
+import type { FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import { usePerformViewEntityApiPersistOperation } from '@/views/hooks/internal/usePerformViewEntityApiPersistOperation';
 import {
-  type CreateManyViewGroupsMutationVariables,
-  type UpdateManyViewGroupsMutationVariables,
   CreateManyViewGroupsDocument,
+  type CreateManyViewGroupsMutationVariables,
   UpdateManyViewGroupsDocument,
+  type UpdateManyViewGroupsMutationVariables,
 } from '~/generated-metadata/graphql';
 
 export const usePerformViewGroupApiPersist = () => {

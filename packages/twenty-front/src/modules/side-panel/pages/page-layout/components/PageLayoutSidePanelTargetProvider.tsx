@@ -1,7 +1,7 @@
-import { PageLayoutSidePanelTargetContext } from '@/side-panel/pages/page-layout/contexts/PageLayoutSidePanelTargetContext';
-import { type TargetRecordIdentifier } from '@/ui/layout/contexts/TargetRecordIdentifier';
 import { type ReactNode, useMemo } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { PageLayoutSidePanelTargetContext } from '@/side-panel/pages/page-layout/contexts/PageLayoutSidePanelTargetContext';
+import type { TargetRecordIdentifier } from '@/ui/layout/contexts/TargetRecordIdentifier';
 
 type PageLayoutSidePanelTargetProviderProps = {
   pageLayoutId: string;

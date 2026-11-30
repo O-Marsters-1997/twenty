@@ -1,9 +1,8 @@
-import { useEffect } from 'react';
-
-import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { useStore } from 'jotai';
+import { useEffect } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
 
 export const RecordShowPageResourceEffect = ({

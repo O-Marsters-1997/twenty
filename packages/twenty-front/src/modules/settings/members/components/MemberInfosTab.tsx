@@ -1,16 +1,15 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
+import { Section } from 'twenty-ui/components/layout';
+import { Button } from 'twenty-ui/primitives/input';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { MemberEmailField } from '@/settings/members/components/MemberEmailField';
 import { MemberNameFields } from '@/settings/members/components/MemberNameFields';
 import { MemberTwoFactorAuthenticationRecoverySection } from '@/settings/members/components/MemberTwoFactorAuthenticationRecoverySection';
 import { WorkspaceMemberPictureUploader } from '@/settings/workspace-member/components/WorkspaceMemberPictureUploader';
-import { type WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
-import { t } from '@lingui/core/macro';
-import { isDefined } from 'twenty-shared/utils';
-import { Section } from 'twenty-ui/components/layout';
-import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
 
 type MemberInfosTabProps = {
   member: WorkspaceMember;

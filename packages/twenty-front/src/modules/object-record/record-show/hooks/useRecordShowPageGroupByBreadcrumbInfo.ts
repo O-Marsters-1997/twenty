@@ -1,3 +1,5 @@
+import { useContext } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { PreComputedChipGeneratorsContext } from '@/object-metadata/contexts/PreComputedChipGeneratorsContext';
 import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
 import { getFieldMetadataItemGqlFieldName } from '@/object-metadata/utils/getFieldMetadataItemGqlFieldName';
@@ -5,8 +7,6 @@ import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRel
 import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
 import { getRecordGroupByValueLabel } from '@/object-record/record-show/utils/getRecordGroupByValueLabel';
 import { useGetCurrentViewOnly } from '@/views/hooks/useGetCurrentViewOnly';
-import { useContext } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useRecordShowPageGroupByBreadcrumbInfo = ({
   objectNameSingular,

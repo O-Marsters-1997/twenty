@@ -5,8 +5,8 @@ import { AlertDialogBody } from './internal/AlertDialogBody';
 import { AlertDialogDescription } from './internal/AlertDialogDescription';
 import { AlertDialogFooter } from './internal/AlertDialogFooter';
 import { AlertDialogHeader } from './internal/AlertDialogHeader';
-import { AlertDialogPortal } from './internal/AlertDialogPortal';
 import { AlertDialogPopup } from './internal/AlertDialogPopup';
+import { AlertDialogPortal } from './internal/AlertDialogPortal';
 import { AlertDialogTitle } from './internal/AlertDialogTitle';
 import { AlertDialogViewport } from './internal/AlertDialogViewport';
 

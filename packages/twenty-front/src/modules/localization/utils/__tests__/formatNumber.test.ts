@@ -1,5 +1,5 @@
-import { formatNumber } from '@/localization/utils/formatNumber';
 import { NumberFormat } from '@/localization/constants/NumberFormat';
+import { formatNumber } from '@/localization/utils/formatNumber';
 
 describe('formatNumber', () => {
   describe('with Infinity', () => {

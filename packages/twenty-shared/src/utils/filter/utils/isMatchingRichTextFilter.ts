@@ -1,4 +1,4 @@
-import { type RichTextFilter } from '@/types';
+import type { RichTextFilter } from '@/types';
 import { convertLikePatternToRegexOrThrow } from '@/utils/filter/utils/convertLikePatternToRegexOrThrow';
 import { isDefined } from '@/utils/validation/isDefined';
 

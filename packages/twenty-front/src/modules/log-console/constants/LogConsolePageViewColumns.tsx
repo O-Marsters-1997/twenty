@@ -2,7 +2,7 @@ import { msg } from '@lingui/core/macro';
 
 import { LogConsoleMemberCell } from '@/log-console/components/LogConsoleMemberCell';
 import { LOG_CONSOLE_TIME_COLUMN } from '@/log-console/constants/LogConsoleTimeColumn';
-import { type LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
+import type { LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
 import { SettingsTableTextCell } from '@/settings/components/SettingsTableTextCell';
 
 const SESSION_ID_DISPLAYED_LENGTH = 8;

@@ -1,5 +1,5 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 import { getRecordFilterTypeAndLabelFromFieldMetadata } from '@/object-record/record-filter/utils/getRecordFilterTypeAndLabelFromFieldMetadata';
 
 // Persisted record filters carry a denormalized type and label that can be

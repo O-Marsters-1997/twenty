@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import {
-  mkdtempSync,
   mkdirSync,
+  mkdtempSync,
   readFileSync,
   rmSync,
   writeFileSync,
@@ -34,7 +34,6 @@ const createFixture = () => {
     mkdirSync(path.join(packageRoot, 'src', directory), { recursive: true });
   }
 
-  writeFileSync(path.join(root, '.prettierrc'), '{}');
   writeFileSync(path.join(packageRoot, 'package.json'), '{}');
   writeFileSync(
     path.join(packageRoot, 'src/utilities/support.ts'),

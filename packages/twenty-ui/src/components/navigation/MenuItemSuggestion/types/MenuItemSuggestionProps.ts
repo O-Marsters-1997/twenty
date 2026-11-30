@@ -1,7 +1,7 @@
-import { type StyleXStyles } from '@stylexjs/stylex';
+import type { StyleXStyles } from '@stylexjs/stylex';
 
-import { type IconComponent } from '@ui/icon';
-import { type MouseEvent } from 'react';
+import type { IconComponent } from '@ui/icon';
+import type { MouseEvent } from 'react';
 
 export type MenuItemSuggestionProps = {
   LeftIcon?: IconComponent | null;

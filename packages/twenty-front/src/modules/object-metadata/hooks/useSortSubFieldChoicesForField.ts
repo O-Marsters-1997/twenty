@@ -1,17 +1,17 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { useLingui } from '@lingui/react/macro';
 import { ALLOWED_FULL_NAME_SORT_SUBFIELDS } from 'twenty-shared/constants';
-import {
-  type AllowedAddressSubField,
-  type AllowedFullNameSortSubField,
-  type FieldMetadataSettingsMapping,
+import type {
+  AllowedAddressSubField,
+  AllowedFullNameSortSubField,
+  FieldMetadataSettingsMapping,
 } from 'twenty-shared/types';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
 import {
   getEnabledAddressSubFields,
   resolveAddressSortSubField,
   resolvePrimaryFullNameSortSubField,
 } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 export type SortSubFieldChoice = {
   value: string;

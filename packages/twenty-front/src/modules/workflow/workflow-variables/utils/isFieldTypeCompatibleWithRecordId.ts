@@ -1,4 +1,4 @@
-import { type InputSchemaPropertyType } from 'twenty-shared/workflow';
+import type { InputSchemaPropertyType } from 'twenty-shared/workflow';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 export const isFieldTypeCompatibleWithRecordId = (

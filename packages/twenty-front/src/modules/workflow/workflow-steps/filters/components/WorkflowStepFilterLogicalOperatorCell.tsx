@@ -1,15 +1,14 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useContext, useMemo } from 'react';
+import { type StepFilterGroup, StepLogicalOperator } from 'twenty-shared/types';
+import { capitalize, isDefined } from 'twenty-shared/utils';
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { DEFAULT_ADVANCED_FILTER_DROPDOWN_SIDE_OFFSET } from '@/object-record/advanced-filter/constants/DefaultAdvancedFilterDropdownSideOffset';
 import { Select } from '@/ui/input/components/Select';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
 import { useUpsertStepFilterSettings } from '@/workflow/workflow-steps/filters/hooks/useUpsertStepFilterSettings';
 import { WorkflowStepFilterContext } from '@/workflow/workflow-steps/filters/states/context/WorkflowStepFilterContext';
-
-import { useLingui } from '@lingui/react/macro';
-import { useContext, useMemo } from 'react';
-import { StepLogicalOperator, type StepFilterGroup } from 'twenty-shared/types';
-import { capitalize, isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
-import { spacing, fontColor } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   text: {

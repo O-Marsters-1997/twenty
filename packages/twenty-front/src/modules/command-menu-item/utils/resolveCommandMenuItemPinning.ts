@@ -1,7 +1,7 @@
-import { type CommandMenuContextApi } from 'twenty-shared/types';
+import type { CommandMenuContextApi } from 'twenty-shared/types';
 import { evaluateConditionalAvailabilityExpression } from 'twenty-shared/utils';
 
-import { type CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
+import type { CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
 
 type PinnableCommandMenuItem = Pick<
   CommandMenuItemFieldsFragment,

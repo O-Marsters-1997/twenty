@@ -1,7 +1,7 @@
 import type { MessageDescriptor } from '@lingui/core';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 
-import { type AgentChatPrepromptMode } from '@/ai/states/agentChatPrepromptState';
+import type { AgentChatPrepromptMode } from '@/ai/states/agentChatPrepromptState';
 
 export type SuggestedPrompt = {
   id: string;

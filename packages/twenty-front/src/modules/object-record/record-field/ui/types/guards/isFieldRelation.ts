@@ -1,10 +1,9 @@
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldMetadata,
-  type FieldRelationMetadata,
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldMetadata,
+  FieldRelationMetadata,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 export const isFieldRelation = (
   field: Pick<FieldDefinition<FieldMetadata>, 'type'>,

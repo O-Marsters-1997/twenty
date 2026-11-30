@@ -1,14 +1,14 @@
+import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 import { useCurrentRecordGroupId } from '@/object-record/record-group/hooks/useCurrentRecordGroupId';
 import { useShouldHideRecordGroup } from '@/object-record/record-group/hooks/useShouldHideRecordGroup';
+import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
 import { useRecordIndexTableQuery } from '@/object-record/record-index/hooks/useRecordIndexTableQuery';
 import { RecordListRecordGroupSection } from '@/object-record/record-list/components/RecordListRecordGroupSection';
 import { RecordListRecords } from '@/object-record/record-list/components/RecordListRecords';
 import { RecordListRecordsEffect } from '@/object-record/record-list/components/RecordListRecordsEffect';
-import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
 import { isRecordListGroupSectionToggledComponentState } from '@/object-record/record-list/states/isRecordListGroupSectionToggledComponentState';
 import { useAtomComponentFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateValue';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   section: {

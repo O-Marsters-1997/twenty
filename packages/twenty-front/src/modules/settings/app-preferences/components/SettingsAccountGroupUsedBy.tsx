@@ -1,16 +1,16 @@
-import { AppChip } from '@/applications/components/AppChip';
-import { getApplicationDisplayName } from '@/applications/utils/getApplicationDisplayName';
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { type ConnectedAccountGroup } from '@/settings/app-preferences/types/ConnectedAccountGroup';
-import { getNativeAccountAppsUsingAccount } from '@/settings/app-preferences/utils/getNativeAccountAppsUsingAccount';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useLingui } from '@lingui/react/macro';
-import { type ReactNode } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { AppChip } from '@/applications/components/AppChip';
+import { getApplicationDisplayName } from '@/applications/utils/getApplicationDisplayName';
+import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import type { ConnectedAccountGroup } from '@/settings/app-preferences/types/ConnectedAccountGroup';
+import { getNativeAccountAppsUsingAccount } from '@/settings/app-preferences/utils/getNativeAccountAppsUsingAccount';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({
   usedBy: {
@@ -42,11 +42,13 @@ export const SettingsAccountGroupUsedBy = ({
 
   const nativeUsages = getNativeAccountAppsUsingAccount(
     group.nativeAccount,
-  ).map((app): Usage => ({
-    key: app.id,
-    title: t(app.name),
-    icon: <app.Icon size={theme.icon.size.md} />,
-  }));
+  ).map(
+    (app): Usage => ({
+      key: app.id,
+      title: t(app.name),
+      icon: <app.Icon size={theme.icon.size.md} />,
+    }),
+  );
 
   const applicationIds = new Set(
     group.appAccounts.map((account) => account.applicationId).filter(isDefined),

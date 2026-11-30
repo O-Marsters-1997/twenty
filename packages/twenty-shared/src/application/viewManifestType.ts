@@ -1,14 +1,14 @@
-import { type SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
-import {
-  type AggregateOperations,
-  type ViewCalendarLayout,
-  type ViewFilterGroupLogicalOperator,
-  type ViewFilterOperand,
-  type ViewKey,
-  type ViewOpenRecordIn,
-  type ViewSortDirection,
-  type ViewType,
-  type ViewVisibility,
+import type { SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
+import type {
+  AggregateOperations,
+  ViewCalendarLayout,
+  ViewFilterGroupLogicalOperator,
+  ViewFilterOperand,
+  ViewKey,
+  ViewOpenRecordIn,
+  ViewSortDirection,
+  ViewType,
+  ViewVisibility,
 } from '@/types';
 
 export type ViewManifestFilterValue =

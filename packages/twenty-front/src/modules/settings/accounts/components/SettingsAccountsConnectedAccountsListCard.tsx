@@ -1,18 +1,16 @@
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { SettingsPath } from 'twenty-shared/types';
+import { Section } from 'twenty-ui/components/layout';
+import { IconPlus } from 'twenty-ui/icon';
+import { Button } from 'twenty-ui/primitives/input';
+import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 import { SettingsAccountsListEmptyStateCard } from '@/settings/accounts/components/SettingsAccountsListEmptyStateCard';
 import { SettingsConnectedAccountsTableHeader } from '@/settings/accounts/components/SettingsConnectedAccountsTableHeader';
 import { SettingsConnectedAccountsTableRow } from '@/settings/components/SettingsConnectedAccountsTableRow';
 import { Table } from '@/ui/layout/table/components/Table';
-import { SettingsPath } from 'twenty-shared/types';
-
-import { useLingui } from '@lingui/react/macro';
-import { Section } from 'twenty-ui/components/layout';
-import { IconPlus } from 'twenty-ui/icon';
-
-import { Button } from 'twenty-ui/primitives/input';
 import { useNavigateSettings } from '~/hooks/useNavigateSettings';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   tableRows: {

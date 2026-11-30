@@ -1,13 +1,12 @@
 import gql from 'graphql-tag';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { mapObjectMetadataToGraphQLQuery } from '@/object-metadata/utils/mapObjectMetadataToGraphQLQuery';
-import {
-  type ObjectPermissions,
-  type QueryCursorDirection,
-  type RecordGqlFields,
+import type {
+  ObjectPermissions,
+  QueryCursorDirection,
+  RecordGqlFields,
 } from 'twenty-shared/types';
 import { capitalize } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { mapObjectMetadataToGraphQLQuery } from '@/object-metadata/utils/mapObjectMetadataToGraphQLQuery';
 
 export const generateFindManyRecordsQuery = ({
   objectMetadataItem,

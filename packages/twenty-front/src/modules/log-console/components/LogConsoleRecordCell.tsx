@@ -11,7 +11,7 @@ import { getObjectRecordIdentifier } from '@/object-metadata/utils/getObjectReco
 import { SettingsTableTextCell } from '@/settings/components/SettingsTableTextCell';
 import { AvatarOrIcon } from '@/ui/field/display/components/internal/AvatarOrIcon/AvatarOrIcon';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 type LogConsoleRecordCellProps = {

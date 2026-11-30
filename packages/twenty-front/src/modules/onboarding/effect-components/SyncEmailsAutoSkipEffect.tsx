@@ -1,5 +1,5 @@
-import { useSkipSyncEmailOnboardingStep } from '@/onboarding/hooks/useSkipSyncEmailOnboardingStep';
 import { useEffect, useRef } from 'react';
+import { useSkipSyncEmailOnboardingStep } from '@/onboarding/hooks/useSkipSyncEmailOnboardingStep';
 
 type SyncEmailsAutoSkipEffectProps = {
   onError: () => void;
@@ -10,7 +10,6 @@ export const SyncEmailsAutoSkipEffect = ({
 }: SyncEmailsAutoSkipEffectProps) => {
   const skipSyncEmailOnboardingStep = useSkipSyncEmailOnboardingStep();
 
-  // oxlint-disable-next-line twenty/no-state-useref
   const hasSkippedRef = useRef(false);
 
   useEffect(() => {

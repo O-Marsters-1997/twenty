@@ -1,7 +1,7 @@
-import { type RecordGqlFields } from 'twenty-shared/types';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { isObject } from '@sniptt/guards';
+import type { RecordGqlFields } from 'twenty-shared/types';
 import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 export const filterRecordOnGqlFields = ({
   record,
   recordGqlFields,

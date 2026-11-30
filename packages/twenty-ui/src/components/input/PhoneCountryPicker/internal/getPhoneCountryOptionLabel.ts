@@ -1,4 +1,4 @@
-import { type PhoneCountryOption } from '../types/PhoneCountryOption';
+import type { PhoneCountryOption } from '../types/PhoneCountryOption';
 
 export const getPhoneCountryOptionLabel = ({
   label,

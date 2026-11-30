@@ -1,4 +1,4 @@
-import { type DropdownTriggerProps } from '@ui/components/navigation/Dropdown/types/DropdownTriggerProps';
+import type { DropdownTriggerProps } from '@ui/components/navigation/Dropdown/types/DropdownTriggerProps';
 
 export type CurrencyPickerTriggerProps = Omit<
   DropdownTriggerProps,

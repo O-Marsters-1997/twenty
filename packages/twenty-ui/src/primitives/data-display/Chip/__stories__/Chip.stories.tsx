@@ -1,21 +1,19 @@
-import { expect, fn, userEvent, within } from 'storybook/test';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconUser, IconX } from '@ui/icon';
 import { Avatar } from '@ui/primitives/data-display/Avatar/Avatar';
+import { Chip } from '@ui/primitives/data-display/Chip/Chip';
+import type { ChipSize } from '@ui/primitives/data-display/Chip/types/ChipSize';
+import type { ChipVariant } from '@ui/primitives/data-display/Chip/types/ChipVariant';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Text } from '@ui/primitives/typography/Text/Text';
-import { isDefined } from '@ui/utilities/utils/isDefined';
-
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
-
-import { Chip } from '@ui/primitives/data-display/Chip/Chip';
-import { type ChipSize } from '@ui/primitives/data-display/Chip/types/ChipSize';
-import { type ChipVariant } from '@ui/primitives/data-display/Chip/types/ChipVariant';
+import { isDefined } from '@ui/utilities/utils/isDefined';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 const meta: Meta<typeof Chip> = {
   title: 'UI/Data Display/Chip',

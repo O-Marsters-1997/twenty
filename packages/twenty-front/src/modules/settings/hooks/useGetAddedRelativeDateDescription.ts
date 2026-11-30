@@ -1,6 +1,6 @@
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useLingui } from '@lingui/react/macro';
 import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { beautifyPastDateRelativeToNow } from '~/utils/date-utils';
 
 export const useGetAddedRelativeDateDescription = () => {

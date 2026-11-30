@@ -1,14 +1,13 @@
 import { useState } from 'react';
-
+import { MessageParticipantRole } from 'twenty-shared/types';
+import { isFieldValueRestricted } from 'twenty-shared/utils';
 import { EmailThreadMessageBody } from '@/activities/emails/components/EmailThreadMessageBody';
 import { EmailThreadMessageBodyPreview } from '@/activities/emails/components/EmailThreadMessageBodyPreview';
 import { EmailThreadMessageLayout } from '@/activities/emails/components/EmailThreadMessageLayout';
 import { EmailThreadMessageReceivers } from '@/activities/emails/components/EmailThreadMessageReceivers';
 import { EmailThreadMessageSender } from '@/activities/emails/components/EmailThreadMessageSender';
 import { EmailThreadNotShared } from '@/activities/emails/components/EmailThreadNotShared';
-import { type EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
-import { MessageParticipantRole } from 'twenty-shared/types';
-import { isFieldValueRestricted } from 'twenty-shared/utils';
+import type { EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
 import { MessageChannelVisibility } from '~/generated/graphql';
 
 type EmailThreadMessageProps = {

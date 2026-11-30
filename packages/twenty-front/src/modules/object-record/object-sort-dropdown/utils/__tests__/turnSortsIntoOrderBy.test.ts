@@ -1,14 +1,14 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EachTestingContext } from 'twenty-shared/testing';
 import {
   MetadataReadability,
-  type RecordGqlOperationOrderBy,
   ObjectOpenRecordIn,
   ObjectSharingReach,
+  type RecordGqlOperationOrderBy,
 } from 'twenty-shared/types';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { turnSortsIntoOrderBy } from '@/object-record/object-sort-dropdown/utils/turnSortsIntoOrderBy';
-import { type RecordSort } from '@/object-record/record-sort/types/RecordSort';
-import { type EachTestingContext } from 'twenty-shared/testing';
+import type { RecordSort } from '@/object-record/record-sort/types/RecordSort';
 import {
   FieldMetadataType,
   MetadataWritability,

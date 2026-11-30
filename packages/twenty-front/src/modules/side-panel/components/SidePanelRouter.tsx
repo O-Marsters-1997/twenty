@@ -1,5 +1,11 @@
-import { CommandMenuItemContainerType } from '@/command-menu-item/types/CommandMenuItemContainerType';
+import * as stylex from '@stylexjs/stylex';
+import { motion } from 'framer-motion';
+import React, { useMemo, useState } from 'react';
+import { SidePanelPages } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { useTheme } from 'twenty-ui/theme';
 import { CommandMenuContextProvider } from '@/command-menu-item/contexts/CommandMenuContextProvider';
+import { CommandMenuItemContainerType } from '@/command-menu-item/types/CommandMenuItemContainerType';
 import { SidePanelContainer } from '@/side-panel/components/SidePanelContainer';
 import { SidePanelSubPageRouter } from '@/side-panel/components/SidePanelSubPageRouter';
 import { SidePanelTopBar } from '@/side-panel/components/SidePanelTopBar';
@@ -10,12 +16,6 @@ import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavi
 import { WorkspaceSurfaceContext } from '@/ui/layout/contexts/WorkspaceSurfaceContext';
 import { WorkspaceSurfaceHeaderPortalContext } from '@/ui/layout/contexts/WorkspaceSurfaceHeaderPortalContext';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { motion } from 'framer-motion';
-import React, { useMemo, useState } from 'react';
-import { SidePanelPages } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   sidePanelContent: {

@@ -1,5 +1,5 @@
-import { type AvatarShape } from 'twenty-ui/primitives/data-display';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
+import type { AvatarShape } from 'twenty-ui/primitives/data-display';
 
 export type SelectableItem<T = object> = T & {
   id: string;

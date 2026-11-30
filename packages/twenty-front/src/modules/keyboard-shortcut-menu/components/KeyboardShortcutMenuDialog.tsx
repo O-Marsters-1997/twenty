@@ -1,8 +1,7 @@
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { IconButton } from 'twenty-ui/components/input';
 import { IconX } from 'twenty-ui/icon';
-import { useIsMobile } from 'twenty-ui/utilities';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -13,6 +12,7 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
 
 const styles = stylex.create({
   heading: {

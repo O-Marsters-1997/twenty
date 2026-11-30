@@ -1,10 +1,10 @@
 import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 import { LINE_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-line-chart/constants/LineChartConstants';
-import { type LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
+import type { LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
 import { getLineChartAxisBottomConfig } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/getLineChartAxisBottomConfig';
 import { getLineChartAxisLeftConfig } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/getLineChartAxisLeftConfig';
-import { type ChartAxisTheme } from '@/page-layout/widgets/graph/types/ChartAxisTheme';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { ChartAxisTheme } from '@/page-layout/widgets/graph/types/ChartAxisTheme';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { computeBottomLegendOffsetFromText } from '@/page-layout/widgets/graph/utils/computeBottomLegendOffsetFromText';
 import { computeChartMargins } from '@/page-layout/widgets/graph/utils/computeChartMargins';
 import { computeValueTickValues } from '@/page-layout/widgets/graph/utils/computeValueTickValues';

@@ -1,5 +1,5 @@
 import { act, renderHook, waitFor } from '@testing-library/react';
-import { type EmailAttachment } from 'twenty-shared/types';
+import type { EmailAttachment } from 'twenty-shared/types';
 
 import { useAttachEmailFiles } from '@/activities/emails/hooks/useAttachEmailFiles';
 import { useUploadEmailAttachment } from '@/activities/emails/hooks/useUploadEmailAttachment';

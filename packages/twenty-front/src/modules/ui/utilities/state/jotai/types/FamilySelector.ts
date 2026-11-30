@@ -1,4 +1,4 @@
-import { type Atom } from 'jotai';
+import type { Atom } from 'jotai';
 
 export type FamilySelector<ValueType, FamilyKey> = {
   type: 'FamilySelector';

@@ -5,8 +5,8 @@ import { atom, Provider as JotaiProvider } from 'jotai';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
 
 import { NavigationDrawerAiChatContent } from '@/ai/components/NavigationDrawerAiChatContent';
-import { type AgentChatThreadListItem } from '@/ai/types/AgentChatThreadListItem';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadListItem } from '@/ai/types/AgentChatThreadListItem';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import {
   jotaiStore,
   resetJotaiStore,

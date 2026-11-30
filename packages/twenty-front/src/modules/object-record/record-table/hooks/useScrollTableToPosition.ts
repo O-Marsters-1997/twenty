@@ -1,6 +1,6 @@
-import { useScrollWrapperHTMLElement } from '@/ui/utilities/scroll/hooks/useScrollWrapperHTMLElement';
 import { useCallback } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { useScrollWrapperHTMLElement } from '@/ui/utilities/scroll/hooks/useScrollWrapperHTMLElement';
 
 export const useScrollTableToPosition = () => {
   const { getScrollWrapperElement } = useScrollWrapperHTMLElement();

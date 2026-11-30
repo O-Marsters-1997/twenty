@@ -1,34 +1,32 @@
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
-import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
-import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
-import { VariableChipStandalone } from '@/object-record/record-field/ui/form-types/components/VariableChipStandalone';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import { Field } from 'twenty-ui/primitives/input';
-import { DatePicker } from '@/ui/input/components/internal/date/components/DatePicker';
-import { DatePickerInput } from '@/ui/input/components/internal/date/components/DatePickerInput';
-import { useIsDatePickerDropdownOpen } from '@/ui/input/components/internal/date/hooks/useIsDatePickerDropdownOpen';
-import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
-import { type FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
-
-import { OverlayContainer } from '@/ui/layout/overlay/components/OverlayContainer';
-import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
-import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
-
-import { isStandaloneVariableString } from 'twenty-shared/workflow';
 import {
-  FloatingPortal,
   autoUpdate,
+  FloatingPortal,
   flip,
   offset,
   useFloating,
 } from '@floating-ui/react';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import * as stylex from '@stylexjs/stylex';
 import { useId, useRef, useState } from 'react';
 import { Temporal } from 'temporal-polyfill';
 import { Key } from 'ts-key-enum';
+import type { Nullable } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-import { type Nullable } from 'twenty-shared/types';
-import * as stylex from '@stylexjs/stylex';
+import { isStandaloneVariableString } from 'twenty-shared/workflow';
+import { Field } from 'twenty-ui/primitives/input';
+import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
+import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
+import { VariableChipStandalone } from '@/object-record/record-field/ui/form-types/components/VariableChipStandalone';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import { DatePicker } from '@/ui/input/components/internal/date/components/DatePicker';
+import { DatePickerInput } from '@/ui/input/components/internal/date/components/DatePickerInput';
+import { useIsDatePickerDropdownOpen } from '@/ui/input/components/internal/date/hooks/useIsDatePickerDropdownOpen';
+import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
+import type { FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
+import { OverlayContainer } from '@/ui/layout/overlay/components/OverlayContainer';
+import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
+import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
 import './FormDateFieldInput.css';
 
 const FORM_DATE_FIELD_PICKER_CLICK_OUTSIDE_ID =

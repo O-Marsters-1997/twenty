@@ -1,13 +1,13 @@
-import { type GraphWidgetLegendItem } from '@/page-layout/widgets/graph/components/GraphWidgetLegend';
-import { type BarChartEnrichedKey } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartEnrichedKey';
-import { type BarChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSeries';
+import { useMemo } from 'react';
+import type { GraphWidgetLegendItem } from '@/page-layout/widgets/graph/components/GraphWidgetLegend';
+import type { BarChartEnrichedKey } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartEnrichedKey';
+import type { BarChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSeries';
 import { graphWidgetHiddenLegendIdsComponentState } from '@/page-layout/widgets/graph/states/graphWidgetHiddenLegendIdsComponentState';
-import { type GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
-import { type GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
+import type { GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
+import type { GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
 import { buildAlphabeticalRankByKey } from '@/page-layout/widgets/graph/utils/buildAlphabeticalRankByKey';
 import { getColorScheme } from '@/page-layout/widgets/graph/utils/getColorScheme';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { useMemo } from 'react';
 
 type UseBarChartDataProps = {
   keys: string[];

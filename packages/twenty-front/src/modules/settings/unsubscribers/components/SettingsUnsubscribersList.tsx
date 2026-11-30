@@ -1,8 +1,11 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { SearchInput } from 'twenty-ui/components/input';
+import { Status } from 'twenty-ui/primitives/data-display';
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useDebounce } from 'use-debounce';
-
 import { useUnsubscribeTopics } from '@/activities/emails/hooks/useUnsubscribeTopics';
 import { SettingsEmptyPlaceholder } from '@/settings/components/SettingsEmptyPlaceholder';
 import { SettingsPaginationControls } from '@/settings/components/SettingsPaginationControls';
@@ -13,15 +16,11 @@ import { MESSAGE_SUPPRESSIONS_PAGE_SIZE } from '@/settings/unsubscribers/constan
 import { SETTINGS_UNSUBSCRIBERS_ALL_FILTER } from '@/settings/unsubscribers/constants/SettingsUnsubscribersAllFilter';
 import { useMessageSuppressions } from '@/settings/unsubscribers/hooks/useMessageSuppressions';
 import { getMessageSuppressionReasonBadge } from '@/settings/unsubscribers/utils/getMessageSuppressionReasonBadge';
-import { SearchInput } from 'twenty-ui/components/input';
-import { Status } from 'twenty-ui/primitives/data-display';
 import {
   MessageSuppressionReason,
   type MessageSuppressionsQuery,
 } from '~/generated-metadata/graphql';
 import { formatToHumanReadableDate } from '~/utils/date-utils';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   emailAddress: {

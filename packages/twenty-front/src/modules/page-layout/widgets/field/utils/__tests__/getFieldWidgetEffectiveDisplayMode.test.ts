@@ -1,4 +1,4 @@
-import { type FieldConfiguration } from '@/page-layout/types/FieldConfiguration';
+import type { FieldConfiguration } from '@/page-layout/types/FieldConfiguration';
 import { getFieldWidgetEffectiveDisplayMode } from '@/page-layout/widgets/field/utils/getFieldWidgetEffectiveDisplayMode';
 import {
   FieldDisplayMode,

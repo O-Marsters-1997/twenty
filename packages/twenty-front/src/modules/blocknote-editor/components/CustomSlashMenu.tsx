@@ -1,17 +1,16 @@
 import { useBlockNoteEditor } from '@blocknote/react';
 import { autoUpdate, flip, offset, useFloating } from '@floating-ui/react';
+import * as stylex from '@stylexjs/stylex';
 import { motion } from 'framer-motion';
 import { createPortal } from 'react-dom';
-
-import { SLASH_MENU_DROPDOWN_CLICK_OUTSIDE_ID } from '@/ui/input/constants/SlashMenuDropdownClickOutsideId';
-import { SLASH_MENU_LIST_ID } from '@/ui/input/constants/SlashMenuListId';
 import { CustomSlashMenuListItem } from '@/blocknote-editor/components/CustomSlashMenuListItem';
 import { CustomSlashMenuSelectedIndexSyncEffect } from '@/blocknote-editor/components/CustomSlashMenuSelectedIndexSyncEffect';
 import type { CustomSlashMenuProps } from '@/blocknote-editor/types/SuggestionMenuItems';
-import { OverlayMenuList } from '@/ui/layout/overlay/components/OverlayMenuList';
+import { SLASH_MENU_DROPDOWN_CLICK_OUTSIDE_ID } from '@/ui/input/constants/SlashMenuDropdownClickOutsideId';
+import { SLASH_MENU_LIST_ID } from '@/ui/input/constants/SlashMenuListId';
 import { OverlayContainer } from '@/ui/layout/overlay/components/OverlayContainer';
+import { OverlayMenuList } from '@/ui/layout/overlay/components/OverlayMenuList';
 import { SelectableList } from '@/ui/layout/selectable-list/components/SelectableList';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   container: {

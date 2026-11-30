@@ -1,11 +1,10 @@
-import { useState } from 'react';
-
 import { useToast } from '@ui/components/feedback/Toast/hooks/useToast';
 import { IconBell, IconSquareRoundedCheck } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Text } from '@ui/primitives/typography/Text/Text';
+import { useState } from 'react';
 
-import { type ToasterUpdateExampleProps } from './ToasterUpdateExampleProps';
+import type { ToasterUpdateExampleProps } from './ToasterUpdateExampleProps';
 
 export const ToastUpdateControls = ({
   onAction,

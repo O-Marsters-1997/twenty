@@ -1,13 +1,13 @@
 import { useLingui } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
 import {
-  spacing,
   borderColor,
   borderRadius,
+  font,
   fontColor,
   fontSize,
   fontWeight,
-  font,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

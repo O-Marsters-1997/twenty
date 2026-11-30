@@ -1,5 +1,5 @@
-import { MAIN_CONTEXT_STORE_INSTANCE_ID } from '@/context-store/constants/MainContextStoreInstanceId';
 import { createContext } from 'react';
+import { MAIN_CONTEXT_STORE_INSTANCE_ID } from '@/context-store/constants/MainContextStoreInstanceId';
 
 export type WorkspaceSurfaceContextValue = {
   type: 'main' | 'side-panel';

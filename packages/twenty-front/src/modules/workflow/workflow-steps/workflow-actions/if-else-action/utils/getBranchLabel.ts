@@ -1,7 +1,7 @@
-import { type MessageDescriptor } from '@lingui/core';
+import type { MessageDescriptor } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
-import { type StepIfElseBranch } from 'twenty-shared/workflow';
 import { isDefined } from 'twenty-shared/utils';
+import type { StepIfElseBranch } from 'twenty-shared/workflow';
 
 export const getBranchLabel = ({
   branchIndex,

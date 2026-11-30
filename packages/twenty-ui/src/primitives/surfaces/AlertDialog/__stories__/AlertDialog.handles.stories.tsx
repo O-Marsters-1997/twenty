@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '@ui/primitives/input/Button/Button';
+import { ComponentDecorator } from '@ui/testing';
 import { useRef, useState } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-import { ComponentDecorator } from '@ui/testing';
-
 import { AlertDialog } from '../AlertDialog';
-import { type AlertDialogRootActions } from '../types/AlertDialogRootActions';
-import { type AlertDialogRootProps } from '../types/AlertDialogRootProps';
+import type { AlertDialogRootActions } from '../types/AlertDialogRootActions';
+import type { AlertDialogRootProps } from '../types/AlertDialogRootProps';
 import { waitForAlertDialog } from './waitForAlertDialog';
 
 const ExternalTriggerAlertDialog = (props: AlertDialogRootProps<string>) => {

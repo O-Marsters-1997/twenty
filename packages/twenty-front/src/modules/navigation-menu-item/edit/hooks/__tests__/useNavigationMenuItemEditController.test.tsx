@@ -2,7 +2,7 @@ import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { act, renderHook } from '@testing-library/react';
 import { createStore, Provider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { NavigationMenuItemType } from 'twenty-shared/types';
 
 import { useCreateManyNavigationMenuItems } from '@/navigation-menu-item/common/hooks/useCreateManyNavigationMenuItems';

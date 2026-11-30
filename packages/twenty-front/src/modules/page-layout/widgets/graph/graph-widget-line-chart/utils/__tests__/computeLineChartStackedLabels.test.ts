@@ -1,4 +1,4 @@
-import { type LineSeries, type Point } from '@nivo/line';
+import type { LineSeries, Point } from '@nivo/line';
 import { computeLineChartStackedLabels } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/computeLineChartStackedLabels';
 
 const createMockPoint = (

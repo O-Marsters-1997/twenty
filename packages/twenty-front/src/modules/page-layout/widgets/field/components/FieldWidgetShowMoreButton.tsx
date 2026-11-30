@@ -1,8 +1,7 @@
 import { t } from '@lingui/core/macro';
-
+import * as stylex from '@stylexjs/stylex';
 import { IconChevronDown } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   animationDuration,
   font,

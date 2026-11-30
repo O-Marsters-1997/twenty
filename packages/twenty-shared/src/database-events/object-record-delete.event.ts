@@ -1,5 +1,5 @@
-import { type ObjectRecordDiff } from '@/database-events/object-record-diff';
 import { ObjectRecordBaseEvent } from '@/database-events/object-record.base.event';
+import type { ObjectRecordDiff } from '@/database-events/object-record-diff';
 
 export class ObjectRecordDeleteEvent<
   T = object,

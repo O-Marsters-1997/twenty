@@ -1,4 +1,4 @@
-import { type ArraySortDirection } from 'twenty-shared/types';
+import type { ArraySortDirection } from 'twenty-shared/types';
 
 export const sortByProperty =
   <T, K extends keyof T>(propertyName: K, sortBy: ArraySortDirection = 'asc') =>

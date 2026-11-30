@@ -1,7 +1,7 @@
-import {
-  type PlaceAutocompleteResult,
-  type PlaceAutocompleteVariables,
-  type PlaceDetailsResult,
+import type {
+  PlaceAutocompleteResult,
+  PlaceAutocompleteVariables,
+  PlaceDetailsResult,
 } from '@/geo-map/types/PlaceApi';
 
 describe('placeApi types', () => {

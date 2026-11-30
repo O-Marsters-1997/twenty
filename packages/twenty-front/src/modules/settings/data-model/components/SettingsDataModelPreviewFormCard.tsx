@@ -1,11 +1,10 @@
-import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
-
-import { StyledFormCardTitle } from '@/settings/data-model/fields/components/StyledFormCardTitle';
 import { Trans } from '@lingui/react/macro';
-import { Card } from 'twenty-ui/primitives/surfaces';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { Card } from 'twenty-ui/primitives/surfaces';
 import { backgroundTransparent } from 'twenty-ui/theme/tokens.stylex';
+import { StyledFormCardTitle } from '@/settings/data-model/fields/components/StyledFormCardTitle';
 
 type SettingsDataModelPreviewFormCardProps = {
   className?: string;

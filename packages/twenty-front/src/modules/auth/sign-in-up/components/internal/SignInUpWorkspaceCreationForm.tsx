@@ -1,4 +1,23 @@
-import { onboardingLayout } from '../../../../onboarding/constants/onboardingLayout.stylex';
+import { useLingui } from '@lingui/react/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useEffect, useRef, useState } from 'react';
+import { Key } from 'ts-key-enum';
+import { isDefined } from 'twenty-shared/utils';
+import { LightIconButton, MainButton } from 'twenty-ui/components/input';
+import { IconTrash, IconUpload } from 'twenty-ui/icon';
+import { Avatar } from 'twenty-ui/primitives/data-display';
+import { Button } from 'twenty-ui/primitives/input';
+import {
+  backgroundTransparent,
+  borderColor,
+  borderRadius,
+  color,
+  fontColor,
+  fontSize,
+  fontWeight,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { useSignUpInNewWorkspace } from '@/auth/sign-in-up/hooks/useSignUpInNewWorkspace';
 import { useWorkspaceSubdomainField } from '@/auth/sign-in-up/hooks/useWorkspaceSubdomainField';
 import { isCreatingWorkspaceState } from '@/auth/states/isCreatingWorkspaceState';
@@ -11,26 +30,7 @@ import { TextInput } from '@/ui/input/components/TextInput';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { getWorkspaceAvatarColorSeed } from '@/workspace/utils/getWorkspaceAvatarColorSeed';
-import { useLingui } from '@lingui/react/macro';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useEffect, useRef, useState } from 'react';
-import { Key } from 'ts-key-enum';
-import { isDefined } from 'twenty-shared/utils';
-import { LightIconButton, MainButton } from 'twenty-ui/components/input';
-import { IconTrash, IconUpload } from 'twenty-ui/icon';
-import { Avatar } from 'twenty-ui/primitives/data-display';
-import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
-import {
-  backgroundTransparent,
-  borderColor,
-  borderRadius,
-  color,
-  fontColor,
-  fontSize,
-  fontWeight,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
+import { onboardingLayout } from '../../../../onboarding/constants/onboardingLayout.stylex';
 
 const styles = stylex.create({
   logoAvatar: {

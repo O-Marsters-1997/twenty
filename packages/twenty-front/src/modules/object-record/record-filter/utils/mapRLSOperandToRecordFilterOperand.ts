@@ -1,9 +1,9 @@
-import type { RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
 import {
   RowLevelPermissionPredicateOperand,
   ViewFilterOperand,
 } from 'twenty-shared/types';
 import { assertUnreachable } from 'twenty-shared/utils';
+import type { RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
 
 export const mapRLSOperandToRecordFilterOperand = (
   operand: RowLevelPermissionPredicateOperand,

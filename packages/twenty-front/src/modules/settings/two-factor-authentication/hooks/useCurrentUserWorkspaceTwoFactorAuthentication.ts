@@ -1,11 +1,11 @@
-import { currentUserWorkspaceState } from '@/auth/states/currentUserWorkspaceState';
-import { useMemo } from 'react';
 import { useMutation } from '@apollo/client/react';
-import {
-  type TwoFactorAuthenticationMethodSummary,
-  InitiateOtpProvisioningDocument,
-} from '~/generated-metadata/graphql';
+import { useMemo } from 'react';
+import { currentUserWorkspaceState } from '@/auth/states/currentUserWorkspaceState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import {
+  InitiateOtpProvisioningDocument,
+  type TwoFactorAuthenticationMethodSummary,
+} from '~/generated-metadata/graphql';
 
 export const useCurrentUserWorkspaceTwoFactorAuthentication = () => {
   const currentUserWorkspace = useAtomStateValue(currentUserWorkspaceState);

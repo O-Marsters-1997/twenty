@@ -1,5 +1,5 @@
 import { isString } from '@sniptt/guards';
-import { type CSSProperties } from 'react';
+import type { CSSProperties } from 'react';
 
 type GetProgressIndicatorPercentageParams = {
   width: CSSProperties['width'];

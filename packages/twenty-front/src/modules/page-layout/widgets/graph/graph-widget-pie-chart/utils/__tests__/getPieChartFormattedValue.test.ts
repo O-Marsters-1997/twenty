@@ -1,8 +1,8 @@
-import { type PieChartDataItemWithColor } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartDataItem';
-import { type PieChartEnrichedData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartEnrichedData';
+import type { ComputedDatum } from '@nivo/pie';
+import type { PieChartDataItemWithColor } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartDataItem';
+import type { PieChartEnrichedData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartEnrichedData';
 import { getPieChartFormattedValue } from '@/page-layout/widgets/graph/graph-widget-pie-chart/utils/getPieChartFormattedValue';
-import { type GraphColorScheme } from '@/page-layout/widgets/graph/types/GraphColorScheme';
-import { type ComputedDatum } from '@nivo/pie';
+import type { GraphColorScheme } from '@/page-layout/widgets/graph/types/GraphColorScheme';
 
 describe('getPieChartFormattedValue', () => {
   const mockColorScheme: GraphColorScheme = {

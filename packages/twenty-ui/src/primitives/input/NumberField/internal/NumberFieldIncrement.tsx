@@ -1,11 +1,11 @@
 import { NumberField as NumberFieldPrimitive } from '@base-ui/react/number-field';
 
 import { Button } from '@ui/primitives/input/Button/Button';
-import { type ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { numberFieldStyles } from '../NumberField.stylex';
-import { type NumberFieldIncrementProps } from '../types/NumberFieldIncrementProps';
+import type { NumberFieldIncrementProps } from '../types/NumberFieldIncrementProps';
 
 export const NumberFieldIncrement = ({
   className,

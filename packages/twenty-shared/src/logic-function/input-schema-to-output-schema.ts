@@ -1,14 +1,14 @@
-import {
-  type InputSchema,
-  type InputSchemaProperty,
-} from '@/workflow/types/InputSchema';
-import {
-  type BaseOutputSchemaV2,
-  type Leaf,
-  type LeafType,
-  type Node,
-} from '@/workflow/workflow-schema/types/BaseOutputSchema';
 import { isObject } from '@sniptt/guards';
+import type {
+  InputSchema,
+  InputSchemaProperty,
+} from '@/workflow/types/InputSchema';
+import type {
+  BaseOutputSchemaV2,
+  Leaf,
+  LeafType,
+  Node,
+} from '@/workflow/workflow-schema/types/BaseOutputSchema';
 
 const LEAF_TYPES: LeafType[] = [
   'string',

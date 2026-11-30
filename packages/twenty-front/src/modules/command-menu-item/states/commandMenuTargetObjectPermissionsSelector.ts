@@ -1,9 +1,9 @@
+import type { CommandMenuContextApi } from 'twenty-shared/types';
 import { flatObjectMetadataItemsSelector } from '@/object-metadata/states/flatObjectMetadataItemsSelector';
 import { objectPermissionsByObjectMetadataIdSelector } from '@/object-metadata/states/objectPermissionsByObjectMetadataIdSelector';
 import { getObjectPermissionsForObject } from '@/object-metadata/utils/getObjectPermissionsForObject';
 import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
-import { type CommandMenuContextApi } from 'twenty-shared/types';
 
 export const commandMenuTargetObjectPermissionsSelector = createAtomSelector<
   Pick<

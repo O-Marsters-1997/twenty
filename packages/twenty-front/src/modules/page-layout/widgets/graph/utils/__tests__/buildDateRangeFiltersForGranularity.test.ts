@@ -3,8 +3,8 @@ import {
   ObjectRecordGroupByDateGranularity,
   ViewFilterOperand,
 } from 'twenty-shared/types';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
 import { buildDateRangeFiltersForGranularity } from '@/page-layout/widgets/graph/utils/buildDateRangeFiltersForGranularity';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 const testDate = Temporal.PlainDate.from('2024-03-15').toZonedDateTime({
   timeZone: 'Europe/Paris',

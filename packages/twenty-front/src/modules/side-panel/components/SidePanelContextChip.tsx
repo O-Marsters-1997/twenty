@@ -15,7 +15,7 @@ import {
   textLineHeight,
 } from 'twenty-ui/theme/tokens.stylex';
 
-import { type SidePanelNavigationStackItem } from '@/side-panel/states/sidePanelNavigationStackState';
+import type { SidePanelNavigationStackItem } from '@/side-panel/states/sidePanelNavigationStackState';
 
 const styles = stylex.create({
   chip: {

@@ -1,11 +1,10 @@
-import { type ApolloCache } from '@apollo/client';
-
+import type { ApolloCache } from '@apollo/client';
+import type { ObjectPermissions } from 'twenty-shared/types';
 import { triggerUpdateRelationsOptimisticEffect } from '@/apollo/optimistic-effect/utils/triggerUpdateRelationsOptimisticEffect';
 import { triggerUpdateRootQueriesOptimisticEffect } from '@/apollo/optimistic-effect/utils/triggerUpdateRootQueriesOptimisticEffect';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type ObjectPermissions } from 'twenty-shared/types';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const triggerUpdateRecordOptimisticEffect = ({
   cache,

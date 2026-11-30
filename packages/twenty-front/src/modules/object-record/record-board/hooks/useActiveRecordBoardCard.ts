@@ -1,12 +1,11 @@
-import { useCallback } from 'react';
 import { useStore } from 'jotai';
-
+import { useCallback } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { activeRecordBoardCardIndexesComponentState } from '@/object-record/record-board/states/activeRecordBoardCardIndexesComponentState';
 import { isRecordBoardCardActiveComponentFamilyState } from '@/object-record/record-board/states/isRecordBoardCardActiveComponentFamilyState';
-import { type BoardCardIndexes } from '@/object-record/record-board/types/BoardCardIndexes';
+import type { BoardCardIndexes } from '@/object-record/record-board/types/BoardCardIndexes';
 import { useAtomComponentFamilyStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateCallbackState';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useActiveRecordBoardCard = (recordBoardId?: string) => {
   const isCardActiveState = useAtomComponentFamilyStateCallbackState(

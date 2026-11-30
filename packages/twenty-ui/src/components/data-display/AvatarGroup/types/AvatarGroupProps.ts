@@ -1,7 +1,6 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type ReactNode } from 'react';
-
-import { type AvatarShape } from '@ui/primitives/data-display/Avatar/types/AvatarShape';
+import type { useRender } from '@base-ui/react/use-render';
+import type { AvatarShape } from '@ui/primitives/data-display/Avatar/types/AvatarShape';
+import type { ReactNode } from 'react';
 
 export type AvatarGroupProps = Omit<
   useRender.ComponentProps<'div'>,

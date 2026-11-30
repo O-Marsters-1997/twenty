@@ -1,9 +1,9 @@
+import { isDefined } from 'twenty-shared/utils';
 import { HeadlessEngineCommandWrapperEffect } from '@/command-menu-item/engine-command/components/HeadlessEngineCommandWrapperEffect';
 import { useHeadlessCommandContextApi } from '@/command-menu-item/engine-command/hooks/useHeadlessCommandContextApi';
 import { useSavePageLayout } from '@/page-layout/hooks/useSavePageLayout';
 import { useSetIsPageLayoutInEditMode } from '@/page-layout/hooks/useSetIsPageLayoutInEditMode';
 import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
-import { isDefined } from 'twenty-shared/utils';
 
 export const SaveDashboardSingleRecordCommand = () => {
   const { selectedRecords } = useHeadlessCommandContextApi();

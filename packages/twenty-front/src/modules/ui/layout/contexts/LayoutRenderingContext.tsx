@@ -1,6 +1,6 @@
-import { type PageLayoutType } from '~/generated-metadata/graphql';
+import type { PageLayoutType } from '~/generated-metadata/graphql';
 import { createRequiredContext } from '~/utils/createRequiredContext';
-import { type TargetRecordIdentifier } from './TargetRecordIdentifier';
+import type { TargetRecordIdentifier } from './TargetRecordIdentifier';
 
 export type LayoutRenderingContextType = {
   targetRecordIdentifier: TargetRecordIdentifier | undefined;

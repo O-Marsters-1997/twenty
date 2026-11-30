@@ -1,12 +1,12 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { type PropsWithChildren, useState } from 'react';
 import { describe, expect, it, vi } from 'vitest';
 
 import { Collapsible } from '../Collapsible';
-import { type CollapsibleTriggerProps } from '../types/CollapsibleTriggerProps';
-import { type CollapsibleRootChangeEventDetails } from '../types/CollapsibleRootChangeEventDetails';
+import type { CollapsibleRootChangeEventDetails } from '../types/CollapsibleRootChangeEventDetails';
+import type { CollapsibleTriggerProps } from '../types/CollapsibleTriggerProps';
 
 const OpenRoot = ({ children }: PropsWithChildren) => (
   <Collapsible.Root defaultOpen>{children}</Collapsible.Root>

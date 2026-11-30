@@ -1,8 +1,8 @@
-import { type MessageDescriptor } from '@lingui/core';
+import type { MessageDescriptor } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
-import { type Temporal } from 'temporal-polyfill';
+import type { Temporal } from 'temporal-polyfill';
 
-import { type LogConsoleTimeRangePreset } from '@/log-console/types/LogConsoleTimeRangePreset';
+import type { LogConsoleTimeRangePreset } from '@/log-console/types/LogConsoleTimeRangePreset';
 
 export const LOG_CONSOLE_TIME_RANGE_PRESETS: Record<
   LogConsoleTimeRangePreset,

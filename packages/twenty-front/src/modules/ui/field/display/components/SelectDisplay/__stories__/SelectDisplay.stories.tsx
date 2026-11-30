@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import { IconUser } from 'twenty-ui/icon';
 import {
@@ -7,7 +7,7 @@ import {
   type CatalogStory,
   ComponentDecorator,
 } from 'twenty-ui/testing';
-import { type ThemeColor, MAIN_COLOR_NAMES } from 'twenty-ui/theme';
+import { MAIN_COLOR_NAMES, type ThemeColor } from 'twenty-ui/theme';
 
 import { SelectDisplay } from '@/ui/field/display/components/SelectDisplay/SelectDisplay';
 

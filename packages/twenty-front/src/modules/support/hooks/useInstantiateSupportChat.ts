@@ -1,11 +1,11 @@
+import { isNonEmptyString } from '@sniptt/guards';
+import { useCallback, useEffect, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { currentUserState } from '@/auth/states/currentUserState';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { supportChatState } from '@/client-config/states/supportChatState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useCallback, useEffect, useState } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { type User, type WorkspaceMember } from '~/generated-metadata/graphql';
+import type { User, WorkspaceMember } from '~/generated-metadata/graphql';
 import { scheduleIdleCallback } from '~/utils/scheduleIdleCallback';
 
 // Front chat is non-critical UI, so we load its ~2 s bundle during an idle

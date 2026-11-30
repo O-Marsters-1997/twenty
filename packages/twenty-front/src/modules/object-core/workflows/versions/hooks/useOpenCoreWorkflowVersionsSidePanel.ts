@@ -1,9 +1,8 @@
-import { useStore } from 'jotai';
-import { v4 } from 'uuid';
-
 import { useLingui } from '@lingui/react/macro';
+import { useStore } from 'jotai';
 import { SidePanelPages } from 'twenty-shared/types';
 import { IconVersions } from 'twenty-ui/icon';
+import { v4 } from 'uuid';
 
 import { useNavigateSidePanel } from '@/side-panel/hooks/useNavigateSidePanel';
 import { sidePanelWorkflowIdComponentState } from '@/side-panel/pages/workflow/states/sidePanelWorkflowIdComponentState';

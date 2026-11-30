@@ -1,8 +1,8 @@
+import { isDefined } from 'twenty-shared/utils';
 import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
 import { useGetIsMetadataItemCustom } from '@/object-metadata/hooks/useGetIsMetadataItemCustom';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { isFieldRelation } from '@/object-record/record-field/ui/types/guards/isFieldRelation';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useFieldMetadataItemDisableFieldEdition = (
   fieldMetadataItem:

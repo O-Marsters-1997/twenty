@@ -1,6 +1,6 @@
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
 import * as stylex from '@stylexjs/stylex';
-import { type Ref, forwardRef } from 'react';
+import { forwardRef, type Ref } from 'react';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
 
 const styles = stylex.create({
   content: {

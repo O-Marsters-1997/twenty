@@ -1,9 +1,8 @@
 import { render } from '@testing-library/react';
 import { act } from 'react';
-
-import { type PointerEventListener } from '@/ui/utilities/pointer-event/types/PointerEventListener';
-import { useDragSelect } from '@/ui/utilities/drag-select/hooks/useDragSelect';
 import { DragSelect } from '@/ui/utilities/drag-select/components/DragSelect';
+import { useDragSelect } from '@/ui/utilities/drag-select/hooks/useDragSelect';
+import type { PointerEventListener } from '@/ui/utilities/pointer-event/types/PointerEventListener';
 
 jest.mock('../../hooks/useDragSelect');
 jest.mock('../../hooks/useDragSelectWithAutoScroll', () => ({

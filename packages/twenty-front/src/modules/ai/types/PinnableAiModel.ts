@@ -1,4 +1,4 @@
-import { type ModelFamily } from '~/generated-metadata/graphql';
+import type { ModelFamily } from '~/generated-metadata/graphql';
 
 export type PinnableAiModel = {
   modelId: string;

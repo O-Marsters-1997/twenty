@@ -1,15 +1,11 @@
-import { type ApolloCache } from '@apollo/client';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ApolloCache } from '@apollo/client';
+import type { ObjectPermissions, RecordGqlFields } from 'twenty-shared/types';
+import { capitalize, isDefined, isEmptyObject } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { generateRecordCacheFragment } from '@/object-record/cache/utils/generateRecordCacheFragment';
 import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
-import {
-  type RecordGqlFields,
-  type ObjectPermissions,
-} from 'twenty-shared/types';
 import { generateDepthRecordGqlFieldsFromObject } from '@/object-record/graphql/record-gql-fields/utils/generateDepthRecordGqlFieldsFromObject';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { capitalize, isDefined, isEmptyObject } from 'twenty-shared/utils';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export type GetRecordFromCacheArgs = {
   cache: ApolloCache;

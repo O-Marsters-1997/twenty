@@ -1,15 +1,14 @@
 import { useDirection } from '@base-ui/react/direction-provider';
 import { useMergedRefs } from '@base-ui/utils/useMergedRefs';
-import { useId } from 'react';
-
 import { ListItem } from '@ui/primitives/navigation/ListItem/ListItem';
 import { Popover } from '@ui/primitives/surfaces/Popover/Popover';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useId } from 'react';
 
-import { type DropdownSubmenuTriggerProps } from '../types/DropdownSubmenuTriggerProps';
+import type { DropdownSubmenuTriggerProps } from '../types/DropdownSubmenuTriggerProps';
 import { DropdownItemOwner } from './DropdownItemOwner';
-import { getNativeDisabled } from './getNativeDisabled';
 import { getDropdownFocusTarget } from './getDropdownFocusTarget';
+import { getNativeDisabled } from './getNativeDisabled';
 import { useDropdownContext } from './useDropdownContext';
 import { useDropdownItemFocus } from './useDropdownItemFocus';
 import { useRegisterDropdownLabelElement } from './useRegisterDropdownLabelElement';

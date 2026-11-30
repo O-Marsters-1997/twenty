@@ -1,6 +1,6 @@
+import { t } from '@lingui/core/macro';
 import { PageLayoutWidgetStatusDisplay } from '@/page-layout/widgets/components/PageLayoutWidgetStatusDisplay';
 import { useCurrentWidget } from '@/page-layout/widgets/hooks/useCurrentWidget';
-import { t } from '@lingui/core/macro';
 import { WidgetType } from '~/generated-metadata/graphql';
 
 export const PageLayoutWidgetNoDataDisplay = () => {

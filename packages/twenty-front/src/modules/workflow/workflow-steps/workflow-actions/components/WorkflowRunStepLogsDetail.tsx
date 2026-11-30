@@ -1,10 +1,17 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { workflowRunStepLogSchema } from 'twenty-shared/workflow';
 import { JsonTree } from 'twenty-ui/components/data-display';
 import { IconInfoCircle } from 'twenty-ui/icon';
-import { type JsonValue } from 'type-fest';
-
+import {
+  backgroundTransparent,
+  borderRadius,
+  fontColor,
+  fontSize,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
+import type { JsonValue } from 'type-fest';
 import { useFlowOrThrow } from '@/workflow/hooks/useFlowOrThrow';
 import { useWorkflowRunIdOrThrow } from '@/workflow/hooks/useWorkflowRunIdOrThrow';
 import { useWorkflowRunStepLog } from '@/workflow/hooks/useWorkflowRunStepLog';
@@ -15,14 +22,6 @@ import { WorkflowRunStepLogsEmailDetail } from '@/workflow/workflow-steps/workfl
 import { WorkflowRunStepLogsEntries } from '@/workflow/workflow-steps/workflow-actions/components/WorkflowRunStepLogsEntries';
 import { WorkflowRunStepLogsHttpRequestDetail } from '@/workflow/workflow-steps/workflow-actions/http-request-action/components/WorkflowRunStepLogsHttpRequestDetail';
 import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
-import {
-  spacing,
-  backgroundTransparent,
-  borderRadius,
-  fontColor,
-  fontSize,
-} from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   root: {

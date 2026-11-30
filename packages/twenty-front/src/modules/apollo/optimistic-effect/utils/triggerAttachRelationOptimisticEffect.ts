@@ -1,15 +1,4 @@
-import { type ApolloCache, type StoreObject } from '@apollo/client';
-
-import { triggerUpdateRootQueriesOptimisticEffect } from '@/apollo/optimistic-effect/utils/triggerUpdateRootQueriesOptimisticEffect';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
-import { getFieldMetadataFromGqlField } from '@/object-record/cache/utils/getFieldMetadataFromGqlField';
-import { getRecordFromCache } from '@/object-record/cache/utils/getRecordFromCache';
-import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
-import { getRecordNodeFromRecord } from '@/object-record/cache/utils/getRecordNodeFromRecord';
-import { isObjectRecordConnectionWithRefs } from '@/object-record/cache/utils/isObjectRecordConnectionWithRefs';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { ApolloCache, StoreObject } from '@apollo/client';
 import { type ObjectPermissions, RelationType } from 'twenty-shared/types';
 import {
   capitalize,
@@ -17,6 +6,16 @@ import {
   getEdgeTypename,
   isDefined,
 } from 'twenty-shared/utils';
+import { triggerUpdateRootQueriesOptimisticEffect } from '@/apollo/optimistic-effect/utils/triggerUpdateRootQueriesOptimisticEffect';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
+import { getFieldMetadataFromGqlField } from '@/object-record/cache/utils/getFieldMetadataFromGqlField';
+import { getRecordFromCache } from '@/object-record/cache/utils/getRecordFromCache';
+import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
+import { getRecordNodeFromRecord } from '@/object-record/cache/utils/getRecordNodeFromRecord';
+import { isObjectRecordConnectionWithRefs } from '@/object-record/cache/utils/isObjectRecordConnectionWithRefs';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const triggerAttachRelationOptimisticEffect = ({
   cache,

@@ -1,8 +1,8 @@
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
-import { type ToastOptions } from 'twenty-ui/components/feedback';
+import type { ToastOptions } from 'twenty-ui/components/feedback';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 
 const getGraphQLErrorCode = (
   error: CombinedGraphQLErrors,

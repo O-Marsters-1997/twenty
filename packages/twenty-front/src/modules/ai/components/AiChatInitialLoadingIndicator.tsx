@@ -1,6 +1,6 @@
+import * as stylex from '@stylexjs/stylex';
 import { IconDotsVertical } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderColor,
   borderRadius,

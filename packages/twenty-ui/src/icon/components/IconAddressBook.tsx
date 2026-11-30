@@ -1,5 +1,5 @@
 import IconAddressBookRaw from '@assets/icons/address-book.svg?react';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IconAddressBookProps = Pick<

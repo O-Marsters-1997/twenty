@@ -68,8 +68,9 @@ describe('getInitialEditorContent', () => {
   });
 
   it('should handle text with variables', () => {
-    expect(getInitialEditorContent('Hello {{user.name}}, welcome!'))
-      .toMatchInlineSnapshot(`
+    expect(
+      getInitialEditorContent('Hello {{user.name}}, welcome!'),
+    ).toMatchInlineSnapshot(`
 {
   "content": [
     {
@@ -193,8 +194,9 @@ describe('getInitialEditorContent', () => {
   });
 
   it('should handle multiple empty parts', () => {
-    expect(getInitialEditorContent('Hello    {{user.name}}    !'))
-      .toMatchInlineSnapshot(`
+    expect(
+      getInitialEditorContent('Hello    {{user.name}}    !'),
+    ).toMatchInlineSnapshot(`
 {
   "content": [
     {

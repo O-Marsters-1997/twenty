@@ -3,19 +3,19 @@ import * as stylex from '@stylexjs/stylex';
 
 import { IconInfoCircle } from '@ui/icon/components/TablerIcons';
 import { Banner } from '@ui/primitives/feedback/Banner/Banner';
-import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
 import { FEEDBACK_STATUS_COLORS } from '@ui/primitives/feedback/internal/constants/FeedbackStatusColors';
+import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import {
   borderRadius,
-  color as themeColor,
   spacing,
+  color as themeColor,
 } from '../../../../theme/tokens.stylex';
 import '../InlineBanner.css';
-import { type InlineBannerProps } from '../types/InlineBannerProps';
+import type { InlineBannerProps } from '../types/InlineBannerProps';
 
 export const InlineBannerComponent = ({
   children,

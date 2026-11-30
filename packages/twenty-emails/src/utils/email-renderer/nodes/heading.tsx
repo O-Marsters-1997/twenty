@@ -1,9 +1,9 @@
+import type { JSONContent } from '@tiptap/core';
+import type { ReactNode } from 'react';
 import { Heading } from 'react-email';
-import { type JSONContent } from '@tiptap/core';
-import { type ReactNode } from 'react';
 import { mappedNodeContent } from 'src/utils/email-renderer/renderers/render-node';
 import { blockStyle } from 'src/utils/email-renderer/utils/block-style';
-import { type InheritedTypography } from 'src/utils/email-renderer/utils/inherited-typography';
+import type { InheritedTypography } from 'src/utils/email-renderer/utils/inherited-typography';
 import { isDefined } from 'twenty-shared/utils';
 
 type HeadingLevel = 1 | 2 | 3;

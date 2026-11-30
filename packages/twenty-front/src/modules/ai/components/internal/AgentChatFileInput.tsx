@@ -1,6 +1,6 @@
-import { useAiChatFileUpload } from '@/ai/hooks/useAiChatFileUpload';
-import { type ChangeEvent, type Ref } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import type { ChangeEvent, Ref } from 'react';
+import { useAiChatFileUpload } from '@/ai/hooks/useAiChatFileUpload';
 
 const styles = stylex.create({
   fileInput: {

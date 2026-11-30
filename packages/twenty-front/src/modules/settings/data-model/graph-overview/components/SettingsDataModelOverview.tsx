@@ -1,21 +1,17 @@
-import { SettingsDataModelOverviewEffect } from '@/settings/data-model/graph-overview/components/SettingsDataModelOverviewEffect';
-import { SettingsDataModelOverviewObject } from '@/settings/data-model/graph-overview/components/SettingsDataModelOverviewObject';
-import { SettingsDataModelOverviewRelationMarkers } from '@/settings/data-model/graph-overview/components/SettingsDataModelOverviewRelationMarkers';
-import { calculateHandlePosition } from '@/settings/data-model/graph-overview/utils/calculateHandlePosition';
-import { NavigationButton } from '@/ui/input/components/NavigationButton';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import {
+  applyEdgeChanges,
+  applyNodeChanges,
   Background,
   type Edge,
+  getIncomers,
+  getOutgoers,
   type Node,
   type NodeTypes,
   type OnEdgesChange,
   type OnNodesChange,
   ReactFlow,
-  applyEdgeChanges,
-  applyNodeChanges,
-  getIncomers,
-  getOutgoers,
   useEdgesState,
   useNodesState,
   useReactFlow,
@@ -33,7 +29,11 @@ import {
   IconX,
 } from 'twenty-ui/icon';
 import { ButtonGroup } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
+import { SettingsDataModelOverviewEffect } from '@/settings/data-model/graph-overview/components/SettingsDataModelOverviewEffect';
+import { SettingsDataModelOverviewObject } from '@/settings/data-model/graph-overview/components/SettingsDataModelOverviewObject';
+import { SettingsDataModelOverviewRelationMarkers } from '@/settings/data-model/graph-overview/components/SettingsDataModelOverviewRelationMarkers';
+import { calculateHandlePosition } from '@/settings/data-model/graph-overview/utils/calculateHandlePosition';
+import { NavigationButton } from '@/ui/input/components/NavigationButton';
 import '~/third-party-styles/react-flow.css';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
 

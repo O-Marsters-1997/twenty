@@ -1,9 +1,9 @@
-import { SettingsCard } from '@/settings/components/SettingsCard';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import React from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { IconMailCog } from 'twenty-ui/icon';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { SettingsCard } from '@/settings/components/SettingsCard';
 
 const meta: Meta<typeof SettingsCard> = {
   title: 'Modules/Settings/SettingsCard',

@@ -1,8 +1,8 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type RecordTableWidgetNestedRelationCreateThrough } from '@/object-record/record-table-widget/contexts/RecordTableWidgetContext';
 import { isNonEmptyString } from '@sniptt/guards';
 import { computeRelationGqlFieldJoinColumnName } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { RecordTableWidgetNestedRelationCreateThrough } from '@/object-record/record-table-widget/contexts/RecordTableWidgetContext';
 import { RelationType } from '~/generated-metadata/graphql';
 
 export const getFieldWidgetNestedRelationCreateThrough = ({

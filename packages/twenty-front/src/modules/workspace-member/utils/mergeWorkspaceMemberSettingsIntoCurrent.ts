@@ -1,15 +1,14 @@
 import { isNull, isNumber, isString } from '@sniptt/guards';
-
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
-import { isOpenRecordIn } from '@/workspace-member/utils/toOpenRecordInPreference';
-import { type OpenRecordIn } from 'twenty-shared/types';
+import type { OpenRecordIn } from 'twenty-shared/types';
 import { isDefined, isPlainObject } from 'twenty-shared/utils';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { ColorScheme } from '@/ui/theme/types/ColorScheme';
+import { isOpenRecordIn } from '@/workspace-member/utils/toOpenRecordInPreference';
 import {
   WorkspaceMemberDateFormatEnum,
   WorkspaceMemberNumberFormatEnum,
   WorkspaceMemberTimeFormatEnum,
 } from '~/generated-metadata/graphql';
-import { type ColorScheme } from '@/ui/theme/types/ColorScheme';
 
 export type WorkspaceMemberNameUpdate = {
   firstName: string;

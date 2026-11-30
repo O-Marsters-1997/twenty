@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { shouldDisplayFormMultiEditField } from '@/object-record/record-update-multiple/utils/shouldDisplayFormMultiEditField';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { shouldDisplayFormMultiEditField } from '@/object-record/record-update-multiple/utils/shouldDisplayFormMultiEditField';
 
 const createMockFieldMetadataItem = (
   overrides: Partial<FieldMetadataItem> = {},

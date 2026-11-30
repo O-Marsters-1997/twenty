@@ -1,12 +1,12 @@
 import * as stylex from '@stylexjs/stylex';
 import {
-  spacing,
   background,
   borderColor,
   borderRadius,
   fontColor,
   fontSize,
   fontWeight,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
 
 const BADGE_ASSET_PATH = '/images/onboarding/trust-badges';

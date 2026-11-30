@@ -1,10 +1,10 @@
-import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
-import { type FlatPageLayout } from '@/metadata-store/types/FlatPageLayout';
-import { type FlatPageLayoutTab } from '@/metadata-store/types/FlatPageLayoutTab';
-import { pageLayoutWidgetsByTabIdSelector } from '@/page-layout/states/selectors/pageLayoutWidgetsByTabIdSelector';
-import { type PageLayout } from '@/page-layout/types/PageLayout';
-import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
 import { isDefined } from 'twenty-shared/utils';
+import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
+import type { FlatPageLayout } from '@/metadata-store/types/FlatPageLayout';
+import type { FlatPageLayoutTab } from '@/metadata-store/types/FlatPageLayoutTab';
+import { pageLayoutWidgetsByTabIdSelector } from '@/page-layout/states/selectors/pageLayoutWidgetsByTabIdSelector';
+import type { PageLayout } from '@/page-layout/types/PageLayout';
+import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
 
 export const pageLayoutsWithRelationsSelector = createAtomSelector<
   PageLayout[]

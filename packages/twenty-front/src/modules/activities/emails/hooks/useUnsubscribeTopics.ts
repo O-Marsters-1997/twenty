@@ -1,9 +1,9 @@
 import { useQuery } from '@apollo/client/react';
 
 import { UNSUBSCRIBE_TOPICS } from '@/activities/emails/graphql/metadata-queries/unsubscribeTopics';
-import {
-  type UnsubscribeTopicsQuery,
-  type UnsubscribeTopicsQueryVariables,
+import type {
+  UnsubscribeTopicsQuery,
+  UnsubscribeTopicsQueryVariables,
 } from '~/generated-metadata/graphql';
 
 export const useUnsubscribeTopics = () => {

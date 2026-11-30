@@ -1,11 +1,10 @@
 import * as stylex from '@stylexjs/stylex';
-import React, { lazy, Suspense } from 'react';
+import type React from 'react';
+import { lazy, Suspense } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
 import { general } from 'twenty-ui/theme/tokens.stylex';
-
 import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/states/isLayoutCustomizationModeEnabledState';
-import { type NavigationMenuItemClickParams } from '@/navigation-menu-item/display/hooks/useNavigationMenuItemSectionItems';
+import type { NavigationMenuItemClickParams } from '@/navigation-menu-item/display/hooks/useNavigationMenuItemSectionItems';
 import { useReadableNavigationMenuItems } from '@/navigation-menu-item/display/hooks/useReadableNavigationMenuItems';
 import { getObjectMetadataForNavigationMenuItem } from '@/navigation-menu-item/display/object/utils/getObjectMetadataForNavigationMenuItem';
 import { NavigationMenuItemSection } from '@/navigation-menu-item/display/sections/components/NavigationMenuItemSection';
@@ -13,15 +12,16 @@ import { WorkspaceSectionListReadOnly } from '@/navigation-menu-item/display/sec
 import type { EditModeProps } from '@/object-metadata/components/EditModeProps';
 import { WorkspaceSectionListEditModeFallback } from '@/object-metadata/components/WorkspaceSectionListEditModeFallback';
 import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { useNavigationSection } from '@/ui/navigation/navigation-drawer/hooks/useNavigationSection';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { viewsSelector } from '@/views/states/selectors/viewsSelector';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 const LazyWorkspaceSectionListDndKit = lazy(() =>
-  import('@/navigation-menu-item/display/sections/workspace/components/WorkspaceSectionListDndKit').then(
-    (m) => ({ default: m.WorkspaceSectionListDndKit }),
-  ),
+  import(
+    '@/navigation-menu-item/display/sections/workspace/components/WorkspaceSectionListDndKit'
+  ).then((m) => ({ default: m.WorkspaceSectionListDndKit })),
 );
 
 const styles = stylex.create({

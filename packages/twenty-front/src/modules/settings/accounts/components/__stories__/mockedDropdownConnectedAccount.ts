@@ -1,10 +1,10 @@
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 import {
   CalendarChannelContactAutoCreationPolicy,
   CalendarChannelSyncStage,
   CalendarChannelSyncStatus,
   ConnectedAccountProvider,
 } from 'twenty-shared/types';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 import { CalendarChannelVisibility } from '~/generated-metadata/graphql';
 
 export const mockedDropdownConnectedAccount: ConnectedAccount = {

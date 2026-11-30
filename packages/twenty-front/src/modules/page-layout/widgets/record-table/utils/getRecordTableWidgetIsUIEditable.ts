@@ -1,5 +1,5 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { isDefined } from 'twenty-shared/utils';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import {
   PageLayoutType,
   WidgetConfigurationType,

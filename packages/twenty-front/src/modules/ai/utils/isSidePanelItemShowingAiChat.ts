@@ -6,7 +6,7 @@ import {
 } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type SidePanelNavigationStackItem } from '@/side-panel/states/sidePanelNavigationStackState';
+import type { SidePanelNavigationStackItem } from '@/side-panel/states/sidePanelNavigationStackState';
 
 export const isSidePanelItemShowingAiChat = (
   sidePanelItem: SidePanelNavigationStackItem | undefined,

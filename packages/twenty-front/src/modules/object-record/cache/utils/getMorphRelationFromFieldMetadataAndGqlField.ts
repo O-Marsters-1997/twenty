@@ -1,7 +1,6 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-
-import { type FieldMorphRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { computeMorphRelationGqlFieldName } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMorphRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const getMorphRelationFromFieldMetadataAndGqlField = ({
   objectMetadataItems,

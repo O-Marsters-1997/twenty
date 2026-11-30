@@ -1,15 +1,15 @@
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
+import * as stylex from '@stylexjs/stylex';
+import {
+  backgroundTransparent,
+  borderColor,
+  borderRadius,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { WorkflowVariablesDropdown } from '@/workflow/workflow-variables/components/WorkflowVariablesDropdown';
 import { SEARCH_VARIABLES_DROPDOWN_ID } from '@/workflow/workflow-variables/constants/SearchVariablesDropdownId';
-import * as stylex from '@stylexjs/stylex';
-import {
-  spacing,
-  backgroundTransparent,
-  borderColor,
-  borderRadius,
-} from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   root: {

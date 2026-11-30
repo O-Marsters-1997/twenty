@@ -1,6 +1,6 @@
-import {
-  type RecordGqlFields,
-  type RecordGqlOperationSignature,
+import type {
+  RecordGqlFields,
+  RecordGqlOperationSignature,
 } from 'twenty-shared/types';
 import { generateCombinedFindManyRecordsQueryVariables } from '@/object-record/multiple-objects/utils/generateCombinedFindManyRecordsQueryVariables';
 

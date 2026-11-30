@@ -1,7 +1,7 @@
+import * as stylex from '@stylexjs/stylex';
 import { AiChatTab } from '@/ai/components/AiChatTab';
 import { AI_CHAT_SURFACE } from '@/ai/constants/AiChatSurface';
 import { AiChatSurfaceContext } from '@/ai/contexts/AiChatSurfaceContext';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   container: {

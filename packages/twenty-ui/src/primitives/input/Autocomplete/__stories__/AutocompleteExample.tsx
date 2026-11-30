@@ -1,5 +1,5 @@
 import { Autocomplete } from '../Autocomplete';
-import { type AutocompleteRootProps } from '../types/AutocompleteRootProps';
+import type { AutocompleteRootProps } from '../types/AutocompleteRootProps';
 
 const FRUITS = ['Apple', 'Banana', 'Cherry'];
 

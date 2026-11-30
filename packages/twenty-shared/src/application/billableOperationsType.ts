@@ -1,4 +1,4 @@
-import { type UsageOperationTypeValue } from '@/application/usageOperationTypesType';
+import type { UsageOperationTypeValue } from '@/application/usageOperationTypesType';
 
 export type BillableOperationManifest = {
   operationType: UsageOperationTypeValue;

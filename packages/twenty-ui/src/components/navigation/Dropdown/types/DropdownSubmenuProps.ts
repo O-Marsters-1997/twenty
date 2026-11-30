@@ -1,4 +1,4 @@
-import { type DropdownRootProps } from './DropdownRootProps';
+import type { DropdownRootProps } from './DropdownRootProps';
 
 export type DropdownSubmenuProps = Omit<
   DropdownRootProps,

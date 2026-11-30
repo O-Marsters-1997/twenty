@@ -1,7 +1,7 @@
 import { useLingui } from '@lingui/react/macro';
 
 import { useAgentChatThreadMembers } from '@/ai/hooks/useAgentChatThreadMembers';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { WorkspaceMemberAvatarStack } from '@/workspace-member/components/WorkspaceMemberAvatarStack';
 
 type AiChatThreadAvatarProps = {

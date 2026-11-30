@@ -1,7 +1,6 @@
-import { type ReactNode } from 'react';
-
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { RadioGroup } from '@ui/primitives/input/RadioGroup/RadioGroup';
+import type { ReactNode } from 'react';
 
 import { Radio } from '../Radio';
 

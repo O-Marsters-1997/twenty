@@ -1,5 +1,5 @@
-import { useScrollWrapperHTMLElement } from '@/ui/utilities/scroll/hooks/useScrollWrapperHTMLElement';
 import { useCallback } from 'react';
+import { useScrollWrapperHTMLElement } from '@/ui/utilities/scroll/hooks/useScrollWrapperHTMLElement';
 
 export const useScrollToPosition = () => {
   const { scrollWrapperHTMLElement } = useScrollWrapperHTMLElement();

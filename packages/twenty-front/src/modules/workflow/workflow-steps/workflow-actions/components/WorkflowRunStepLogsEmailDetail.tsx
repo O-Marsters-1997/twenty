@@ -1,7 +1,8 @@
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { formatBytes, isDefined, isNonEmptyArray } from 'twenty-shared/utils';
-import { type WorkflowRunStepLog } from 'twenty-shared/workflow';
+import type { WorkflowRunStepLog } from 'twenty-shared/workflow';
 import {
   IconAlertTriangle,
   IconCheck,
@@ -9,12 +10,7 @@ import {
   IconMail,
   IconPaperclip,
 } from 'twenty-ui/icon';
-
-import { formatDuration } from '~/utils/format/formatDuration';
-import { logStyles } from '@/workflow/workflow-steps/workflow-actions/components/workflowRunStepLogsStyles';
-import * as stylex from '@stylexjs/stylex';
 import {
-  spacing,
   background,
   backgroundTransparent,
   borderColor,
@@ -22,7 +18,10 @@ import {
   fontColor,
   fontSize,
   fontWeight,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { logStyles } from '@/workflow/workflow-steps/workflow-actions/components/workflowRunStepLogsStyles';
+import { formatDuration } from '~/utils/format/formatDuration';
 
 const styles = stylex.create({
   modeBadge: {

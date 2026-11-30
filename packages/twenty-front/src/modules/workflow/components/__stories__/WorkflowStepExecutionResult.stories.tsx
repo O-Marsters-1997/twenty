@@ -1,10 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from 'twenty-ui/testing';
-
+import { WorkflowStepExecutionResult } from '@/workflow/components/WorkflowStepExecutionResult';
 import { ARGOS_CAPTURE_DISABLED } from '~/testing/constants/ArgosCaptureDisabled';
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
-
-import { WorkflowStepExecutionResult } from '@/workflow/components/WorkflowStepExecutionResult';
 
 const meta: Meta<typeof WorkflowStepExecutionResult> = {
   title: 'Modules/Workflow/Components/StepExecutionResult',

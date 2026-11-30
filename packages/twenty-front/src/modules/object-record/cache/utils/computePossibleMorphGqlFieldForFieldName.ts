@@ -1,5 +1,5 @@
-import { type FieldMorphRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { computeMorphRelationGqlFieldName } from 'twenty-shared/utils';
+import type { FieldMorphRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 export const computePossibleMorphGqlFieldForFieldName = ({
   fieldMetadata,
 }: {

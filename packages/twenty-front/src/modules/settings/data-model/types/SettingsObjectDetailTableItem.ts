@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type FieldIdentifierType } from '@/settings/data-model/types/FieldIdentifierType';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldIdentifierType } from '@/settings/data-model/types/FieldIdentifierType';
 
 export type SettingsObjectDetailTableItem = {
   fieldMetadataItem: FieldMetadataItem;

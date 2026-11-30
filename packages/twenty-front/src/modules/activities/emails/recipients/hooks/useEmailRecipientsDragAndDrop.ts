@@ -2,16 +2,16 @@ import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { EMAIL_RECIPIENTS_FIELD_IDS } from '@/activities/emails/recipients/constants/EmailRecipientsFieldIds';
-import { type EmailRecipientDragData } from '@/activities/emails/recipients/types/EmailRecipientDragData';
-import { type EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
+import type { EmailRecipientDragData } from '@/activities/emails/recipients/types/EmailRecipientDragData';
+import type { EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
 import {
   type EmailRecipientsByFieldId,
   moveEmailRecipientsBetweenFields,
 } from '@/activities/emails/recipients/utils/moveEmailRecipientsBetweenFields';
-import { type DragDropItemDndContextValue } from '@/ui/utilities/drag-and-drop/context/DragDropItemDndContext';
-import { type DragDropProviderDragEndEvent } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDragEndEvent';
-import { type DragDropProviderDragMoveEvent } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDragMoveEvent';
-import { type DragDropProviderDragStartEvent } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDragStartEvent';
+import type { DragDropItemDndContextValue } from '@/ui/utilities/drag-and-drop/context/DragDropItemDndContext';
+import type { DragDropProviderDragEndEvent } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDragEndEvent';
+import type { DragDropProviderDragMoveEvent } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDragMoveEvent';
+import type { DragDropProviderDragStartEvent } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDragStartEvent';
 import { resolveDropFromPointer } from '@/ui/utilities/drag-and-drop/utils/resolveDropFromPointer';
 
 type DragStartEvent = DragDropProviderDragStartEvent<EmailRecipientDragData>;

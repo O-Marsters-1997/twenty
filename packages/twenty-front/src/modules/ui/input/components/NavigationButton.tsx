@@ -1,5 +1,5 @@
-import { type ComponentType } from 'react';
-import { type LinkProps } from 'react-router-dom';
+import type { ComponentType } from 'react';
+import type { LinkProps } from 'react-router-dom';
 import { isDefined } from 'twenty-shared/utils';
 import { Button, type ButtonProps } from 'twenty-ui/primitives/input';
 

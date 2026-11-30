@@ -1,12 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { SettingsRoleCreate } from '~/pages/settings/members/roles/SettingsRoleCreate';
 import {
   PageDecorator,
   type PageDecoratorArgs,
 } from '~/testing/decorators/PageDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
-
-import { SettingsRoleCreate } from '~/pages/settings/members/roles/SettingsRoleCreate';
 
 const meta: Meta<PageDecoratorArgs> = {
   title: 'Pages/Settings/Roles/SettingsRoleCreate',

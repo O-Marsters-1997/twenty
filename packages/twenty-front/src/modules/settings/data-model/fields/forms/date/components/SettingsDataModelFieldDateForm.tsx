@@ -1,6 +1,10 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { Controller, useFormContext } from 'react-hook-form';
+import { IconSlash } from 'twenty-ui/icon';
+import { Collapsible } from 'twenty-ui/primitives/layout';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { z } from 'zod';
-
 import { validateCustomDateFormat } from '@/localization/utils/validateCustomDateFormat';
 import { FieldDateDisplayFormat } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isDateFieldCustomDisplayFormat } from '@/object-record/record-field/ui/types/guards/isDateFieldCustomDisplayFormat';
@@ -10,11 +14,6 @@ import { useDateSettingsFormInitialValues } from '@/settings/data-model/fields/f
 import { getDisplayFormatLabel } from '@/settings/data-model/fields/forms/date/utils/getDisplayFormatLabel';
 import { Select } from '@/ui/input/components/Select';
 import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { useLingui } from '@lingui/react/macro';
-import { IconSlash } from 'twenty-ui/icon';
-import { Collapsible } from 'twenty-ui/primitives/layout';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const fieldDateSettings = z.discriminatedUnion('displayFormat', [
   z.object({

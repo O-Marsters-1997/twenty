@@ -1,6 +1,6 @@
-import { ViewSortDirection } from '~/generated-metadata/graphql';
+import type { ViewSort } from '@/views/types/ViewSort';
 import { getViewSortsToCreate } from '@/views/utils/getViewSortsToCreate';
-import { type ViewSort } from '@/views/types/ViewSort';
+import { ViewSortDirection } from '~/generated-metadata/graphql';
 
 describe('getViewSortsToCreate', () => {
   const baseSort: ViewSort = {

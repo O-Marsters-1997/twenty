@@ -4,12 +4,12 @@
      and the child rule restores the interface scale for the dragged content
      so it keeps matching the rest of the page. */
 
-[data-dnd-dragging='true'],
+[data-dnd-dragging="true"],
 [data-floating-ui-viewport] {
   zoom: calc(1 / var(--t-zoom, 1));
 }
 
-[data-dnd-dragging='true'] > *,
+[data-dnd-dragging="true"] > *,
 [data-floating-ui-viewport] > * {
   zoom: var(--t-zoom, 1);
 }

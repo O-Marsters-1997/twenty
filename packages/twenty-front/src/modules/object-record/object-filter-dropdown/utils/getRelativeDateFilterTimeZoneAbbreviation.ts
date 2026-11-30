@@ -1,7 +1,6 @@
-import { getTimezoneAbbreviationForZonedDateTime } from '@/ui/input/components/internal/date/utils/getTimeZoneAbbreviationForZonedDateTime';
 import { Temporal } from 'temporal-polyfill';
-
-import { type RelativeDateFilter } from 'twenty-shared/utils';
+import type { RelativeDateFilter } from 'twenty-shared/utils';
+import { getTimezoneAbbreviationForZonedDateTime } from '@/ui/input/components/internal/date/utils/getTimeZoneAbbreviationForZonedDateTime';
 
 export const getRelativeDateFilterTimeZoneAbbreviation = (
   relativeDate: RelativeDateFilter,

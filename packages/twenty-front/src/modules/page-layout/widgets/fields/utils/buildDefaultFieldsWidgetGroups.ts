@@ -1,9 +1,9 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { getIsMetadataItemCustom } from '@/object-metadata/utils/getIsMetadataItemCustom';
-import { type FieldsWidgetGroup } from '@/page-layout/widgets/fields/types/FieldsWidgetGroup';
 import { FieldMetadataType } from 'twenty-shared/types';
 import { isFieldMetadataEligibleForFieldsWidget } from 'twenty-shared/utils';
 import { v4 as uuidv4 } from 'uuid';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { getIsMetadataItemCustom } from '@/object-metadata/utils/getIsMetadataItemCustom';
+import type { FieldsWidgetGroup } from '@/page-layout/widgets/fields/types/FieldsWidgetGroup';
 
 export const buildDefaultFieldsWidgetGroups = ({
   fields,

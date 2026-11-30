@@ -1,11 +1,10 @@
-import { type Reference } from '@apollo/client';
-
+import type { Reference } from '@apollo/client';
+import { CustomError } from 'twenty-shared/utils';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
 import { getRefName } from '@/object-record/cache/utils/getRefName';
 import { modifyRecordFromCache } from '@/object-record/cache/utils/modifyRecordFromCache';
 import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
-import { CustomError } from 'twenty-shared/utils';
 
 export const useRecordOneToManyFieldDetachTargetRecord = () => {
   const apolloCoreClient = useApolloCoreClient();

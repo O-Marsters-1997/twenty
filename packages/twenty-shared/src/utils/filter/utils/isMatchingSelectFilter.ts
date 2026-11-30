@@ -1,4 +1,4 @@
-import { type SelectFilter } from '@/types';
+import type { SelectFilter } from '@/types';
 
 import { compareSelectOptionValues } from './compareSelectOptionValues';
 

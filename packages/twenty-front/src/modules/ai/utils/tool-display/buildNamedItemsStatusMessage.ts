@@ -1,7 +1,7 @@
-import { type ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
-import { formatDisplayList } from '~/utils/format/formatDisplayList';
+import type { ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
 import { getInnerToolName } from '@/ai/utils/tool-display/getInnerToolName';
 import { pickStatusLabel } from '@/ai/utils/tool-display/pickStatusLabel';
+import { formatDisplayList } from '~/utils/format/formatDisplayList';
 
 export const buildNamedItemsStatusMessage = ({
   names,

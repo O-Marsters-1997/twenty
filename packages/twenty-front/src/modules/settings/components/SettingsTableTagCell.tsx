@@ -1,4 +1,4 @@
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 

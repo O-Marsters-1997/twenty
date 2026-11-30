@@ -1,4 +1,4 @@
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
 
 // A metadata store cached before this field existed reads it back as undefined,
 // and those clients must keep their pinned tab until the store refreshes.

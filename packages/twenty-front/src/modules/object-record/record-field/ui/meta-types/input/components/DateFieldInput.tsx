@@ -1,11 +1,11 @@
-import { useDateField } from '@/object-record/record-field/ui/meta-types/hooks/useDateField';
-import { DateInput } from '@/ui/field/input/components/DateInput';
+import { useContext } from 'react';
+import type { Nullable } from 'twenty-shared/types';
 
 import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
+import { useDateField } from '@/object-record/record-field/ui/meta-types/hooks/useDateField';
 import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
+import { DateInput } from '@/ui/field/input/components/DateInput';
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
-import { useContext } from 'react';
-import { type Nullable } from 'twenty-shared/types';
 
 export const DateFieldInput = () => {
   const { fieldValue, setDraftValue } = useDateField();

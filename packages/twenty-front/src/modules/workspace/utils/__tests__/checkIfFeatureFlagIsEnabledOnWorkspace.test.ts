@@ -1,4 +1,4 @@
-import { type CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
+import type { CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
 import { checkIfFeatureFlagIsEnabledOnWorkspace } from '@/workspace/utils/checkIfFeatureFlagIsEnabledOnWorkspace';
 
 const makeWorkspace = (

@@ -1,4 +1,4 @@
-import { type ThemeType } from '../themeTypes';
+import type { ThemeType } from '../themeTypes';
 
 export type ThemeContextType = {
   theme: ThemeType;

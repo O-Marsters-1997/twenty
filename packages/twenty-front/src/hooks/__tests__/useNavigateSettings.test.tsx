@@ -1,8 +1,7 @@
 import { renderHook } from '@testing-library/react';
 import { MemoryRouter, useNavigate } from 'react-router-dom';
-
-import { WorkspaceSurfaceContext } from '@/ui/layout/contexts/WorkspaceSurfaceContext';
 import { SettingsPath } from 'twenty-shared/types';
+import { WorkspaceSurfaceContext } from '@/ui/layout/contexts/WorkspaceSurfaceContext';
 import { useNavigateSettings } from '~/hooks/useNavigateSettings';
 
 const openSettingsMenuMock = jest.fn();

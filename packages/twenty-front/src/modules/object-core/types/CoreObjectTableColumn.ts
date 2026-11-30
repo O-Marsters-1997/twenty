@@ -1,7 +1,7 @@
-import { type MessageDescriptor } from '@lingui/core';
-import { type ReactNode } from 'react';
+import type { MessageDescriptor } from '@lingui/core';
+import type { ReactNode } from 'react';
 
-import { type TableFieldMetadata } from '@/ui/layout/table/types/TableFieldMetadata';
+import type { TableFieldMetadata } from '@/ui/layout/table/types/TableFieldMetadata';
 
 // A column without a fieldType is not sortable and renders a plain header
 export type CoreObjectTableColumn<TItem> = Pick<

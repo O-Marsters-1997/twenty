@@ -9,22 +9,22 @@
 
 export { checkIfFieldIsImageIdentifier } from './check-if-field-is-image-identifier.util';
 export {
-  DEFAULT_LABEL_IDENTIFIER_FIELD_NAME,
   checkIfFieldIsLabelIdentifier,
+  DEFAULT_LABEL_IDENTIFIER_FIELD_NAME,
 } from './check-if-field-is-label-identifier.util';
 export { ALL_METADATA_NAME } from './constants/all-metadata-name.constant';
 export { DEFAULT_RELATIONS_OBJECTS_STANDARD_IDS } from './constants/default-relations-object-standard-ids.constant';
 export { IDENTIFIER_MAX_CHAR_LENGTH } from './constants/identifier-max-char-length.constant';
 export { RESERVED_METADATA_NAME_KEYWORDS } from './constants/reserved-metadata-name-keywords.constant';
+export { STANDARD_OBJECTS } from './constants/standard-object.constant';
 export { STANDARD_OBJECT_FIELDS } from './constants/standard-object-fields.constant';
 export type { StandardObjectWithUniversalIdentifierName } from './constants/standard-object-universal-identifiers.constant';
 export { STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS } from './constants/standard-object-universal-identifiers.constant';
-export { STANDARD_OBJECTS } from './constants/standard-object.constant';
 export { STANDARD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIERS } from './constants/standard-page-layout-universal-identifiers.constant';
 export type { AllMetadataName } from './types/AllMetadataName';
 export type {
-  FailedMetadataValidationError,
   FailedMetadataValidation,
+  FailedMetadataValidationError,
   MetadataValidationErrorResponse,
 } from './types/MetadataValidationError';
 export { WorkspaceMigrationV2ExceptionCode } from './types/MetadataValidationError';

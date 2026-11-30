@@ -1,5 +1,5 @@
-import { useFieldListFieldMetadataItems } from '@/object-record/record-field-list/hooks/useFieldListFieldMetadataItems';
 import { useMemo } from 'react';
+import { useFieldListFieldMetadataItems } from '@/object-record/record-field-list/hooks/useFieldListFieldMetadataItems';
 
 export const useFieldWidgetEligibleFields = (objectNameSingular: string) => {
   const {

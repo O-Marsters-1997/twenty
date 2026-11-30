@@ -1,6 +1,6 @@
 import { UI_SCALE_MULTIPLIERS } from '@/ui/theme/constants/UiScaleMultipliers';
+import type { UiScale } from '@/ui/theme/types/UiScale';
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
-import { type UiScale } from '@/ui/theme/types/UiScale';
 
 export const persistedUiScaleStepState = createAtomState<UiScale>({
   key: 'persistedUiScaleStepState',

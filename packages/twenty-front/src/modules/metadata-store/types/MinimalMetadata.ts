@@ -1,7 +1,7 @@
-import {
-  type MinimalMetadata as GeneratedMinimalMetadata,
-  type MinimalObjectMetadata as GeneratedMinimalObjectMetadata,
-  type MinimalView as GeneratedMinimalView,
+import type {
+  MinimalMetadata as GeneratedMinimalMetadata,
+  MinimalObjectMetadata as GeneratedMinimalObjectMetadata,
+  MinimalView as GeneratedMinimalView,
 } from '~/generated-metadata/graphql';
 
 export type MinimalObjectMetadata = GeneratedMinimalObjectMetadata;

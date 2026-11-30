@@ -1,5 +1,5 @@
-import { type FormFieldInputSettings } from '@/object-record/record-field/ui/form-types/types/FormFieldInputSettings';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { FormFieldInputSettings } from '@/object-record/record-field/ui/form-types/types/FormFieldInputSettings';
 
 export const getRecordFormFieldInputSettings = (
   fieldType: FieldMetadataType,

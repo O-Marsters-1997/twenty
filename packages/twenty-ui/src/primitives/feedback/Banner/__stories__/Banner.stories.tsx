@@ -1,12 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import * as stylex from '@stylexjs/stylex';
-import { expect, within } from 'storybook/test';
-
 import { IconInfoCircle, IconX } from '@ui/icon';
 import { Banner } from '@ui/primitives/feedback/Banner/Banner';
-import { type BannerColor } from '@ui/primitives/feedback/Banner/types/BannerColor';
-import { type BannerStatus } from '@ui/primitives/feedback/Banner/types/BannerStatus';
-import { type BannerVariant } from '@ui/primitives/feedback/Banner/types/BannerVariant';
+import type { BannerColor } from '@ui/primitives/feedback/Banner/types/BannerColor';
+import type { BannerStatus } from '@ui/primitives/feedback/Banner/types/BannerStatus';
+import type { BannerVariant } from '@ui/primitives/feedback/Banner/types/BannerVariant';
 import { Button } from '@ui/primitives/input/Button/Button';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
@@ -14,6 +12,7 @@ import {
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import { expect, within } from 'storybook/test';
 
 const styles = stylex.create({
   bannerContent: {

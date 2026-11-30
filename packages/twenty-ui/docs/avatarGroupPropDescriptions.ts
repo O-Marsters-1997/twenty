@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type AvatarGroup } from '../src/components/data-display/AvatarGroup/AvatarGroup';
+import type { AvatarGroup } from '../src/components/data-display/AvatarGroup/AvatarGroup';
 
 export const AVATAR_GROUP_PROP_DESCRIPTIONS = {
   avatars:

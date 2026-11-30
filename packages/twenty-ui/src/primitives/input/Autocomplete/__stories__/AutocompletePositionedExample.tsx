@@ -1,6 +1,5 @@
-import { useRef, useState } from 'react';
-
 import { Input } from '@ui/primitives/input/Input/Input';
+import { useRef, useState } from 'react';
 
 import { Autocomplete } from '../Autocomplete';
 

@@ -1,25 +1,24 @@
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import {
   CoreObjectNameSingular,
   MessageCampaignStatus,
 } from 'twenty-shared/types';
 import { isDefined, isValidUuid } from 'twenty-shared/utils';
-
+import { fontColor, fontSize } from 'twenty-ui/theme/tokens.stylex';
 import {
   CampaignEnvelopeBox,
   CampaignEnvelopeRow,
 } from '@/activities/emails/components/CampaignEnvelopeBox';
 import { useUnsubscribeTopics } from '@/activities/emails/hooks/useUnsubscribeTopics';
-import { type MessageCampaign } from '@/activities/emails/types/MessageCampaign';
+import type { MessageCampaign } from '@/activities/emails/types/MessageCampaign';
 import { formatCampaignSendTime } from '@/activities/emails/utils/formatCampaignSendTime';
 import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import { RecordChip } from '@/object-record/components/RecordChip';
 import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, fontSize } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   value: {

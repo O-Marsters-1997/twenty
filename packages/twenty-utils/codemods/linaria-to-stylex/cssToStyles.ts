@@ -13,9 +13,7 @@ export type StyleEntry = {
   value: string;
 };
 
-export type CssConversion =
-  | { styles: string }
-  | { unsupported: string };
+export type CssConversion = { styles: string } | { unsupported: string };
 
 const PLACEHOLDER_PATTERN = /__X(\d+)__/g;
 const MEDIA_MOBILE_PATTERN = /^\(max-width:\s*(__X\d+__)px\)$/;
@@ -229,7 +227,9 @@ const buildValue = (
   placeholders: Placeholder[],
 ): string => {
   const base = entries.filter((entry) => entry.conditions.length === depth);
-  const conditioned = entries.filter((entry) => entry.conditions.length > depth);
+  const conditioned = entries.filter(
+    (entry) => entry.conditions.length > depth,
+  );
 
   if (conditioned.length === 0) {
     return valueToCode(base[base.length - 1].value, placeholders);

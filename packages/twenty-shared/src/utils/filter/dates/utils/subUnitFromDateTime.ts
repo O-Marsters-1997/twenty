@@ -1,4 +1,3 @@
-import { type RelativeDateFilterUnit } from '@/utils/filter/dates/utils/relativeDateFilterUnitSchema';
 import {
   subDays,
   subHours,
@@ -8,6 +7,7 @@ import {
   subWeeks,
   subYears,
 } from 'date-fns';
+import type { RelativeDateFilterUnit } from '@/utils/filter/dates/utils/relativeDateFilterUnitSchema';
 
 export const subUnitFromDateTime = (
   dateTime: Date,

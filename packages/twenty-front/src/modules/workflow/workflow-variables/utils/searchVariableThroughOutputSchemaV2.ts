@@ -1,12 +1,12 @@
 import {
-  type WorkflowActionType,
-  type WorkflowTriggerType,
-} from '@/workflow/types/Workflow';
-import { type StepOutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
-import {
   searchVariableInOutputSchema,
   type VariableSearchResult,
 } from 'twenty-shared/workflow';
+import type {
+  WorkflowActionType,
+  WorkflowTriggerType,
+} from '@/workflow/types/Workflow';
+import type { StepOutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
 
 export const searchVariableThroughOutputSchemaV2 = ({
   stepOutputSchema,

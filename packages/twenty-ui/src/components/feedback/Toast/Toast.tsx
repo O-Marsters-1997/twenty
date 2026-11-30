@@ -1,8 +1,6 @@
 import { useRender } from '@base-ui/react/use-render';
 import { isUndefined } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { type FocusEvent, type MouseEvent, useState } from 'react';
-
 import {
   IconAlertTriangle,
   IconInfoCircle,
@@ -14,8 +12,9 @@ import { Separator } from '@ui/primitives/layout/Separator/Separator';
 import { useTheme } from '@ui/theme';
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { type FocusEvent, type MouseEvent, useState } from 'react';
 
 import { media } from '../../../theme/constants.stylex';
 import {
@@ -32,8 +31,8 @@ import { ToastCountdownEffect } from './internal/components/ToastCountdownEffect
 import { ToastFocusEffect } from './internal/components/ToastFocusEffect';
 import { ToastProgress } from './internal/components/ToastProgress';
 import { useToastCountdown } from './internal/hooks/useToastCountdown';
-import { type ToastProps } from './types/ToastProps';
-import { type ToastStatus } from './types/ToastStatus';
+import type { ToastProps } from './types/ToastProps';
+import type { ToastStatus } from './types/ToastStatus';
 
 const TOAST_ICONS = {
   neutral: IconAlertTriangle,

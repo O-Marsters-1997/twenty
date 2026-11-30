@@ -1,11 +1,10 @@
-import { useState } from 'react';
-
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useState } from 'react';
 
 import { PhoneCountryPicker } from '../PhoneCountryPicker';
-import { type PhoneCountryOption } from '../types/PhoneCountryOption';
+import type { PhoneCountryOption } from '../types/PhoneCountryOption';
 import { PHONE_COUNTRY_OPTIONS } from './phoneCountryOptions';
 
 type PhoneCountryPickerExampleProps = {

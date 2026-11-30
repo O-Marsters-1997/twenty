@@ -1,12 +1,11 @@
+import { useContext } from 'react';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldFilesMetadata,
-  type FieldFilesValue,
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldFilesMetadata,
+  FieldFilesValue,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { useRecordFieldValue } from '@/object-record/record-store/hooks/useRecordFieldValue';
-
-import { useContext } from 'react';
 
 export const useFilesFieldDisplay = () => {
   const { recordId, fieldDefinition, disableChipClick } =

@@ -1,4 +1,5 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import {
   AUTO_SELECT_MODEL_ID_BY_TIER,
@@ -6,17 +7,6 @@ import {
 } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { LightButton } from 'twenty-ui/components/input';
-
-import { AiModelTierSlider } from '@/ai/components/AiModelTierSlider';
-import { useAiModelTiers } from '@/ai/hooks/useAiModelTiers';
-import { useWorkspaceAiModelTiers } from '@/ai/hooks/useWorkspaceAiModelTiers';
-import { getAiModelTierForAgentModelId } from '@/ai/utils/getAiModelTierForAgentModelId';
-import { getNearestAiModelTier } from '@/ai/utils/getNearestAiModelTier';
-import { aiModelsState } from '@/client-config/states/aiModelsState';
-import { AiModelPinSelect } from '@/ai/components/AiModelPinSelect';
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -25,6 +15,15 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AiModelPinSelect } from '@/ai/components/AiModelPinSelect';
+import { AiModelTierSlider } from '@/ai/components/AiModelTierSlider';
+import { useAiModelTiers } from '@/ai/hooks/useAiModelTiers';
+import { useWorkspaceAiModelTiers } from '@/ai/hooks/useWorkspaceAiModelTiers';
+import { getAiModelTierForAgentModelId } from '@/ai/utils/getAiModelTierForAgentModelId';
+import { getNearestAiModelTier } from '@/ai/utils/getNearestAiModelTier';
+import { aiModelsState } from '@/client-config/states/aiModelsState';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({
   container: {

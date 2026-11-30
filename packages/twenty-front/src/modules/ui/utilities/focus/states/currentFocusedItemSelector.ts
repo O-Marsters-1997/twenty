@@ -1,4 +1,4 @@
-import { type FocusStackItem } from '@/ui/utilities/focus/types/FocusStackItem';
+import type { FocusStackItem } from '@/ui/utilities/focus/types/FocusStackItem';
 import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
 import { focusStackState } from './focusStackState';
 

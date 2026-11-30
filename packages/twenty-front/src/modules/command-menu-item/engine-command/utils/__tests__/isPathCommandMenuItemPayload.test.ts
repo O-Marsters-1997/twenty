@@ -1,5 +1,5 @@
 import { isPathCommandMenuItemPayload } from '@/command-menu-item/engine-command/utils/isPathCommandMenuItemPayload';
-import { type CommandMenuItemPayload } from '~/generated-metadata/graphql';
+import type { CommandMenuItemPayload } from '~/generated-metadata/graphql';
 
 describe('isPathCommandMenuItemPayload', () => {
   it('should return true for a payload carrying a path', () => {

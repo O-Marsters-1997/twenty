@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { getRecordFilterTypeAndLabelFromFieldMetadata } from '@/object-record/record-filter/utils/getRecordFilterTypeAndLabelFromFieldMetadata';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { getRecordFilterTypeAndLabelFromFieldMetadata } from '@/object-record/record-filter/utils/getRecordFilterTypeAndLabelFromFieldMetadata';
 
 const ownerFieldMetadataItem = {
   id: 'owner-field-id',

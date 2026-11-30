@@ -1,7 +1,6 @@
-import { z } from 'zod';
-
-import { metadataLabelSchema } from '@/object-metadata/validation-schemas/metadataLabelSchema';
 import { themeColorSchema } from 'twenty-ui/utilities';
+import { z } from 'zod';
+import { metadataLabelSchema } from '@/object-metadata/validation-schemas/metadataLabelSchema';
 import {
   FieldMetadataType,
   MetadataWritability,

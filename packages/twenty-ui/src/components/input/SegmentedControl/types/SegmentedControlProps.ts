@@ -1,6 +1,6 @@
-import { type RadioGroupProps } from '@ui/primitives/input/RadioGroup/types/RadioGroupProps';
+import type { RadioGroupProps } from '@ui/primitives/input/RadioGroup/types/RadioGroupProps';
 
-import { type SegmentedControlOption } from './SegmentedControlOption';
+import type { SegmentedControlOption } from './SegmentedControlOption';
 
 export type SegmentedControlProps<TValue extends string = string> = Omit<
   RadioGroupProps<TValue>,

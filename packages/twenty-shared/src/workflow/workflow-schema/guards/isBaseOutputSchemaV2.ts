@@ -1,6 +1,6 @@
-import { isDefined } from '@/utils';
-import { type BaseOutputSchemaV2 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
 import { isBoolean, isObject } from 'class-validator';
+import { isDefined } from '@/utils';
+import type { BaseOutputSchemaV2 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
 
 export const isBaseOutputSchemaV2 = (
   value: unknown,

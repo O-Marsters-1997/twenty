@@ -1,6 +1,6 @@
 import { useLingui } from '@lingui/react/macro';
-import TextareaAutosize from 'react-textarea-autosize';
 import * as stylex from '@stylexjs/stylex';
+import TextareaAutosize from 'react-textarea-autosize';
 import {
   borderColor,
   borderRadius,

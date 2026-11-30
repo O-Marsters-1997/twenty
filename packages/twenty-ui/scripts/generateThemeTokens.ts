@@ -6,13 +6,13 @@ import { fileURLToPath } from 'node:url';
 import { MAIN_COLOR_TOKENS } from '../design-tokens/color/mainColors';
 import { DESIGN_TOKENS } from '../design-tokens/designTokens';
 import { buildMainColorNames } from '../design-tokens/pipeline/buildMainColorNames';
-import { buildThemeConstants } from '../design-tokens/pipeline/buildThemeConstants';
 import {
   buildStylexConstants,
   buildStylexThemes,
   buildStylexTokens,
 } from '../design-tokens/pipeline/buildStylexTokens';
 import { buildThemeCommon } from '../design-tokens/pipeline/buildThemeCommon';
+import { buildThemeConstants } from '../design-tokens/pipeline/buildThemeConstants';
 import { buildThemeCssVariables } from '../design-tokens/pipeline/buildThemeCssVariables';
 import { buildThemeSpacing } from '../design-tokens/pipeline/buildThemeSpacing';
 import { buildThemeSubtreeConstant } from '../design-tokens/pipeline/buildThemeSubtreeConstant';
@@ -106,19 +106,21 @@ const writeAndFormatOutputs = () => {
     writeFileSync(path, content, 'utf-8');
   }
 
-  // oxfmt reformats CSS as well as TypeScript, so the committed artifacts are
-  // its output rather than the builders'.
-  const formatResult = spawnSync('npx', ['oxfmt', ...outputPaths], {
-    cwd: packageRoot,
-    stdio: 'inherit',
-  });
+  const formatResult = spawnSync(
+    'npx',
+    ['biome', 'check', '--write', ...outputPaths],
+    {
+      cwd: packageRoot,
+      stdio: 'inherit',
+    },
+  );
   if (formatResult.status !== 0) {
-    throw new Error('oxfmt failed on the generated theme files');
+    throw new Error('biome failed on the generated theme files');
   }
 };
 
-// Formatting has to happen on the real paths, because oxfmt resolves the
-// repository .oxfmtrc.jsonc from the file location, so check mode restores
+// Formatting has to happen on the real paths, because biome resolves the
+// repository biome.json from the file location, so check mode restores
 // what was there rather than leaving the working tree edited.
 const committedContents = isCheckMode ? outputPaths.map(readIfPresent) : [];
 

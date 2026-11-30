@@ -1,17 +1,17 @@
-import { type Getter } from 'jotai';
+import type { Getter } from 'jotai';
 
-import { type ComponentStateKey } from '@/ui/utilities/state/component-state/types/ComponentStateKey';
-import {
-  type ComponentFamilyStateKey,
-  type ComponentFamilyState,
+import type { ComponentStateKey } from '@/ui/utilities/state/component-state/types/ComponentStateKey';
+import type { ComponentFamilySelector } from '@/ui/utilities/state/jotai/types/ComponentFamilySelector';
+import type {
+  ComponentFamilyState,
+  ComponentFamilyStateKey,
 } from '@/ui/utilities/state/jotai/types/ComponentFamilyState';
-import { type ComponentFamilySelector } from '@/ui/utilities/state/jotai/types/ComponentFamilySelector';
-import { type ComponentSelector } from '@/ui/utilities/state/jotai/types/ComponentSelector';
-import { type ComponentState } from '@/ui/utilities/state/jotai/types/ComponentState';
-import { type FamilySelector } from '@/ui/utilities/state/jotai/types/FamilySelector';
-import { type FamilyState } from '@/ui/utilities/state/jotai/types/FamilyState';
-import { type Selector } from '@/ui/utilities/state/jotai/types/Selector';
-import { type State } from '@/ui/utilities/state/jotai/types/State';
+import type { ComponentSelector } from '@/ui/utilities/state/jotai/types/ComponentSelector';
+import type { ComponentState } from '@/ui/utilities/state/jotai/types/ComponentState';
+import type { FamilySelector } from '@/ui/utilities/state/jotai/types/FamilySelector';
+import type { FamilyState } from '@/ui/utilities/state/jotai/types/FamilyState';
+import type { Selector } from '@/ui/utilities/state/jotai/types/Selector';
+import type { State } from '@/ui/utilities/state/jotai/types/State';
 
 export const buildGetHelper =
   (jotaiGet: Getter) =>

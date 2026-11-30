@@ -1,6 +1,6 @@
 import { z } from 'zod';
+import type { CompositeType } from '../composite-types/composite-type.interface';
 import { FieldMetadataType } from '../FieldMetadataType';
-import { type CompositeType } from '../composite-types/composite-type.interface';
 
 export const richTextCompositeType: CompositeType = {
   type: FieldMetadataType.RICH_TEXT,

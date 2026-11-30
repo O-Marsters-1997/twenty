@@ -1,23 +1,8 @@
-import { useIMask } from 'react-imask';
-
-import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
-import { DATE_BLOCKS } from '@/ui/input/components/internal/date/constants/DateBlocks';
-import { MAX_DATE } from '@/ui/input/components/internal/date/constants/MaxDate';
-import { MIN_DATE } from '@/ui/input/components/internal/date/constants/MinDate';
-import { getDateTimeMask } from '@/ui/input/components/internal/date/utils/getDateTimeMask';
-import { getTimeBlocks } from '@/ui/input/components/internal/date/utils/getTimeBlocks';
-import { type FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
-
-import { TimeZoneAbbreviation } from '@/ui/input/components/internal/date/components/TimeZoneAbbreviation';
-import { useGetShiftedDateToCustomTimeZone } from '@/ui/input/components/internal/date/hooks/useGetShiftedDateToCustomTimeZone';
-import { useGetShiftedDateToSystemTimeZone } from '@/ui/input/components/internal/date/hooks/useGetShiftedDateToSystemTimeZone';
-import { useParseDateTimeInputStringToJSDate } from '@/ui/input/components/internal/date/hooks/useParseDateTimeInputStringToJSDate';
-import { useParseJSDateToIMaskDateTimeInputString } from '@/ui/input/components/internal/date/hooks/useParseJSDateToIMaskDateTimeInputString';
-import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
+import * as stylex from '@stylexjs/stylex';
 import { useEffect, useState } from 'react';
+import { useIMask } from 'react-imask';
 import { Temporal } from 'temporal-polyfill';
 import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderRadius,
   fontColor,
@@ -25,6 +10,19 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
+import { TimeZoneAbbreviation } from '@/ui/input/components/internal/date/components/TimeZoneAbbreviation';
+import { DATE_BLOCKS } from '@/ui/input/components/internal/date/constants/DateBlocks';
+import { MAX_DATE } from '@/ui/input/components/internal/date/constants/MaxDate';
+import { MIN_DATE } from '@/ui/input/components/internal/date/constants/MinDate';
+import { useGetShiftedDateToCustomTimeZone } from '@/ui/input/components/internal/date/hooks/useGetShiftedDateToCustomTimeZone';
+import { useGetShiftedDateToSystemTimeZone } from '@/ui/input/components/internal/date/hooks/useGetShiftedDateToSystemTimeZone';
+import { useParseDateTimeInputStringToJSDate } from '@/ui/input/components/internal/date/hooks/useParseDateTimeInputStringToJSDate';
+import { useParseJSDateToIMaskDateTimeInputString } from '@/ui/input/components/internal/date/hooks/useParseJSDateToIMaskDateTimeInputString';
+import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
+import { getDateTimeMask } from '@/ui/input/components/internal/date/utils/getDateTimeMask';
+import { getTimeBlocks } from '@/ui/input/components/internal/date/utils/getTimeBlocks';
+import type { FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
 import { isDifferentZonedDateTime } from '~/utils/dates/isDifferentZonedDateTime';
 
 type DateTimePickerInputProps = {

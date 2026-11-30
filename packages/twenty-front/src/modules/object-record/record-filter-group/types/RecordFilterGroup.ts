@@ -1,4 +1,4 @@
-import { type RecordFilterGroupLogicalOperator } from 'twenty-shared/types';
+import type { RecordFilterGroupLogicalOperator } from 'twenty-shared/types';
 
 export type RecordFilterGroup = {
   id: string;

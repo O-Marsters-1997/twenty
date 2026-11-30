@@ -3,7 +3,7 @@ import { isNonEmptyString } from '@sniptt/guards';
 import { useCallback } from 'react';
 import { useToast } from 'twenty-ui/components/feedback';
 
-import { type AgentChatParticipantMention } from '@/ai/types/AgentChatParticipantMention';
+import type { AgentChatParticipantMention } from '@/ai/types/AgentChatParticipantMention';
 
 export const useWarnAboutParticipantMentionsNotAdded = () => {
   const { enqueueToast } = useToast();

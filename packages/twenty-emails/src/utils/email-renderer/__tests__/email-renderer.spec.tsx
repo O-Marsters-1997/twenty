@@ -1,4 +1,4 @@
-import { type JSONContent } from '@tiptap/core';
+import type { JSONContent } from '@tiptap/core';
 
 import { reactMarkupFromJSON } from 'src/utils/email-renderer/email-renderer';
 import { renderEmail } from 'src/utils/render-email';

@@ -1,6 +1,6 @@
-import { type FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
-import { type FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type AllowedAddressSubField } from 'twenty-shared/types';
+import type { AllowedAddressSubField } from 'twenty-shared/types';
+import type { FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
+import type { FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export type AddressInputProps = {
   instanceId: string;

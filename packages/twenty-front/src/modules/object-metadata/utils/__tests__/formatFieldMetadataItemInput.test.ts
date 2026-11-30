@@ -1,7 +1,6 @@
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 import { formatFieldMetadataItemInput } from '@/object-metadata/utils/formatFieldMetadataItemInput';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 describe('formatFieldMetadataItemInput', () => {
   it('should format the field metadata item input correctly', () => {

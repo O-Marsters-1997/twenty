@@ -1,19 +1,9 @@
-import { SettingsPath } from 'twenty-shared/types';
-
-import { useAuth } from '@/auth/hooks/useAuth';
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { supportChatState } from '@/client-config/states/supportChatState';
-import { permissionFlagMapSelector } from '@/settings/roles/states/permissionFlagMapSelector';
-import { getDocumentationUrl } from '@/support/utils/getDocumentationUrl';
-import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
-import { type NavigationDrawerItemModifier } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerItemModifier';
-import { type NavigationDrawerItemIndentationLevel } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerItemIndentationLevel';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import { SettingsPath } from 'twenty-shared/types';
 import {
-  IconAppWindow,
   IconApps,
+  IconAppWindow,
   IconAt,
   IconCalendarEvent,
   IconColorSwatch,
@@ -30,6 +20,15 @@ import {
   IconUserCircle,
   IconUsers,
 } from 'twenty-ui/icon';
+import { useAuth } from '@/auth/hooks/useAuth';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { supportChatState } from '@/client-config/states/supportChatState';
+import { permissionFlagMapSelector } from '@/settings/roles/states/permissionFlagMapSelector';
+import { getDocumentationUrl } from '@/support/utils/getDocumentationUrl';
+import type { NavigationDrawerItemIndentationLevel } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerItemIndentationLevel';
+import type { NavigationDrawerItemModifier } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerItemModifier';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
 import {
   FeatureFlagKey,
   PermissionFlagType,

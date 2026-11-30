@@ -1,18 +1,18 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import { isNonEmptyArray } from 'twenty-shared/utils';
+import { Dropdown, useDropdownPage } from 'twenty-ui/components/navigation';
+import { IconForbid, useIcons } from 'twenty-ui/icon';
+import type { SelectOption } from 'twenty-ui/primitives/input';
+import { normalizeSearchText } from 'twenty-ui/utilities';
+import type { ReadonlyDeep } from 'type-fest';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { getFieldMetadataTypeLabel } from '@/object-record/object-filter-dropdown/utils/getFieldMetadataTypeLabel';
 import { DO_NOT_IMPORT_OPTION_KEY } from '@/spreadsheet-import/constants/DoNotImportOptionKey';
 import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
 import { hasNestedFields } from '@/spreadsheet-import/utils/spreadsheetImportHasNestedFields';
 import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
-import { useLingui } from '@lingui/react/macro';
-import { useState } from 'react';
-import { isNonEmptyArray } from 'twenty-shared/utils';
-import { Dropdown, useDropdownPage } from 'twenty-ui/components/navigation';
-import { IconForbid, useIcons } from 'twenty-ui/icon';
-import { type SelectOption } from 'twenty-ui/primitives/input';
-import { type ReadonlyDeep } from 'type-fest';
-import { normalizeSearchText } from 'twenty-ui/utilities';
-import * as stylex from '@stylexjs/stylex';
 
 type MatchColumnSelectFieldSelectDropdownContentProps = {
   selectedValue: SelectOption | undefined;
@@ -47,9 +47,8 @@ export const MatchColumnSelectFieldSelectDropdownContent = ({
   const filteredSuggestedOptions = suggestedOptions.filter((option) =>
     normalizeSearchText(option.label).includes(searchTerm),
   );
-  const shouldShowDoNotImport = normalizeSearchText(t`Do not import`).includes(
-    searchTerm,
-  );
+  const shouldShowDoNotImport =
+    normalizeSearchText(t`Do not import`).includes(searchTerm);
   const hasSuggestedOptions = isNonEmptyArray(filteredSuggestedOptions);
   const hasAvailableFields = isNonEmptyArray(
     filteredAvailableFieldMetadataItems,

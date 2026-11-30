@@ -1,7 +1,4 @@
-import { type Dialog as DialogPrimitive } from '@base-ui/react/dialog';
-import { createRef } from 'react';
-import { expectTypeOf, it } from 'vitest';
-
+import type { Dialog as DialogPrimitive } from '@base-ui/react/dialog';
 import {
   Dialog,
   type DialogBackdropProps,
@@ -18,6 +15,8 @@ import {
   type DialogViewportProps,
   type DialogViewportState,
 } from '@ui/primitives/surfaces';
+import { createRef } from 'react';
+import { expectTypeOf, it } from 'vitest';
 
 it('keeps native handlers, refs, and render state on each composed part', () => {
   const portalProps: DialogPortalProps = {

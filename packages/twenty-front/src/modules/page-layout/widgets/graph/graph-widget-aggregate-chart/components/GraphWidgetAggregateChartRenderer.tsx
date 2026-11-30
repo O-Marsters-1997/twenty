@@ -1,17 +1,17 @@
+import { lazy, Suspense } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutWidgetErrorDisplay } from '@/page-layout/widgets/components/PageLayoutWidgetErrorDisplay';
 import { WidgetSkeletonLoader } from '@/page-layout/widgets/components/WidgetSkeletonLoader';
 import { useGraphWidgetAggregateQuery } from '@/page-layout/widgets/graph/hooks/useGraphWidgetAggregateQuery';
 import { assertAggregateChartWidgetOrThrow } from '@/page-layout/widgets/graph/utils/assertAggregateChartWidget';
 import { useCurrentWidget } from '@/page-layout/widgets/hooks/useCurrentWidget';
-import { lazy, Suspense } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 const GraphWidgetAggregateChart = lazy(() =>
-  import('@/page-layout/widgets/graph/graph-widget-aggregate-chart/components/GraphWidgetAggregateChart').then(
-    (module) => ({
-      default: module.GraphWidgetAggregateChart,
-    }),
-  ),
+  import(
+    '@/page-layout/widgets/graph/graph-widget-aggregate-chart/components/GraphWidgetAggregateChart'
+  ).then((module) => ({
+    default: module.GraphWidgetAggregateChart,
+  })),
 );
 
 export const GraphWidgetAggregateChartRenderer = () => {

@@ -1,11 +1,11 @@
-import { SettingsEditableTitle } from '@/settings/components/SettingsEditableTitle';
+import { type JSX, type ReactNode, useId } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { SettingsSecondaryBar } from '@/settings/components/layout/SettingsSecondaryBar';
+import { SettingsEditableTitle } from '@/settings/components/SettingsEditableTitle';
 import { SidePanelPageTitleSyncEffect } from '@/side-panel/components/SidePanelPageTitleSyncEffect';
 import { PageCardHeader } from '@/ui/layout/page/components/PageCardHeader';
 import { PageCardLayout } from '@/ui/layout/page/components/PageCardLayout';
-import { type BreadcrumbProps } from '@/ui/navigation/bread-crumb/types/BreadcrumbProps';
-import { useId, type JSX, type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
+import type { BreadcrumbProps } from '@/ui/navigation/bread-crumb/types/BreadcrumbProps';
 
 type SettingsPageLayoutProps = {
   links: BreadcrumbProps['links'];

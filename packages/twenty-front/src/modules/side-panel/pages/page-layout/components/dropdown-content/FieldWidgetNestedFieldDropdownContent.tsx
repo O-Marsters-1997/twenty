@@ -1,9 +1,11 @@
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { ListItemButton } from 'twenty-ui/components/navigation';
+import { IconChevronLeft, useIcons } from 'twenty-ui/icon';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import {
   PageLayoutDropdownContentContainer,
   PageLayoutDropdownMenuItemsContainer,
 } from '@/side-panel/pages/page-layout/components/dropdown-content/PageLayoutDropdownContentContainer';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 import { DropdownMenuHeader } from '@/ui/layout/dropdown/components/DropdownMenuHeader/DropdownMenuHeader';
 import { DropdownMenuHeaderLeftComponent } from '@/ui/layout/dropdown/components/DropdownMenuHeader/internal/DropdownMenuHeaderLeftComponent';
 import { DropdownMenuSeparator } from '@/ui/layout/dropdown/components/DropdownMenuSeparator';
@@ -13,8 +15,6 @@ import { SelectableListItem } from '@/ui/layout/selectable-list/components/Selec
 import { selectedItemIdComponentState } from '@/ui/layout/selectable-list/states/selectedItemIdComponentState';
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { IconChevronLeft, useIcons } from 'twenty-ui/icon';
-import { ListItemButton } from 'twenty-ui/components/navigation';
 
 type FieldWidgetNestedFieldDropdownContentProps = {
   drillInFieldMetadataItem: FieldMetadataItem;

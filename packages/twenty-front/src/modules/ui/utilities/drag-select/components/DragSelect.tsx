@@ -1,14 +1,13 @@
 import * as stylex from '@stylexjs/stylex';
 import { type RefObject, useCallback, useState } from 'react';
-
-import { useDragSelect } from '@/ui/utilities/drag-select/hooks/useDragSelect';
-import { useDragSelectWithAutoScroll } from '@/ui/utilities/drag-select/hooks/useDragSelectWithAutoScroll';
-import { useTrackPointer } from '@/ui/utilities/pointer-event/hooks/useTrackPointer';
 import { isDefined } from 'twenty-shared/utils';
 import { color } from 'twenty-ui/theme/tokens.stylex';
-import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
-import { type SelectionBox } from '@/ui/utilities/drag-select/types/SelectionBox';
+import { useDragSelect } from '@/ui/utilities/drag-select/hooks/useDragSelect';
+import { useDragSelectWithAutoScroll } from '@/ui/utilities/drag-select/hooks/useDragSelectWithAutoScroll';
+import type { SelectionBox } from '@/ui/utilities/drag-select/types/SelectionBox';
 import { isValidSelectionStart } from '@/ui/utilities/drag-select/utils/selectionBoxValidation';
+import { useTrackPointer } from '@/ui/utilities/pointer-event/hooks/useTrackPointer';
+import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
 
 type DragSelectProps = {
   selectableItemsContainerRef: RefObject<HTMLElement | null>;

@@ -1,5 +1,5 @@
-import { type createToastStore } from '../stores/createToastStore';
-import { type ToastEntry } from '../types/ToastEntry';
+import type { createToastStore } from '../stores/createToastStore';
+import type { ToastEntry } from '../types/ToastEntry';
 import { isToastVisible } from './isToastVisible';
 
 export const dismissToasts = ({
@@ -11,8 +11,9 @@ export const dismissToasts = ({
   toastsToClose: ToastEntry[];
   nextToasts?: ToastEntry[];
 }) => {
-  const toasts = nextToasts.map((toast): ToastEntry =>
-    toastsToClose.includes(toast) ? { ...toast, status: 'closing' } : toast,
+  const toasts = nextToasts.map(
+    (toast): ToastEntry =>
+      toastsToClose.includes(toast) ? { ...toast, status: 'closing' } : toast,
   );
 
   const isToasterMounted = store.state.mountedToasterCount > 0;

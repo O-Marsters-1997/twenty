@@ -1,13 +1,11 @@
+import { SidePanelPages } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-
 import { SidePanelAskAiInfo } from '@/side-panel/components/SidePanelAskAiInfo';
+import type { SidePanelContextChipProps } from '@/side-panel/components/SidePanelContextChip';
 import { SidePanelMultipleRecordsInfo } from '@/side-panel/components/SidePanelMultipleRecordsInfo';
-import { HeaderIdentifier } from '@/ui/layout/page/components/HeaderIdentifier';
 import { SidePanelPageLayoutInfo } from '@/side-panel/components/SidePanelPageLayoutInfo';
 import { SidePanelWorkflowStepInfo } from '@/side-panel/components/SidePanelWorkflowStepInfo';
-import { SidePanelPages } from 'twenty-shared/types';
-
-import { type SidePanelContextChipProps } from '@/side-panel/components/SidePanelContextChip';
+import { HeaderIdentifier } from '@/ui/layout/page/components/HeaderIdentifier';
 
 type SidePanelPageInfoProps = {
   pageChip: SidePanelContextChipProps | undefined;

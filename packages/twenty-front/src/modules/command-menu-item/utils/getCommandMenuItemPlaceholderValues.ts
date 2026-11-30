@@ -3,7 +3,7 @@ import {
   buildObjectMetadataLabelPlaceholderValues,
   type MetadataLabelPlaceholderValues,
 } from 'twenty-shared/i18n';
-import { type CommandMenuContextApi } from 'twenty-shared/types';
+import type { CommandMenuContextApi } from 'twenty-shared/types';
 
 // objectLabel is the only placeholder the client supplies: singular or plural per selection.
 export const getCommandMenuItemPlaceholderValues = (

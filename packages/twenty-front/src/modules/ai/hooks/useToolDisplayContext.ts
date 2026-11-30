@@ -1,9 +1,8 @@
 import { useMemo } from 'react';
-
+import type { ToolCategory } from 'twenty-shared/ai';
 import { useGetToolIndex } from '@/ai/hooks/useGetToolIndex';
-import { type ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
+import type { ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { type ToolCategory } from 'twenty-shared/ai';
 
 const EMPTY_TOOL_DISPLAY_CONTEXT: ToolDisplayContext = {
   labelByName: new Map(),

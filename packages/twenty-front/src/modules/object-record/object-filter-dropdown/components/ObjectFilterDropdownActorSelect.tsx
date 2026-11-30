@@ -1,4 +1,10 @@
+import { t } from '@lingui/core/macro';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
+import {
+  arrayOfUuidOrVariableSchema,
+  jsonRelationFilterValueSchema,
+} from 'twenty-shared/utils';
+import { IconUserCircle } from 'twenty-ui/icon';
 import { ObjectFilterDropdownRecordPinnedItems } from '@/object-record/object-filter-dropdown/components/ObjectFilterDropdownRecordPinnedItems';
 import { CURRENT_WORKSPACE_MEMBER_SELECTABLE_ITEM_ID } from '@/object-record/object-filter-dropdown/constants/CurrentWorkspaceMemberSelectableItemId';
 import { useApplyObjectFilterDropdownFilterValue } from '@/object-record/object-filter-dropdown/hooks/useApplyObjectFilterDropdownFilterValue';
@@ -6,16 +12,10 @@ import { useObjectFilterDropdownFilterValue } from '@/object-record/object-filte
 import { objectFilterDropdownSearchInputComponentState } from '@/object-record/object-filter-dropdown/states/objectFilterDropdownSearchInputComponentState';
 import { MultipleSelectDropdown } from '@/object-record/select/components/MultipleSelectDropdown';
 import { useRecordsForSelect } from '@/object-record/select/hooks/useRecordsForSelect';
-import { type SelectableItem } from '@/object-record/select/types/SelectableItem';
+import type { SelectableItem } from '@/object-record/select/types/SelectableItem';
 import { DropdownMenuSeparator } from '@/ui/layout/dropdown/components/DropdownMenuSeparator';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { type RelationFilterValue } from '@/views/view-filter-value/types/RelationFilterValue';
-import { t } from '@lingui/core/macro';
-import {
-  arrayOfUuidOrVariableSchema,
-  jsonRelationFilterValueSchema,
-} from 'twenty-shared/utils';
-import { IconUserCircle } from 'twenty-ui/icon';
+import type { RelationFilterValue } from '@/views/view-filter-value/types/RelationFilterValue';
 
 export const EMPTY_ACTOR_FILTER_VALUE: string = JSON.stringify({
   isCurrentWorkspaceMemberSelected: false,

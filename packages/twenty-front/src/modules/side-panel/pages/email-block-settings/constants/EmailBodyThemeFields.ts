@@ -1,6 +1,6 @@
 import { msg } from '@lingui/core/macro';
 
-import { type EmailThemeField } from '@/side-panel/pages/email-block-settings/types/EmailThemeField';
+import type { EmailThemeField } from '@/side-panel/pages/email-block-settings/types/EmailThemeField';
 
 export const EMAIL_BODY_THEME_FIELDS: EmailThemeField[] = [
   { label: msg`Alignment`, property: 'textAlign', input: 'alignment' },

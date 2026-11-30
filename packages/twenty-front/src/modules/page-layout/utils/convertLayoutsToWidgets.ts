@@ -1,5 +1,5 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { type ResponsiveLayouts } from 'react-grid-layout';
+import type { ResponsiveLayouts } from 'react-grid-layout';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';
 
 export const convertLayoutsToWidgets = (

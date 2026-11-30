@@ -1,7 +1,7 @@
-import { getReplyToRecipients } from '@/activities/emails/utils/getReplyToRecipients';
-import { type EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
-import { type EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
 import { MessageParticipantRole } from 'twenty-shared/types';
+import type { EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
+import type { EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
+import { getReplyToRecipients } from '@/activities/emails/utils/getReplyToRecipients';
 
 const buildParticipant = (
   role: MessageParticipantRole,

@@ -1,11 +1,10 @@
 import { useMergedRefs } from '@base-ui/utils/useMergedRefs';
 import * as stylex from '@stylexjs/stylex';
-import { type SyntheticEvent, useCallback, useState } from 'react';
-
 import { Popover } from '@ui/primitives/surfaces/Popover/Popover';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { type SyntheticEvent, useCallback, useState } from 'react';
 
 import { focusStyles } from '../../../styles/focus.stylex';
 import {
@@ -14,11 +13,11 @@ import {
   fontSize,
   spacing,
 } from '../../../theme/tokens.stylex';
-import { overflowingListItemsMarker } from './OverflowingList.stylex';
 import { OverflowingListItem } from './internal/OverflowingListItem';
-import { useOverflowingListLayout } from './internal/useOverflowingListLayout';
 import { useFocusedElementUnmountRef } from './internal/useFocusedElementUnmountRef';
-import { type OverflowingListProps } from './types/OverflowingListProps';
+import { useOverflowingListLayout } from './internal/useOverflowingListLayout';
+import { overflowingListItemsMarker } from './OverflowingList.stylex';
+import type { OverflowingListProps } from './types/OverflowingListProps';
 
 const stopPropagation = (event: SyntheticEvent) => event.stopPropagation();
 

@@ -1,7 +1,6 @@
 import { isDefined } from 'twenty-shared/utils';
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
-
 import { NavigationMenuItemFolderContent } from '@/navigation-menu-item/display/folder/components/NavigationMenuItemFolderContent';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 type NavigationMenuItemFolderContentDispatcherEffectProps = {
   folderName: string;

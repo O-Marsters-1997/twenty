@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Input } from '@ui/primitives/input/Input/Input';
+import { ComponentDecorator } from '@ui/testing';
 import { useState } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
-import { Input } from '@ui/primitives/input/Input/Input';
-import { ComponentDecorator } from '@ui/testing';
-
 import { Dropdown } from '../Dropdown';
 import { useDropdownPage } from '../hooks/useDropdownPage';
-import { type DropdownType } from '../types/DropdownType';
+import type { DropdownType } from '../types/DropdownType';
 import { createStoryState } from './createStoryState';
 import { DROPDOWN_STORY_A11Y_PARAMETERS } from './dropdownStoryA11yParameters';
 

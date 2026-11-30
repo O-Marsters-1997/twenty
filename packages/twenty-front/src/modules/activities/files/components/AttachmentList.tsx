@@ -1,31 +1,10 @@
-import { Dialog } from 'twenty-ui/primitives/surfaces';
-import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
 import { t } from '@lingui/core/macro';
-import { lazy, Suspense, useState } from 'react';
-
-import { DropZone } from '@/activities/files/components/DropZone';
-import { useUploadAttachmentFile } from '@/activities/files/hooks/useUploadAttachmentFile';
-import { type Attachment } from '@/activities/files/types/Attachment';
-import { downloadFile } from '@/activities/files/utils/downloadFile';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
-import { isAttachmentPreviewEnabledState } from '@/client-config/states/isAttachmentPreviewEnabledState';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-
-import { ActivityList } from '@/activities/components/ActivityList';
-import {
-  type AttachmentWithFile,
-  filterAttachmentsWithFile,
-} from '@/activities/files/utils/filterAttachmentsWithFile';
-import { getAttachmentUrl } from '@/activities/utils/getAttachmentUrl';
-import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
-import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
-import { isDefined } from 'twenty-shared/utils';
-import { IconDownload, IconX } from 'twenty-ui/icon';
-import { IconButton } from 'twenty-ui/components/input';
-import { PermissionFlagType } from '~/generated-metadata/graphql';
-import { AttachmentRow } from './AttachmentRow';
 import * as stylex from '@stylexjs/stylex';
+import { lazy, Suspense, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { IconButton } from 'twenty-ui/components/input';
+import { IconDownload, IconX } from 'twenty-ui/icon';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
 import {
   background,
   fontColor,
@@ -33,6 +12,25 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { ActivityList } from '@/activities/components/ActivityList';
+import { DropZone } from '@/activities/files/components/DropZone';
+import { useUploadAttachmentFile } from '@/activities/files/hooks/useUploadAttachmentFile';
+import type { Attachment } from '@/activities/files/types/Attachment';
+import { downloadFile } from '@/activities/files/utils/downloadFile';
+import {
+  type AttachmentWithFile,
+  filterAttachmentsWithFile,
+} from '@/activities/files/utils/filterAttachmentsWithFile';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import { getAttachmentUrl } from '@/activities/utils/getAttachmentUrl';
+import { isAttachmentPreviewEnabledState } from '@/client-config/states/isAttachmentPreviewEnabledState';
+import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
+import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { PermissionFlagType } from '~/generated-metadata/graphql';
+import { AttachmentRow } from './AttachmentRow';
 
 const DocumentViewer = lazy(() =>
   import('@/activities/files/components/DocumentViewer').then((module) => ({

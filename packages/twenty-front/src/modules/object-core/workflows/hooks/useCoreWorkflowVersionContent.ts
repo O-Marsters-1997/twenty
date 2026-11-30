@@ -1,9 +1,9 @@
-import { buildWorkflowVersionFromCore } from '@/object-core/workflows/utils/buildWorkflowVersionFromCore';
 import { useQuery } from '@apollo/client/react';
 import { isDefined } from 'twenty-shared/utils';
+import { buildWorkflowVersionFromCore } from '@/object-core/workflows/utils/buildWorkflowVersionFromCore';
 
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
-import { type WorkflowVersion } from '@/workflow/types/Workflow';
+import type { WorkflowVersion } from '@/workflow/types/Workflow';
 import { GetCoreWorkflowVersionDocument } from '~/generated/graphql';
 
 export const useCoreWorkflowVersionContent = ({

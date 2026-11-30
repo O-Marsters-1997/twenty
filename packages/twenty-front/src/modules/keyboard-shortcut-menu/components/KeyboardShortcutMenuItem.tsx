@@ -1,9 +1,9 @@
-import { type Shortcut as ShortcutMenuEntry } from '@/keyboard-shortcut-menu/types/Shortcut';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { Fragment } from 'react';
 import { Shortcut } from 'twenty-ui/primitives/typography';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { Shortcut as ShortcutMenuEntry } from '@/keyboard-shortcut-menu/types/Shortcut';
 
 const styles = stylex.create({
   item: {

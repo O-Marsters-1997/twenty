@@ -1,24 +1,8 @@
+import type { MessageDescriptor } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
-import { type MessageDescriptor } from '@lingui/core';
-import {
-  type FieldArrayValue,
-  type FieldBooleanValue,
-  type FieldDateTimeValue,
-  type FieldDateValue,
-  type FieldFilesValue,
-  type FieldJsonValue,
-  type FieldMultiSelectValue,
-  type FieldNumberValue,
-  type FieldRelationValue,
-  type FieldSelectValue,
-  type FieldTextValue,
-  type FieldUUidValue,
-} from '@/object-record/record-field/ui/types/FieldMetadata';
-import { DEFAULT_DATE_VALUE } from '@/settings/data-model/constants/DefaultDateValue';
-import { type SettingsFieldTypeCategoryType } from '@/settings/data-model/types/SettingsFieldTypeCategoryType';
-import { type SettingsNonCompositeFieldType } from '@/settings/data-model/types/SettingsNonCompositeFieldType';
 import { FILE_CATEGORIES, type FieldRatingValue } from 'twenty-shared/types';
 import {
+  type IconComponent,
   IllustrationIconArray,
   IllustrationIconCalendarEvent,
   IllustrationIconCalendarTime,
@@ -32,8 +16,24 @@ import {
   IllustrationIconText,
   IllustrationIconToggle,
   IllustrationIconUid,
-  type IconComponent,
 } from 'twenty-ui/icon';
+import type {
+  FieldArrayValue,
+  FieldBooleanValue,
+  FieldDateTimeValue,
+  FieldDateValue,
+  FieldFilesValue,
+  FieldJsonValue,
+  FieldMultiSelectValue,
+  FieldNumberValue,
+  FieldRelationValue,
+  FieldSelectValue,
+  FieldTextValue,
+  FieldUUidValue,
+} from '@/object-record/record-field/ui/types/FieldMetadata';
+import { DEFAULT_DATE_VALUE } from '@/settings/data-model/constants/DefaultDateValue';
+import type { SettingsFieldTypeCategoryType } from '@/settings/data-model/types/SettingsFieldTypeCategoryType';
+import type { SettingsNonCompositeFieldType } from '@/settings/data-model/types/SettingsNonCompositeFieldType';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 DEFAULT_DATE_VALUE.setFullYear(DEFAULT_DATE_VALUE.getFullYear() + 2);

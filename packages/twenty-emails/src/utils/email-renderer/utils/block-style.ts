@@ -1,4 +1,4 @@
-import { type CSSProperties } from 'react';
+import type { CSSProperties } from 'react';
 
 export const blockStyle = (value: unknown): CSSProperties => {
   if (typeof value !== 'object' || value === null || Array.isArray(value)) {

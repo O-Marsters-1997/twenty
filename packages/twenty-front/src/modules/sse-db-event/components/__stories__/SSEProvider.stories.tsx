@@ -1,3 +1,10 @@
+import { isNonEmptyString } from '@sniptt/guards';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { useStore } from 'jotai';
+import { HttpResponse, http } from 'msw';
+import { expect, userEvent, within } from 'storybook/test';
+import { Button } from 'twenty-ui/primitives/input';
+import { CatalogDecorator } from 'twenty-ui/testing';
 import { currentUserState } from '@/auth/states/currentUserState';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { isCookieAuthActiveState } from '@/auth/states/isCookieAuthActiveState';
@@ -10,13 +17,6 @@ import { sseEventStreamIdState } from '@/sse-db-event/states/sseEventStreamIdSta
 import { sseEventStreamReadyState } from '@/sse-db-event/states/sseEventStreamReadyState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useStore } from 'jotai';
-import { http, HttpResponse } from 'msw';
-import { expect, userEvent, within } from 'storybook/test';
-import { Button } from 'twenty-ui/primitives/input';
-import { CatalogDecorator } from 'twenty-ui/testing';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
 import {
   mockCurrentWorkspace,

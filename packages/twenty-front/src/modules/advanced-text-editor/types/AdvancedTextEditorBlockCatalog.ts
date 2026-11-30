@@ -1,7 +1,7 @@
-import { type MessageDescriptor } from '@lingui/core';
-import { type AnyExtension, type JSONContent } from '@tiptap/core';
+import type { MessageDescriptor } from '@lingui/core';
+import type { AnyExtension, JSONContent } from '@tiptap/core';
 import { TIPTAP_NODE_TYPES, type TipTapNodeType } from 'twenty-shared/utils';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 
 export const ADVANCED_TEXT_EDITOR_BLOCK_NODE_TYPES = [
   TIPTAP_NODE_TYPES.PARAGRAPH,

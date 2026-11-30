@@ -1,4 +1,4 @@
-import { type BlocklistScope } from 'twenty-shared/types';
+import type { BlocklistScope } from 'twenty-shared/types';
 
 export type BlocklistItem = {
   id: string;

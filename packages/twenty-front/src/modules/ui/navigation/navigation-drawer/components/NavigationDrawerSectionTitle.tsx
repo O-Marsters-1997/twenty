@@ -1,13 +1,10 @@
-import { useIsNavigationDrawerContentExpanded } from '@/ui/navigation/navigation-drawer/hooks/useIsNavigationDrawerContentExpanded';
-import { sectionTitleMarker } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerSectionTitle.stylex';
-import { useIsMobile } from 'twenty-ui/utilities';
+import * as stylex from '@stylexjs/stylex';
 import { motion } from 'framer-motion';
-import React from 'react';
+import type React from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { IconChevronRight } from 'twenty-ui/icon';
 import { Text } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   animationDuration,
   backgroundTransparent,
@@ -16,6 +13,9 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { sectionTitleMarker } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerSectionTitle.stylex';
+import { useIsNavigationDrawerContentExpanded } from '@/ui/navigation/navigation-drawer/hooks/useIsNavigationDrawerContentExpanded';
 
 const styles = stylex.create({
   title: {

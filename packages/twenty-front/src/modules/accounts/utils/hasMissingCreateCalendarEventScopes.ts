@@ -1,7 +1,7 @@
-import { GOOGLE_CALENDAR_EVENTS_SCOPE } from '@/accounts/constants/GoogleCalendarEventsScope';
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
 import { assertUnreachable, isDefined } from 'twenty-shared/utils';
+import { GOOGLE_CALENDAR_EVENTS_SCOPE } from '@/accounts/constants/GoogleCalendarEventsScope';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 
 export const getMissingCreateCalendarEventScopes = (
   connectedAccount: Pick<ConnectedAccount, 'provider' | 'scopes'>,

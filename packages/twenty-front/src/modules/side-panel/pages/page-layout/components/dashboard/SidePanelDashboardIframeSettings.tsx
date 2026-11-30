@@ -1,3 +1,8 @@
+import { t } from '@lingui/core/macro';
+import { isNonEmptyString, isString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import { isDefined, isValidUrl } from 'twenty-shared/utils';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
 import { useUpdatePageLayoutWidget } from '@/page-layout/hooks/useUpdatePageLayoutWidget';
 import { SidePanelGroup } from '@/side-panel/components/SidePanelGroup';
@@ -6,12 +11,7 @@ import { SidePanelList } from '@/side-panel/components/SidePanelList';
 import { WidgetSettingsFooter } from '@/side-panel/pages/page-layout/components/WidgetSettingsFooter';
 import { usePageLayoutSidePanelTarget } from '@/side-panel/pages/page-layout/hooks/usePageLayoutSidePanelTarget';
 import { useWidgetInEditMode } from '@/side-panel/pages/page-layout/hooks/useWidgetInEditMode';
-import { t } from '@lingui/core/macro';
-import { isNonEmptyString, isString } from '@sniptt/guards';
-import { useState } from 'react';
-import { isDefined, isValidUrl } from 'twenty-shared/utils';
 import { WidgetConfigurationType } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   container: {

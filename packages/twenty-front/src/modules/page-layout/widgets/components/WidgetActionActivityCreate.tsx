@@ -1,7 +1,7 @@
+import type { CoreObjectNameSingular } from 'twenty-shared/types';
 import { useCreateActivityRelatedRecordAction } from '@/activities/hooks/useCreateActivityRelatedRecordAction';
 import { WidgetActionRelatedRecord } from '@/page-layout/widgets/components/WidgetActionRelatedRecord';
 import { useTargetRecord } from '@/ui/layout/contexts/useTargetRecord';
-import { type CoreObjectNameSingular } from 'twenty-shared/types';
 
 type WidgetActionActivityCreateProps = {
   activityObjectNameSingular:

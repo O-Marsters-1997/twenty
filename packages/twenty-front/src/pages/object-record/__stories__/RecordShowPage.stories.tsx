@@ -1,14 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { HttpResponse, graphql } from 'msw';
-
-import { type PageDecoratorArgs } from '~/testing/decorators/PageDecorator';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { graphql, HttpResponse } from 'msw';
 import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
+import { RecordShowPage } from '~/pages/object-record/RecordShowPage';
+import type { PageDecoratorArgs } from '~/testing/decorators/PageDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
 import { mockedPersonRecords } from '~/testing/mock-data/generated/data/people/mock-people-data';
 import { mockedWorkspaceMemberData } from '~/testing/mock-data/users';
 import { generateMockRecordConnection } from '~/testing/utils/generateMockRecordConnection';
-
-import { RecordShowPage } from '~/pages/object-record/RecordShowPage';
 
 const flatPersonRecords = mockedPersonRecords.map((record) =>
   getRecordFromRecordNode({ recordNode: record }),
@@ -64,7 +62,6 @@ export type Story = StoryObj<typeof RecordShowPage>;
 
 // TEMP_DISABLED_TEST: Temporarily commented out due to test failure
 // export const Default: Story = {
-//   // oxlint-disable-next-line typescript/ban-ts-comment
 //   // @ts-ignore
 //   decorators: [PageDecorator, ContextStoreDecorator],
 //   play: async ({ canvasElement }) => {

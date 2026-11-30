@@ -1,5 +1,5 @@
 import { makeWidget } from '@/page-layout/testing/pageLayoutDraftFixtures';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { sortWidgetsByVerticalListPosition } from '@/page-layout/utils/sortWidgetsByVerticalListPosition';
 
 describe('sortWidgetsByVerticalListPosition', () => {

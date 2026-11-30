@@ -1,8 +1,7 @@
 import { NavigationMenuItemType } from 'twenty-shared/types';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getWorkspaceSidebarOrphanItemsInDisplayOrder } from '@/navigation-menu-item/display/utils/getWorkspaceSidebarOrphanItemsInDisplayOrder';
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 const objectMetadataItem = {
   id: 'metadata-id',

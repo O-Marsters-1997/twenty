@@ -1,8 +1,7 @@
-import { type Field } from '~/generated-metadata/graphql';
+import type { RelationCreationPayload } from 'twenty-shared/types';
 
 import { formatFieldMetadataItemInput } from '@/object-metadata/utils/formatFieldMetadataItemInput';
-
-import { type RelationCreationPayload } from 'twenty-shared/types';
+import type { Field } from '~/generated-metadata/graphql';
 import { useCreateOneFieldMetadataItem } from './useCreateOneFieldMetadataItem';
 import { useDeleteOneFieldMetadataItem } from './useDeleteOneFieldMetadataItem';
 import { useUpdateOneFieldMetadataItem } from './useUpdateOneFieldMetadataItem';

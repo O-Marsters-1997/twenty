@@ -1,6 +1,6 @@
 import { OBJECT_PERMISSION_ACTIONS } from '@/application/objectPermissionActionType';
-import { type RoleManifestGrant } from '@/application/roleManifestGrantType';
-import { type RoleManifest } from '@/application/roleManifestType';
+import type { RoleManifestGrant } from '@/application/roleManifestGrantType';
+import type { RoleManifest } from '@/application/roleManifestType';
 import {
   getEffectiveObjectPermissionsFromRoleManifest,
   ROLE_LEVEL_FLAG_BY_OBJECT_PERMISSION_ACTION,

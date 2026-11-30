@@ -1,6 +1,5 @@
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { SearchInput } from 'twenty-ui/components/input';
@@ -8,13 +7,14 @@ import { Section } from 'twenty-ui/components/layout';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { SettingsRow } from 'twenty-ui/components/settings';
 import { IconLock, IconPuzzle, IconTool } from 'twenty-ui/icon';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { normalizeSearchText } from 'twenty-ui/utilities';
+import { isOwnedByInstalledApplication } from '@/applications/utils/isOwnedByInstalledApplication';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { SettingsAgentToolsTable } from '~/pages/settings/ai/components/SettingsAgentToolsTable';
 import { useSettingsAgentToolsTable } from '~/pages/settings/ai/hooks/useSettingsAgentToolsTable';
-import { type SettingsAgentToolItem } from '~/pages/settings/ai/types/SettingsAgentToolItem';
-import { isOwnedByInstalledApplication } from '@/applications/utils/isOwnedByInstalledApplication';
-import { normalizeSearchText } from 'twenty-ui/utilities';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { SettingsAgentToolItem } from '~/pages/settings/ai/types/SettingsAgentToolItem';
 
 const styles = stylex.create({
   searchContainer: {

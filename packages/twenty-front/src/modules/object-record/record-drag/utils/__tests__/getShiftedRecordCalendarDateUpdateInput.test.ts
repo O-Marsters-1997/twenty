@@ -1,5 +1,5 @@
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { getShiftedRecordCalendarDateUpdateInput } from '@/object-record/record-drag/utils/getShiftedRecordCalendarDateUpdateInput';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 const buildRecord = (fields: Record<string, unknown>): ObjectRecord =>
   ({

@@ -1,14 +1,13 @@
 import Editor, { loader, type Monaco } from '@monaco-editor/react';
 import { isNumber } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { type editor } from 'monaco-editor';
-import { type KeyboardEvent, useId, useState } from 'react';
-
 import { Loader } from '@ui/primitives/feedback/Loader/Loader';
 import { ResizeHandle } from '@ui/primitives/layout/ResizeHandle/ResizeHandle';
 import { useTheme, useThemeColorScheme } from '@ui/theme';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { editor } from 'monaco-editor';
+import { type KeyboardEvent, useId, useState } from 'react';
 
 import '../../../third-party-styles/monaco.css';
 import {
@@ -16,18 +15,17 @@ import {
   borderColor,
   borderRadius,
 } from '../../../theme/tokens.stylex';
-
-import { BASE_CODE_EDITOR_THEME_ID } from './internal/constants/BaseCodeEditorThemeId';
-import { CODE_EDITOR_DEFAULT_HEIGHT } from './internal/constants/CodeEditorDefaultHeight';
 import { CodeEditorAutoHeightEffect } from './internal/CodeEditorAutoHeightEffect';
 import { CodeEditorLifecycleEffect } from './internal/CodeEditorLifecycleEffect';
 import { CodeEditorLoaderConfigurationEffect } from './internal/CodeEditorLoaderConfigurationEffect';
 import { CodeEditorMarkersEffect } from './internal/CodeEditorMarkersEffect';
 import { CodeEditorResizableHeightEffect } from './internal/CodeEditorResizableHeightEffect';
 import { CodeEditorThemeEffect } from './internal/CodeEditorThemeEffect';
+import { BASE_CODE_EDITOR_THEME_ID } from './internal/constants/BaseCodeEditorThemeId';
+import { CODE_EDITOR_DEFAULT_HEIGHT } from './internal/constants/CodeEditorDefaultHeight';
 import { useCodeEditorHeight } from './internal/useCodeEditorHeight';
 import { defineCodeEditorDefaultTheme } from './internal/utils/defineCodeEditorDefaultTheme';
-import { type CodeEditorProps } from './types/CodeEditorProps';
+import type { CodeEditorProps } from './types/CodeEditorProps';
 
 // Left alone, `@monaco-editor/loader` downloads Monaco from a CDN at runtime,
 // which puts a second Monaco — pinned to a different version than the one we
@@ -110,7 +108,6 @@ export const CodeEditor = ({
   return (
     <div
       role="group"
-      // oxlint-disable-next-line react/jsx-props-no-spreading
       {...containerProps}
       ref={ref}
       {...mergeStylexProps(
@@ -172,7 +169,6 @@ export const CodeEditor = ({
           data-transparent-background={transparentBackground || undefined}
         >
           <Editor
-            // oxlint-disable-next-line react/jsx-props-no-spreading
             {...editorProps}
             height={currentHeight}
             width={width}

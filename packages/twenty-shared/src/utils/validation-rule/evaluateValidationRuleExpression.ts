@@ -1,5 +1,5 @@
-import { type ValidationRuleEvaluationResult } from '@/types/ValidationRuleEvaluationResult';
-import { type ValidationRuleFieldDescriptor } from '@/types/ValidationRuleFieldDescriptor';
+import type { ValidationRuleEvaluationResult } from '@/types/ValidationRuleEvaluationResult';
+import type { ValidationRuleFieldDescriptor } from '@/types/ValidationRuleFieldDescriptor';
 import { createValidationRuleEvaluator } from '@/utils/validation-rule/createValidationRuleEvaluator';
 
 export const evaluateValidationRuleExpression = ({

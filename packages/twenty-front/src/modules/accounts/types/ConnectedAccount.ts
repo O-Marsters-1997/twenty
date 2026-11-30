@@ -1,6 +1,6 @@
-import { type CalendarChannel } from '@/accounts/types/CalendarChannel';
-import { type ConnectedAccountProvider } from 'twenty-shared/types';
-import { type MessageChannel } from './MessageChannel';
+import type { ConnectedAccountProvider } from 'twenty-shared/types';
+import type { CalendarChannel } from '@/accounts/types/CalendarChannel';
+import type { MessageChannel } from './MessageChannel';
 
 export type ConnectedAccount = {
   id: string;

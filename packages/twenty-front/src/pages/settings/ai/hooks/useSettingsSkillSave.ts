@@ -12,7 +12,7 @@ import {
   UpdateSkillDocument,
 } from '~/generated-metadata/graphql';
 import { useNavigateSettings } from '~/hooks/useNavigateSettings';
-import { type SettingsSkillFormValues } from '~/pages/settings/ai/types/SettingsSkillFormValues';
+import type { SettingsSkillFormValues } from '~/pages/settings/ai/types/SettingsSkillFormValues';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
 
 export const useSettingsSkillSave = ({

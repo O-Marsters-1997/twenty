@@ -1,14 +1,13 @@
 import { useLingui } from '@lingui/react/macro';
 import { isDefined } from 'twenty-shared/utils';
-
+import { CoreObjectTableCheckboxCell } from '@/object-core/components/CoreObjectTableCheckboxCell';
 import {
   CoreObjectTableBody,
   CoreObjectTableRow,
 } from '@/object-core/components/CoreObjectTableRow';
-import { CoreObjectTableCheckboxCell } from '@/object-core/components/CoreObjectTableCheckboxCell';
 import { CORE_OBJECT_TABLE_CHECKBOX_COLUMN_GRID_TRACK } from '@/object-core/constants/CoreObjectTableCheckboxColumnGridTrack';
-import { type CoreObjectTableColumn } from '@/object-core/types/CoreObjectTableColumn';
-import { type CoreObjectTableSelection } from '@/object-core/types/CoreObjectTableSelection';
+import type { CoreObjectTableColumn } from '@/object-core/types/CoreObjectTableColumn';
+import type { CoreObjectTableSelection } from '@/object-core/types/CoreObjectTableSelection';
 import { getCoreObjectTableSelectionStatus } from '@/object-core/utils/getCoreObjectTableSelectionStatus';
 import { SortableTableHeader } from '@/ui/layout/table/components/SortableTableHeader';
 import { Table } from '@/ui/layout/table/components/Table';
@@ -16,8 +15,8 @@ import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TableHeader } from '@/ui/layout/table/components/TableHeader';
 import { TableHeaderText } from '@/ui/layout/table/components/TableHeaderText';
 import { TableRow } from '@/ui/layout/table/components/TableRow';
-import { type TableFieldMetadata } from '@/ui/layout/table/types/TableFieldMetadata';
-import { type TableMetadata } from '@/ui/layout/table/types/TableMetadata';
+import type { TableFieldMetadata } from '@/ui/layout/table/types/TableFieldMetadata';
+import type { TableMetadata } from '@/ui/layout/table/types/TableMetadata';
 
 type CoreObjectTableProps<TItem> = {
   tableId: string;

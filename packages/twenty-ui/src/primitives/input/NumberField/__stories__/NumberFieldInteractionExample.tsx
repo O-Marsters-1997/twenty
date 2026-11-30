@@ -2,7 +2,7 @@ import { Button } from '@ui/primitives/input/Button/Button';
 import { Field } from '@ui/primitives/input/Field/Field';
 
 import { NumberField } from '../NumberField';
-import { type NumberFieldRootProps } from '../types/NumberFieldRootProps';
+import type { NumberFieldRootProps } from '../types/NumberFieldRootProps';
 
 export const NumberFieldInteractionExample = ({
   label = 'Quantity',

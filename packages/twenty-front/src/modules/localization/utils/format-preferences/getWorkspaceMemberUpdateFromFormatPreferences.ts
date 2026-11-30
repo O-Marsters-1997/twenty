@@ -1,5 +1,5 @@
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
-import { type WorkspaceMemberFormatPreferences } from '@/localization/states/workspaceMemberFormatPreferencesState';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { WorkspaceMemberFormatPreferences } from '@/localization/states/workspaceMemberFormatPreferencesState';
 import { getWorkspaceDateFormatFromDateFormat } from '@/localization/utils/format-preferences/getWorkspaceDateFormatFromDateFormat';
 import { getWorkspaceNumberFormatFromNumberFormat } from '@/localization/utils/format-preferences/getWorkspaceNumberFormatFromNumberFormat';
 import { getWorkspaceTimeFormatFromTimeFormat } from '@/localization/utils/format-preferences/getWorkspaceTimeFormatFromTimeFormat';

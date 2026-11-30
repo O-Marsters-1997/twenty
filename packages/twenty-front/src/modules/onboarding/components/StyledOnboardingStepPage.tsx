@@ -1,5 +1,5 @@
-import { type ReactNode } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
 

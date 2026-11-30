@@ -1,4 +1,4 @@
-import { type FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
+import type { FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
 import { cleanMorphRelationsTargetingObjectMetadataId } from '@/metadata-store/utils/cleanMorphRelationsTargetingObjectMetadataId';
 
 const buildMorphRelation = (targetObjectMetadataId: string) =>

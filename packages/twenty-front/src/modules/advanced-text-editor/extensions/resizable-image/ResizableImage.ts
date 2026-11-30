@@ -1,9 +1,9 @@
-import { ResizableImageView } from '@/advanced-text-editor/extensions/resizable-image/ResizableImageView';
 import {
   type ImageOptions,
   Image as TiptapImage,
 } from '@tiptap/extension-image';
 import { ReactNodeViewRenderer } from '@tiptap/react';
+import { ResizableImageView } from '@/advanced-text-editor/extensions/resizable-image/ResizableImageView';
 
 export const ResizableImage = TiptapImage.extend<ImageOptions>({
   addAttributes() {

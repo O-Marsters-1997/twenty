@@ -3,10 +3,10 @@ import * as stylex from '@stylexjs/stylex';
 
 import { Heading } from '@ui/primitives/typography/Heading/Heading';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { spacing } from '../../../../theme/tokens.stylex';
-import { type DialogTitleProps } from '../types/DialogTitleProps';
+import type { DialogTitleProps } from '../types/DialogTitleProps';
 
 export const DialogTitle = ({
   level = 2,

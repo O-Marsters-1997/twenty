@@ -1,9 +1,8 @@
+import { Button } from '@ui/primitives/input/Button/Button';
 import { useState } from 'react';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-
 import { ResizeHandle } from '../ResizeHandle';
-import { type ResizeHandleProps } from '../types/ResizeHandleProps';
+import type { ResizeHandleProps } from '../types/ResizeHandleProps';
 
 export const ControlledResizeHandle = (props: ResizeHandleProps) => {
   const [value, setValue] = useState(200);

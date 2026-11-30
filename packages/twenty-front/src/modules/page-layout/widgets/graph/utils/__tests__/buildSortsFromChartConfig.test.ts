@@ -1,10 +1,10 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { buildSortsFromChartConfig } from '@/page-layout/widgets/graph/utils/buildSortsFromChartConfig';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { buildSortsFromChartConfig } from '@/page-layout/widgets/graph/utils/buildSortsFromChartConfig';
 import {
   type BarChartConfiguration,
-  type PieChartConfiguration,
   GraphOrderBy,
+  type PieChartConfiguration,
 } from '~/generated-metadata/graphql';
 
 describe('buildSortsFromChartConfig', () => {

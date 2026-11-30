@@ -1,8 +1,6 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { PhoneDisplay } from '@/ui/field/display/components/PhoneDisplay'; // Adjust the import path as needed
+import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
 
 const meta: Meta = {
   title: 'UI/Input/PhoneInputDisplay/PhoneInputDisplay',

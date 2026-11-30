@@ -1,5 +1,5 @@
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type CoreWorkflow } from '@/object-core/workflows/types/CoreWorkflow';
+import type { CoreWorkflow } from '@/object-core/workflows/types/CoreWorkflow';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const buildWorkflowRecordFromCoreWorkflow = (
   coreWorkflow: Pick<

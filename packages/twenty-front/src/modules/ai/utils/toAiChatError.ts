@@ -1,5 +1,5 @@
-import { type AiChatError } from '@/ai/types/AiChatError';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
+import type { AiChatError } from '@/ai/types/AiChatError';
 
 export const toAiChatError = (error: unknown): AiChatError =>
   CombinedGraphQLErrors.is(error) || error instanceof Error

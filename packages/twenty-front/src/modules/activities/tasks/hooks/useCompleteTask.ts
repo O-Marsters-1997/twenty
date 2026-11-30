@@ -1,7 +1,6 @@
 import { useCallback } from 'react';
-
-import { type Task } from '@/activities/types/Task';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
+import type { Task } from '@/activities/types/Task';
 import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
 
 export const useCompleteTask = (task: Task) => {

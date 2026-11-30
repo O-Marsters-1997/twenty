@@ -1,12 +1,12 @@
+import * as stylex from '@stylexjs/stylex';
+import { useTheme } from 'twenty-ui/theme';
 import { AxisLabel } from '@/page-layout/widgets/graph/chart-core/layers/AxisLabel';
 import { BottomAxisTicks } from '@/page-layout/widgets/graph/chart-core/layers/BottomAxisTicks';
 import { LeftAxisTicks } from '@/page-layout/widgets/graph/chart-core/layers/LeftAxisTicks';
 import { ZeroLine } from '@/page-layout/widgets/graph/chart-core/layers/ZeroLine';
-import { type AxisLayerConfig } from '@/page-layout/widgets/graph/chart-core/types/AxisLayerConfig';
+import type { AxisLayerConfig } from '@/page-layout/widgets/graph/chart-core/types/AxisLayerConfig';
 import { getAxisLayerLayout } from '@/page-layout/widgets/graph/chart-core/utils/getAxisLayerLayout';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
-import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 
 type AxisLayerProps = {
   bottomAxisTickRotation: number;

@@ -1,16 +1,15 @@
 import { isNonEmptyArray } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { useState } from 'react';
-
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
 import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { normalizeSearchText } from '@ui/utilities/utils/normalizeSearchText';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { normalizeSearchText } from '@ui/utilities/utils/normalizeSearchText';
+import { useState } from 'react';
 
 import '../PhoneCountryPicker.css';
 import { phoneCountryPickerStyles } from '../PhoneCountryPicker.stylex';
-import { type PhoneCountryPickerOptionsProps } from '../types/PhoneCountryPickerOptionsProps';
+import type { PhoneCountryPickerOptionsProps } from '../types/PhoneCountryPickerOptionsProps';
 import { getPhoneCountryOptionLabel } from './getPhoneCountryOptionLabel';
 
 export const PhoneCountryPickerOptions = ({

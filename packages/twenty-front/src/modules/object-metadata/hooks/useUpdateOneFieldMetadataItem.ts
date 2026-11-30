@@ -1,21 +1,20 @@
-import { useMutation } from '@apollo/client/react';
-import {
-  type UpdateOneFieldMetadataItemMutationVariables,
-  UpdateOneFieldMetadataItemDocument,
-} from '~/generated-metadata/graphql';
-
-import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
-import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { type FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
-import { lastFieldMetadataItemUpdateState } from '@/object-metadata/states/lastFieldMetadataItemUpdateState';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
+import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { CrudOperationType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components/feedback';
 import { v4 as uuidv4 } from 'uuid';
+import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
+import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
+import type { FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
+import { lastFieldMetadataItemUpdateState } from '@/object-metadata/states/lastFieldMetadataItemUpdateState';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
+import {
+  UpdateOneFieldMetadataItemDocument,
+  type UpdateOneFieldMetadataItemMutationVariables,
+} from '~/generated-metadata/graphql';
 
 export const useUpdateOneFieldMetadataItem = () => {
   const [updateOneFieldMetadataItemMutation] = useMutation(

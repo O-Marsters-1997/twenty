@@ -1,15 +1,13 @@
 import {
   forwardRef,
-  useRef,
   type InputHTMLAttributes,
   type ReactNode,
+  useRef,
 } from 'react';
 import 'react-phone-number-input/style.css';
 
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
-import { isDefined } from 'twenty-shared/utils';
-import { combineRefs } from '~/utils/combineRefs';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 import {
   color,
   font,
@@ -17,6 +15,8 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
+import { combineRefs } from '~/utils/combineRefs';
 
 const styles = stylex.create({
   input: {

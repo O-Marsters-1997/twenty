@@ -1,5 +1,5 @@
 import { WEBHOOK_EMPTY_OPERATION } from '@/settings/developers/constants/WebhookEmptyOperation';
-import { type WebhookOperationType } from '@/settings/developers/types/WebhookOperationsType';
+import type { WebhookOperationType } from '@/settings/developers/types/WebhookOperationsType';
 import { addEmptyOperationIfNecessary } from '@/settings/developers/utils/addEmptyOperationIfNecessary';
 
 describe('addEmptyOperationIfNecessary', () => {

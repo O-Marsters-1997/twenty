@@ -1,9 +1,9 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { isVerticalListPosition } from '@/page-layout/utils/isVerticalListPosition';
 import {
   getPageLayoutWidgetHeightBehavior,
   isDefined,
 } from 'twenty-shared/utils';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { isVerticalListPosition } from '@/page-layout/utils/isVerticalListPosition';
 import { PageLayoutWidgetVerticalListHeightBehavior } from '~/generated-metadata/graphql';
 
 type ViewportFillingWidget = Pick<PageLayoutWidget, 'position' | 'type'>;

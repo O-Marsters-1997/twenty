@@ -1,5 +1,5 @@
-import { type NumberFieldInputProps } from '@ui/primitives/input/NumberField/types/NumberFieldInputProps';
-import { type NumberFieldRootProps } from '@ui/primitives/input/NumberField/types/NumberFieldRootProps';
+import type { NumberFieldInputProps } from '@ui/primitives/input/NumberField/types/NumberFieldInputProps';
+import type { NumberFieldRootProps } from '@ui/primitives/input/NumberField/types/NumberFieldRootProps';
 
 export type NumberStepperProps = Omit<
   NumberFieldInputProps,

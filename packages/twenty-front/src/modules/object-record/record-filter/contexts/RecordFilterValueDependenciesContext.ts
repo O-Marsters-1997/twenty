@@ -1,5 +1,5 @@
 import { createContext } from 'react';
-import { type RecordFilterValueDependencies } from 'twenty-shared/types';
+import type { RecordFilterValueDependencies } from 'twenty-shared/types';
 
 export type RecordFilterValueDependenciesContextValue = Pick<
   RecordFilterValueDependencies,

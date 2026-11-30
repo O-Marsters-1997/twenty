@@ -1,10 +1,9 @@
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { AvatarGroup } from 'twenty-ui/components/data-display';
 import { Avatar } from 'twenty-ui/primitives/data-display';
-
-import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
-import * as stylex from '@stylexjs/stylex';
 import { background } from 'twenty-ui/theme/tokens.stylex';
+import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 const DEFAULT_MAX_VISIBLE_MEMBER_AVATARS = 5;
 

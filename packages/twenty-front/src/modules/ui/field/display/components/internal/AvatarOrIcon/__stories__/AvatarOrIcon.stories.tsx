@@ -1,9 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type FormEvent } from 'react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { FormEvent } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
+import { IconBuildingSkyscraper, IconUser } from 'twenty-ui/icon';
 import { Chip } from 'twenty-ui/primitives/data-display';
 import { Button } from 'twenty-ui/primitives/input';
-import { IconBuildingSkyscraper, IconUser } from 'twenty-ui/icon';
 import { AVATAR_URL_MOCK, ComponentDecorator } from 'twenty-ui/testing';
 import { AvatarOrIcon } from '@/ui/field/display/components/internal/AvatarOrIcon/AvatarOrIcon';
 

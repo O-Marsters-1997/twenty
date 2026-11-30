@@ -1,8 +1,8 @@
+import type { BarPositionContext } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeBarPositionContext';
 import {
   getStackedBarDimensions,
   type StackedBarLayout,
 } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/getStackedBarDimensions';
-import { type BarPositionContext } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeBarPositionContext';
 
 const createContext = (
   overrides: Partial<BarPositionContext> = {},

@@ -1,7 +1,7 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { ComponentDecorator } from '@ui/testing';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
 import { SettingsRow } from '@ui/components/settings/SettingsRow/SettingsRow';
+import { ComponentDecorator } from '@ui/testing';
 
 import { SearchInputExample } from './SearchInputExample';
 

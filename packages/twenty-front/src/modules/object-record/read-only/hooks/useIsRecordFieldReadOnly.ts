@@ -1,10 +1,10 @@
+import { useMemo } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { useObjectMetadataItemById } from '@/object-metadata/hooks/useObjectMetadataItemById';
 import { formatFieldMetadataItemAsFieldDefinition } from '@/object-metadata/utils/formatFieldMetadataItemAsFieldDefinition';
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
 import { useIsRecordReadOnly } from '@/object-record/read-only/hooks/useIsRecordReadOnly';
 import { isRecordFieldReadOnly } from '@/object-record/read-only/utils/isRecordFieldReadOnly';
-import { useMemo } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 export type UseFieldIsReadOnlyParams = {
   fieldMetadataId: string;

@@ -1,11 +1,11 @@
 import * as stylex from '@stylexjs/stylex';
+import { type ComponentPropsWithoutRef, forwardRef, type Ref } from 'react';
 import {
   borderColor,
   fontColor,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { type ComponentPropsWithoutRef, type Ref, forwardRef } from 'react';
 
 const styles = stylex.create({
   header: {
@@ -50,7 +50,6 @@ export const TableHeader = forwardRef(
 
     return (
       <div
-        // oxlint-disable-next-line react/jsx-props-no-spreading
         {...props}
         ref={ref}
         data-table-header

@@ -1,12 +1,10 @@
-import { type FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
-import { type SelectSizeVariant } from '@/ui/input/types/SelectSizeVariant';
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { TintedIconTile } from 'twenty-ui/components/data-display';
 import { IconChevronDown } from 'twenty-ui/icon';
 import { Tag } from 'twenty-ui/primitives/data-display';
-import { type SelectOption } from 'twenty-ui/primitives/input';
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
 import {
@@ -16,6 +14,8 @@ import {
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
+import type { SelectSizeVariant } from '@/ui/input/types/SelectSizeVariant';
 
 export type SelectControlTextAccent = 'default' | 'placeholder';
 

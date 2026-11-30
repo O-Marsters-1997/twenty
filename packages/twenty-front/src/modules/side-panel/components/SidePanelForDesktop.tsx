@@ -1,4 +1,14 @@
-import { isResizablePanelDraggingState } from '@/ui/layout/resizable-panel/states/isResizablePanelDraggingState';
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useReducedMotion } from 'framer-motion';
+import { useStore } from 'jotai';
+import { type AnimationEvent, useCallback, useState } from 'react';
+import { ResizeHandle } from 'twenty-ui/primitives/layout';
+import {
+  animationDuration,
+  background,
+  borderColor,
+} from 'twenty-ui/theme/tokens.stylex';
 import { SidePanelAskAiHandoffEffect } from '@/side-panel/components/SidePanelAskAiHandoffEffect';
 import { SidePanelRouter } from '@/side-panel/components/SidePanelRouter';
 import { SidePanelWidthEffect } from '@/side-panel/components/SidePanelWidthEffect';
@@ -13,22 +23,12 @@ import {
   sidePanelWidthState,
 } from '@/side-panel/states/sidePanelWidthState';
 import { DialogContainerContext } from '@/ui/layout/dialog/contexts/DialogContainerContext';
-import { ResizeHandle } from 'twenty-ui/primitives/layout';
-import { useLingui } from '@lingui/react/macro';
+import { isResizablePanelDraggingState } from '@/ui/layout/resizable-panel/states/isResizablePanelDraggingState';
 import { getUiZoom } from '@/ui/theme/utils/getUiZoom';
 import { ParentClickOutsideIdContext } from '@/ui/utilities/pointer-event/contexts/ParentClickOutsideIdContext';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { useReducedMotion } from 'framer-motion';
-import { useStore } from 'jotai';
-import { type AnimationEvent, useCallback, useState } from 'react';
-import * as stylex from '@stylexjs/stylex';
-import {
-  animationDuration,
-  background,
-  borderColor,
-} from 'twenty-ui/theme/tokens.stylex';
 
 const SIDE_PANEL_WIDTH = `var(${SIDE_PANEL_WIDTH_VAR})`;
 

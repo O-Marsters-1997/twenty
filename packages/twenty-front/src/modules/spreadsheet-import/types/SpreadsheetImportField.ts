@@ -1,8 +1,8 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type SpreadsheetImportFieldType } from '@/spreadsheet-import/types/SpreadsheetImportFieldType';
-import { type SpreadsheetImportFieldValidationDefinition } from '@/spreadsheet-import/types/SpreadsheetImportFieldValidationDefinition';
-import { type FieldMetadataType } from 'twenty-shared/types';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { FieldMetadataType } from 'twenty-shared/types';
+import type { IconComponent } from 'twenty-ui/icon';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { SpreadsheetImportFieldType } from '@/spreadsheet-import/types/SpreadsheetImportFieldType';
+import type { SpreadsheetImportFieldValidationDefinition } from '@/spreadsheet-import/types/SpreadsheetImportFieldValidationDefinition';
 
 export type SpreadsheetImportField = {
   Icon: IconComponent | null | undefined;

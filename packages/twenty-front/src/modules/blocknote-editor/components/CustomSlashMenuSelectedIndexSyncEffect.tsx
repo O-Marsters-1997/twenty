@@ -1,8 +1,8 @@
-import { SLASH_MENU_LIST_ID } from '@/ui/input/constants/SlashMenuListId';
-import { type SuggestionItem } from '@/blocknote-editor/types/SuggestionMenuItems';
-import { useSelectableList } from '@/ui/layout/selectable-list/hooks/useSelectableList';
 import { useEffect } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import type { SuggestionItem } from '@/blocknote-editor/types/SuggestionMenuItems';
+import { SLASH_MENU_LIST_ID } from '@/ui/input/constants/SlashMenuListId';
+import { useSelectableList } from '@/ui/layout/selectable-list/hooks/useSelectableList';
 
 type CustomSlashMenuSelectedIndexSyncEffectProps = {
   items: SuggestionItem[];

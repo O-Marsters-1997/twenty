@@ -1,7 +1,7 @@
-import { MarkdownCodeBlock } from '@/ai/components/MarkdownCodeBlock';
-import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
 import { cloneElement, isValidElement } from 'react';
 import { getSafeUrl, isDefined } from 'twenty-shared/utils';
+import { MarkdownCodeBlock } from '@/ai/components/MarkdownCodeBlock';
+import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
 import { lazyWithPreload } from '~/utils/lazyWithPreload';
 
 const processChildrenForChatReferences = (

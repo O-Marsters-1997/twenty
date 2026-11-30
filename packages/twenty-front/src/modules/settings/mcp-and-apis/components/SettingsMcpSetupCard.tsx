@@ -1,12 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
-
-import { type McpSetupCard } from '@/settings/mcp-and-apis/types/McpSetup';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { IconExternalLink } from 'twenty-ui/icon';
 import { Badge } from 'twenty-ui/primitives/data-display';
 import { Card, Tooltip } from 'twenty-ui/primitives/surfaces';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
   borderRadius,
@@ -15,6 +12,8 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { McpSetupCard } from '@/settings/mcp-and-apis/types/McpSetup';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 
 const styles = stylex.create({
   cardContent: {

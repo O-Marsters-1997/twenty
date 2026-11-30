@@ -1,20 +1,19 @@
 import * as stylex from '@stylexjs/stylex';
-import { NavigationButton } from '@/ui/input/components/NavigationButton';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
-
-import { COMMAND_MENU_CONFIRMATION_MODAL_INSTANCE_ID } from '@/command-menu-item/confirmation-modal/constants/CommandMenuItemConfirmationModalId';
 import { COMMAND_MENU_CONFIRMATION_MODAL_RESULT_BROWSER_EVENT_NAME } from 'twenty-shared/constants';
-import { commandMenuItemConfirmationModalConfigState } from '@/command-menu-item/confirmation-modal/states/commandMenuItemConfirmationModalState';
-import {
-  type CommandMenuConfirmationModalResult,
-  type CommandMenuConfirmationModalResultBrowserEventDetail,
+import type {
+  CommandMenuConfirmationModalResult,
+  CommandMenuConfirmationModalResultBrowserEventDetail,
 } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { COMMAND_MENU_CONFIRMATION_MODAL_INSTANCE_ID } from '@/command-menu-item/confirmation-modal/constants/CommandMenuItemConfirmationModalId';
+import { commandMenuItemConfirmationModalConfigState } from '@/command-menu-item/confirmation-modal/states/commandMenuItemConfirmationModalState';
+import { NavigationButton } from '@/ui/input/components/NavigationButton';
 import { ConfirmationDialog } from '@/ui/layout/dialog/components/ConfirmationDialog';
 import { isDialogOpenedComponentState } from '@/ui/layout/dialog/states/isDialogOpenedComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { isDefined } from 'twenty-shared/utils';
 
 const styles = stylex.create({
   centeredButton: {

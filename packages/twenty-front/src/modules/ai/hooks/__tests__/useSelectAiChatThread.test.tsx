@@ -1,12 +1,11 @@
-import { agentChatUsageFamilyState } from '@/ai/states/agentChatUsageFamilyState';
-import { setAgentChatThreadList } from '@/ai/testing/setAgentChatThreadList';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
-
+import type { ReactNode } from 'react';
 import { useSelectAiChatThread } from '@/ai/hooks/useSelectAiChatThread';
+import { agentChatUsageFamilyState } from '@/ai/states/agentChatUsageFamilyState';
 import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
+import { setAgentChatThreadList } from '@/ai/testing/setAgentChatThreadList';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { shouldOpenAiChatAfterOnboardingState } from '@/onboarding/states/shouldOpenAiChatAfterOnboardingState';
 import {
   jotaiStore,

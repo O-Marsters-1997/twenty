@@ -1,5 +1,3 @@
-import { type CommandMenuItemProps } from '@/command-menu/types/CommandMenuItemProps';
-import { TAB_SETTINGS_SELECTABLE_ITEM_IDS } from '@/side-panel/pages/page-layout/constants/settings/TabSettingsSelectableItemIds';
 import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
 import {
@@ -8,6 +6,8 @@ import {
   IconPinned,
   IconPinnedOff,
 } from 'twenty-ui/icon';
+import type { CommandMenuItemProps } from '@/command-menu/types/CommandMenuItemProps';
+import { TAB_SETTINGS_SELECTABLE_ITEM_IDS } from '@/side-panel/pages/page-layout/constants/settings/TabSettingsSelectableItemIds';
 
 type GetTabSettingsPlacementItemsParams = {
   canSetAsPinned: boolean;

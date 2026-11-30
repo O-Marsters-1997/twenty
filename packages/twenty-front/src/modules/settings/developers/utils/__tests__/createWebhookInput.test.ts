@@ -2,7 +2,7 @@ import {
   createWebhookCreateInput,
   createWebhookUpdateInput,
 } from '@/settings/developers/utils/createWebhookInput';
-import { type WebhookFormValues } from '@/settings/developers/validation-schemas/webhookFormSchema';
+import type { WebhookFormValues } from '@/settings/developers/validation-schemas/webhookFormSchema';
 
 describe('createWebhookInput', () => {
   const mockFormValues: WebhookFormValues = {

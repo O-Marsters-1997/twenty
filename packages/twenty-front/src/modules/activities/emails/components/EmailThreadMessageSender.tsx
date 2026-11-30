@@ -1,18 +1,17 @@
 import { t } from '@lingui/core/macro';
-
+import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
+import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { ParticipantChip } from '@/activities/components/ParticipantChip';
-import { type EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
+import type { EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import {
   beautifyPastDateRelativeToNow,
   formatToHumanReadableDate,
 } from '~/utils/date-utils';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   emailThreadMessageSender: {

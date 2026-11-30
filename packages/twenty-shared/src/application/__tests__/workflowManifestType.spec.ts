@@ -4,8 +4,8 @@ import { APPLICATION_WORKFLOW_UNAVAILABLE_STEP_TYPES } from '@/application/const
 import { isDefined } from '@/utils/validation/isDefined';
 
 import {
-  workflowManifestSchema,
   type WorkflowManifest,
+  workflowManifestSchema,
 } from '../workflowManifestType';
 
 const iteratorId = '44444444-4444-4444-8444-444444444444';

@@ -1,8 +1,8 @@
-import {
-  type WorkflowAction,
-  type WorkflowTrigger,
-} from '@/workflow/types/Workflow';
 import { TRIGGER_STEP_ID } from 'twenty-shared/workflow';
+import type {
+  WorkflowAction,
+  WorkflowTrigger,
+} from '@/workflow/types/Workflow';
 import { getStepDefinitionOrThrow } from '@/workflow/utils/getStepDefinitionOrThrow';
 
 describe('getStepDefinitionOrThrow', () => {

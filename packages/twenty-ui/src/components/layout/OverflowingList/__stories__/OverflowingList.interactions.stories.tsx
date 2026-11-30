@@ -1,20 +1,19 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Tag } from '@ui/primitives/data-display/Tag/Tag';
 import { Button } from '@ui/primitives/input/Button/Button';
-import { Card } from '@ui/primitives/surfaces/Card/Card';
 import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
+import { Card } from '@ui/primitives/surfaces/Card/Card';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
 import { ThemeProvider } from '@ui/theme/ThemeProvider';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { OverflowingList } from '../OverflowingList';
+import { expectOverflowingListPopupGeometry } from './expectOverflowingListPopupGeometry';
 import { OVERFLOWING_LIST_STORY_ITEMS } from './OVERFLOWING_LIST_STORY_ITEMS';
 import { OverflowingListControlledFocusExample } from './OverflowingListControlledFocusExample';
 import { OverflowingListMutableTag } from './OverflowingListMutableTag';
 import { OverflowingListResizeExample } from './OverflowingListResizeExample';
-import { expectOverflowingListPopupGeometry } from './expectOverflowingListPopupGeometry';
 
 const onHostClick = fn();
 const onHostMouseDown = fn();

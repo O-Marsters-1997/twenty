@@ -1,3 +1,8 @@
+import { useLingui } from '@lingui/react/macro';
+import { useEffect } from 'react';
+import { AppPath } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { useToast } from 'twenty-ui/components/feedback';
 import { loginTokenState } from '@/auth/states/loginTokenState';
 import { qrCodeState } from '@/auth/states/qrCode';
 import {
@@ -9,11 +14,6 @@ import { useOrigin } from '@/domain-manager/hooks/useOrigin';
 import { useCurrentUserWorkspaceTwoFactorAuthentication } from '@/settings/two-factor-authentication/hooks/useCurrentUserWorkspaceTwoFactorAuthentication';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { useLingui } from '@lingui/react/macro';
-import { useEffect } from 'react';
-import { AppPath } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import { useToast } from 'twenty-ui/components/feedback';
 import { useNavigateApp } from '~/hooks/useNavigateApp';
 import { isGraphqlErrorOfType } from '~/utils/is-graphql-error-of-type.util';
 
@@ -80,7 +80,6 @@ export const TwoFactorAuthenticationSetupEffect = () => {
     handleTwoFactorAuthenticationProvisioningInitiation();
 
     // Two factor authentication provisioning only needs to run once at mount
-    // oxlint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return <></>;

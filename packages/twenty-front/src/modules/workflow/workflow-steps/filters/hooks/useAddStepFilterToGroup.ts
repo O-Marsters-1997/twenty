@@ -1,7 +1,7 @@
+import type { StepFilterGroup } from 'twenty-shared/types';
 import { useChildStepFiltersAndChildStepFilterGroups } from '@/workflow/workflow-steps/filters/hooks/useChildStepFiltersAndChildStepFilterGroups';
 import { useUpsertStepFilterSettings } from '@/workflow/workflow-steps/filters/hooks/useUpsertStepFilterSettings';
 import { buildEmptyStepFilter } from '@/workflow/workflow-steps/filters/utils/buildEmptyStepFilter';
-import { type StepFilterGroup } from 'twenty-shared/types';
 
 export const useAddStepFilterToGroup = ({
   stepFilterGroup,

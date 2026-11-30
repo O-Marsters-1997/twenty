@@ -1,6 +1,6 @@
 import { isNonEmptyString } from '@sniptt/guards';
 
-import { type PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
+import type { PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
 
 export const getWorkspaceMemberNameOrEmail = (
   workspaceMember: Pick<PartialWorkspaceMember, 'name' | 'userEmail'>,

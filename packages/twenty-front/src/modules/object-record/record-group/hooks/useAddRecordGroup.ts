@@ -1,3 +1,6 @@
+import { useStore } from 'jotai';
+import { isDefined } from 'twenty-shared/utils';
+import { v4 } from 'uuid';
 import { useContextStoreObjectMetadataItemOrThrow } from '@/context-store/hooks/useContextStoreObjectMetadataItemOrThrow';
 import { contextStoreCurrentViewIdComponentState } from '@/context-store/states/contextStoreCurrentViewIdComponentState';
 import { useSetRecordGroups } from '@/object-record/record-group/hooks/useSetRecordGroups';
@@ -5,10 +8,7 @@ import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/h
 import { usePerformViewGroupApiPersist } from '@/views/hooks/internal/usePerformViewGroupApiPersist';
 import { useCanPersistViewChanges } from '@/views/hooks/useCanPersistViewChanges';
 import { useGetViewFromState } from '@/views/hooks/useGetViewFromState';
-import { type ViewGroup } from '@/views/types/ViewGroup';
-import { useStore } from 'jotai';
-import { isDefined } from 'twenty-shared/utils';
-import { v4 } from 'uuid';
+import type { ViewGroup } from '@/views/types/ViewGroup';
 
 export const useAddRecordGroup = () => {
   const { canPersistChanges } = useCanPersistViewChanges();

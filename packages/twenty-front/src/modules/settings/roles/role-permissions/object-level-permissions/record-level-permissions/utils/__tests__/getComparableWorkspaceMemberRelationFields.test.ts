@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { getComparableWorkspaceMemberRelationFields } from '@/settings/roles/role-permissions/object-level-permissions/record-level-permissions/utils/getComparableWorkspaceMemberRelationFields';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { getComparableWorkspaceMemberRelationFields } from '@/settings/roles/role-permissions/object-level-permissions/record-level-permissions/utils/getComparableWorkspaceMemberRelationFields';
 import { RelationType } from '~/generated-metadata/graphql';
 
 const REGION_OBJECT_ID = '20202020-0000-4000-8000-000000000001';

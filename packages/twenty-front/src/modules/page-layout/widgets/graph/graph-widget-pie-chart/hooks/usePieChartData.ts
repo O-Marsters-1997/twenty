@@ -1,14 +1,14 @@
-import { type GraphWidgetLegendItem } from '@/page-layout/widgets/graph/components/GraphWidgetLegend';
-import { type PieChartDataItemWithColor } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartDataItem';
-import { type PieChartEnrichedData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartEnrichedData';
+import { useMemo } from 'react';
+import type { GraphWidgetLegendItem } from '@/page-layout/widgets/graph/components/GraphWidgetLegend';
+import type { PieChartDataItemWithColor } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartDataItem';
+import type { PieChartEnrichedData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartEnrichedData';
 import { calculatePieChartPercentage } from '@/page-layout/widgets/graph/graph-widget-pie-chart/utils/calculatePieChartPercentage';
 import { graphWidgetHiddenLegendIdsComponentState } from '@/page-layout/widgets/graph/states/graphWidgetHiddenLegendIdsComponentState';
-import { type GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
-import { type GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
+import type { GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
+import type { GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
 import { buildAlphabeticalRankByKey } from '@/page-layout/widgets/graph/utils/buildAlphabeticalRankByKey';
 import { getColorScheme } from '@/page-layout/widgets/graph/utils/getColorScheme';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { useMemo } from 'react';
 
 type UsePieChartDataProps = {
   data: PieChartDataItemWithColor[];

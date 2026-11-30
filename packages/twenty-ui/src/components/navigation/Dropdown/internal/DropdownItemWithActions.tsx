@@ -1,8 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
-
 import { IconCheck, IconChevronRight } from '@ui/icon';
-import { type ListItemProps } from '@ui/primitives/navigation/ListItem/types/ListItemProps';
+import type { ListItemProps } from '@ui/primitives/navigation/ListItem/types/ListItemProps';
+import type { ReactNode } from 'react';
 
 import {
   dropdownItemWithActionsMarker,

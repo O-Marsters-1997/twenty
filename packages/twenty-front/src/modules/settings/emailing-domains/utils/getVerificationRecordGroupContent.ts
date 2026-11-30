@@ -6,7 +6,7 @@ import {
   IconWorldWww,
 } from 'twenty-ui/icon';
 
-import { type VerificationRecordGroupKey } from '@/settings/emailing-domains/types/VerificationRecordGroupKey';
+import type { VerificationRecordGroupKey } from '@/settings/emailing-domains/types/VerificationRecordGroupKey';
 
 type VerificationRecordGroupContent = {
   Icon: IconComponent;

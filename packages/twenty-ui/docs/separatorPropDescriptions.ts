@@ -1,4 +1,4 @@
-import { type SeparatorProps } from '../src/primitives/layout/Separator/types/SeparatorProps';
+import type { SeparatorProps } from '../src/primitives/layout/Separator/types/SeparatorProps';
 
 export const SEPARATOR_PROP_DESCRIPTIONS = {
   orientation: 'Direction of the divider: horizontal or vertical.',

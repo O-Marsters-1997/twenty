@@ -1,4 +1,5 @@
 import { useTheme } from 'twenty-ui/theme';
+
 type ZeroLineProps = {
   isVertical: boolean;
   zeroPosition: number;

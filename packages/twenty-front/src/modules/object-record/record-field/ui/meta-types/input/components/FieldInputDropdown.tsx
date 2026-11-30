@@ -1,12 +1,12 @@
+import { type KeyboardEvent, type ReactNode, useContext } from 'react';
+import { Key } from 'ts-key-enum';
+import { isDefined } from 'twenty-shared/utils';
+import { Dropdown } from 'twenty-ui/components/navigation';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { useFieldInputAnchorContextOrThrow } from '@/object-record/record-field/ui/contexts/FieldInputAnchorContext';
 import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { preventDropdownDismissOnInputElement } from '@/ui/layout/dropdown/utils/preventDropdownDismissOnInputElement';
-import { type KeyboardEvent, type ReactNode, useContext } from 'react';
-import { Key } from 'ts-key-enum';
-import { isDefined } from 'twenty-shared/utils';
-import { Dropdown } from 'twenty-ui/components/navigation';
 
 type FieldInputDropdownProps<TValue> = {
   children: ReactNode;

@@ -1,10 +1,10 @@
-import { type RecordSort } from '@/object-record/record-sort/types/RecordSort';
+import { useEffect, useState } from 'react';
 import { currentRecordSortsComponentState } from '@/object-record/record-sort/states/currentRecordSortsComponentState';
+import type { RecordSort } from '@/object-record/record-sort/types/RecordSort';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { type View } from '@/views/types/View';
-import { useEffect, useState } from 'react';
-import { type ViewSortDirection } from '~/generated-metadata/graphql';
+import type { View } from '@/views/types/View';
+import type { ViewSortDirection } from '~/generated-metadata/graphql';
 
 type RecordTableSettingsSortsInitializeStateEffectProps = {
   view: View;

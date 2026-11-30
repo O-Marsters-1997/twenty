@@ -1,10 +1,10 @@
+import type { useStore } from 'jotai';
+import { isDefined } from 'twenty-shared/utils';
 import { MAIN_CONTEXT_STORE_INSTANCE_ID } from '@/context-store/constants/MainContextStoreInstanceId';
 import { contextStoreCurrentObjectMetadataItemIdComponentState } from '@/context-store/states/contextStoreCurrentObjectMetadataItemIdComponentState';
 import { contextStoreCurrentViewIdComponentState } from '@/context-store/states/contextStoreCurrentViewIdComponentState';
 import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
 import { getRecordIndexIdFromObjectNamePluralAndViewId } from '@/object-record/utils/getRecordIndexIdFromObjectNamePluralAndViewId';
-import type { useStore } from 'jotai';
-import { isDefined } from 'twenty-shared/utils';
 
 export const getRecordIndexId = (
   store: ReturnType<typeof useStore>,

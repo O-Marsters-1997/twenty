@@ -1,10 +1,8 @@
-import { useState } from 'react';
-
+import { useToast } from '@ui/components/feedback/Toast/hooks/useToast';
+import type { ToastOptions } from '@ui/components/feedback/Toast/types/ToastOptions';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Text } from '@ui/primitives/typography/Text/Text';
-
-import { useToast } from '@ui/components/feedback/Toast/hooks/useToast';
-import { type ToastOptions } from '@ui/components/feedback/Toast/types/ToastOptions';
+import { useState } from 'react';
 
 type ToastControlsProps = {
   onClose?: () => void;

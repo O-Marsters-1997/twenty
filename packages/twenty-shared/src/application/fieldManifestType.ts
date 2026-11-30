@@ -1,11 +1,11 @@
-import { type FieldManifestOptions } from '@/application/fieldManifestOptionsType';
-import { type SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
-import {
-  type FieldMetadataDefaultValue,
-  type FieldMetadataType,
-  type FieldMetadataUniversalSettings,
-  type MetadataWritability,
-  type RelationAndMorphRelationFieldMetadataType,
+import type { FieldManifestOptions } from '@/application/fieldManifestOptionsType';
+import type { SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
+import type {
+  FieldMetadataDefaultValue,
+  FieldMetadataType,
+  FieldMetadataUniversalSettings,
+  MetadataWritability,
+  RelationAndMorphRelationFieldMetadataType,
 } from '@/types';
 
 type BaseRegularFieldManifest<
@@ -48,8 +48,8 @@ export type RegularFieldManifest<
 > = BaseRegularFieldManifest<T> & RegularFieldManifestNullability<T>;
 
 export type RelationFieldManifest<
-  T extends RelationAndMorphRelationFieldMetadataType =
-    RelationAndMorphRelationFieldMetadataType,
+  T extends
+    RelationAndMorphRelationFieldMetadataType = RelationAndMorphRelationFieldMetadataType,
 > = Omit<BaseRegularFieldManifest<T>, 'universalSettings' | 'type'> & {
   type: T;
   isNullable?: boolean;

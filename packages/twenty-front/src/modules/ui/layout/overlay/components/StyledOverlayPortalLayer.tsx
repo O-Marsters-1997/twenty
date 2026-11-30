@@ -1,6 +1,6 @@
-import { zIndex } from '@/ui/layout/constants/layout.stylex';
 import * as stylex from '@stylexjs/stylex';
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
+import { zIndex } from '@/ui/layout/constants/layout.stylex';
 
 const styles = stylex.create({
   root: {

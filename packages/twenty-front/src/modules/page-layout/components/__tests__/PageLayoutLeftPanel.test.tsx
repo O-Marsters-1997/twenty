@@ -1,6 +1,6 @@
-import { PageLayoutLeftPanel } from '@/page-layout/components/PageLayoutLeftPanel';
 import { render, screen } from '@testing-library/react';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
+import { PageLayoutLeftPanel } from '@/page-layout/components/PageLayoutLeftPanel';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 let mockTargetRecordIdentifier = {

@@ -1,6 +1,6 @@
-import { useCallback } from 'react';
-import { useStore } from 'jotai';
 import { useMutation } from '@apollo/client/react';
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { commandMenuItemsDraftState } from '@/command-menu-item/edit/states/commandMenuItemsDraftState';
@@ -8,10 +8,10 @@ import { UPDATE_COMMAND_MENU_ITEM } from '@/command-menu-item/graphql/mutations/
 import { commandMenuItemsSelector } from '@/command-menu-item/states/commandMenuItemsSelector';
 import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import {
-  type UpdateCommandMenuItemInput,
-  type UpdateCommandMenuItemMutation,
-  type UpdateCommandMenuItemMutationVariables,
+import type {
+  UpdateCommandMenuItemInput,
+  UpdateCommandMenuItemMutation,
+  UpdateCommandMenuItemMutationVariables,
 } from '~/generated-metadata/graphql';
 
 export const useSaveCommandMenuItemsDraft = () => {

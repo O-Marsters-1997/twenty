@@ -1,6 +1,6 @@
-import { type TimelineActivityTypeSnapshot } from 'twenty-shared/timeline';
+import type { TimelineActivityTypeSnapshot } from 'twenty-shared/timeline';
 import { isDefined } from 'twenty-shared/utils';
-import { type WorkspaceMember } from '~/generated-metadata/graphql';
+import type { WorkspaceMember } from '~/generated-metadata/graphql';
 
 export type TimelineActivity = {
   id: string;

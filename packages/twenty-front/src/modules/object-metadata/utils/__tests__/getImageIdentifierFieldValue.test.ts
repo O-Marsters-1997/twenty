@@ -1,7 +1,7 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { getImageIdentifierFieldValue } from '@/object-metadata/utils/getImageIdentifierFieldValue';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { getImageIdentifierFieldValue } from '@/object-metadata/utils/getImageIdentifierFieldValue';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 const buildFieldMetadataItem = (
   type: FieldMetadataType,

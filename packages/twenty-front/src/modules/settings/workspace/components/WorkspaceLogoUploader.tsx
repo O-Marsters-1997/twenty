@@ -1,14 +1,13 @@
+import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { useState } from 'react';
-
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { SettingsImageInput } from '@/settings/components/SettingsImageInput';
-import { useUploadWorkspaceLogo } from '@/workspace/hooks/useUploadWorkspaceLogo';
-import { useMutation } from '@apollo/client/react';
-import { useToast } from 'twenty-ui/components/feedback';
-import { UpdateWorkspaceDocument } from '~/generated-metadata/graphql';
 import { isDefined } from 'twenty-shared/utils';
+import { useToast } from 'twenty-ui/components/feedback';
+import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { SettingsImageInput } from '@/settings/components/SettingsImageInput';
+import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
+import { useUploadWorkspaceLogo } from '@/workspace/hooks/useUploadWorkspaceLogo';
+import { UpdateWorkspaceDocument } from '~/generated-metadata/graphql';
 
 export const WorkspaceLogoUploader = () => {
   const { enqueueToast } = useToast();

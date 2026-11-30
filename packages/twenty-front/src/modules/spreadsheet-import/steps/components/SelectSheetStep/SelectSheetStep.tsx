@@ -1,19 +1,17 @@
-import { Dialog } from 'twenty-ui/primitives/surfaces';
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useCallback, useState } from 'react';
-
+import { Radio, RadioGroup } from 'twenty-ui/primitives/input';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { WorkBook } from 'xlsx-ugnis';
 import { Heading } from '@/spreadsheet-import/components/Heading';
 import { StepNavigationButton } from '@/spreadsheet-import/components/StepNavigationButton';
 import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
-import { type SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
+import type { SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
 import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
 import { exceedsMaxRecords } from '@/spreadsheet-import/utils/exceedsMaxRecords';
 import { mapWorkbook } from '@/spreadsheet-import/utils/mapWorkbook';
-
-import { useLingui } from '@lingui/react/macro';
-import { Radio, RadioGroup } from 'twenty-ui/primitives/input';
-import { type WorkBook } from 'xlsx-ugnis';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type SelectSheetStepProps = {
   sheetNames: string[];

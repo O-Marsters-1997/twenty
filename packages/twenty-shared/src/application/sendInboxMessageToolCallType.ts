@@ -1,6 +1,6 @@
-import { type AskQuestionToolInput } from '@/ai/types/AskQuestionToolInput';
-import { type ProposeToolCallToolInput } from '@/ai/types/ProposeToolCallToolInput';
-import { type RequestFormToolInput } from '@/ai/types/RequestFormToolInput';
+import type { AskQuestionToolInput } from '@/ai/types/AskQuestionToolInput';
+import type { ProposeToolCallToolInput } from '@/ai/types/ProposeToolCallToolInput';
+import type { RequestFormToolInput } from '@/ai/types/RequestFormToolInput';
 
 export type SendInboxMessageToolCall =
   | {

@@ -1,4 +1,4 @@
-import { type NormalizationRule } from '../types/normalization-rule.type';
+import type { NormalizationRule } from '../types/normalization-rule.type';
 
 const INLINE_CODE_SPAN_REGEX = /`[^`\n]+`/g;
 

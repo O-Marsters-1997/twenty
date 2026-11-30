@@ -1,15 +1,14 @@
-import { useMutation } from '@apollo/client/react';
-import {
-  type UpdatePageLayoutWithTabsInput,
-  UpdatePageLayoutWithTabsAndWidgetsDocument,
-} from '~/generated-metadata/graphql';
-
-import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
+import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { CrudOperationType } from 'twenty-shared/types';
 import { useToast } from 'twenty-ui/components/feedback';
+import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import {
+  UpdatePageLayoutWithTabsAndWidgetsDocument,
+  type UpdatePageLayoutWithTabsInput,
+} from '~/generated-metadata/graphql';
 
 export const useUpdatePageLayoutWithTabsAndWidgets = () => {
   const [updatePageLayoutWithTabsAndWidgetsMutation] = useMutation(

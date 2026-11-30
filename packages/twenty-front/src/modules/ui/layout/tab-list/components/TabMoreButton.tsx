@@ -1,8 +1,8 @@
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { t } from '@lingui/core/macro';
-import { IconChevronDown } from 'twenty-ui/icon';
+import * as stylex from '@stylexjs/stylex';
 import { Dropdown, TabButton } from 'twenty-ui/components/navigation';
+import { IconChevronDown } from 'twenty-ui/icon';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const TAB_MORE_BUTTON_TEST_ID = 'tab-tab-more-button';
 

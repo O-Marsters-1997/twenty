@@ -1,4 +1,4 @@
-import { type FilesFilter } from '@/types';
+import type { FilesFilter } from '@/types';
 import { isMatchingRawJsonFilter } from '@/utils/filter/utils/isMatchingRawJsonFilter';
 
 export const isMatchingFilesFilter = ({

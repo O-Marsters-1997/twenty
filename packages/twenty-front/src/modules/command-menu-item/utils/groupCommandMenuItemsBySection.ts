@@ -1,5 +1,5 @@
-import { type CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
-import { type CommandMenuItemSection } from '@/command-menu-item/types/CommandMenuItemSection';
+import type { CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
+import type { CommandMenuItemSection } from '@/command-menu-item/types/CommandMenuItemSection';
 import { resolveCommandMenuItemSection } from '@/command-menu-item/utils/resolveCommandMenuItemSection';
 
 export const groupCommandMenuItemsBySection = (

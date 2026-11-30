@@ -1,9 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, userEvent, within } from 'storybook/test';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconCheckbox, IconNotes, IconTimelineEvent } from '@ui/icon';
-import { ComponentDecorator } from '@ui/testing';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ButtonGroup } from '@ui/primitives/input/ButtonGroup/ButtonGroup';
+import { ComponentDecorator } from '@ui/testing';
+import { expect, userEvent, within } from 'storybook/test';
 
 const meta: Meta<typeof ButtonGroup> = {
   title: 'UI/Input/Button/ButtonGroup',

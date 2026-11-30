@@ -1,7 +1,7 @@
+import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
 import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import { PageCardHeader } from '@/ui/layout/page/components/PageCardHeader';
 import { PageCardLayout } from '@/ui/layout/page/components/PageCardLayout';
-import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
 
 export const SettingsSkeletonLoader = () => {
   return (

@@ -1,6 +1,6 @@
-import { type AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
 import { createContext } from 'react';
-import { type RecordGqlOperationFilter } from 'twenty-shared/types';
+import type { RecordGqlOperationFilter } from 'twenty-shared/types';
+import type { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
 
 // Creating in a nested relation widget first picks a first-hop record for the join column (e.g. Company → People → Opportunities).
 export type RecordTableWidgetNestedRelationCreateThrough = {

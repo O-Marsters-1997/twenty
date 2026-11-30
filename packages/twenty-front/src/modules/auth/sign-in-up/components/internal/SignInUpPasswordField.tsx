@@ -1,17 +1,17 @@
-import { Text } from 'twenty-ui/primitives/typography';
-import { type Form } from '@/auth/sign-in-up/hooks/useSignInUpForm';
-import { SignInUpMode } from '@/auth/types/SignInUpMode';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { motion } from 'framer-motion';
 import { Controller, useFormContext } from 'react-hook-form';
-import * as stylex from '@stylexjs/stylex';
+import { Text } from 'twenty-ui/primitives/typography';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { Form } from '@/auth/sign-in-up/hooks/useSignInUpForm';
+import { SignInUpMode } from '@/auth/types/SignInUpMode';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 
 const styles = stylex.create({
   passwordHint: {

@@ -1,3 +1,8 @@
+import { Trans } from '@lingui/react/macro';
+import { FormProvider } from 'react-hook-form';
+import { Button } from 'twenty-ui/primitives/input';
+import { Separator } from 'twenty-ui/primitives/layout';
+import { themeCssVariables } from 'twenty-ui/theme';
 import { StyledOnboardingContentContainer } from '@/auth/components/StyledOnboardingContentContainer';
 import { SignInUpWithCredentials } from '@/auth/sign-in-up/components/internal/SignInUpWithCredentials';
 import { SignInUpWithGoogle } from '@/auth/sign-in-up/components/internal/SignInUpWithGoogle';
@@ -5,13 +10,8 @@ import { useHandleResetPassword } from '@/auth/sign-in-up/hooks/useHandleResetPa
 import { useSignInUp } from '@/auth/sign-in-up/hooks/useSignInUp';
 import { useSignInUpForm } from '@/auth/sign-in-up/hooks/useSignInUpForm';
 import { SignInUpStep } from '@/auth/states/signInUpStepState';
-import { workspaceAuthProvidersState } from '@/workspace/states/workspaceAuthProvidersState';
-import { Trans } from '@lingui/react/macro';
-import { FormProvider } from 'react-hook-form';
-import { Separator } from 'twenty-ui/primitives/layout';
-import { Button } from 'twenty-ui/primitives/input';
-import { themeCssVariables } from 'twenty-ui/theme';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { workspaceAuthProvidersState } from '@/workspace/states/workspaceAuthProvidersState';
 
 export const SignInUpWorkspaceScopeForm = () => {
   const workspaceAuthProviders = useAtomStateValue(workspaceAuthProvidersState);
@@ -37,7 +37,6 @@ export const SignInUpWorkspaceScopeForm = () => {
           <Separator style={{ marginBlock: themeCssVariables.spacing[3] }} />
         ) : null}
         {providers.password && (
-          // oxlint-disable-next-line react/jsx-props-no-spreading
           <FormProvider {...form}>
             <SignInUpWithCredentials />
           </FormProvider>

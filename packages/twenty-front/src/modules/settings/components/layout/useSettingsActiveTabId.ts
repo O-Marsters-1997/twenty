@@ -1,7 +1,7 @@
-import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
-import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useLocation } from 'react-router-dom';
 import { isDefined } from 'twenty-shared/utils';
+import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
+import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 
 // Resolved synchronously so the content never renders a blank frame before effects settle
 export const useSettingsActiveTabId = (

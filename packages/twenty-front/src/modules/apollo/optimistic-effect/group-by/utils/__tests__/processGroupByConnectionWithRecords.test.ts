@@ -1,14 +1,13 @@
-import { type Reference } from '@apollo/client';
-import { type FieldFunctionOptions } from '@apollo/client/cache';
+import type { Reference } from '@apollo/client';
+import type { FieldFunctionOptions } from '@apollo/client/cache';
 
 type ReadFieldFunction = FieldFunctionOptions['readField'];
 type ToReferenceFunction = FieldFunctionOptions['toReference'];
 
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
-
 import { processGroupByConnectionWithRecords } from '@/apollo/optimistic-effect/group-by/utils/processGroupByConnectionWithRecords';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
 
 describe('processGroupByConnectionWithRecords', () => {
   const mockObjectMetadataItem: EnrichedObjectMetadataItem = {

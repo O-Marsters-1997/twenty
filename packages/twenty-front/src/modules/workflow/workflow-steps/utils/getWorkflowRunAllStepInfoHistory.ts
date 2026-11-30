@@ -1,6 +1,6 @@
 import { isArray } from '@sniptt/guards';
 import { isDefined } from 'twenty-shared/utils';
-import { type WorkflowRunStepInfo } from 'twenty-shared/workflow';
+import type { WorkflowRunStepInfo } from 'twenty-shared/workflow';
 
 export const getWorkflowRunAllStepInfoHistory = ({
   stepInfo,

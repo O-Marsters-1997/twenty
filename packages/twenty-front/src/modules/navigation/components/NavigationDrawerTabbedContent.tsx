@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { NavigationDrawerAiChatContent } from '@/ai/components/NavigationDrawerAiChatContent';
-import { type ReactNode } from 'react';
 
 type NavigationDrawerTabbedContentProps = {
   showAiChatContent: boolean;

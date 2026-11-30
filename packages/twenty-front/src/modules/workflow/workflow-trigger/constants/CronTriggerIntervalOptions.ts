@@ -1,9 +1,9 @@
 import {
+  IconBrandDaysCounter,
   IconClockPlay,
   type IconComponent,
   IconHours24,
   IconTimeDuration60,
-  IconBrandDaysCounter,
 } from 'twenty-ui/icon';
 export type CronTriggerInterval = 'DAYS' | 'HOURS' | 'MINUTES' | 'CUSTOM';
 

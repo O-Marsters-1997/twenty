@@ -1,8 +1,8 @@
-import { CommandMenuButton } from '@/command-menu/components/CommandMenuButton';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { IconDownload, IconSearch } from 'twenty-ui/icon';
+import { CommandMenuButton } from '@/command-menu/components/CommandMenuButton';
 
 describe('CommandMenuButton', () => {
   it.each([

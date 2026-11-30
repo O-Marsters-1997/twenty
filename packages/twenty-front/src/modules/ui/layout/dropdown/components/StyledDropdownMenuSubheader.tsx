@@ -1,12 +1,12 @@
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { Text } from 'twenty-ui/primitives/typography';
 import {
   backgroundTransparent,
   fontColor,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { type ReactNode } from 'react';
-import { Text } from 'twenty-ui/primitives/typography';
 
 const styles = stylex.create({
   container: {

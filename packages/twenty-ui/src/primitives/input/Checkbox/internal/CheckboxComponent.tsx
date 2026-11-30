@@ -4,7 +4,7 @@ import { IconCheck, IconMinus } from '@ui/icon';
 
 import { fontColor } from '../../../../theme/tokens.stylex';
 import { checkboxIndicatorMarker } from '../Checkbox.stylex';
-import { type CheckboxProps } from '../types/CheckboxProps';
+import type { CheckboxProps } from '../types/CheckboxProps';
 import { CheckboxIndicator } from './CheckboxIndicator';
 import { CheckboxRoot } from './CheckboxRoot';
 

@@ -1,12 +1,11 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { act, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createRef, type ReactNode, useState } from 'react';
 import { describe, expect, it, vi } from 'vitest';
 
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
-
 import { Tooltip } from '../Tooltip';
-import { type TooltipRootActions } from '../types/TooltipRootActions';
+import type { TooltipRootActions } from '../types/TooltipRootActions';
 
 const TooltipRootWrapper = ({ children }: { children: ReactNode }) => (
   <Tooltip.Root>{children}</Tooltip.Root>

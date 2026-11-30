@@ -1,12 +1,11 @@
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
-import { SettingsOptionCardContentSwitch } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSwitch';
-import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-
 import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { useToast } from 'twenty-ui/components/feedback';
 import { IconLifebuoy } from 'twenty-ui/icon';
+import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
+import { SettingsOptionCardContentSwitch } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSwitch';
+import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { UpdateWorkspaceDocument } from '~/generated-metadata/graphql';
 
 export const TwoFactorAuthenticationSwitch = () => {

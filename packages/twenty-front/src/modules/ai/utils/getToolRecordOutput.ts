@@ -1,4 +1,4 @@
-import { type DynamicToolUIPart, type ToolUIPart } from 'ai';
+import type { DynamicToolUIPart, ToolUIPart } from 'ai';
 import { z } from 'zod';
 
 const toolRecordOutputSchema = z.object({

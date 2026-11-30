@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react';
+import type { ExtendedUIMessagePart } from 'twenty-shared/ai';
 import { ThemeProvider } from 'twenty-ui/theme';
-import { type ExtendedUIMessagePart } from 'twenty-shared/ai';
 
 import { AiChatAssistantMessageRenderer } from '@/ai/components/AiChatAssistantMessageRenderer';
 

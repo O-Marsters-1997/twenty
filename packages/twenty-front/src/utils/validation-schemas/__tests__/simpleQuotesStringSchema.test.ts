@@ -1,4 +1,4 @@
-import { type ZodSafeParseError } from 'zod';
+import type { ZodSafeParseError } from 'zod';
 
 import { simpleQuotesStringSchema } from '~/utils/validation-schemas/simpleQuotesStringSchema';
 

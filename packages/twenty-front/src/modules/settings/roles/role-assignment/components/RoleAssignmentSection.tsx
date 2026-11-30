@@ -1,24 +1,24 @@
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
-import { SettingsRoleAssignmentEntityPickerDropdown } from '@/settings/roles/role-assignment/components/SettingsRoleAssignmentEntityPickerDropdown';
-import { SettingsRoleAssignmentTable } from '@/settings/roles/role-assignment/components/SettingsRoleAssignmentTable';
-import { SettingsRoleAssignmentWorkspaceMemberPickerDropdown } from '@/settings/roles/role-assignment/components/SettingsRoleAssignmentWorkspaceMemberPickerDropdown';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
+import * as stylex from '@stylexjs/stylex';
 import { Section } from 'twenty-ui/components/layout';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { IconPlus } from 'twenty-ui/icon';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { Button } from 'twenty-ui/primitives/input';
-import { type Agent, type ApiKeyForRole } from '~/generated-metadata/graphql';
-import {
-  type PartialWorkspaceMember,
-  type RoleWithPartialMembers,
-} from '@/settings/roles/types/RoleWithPartialMembers';
-import { ROLE_TARGET_CONFIG } from '@/settings/roles/role-assignment/constants/RoleTargetConfig';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import * as stylex from '@stylexjs/stylex';
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import { SettingsRoleAssignmentEntityPickerDropdown } from '@/settings/roles/role-assignment/components/SettingsRoleAssignmentEntityPickerDropdown';
+import { SettingsRoleAssignmentTable } from '@/settings/roles/role-assignment/components/SettingsRoleAssignmentTable';
+import { SettingsRoleAssignmentWorkspaceMemberPickerDropdown } from '@/settings/roles/role-assignment/components/SettingsRoleAssignmentWorkspaceMemberPickerDropdown';
+import { ROLE_TARGET_CONFIG } from '@/settings/roles/role-assignment/constants/RoleTargetConfig';
+import type {
+  PartialWorkspaceMember,
+  RoleWithPartialMembers,
+} from '@/settings/roles/types/RoleWithPartialMembers';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
+import type { Agent, ApiKeyForRole } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   assignToMemberContainer: {

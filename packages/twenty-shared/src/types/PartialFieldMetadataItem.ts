@@ -1,5 +1,5 @@
-import { type FieldMetadataType } from '@/types/FieldMetadataType';
-import { type PartialFieldMetadataItemOption } from '@/types/PartialFieldMetadataOption';
+import type { FieldMetadataType } from '@/types/FieldMetadataType';
+import type { PartialFieldMetadataItemOption } from '@/types/PartialFieldMetadataOption';
 
 export type PartialFieldMetadataItem = {
   id: string;

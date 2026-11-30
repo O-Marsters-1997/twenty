@@ -1,16 +1,14 @@
 import * as stylex from '@stylexjs/stylex';
-import { type MouseEvent, type RefObject } from 'react';
+import type { MouseEvent, RefObject } from 'react';
 import { borderRadius, color } from 'twenty-ui/theme/tokens.stylex';
-
-import { EMAIL_RECIPIENT_DND_TYPE } from '@/activities/emails/recipients/constants/EmailRecipientDndType';
 import { EmailRecipientsFieldChip } from '@/activities/emails/recipients/components/EmailRecipientsFieldChip';
-import { type EmailRecipientResolution } from '@/activities/emails/recipients/hooks/useEmailRecipientsResolution';
-import { type EmailRecipientDragData } from '@/activities/emails/recipients/types/EmailRecipientDragData';
-import { type EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
-import { type EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
+import { EMAIL_RECIPIENT_DND_TYPE } from '@/activities/emails/recipients/constants/EmailRecipientDndType';
+import type { EmailRecipientResolution } from '@/activities/emails/recipients/hooks/useEmailRecipientsResolution';
+import type { EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
+import type { EmailRecipientChipDropEdge } from '@/activities/emails/recipients/types/EmailRecipientChipDropEdge';
+import type { EmailRecipientDragData } from '@/activities/emails/recipients/types/EmailRecipientDragData';
+import type { EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
 import { DragDropItemSortableCell } from '@/ui/utilities/drag-and-drop/components/DragDropItemSortableCell';
-
-import { type EmailRecipientChipDropEdge } from '@/activities/emails/recipients/types/EmailRecipientChipDropEdge';
 
 const DROP_INDICATOR_WIDTH = '2px';
 // Centers the bar in the 4px chip gap: half the gap plus half the bar.

@@ -1,4 +1,4 @@
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 export const getLinkNavigationMenuItemLabel = (
   item: Pick<NavigationMenuItem, 'name' | 'link'>,

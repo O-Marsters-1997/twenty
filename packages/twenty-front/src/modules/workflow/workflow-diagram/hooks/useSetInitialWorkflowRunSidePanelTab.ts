@@ -1,12 +1,12 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { getIsInputTabDisabled } from '@/side-panel/pages/workflow/step/view-run/utils/getIsInputTabDisabled';
 import { getIsOutputTabDisabled } from '@/side-panel/pages/workflow/step/view-run/utils/getIsOutputTabDisabled';
 import { sidePanelPageInfoSelector } from '@/side-panel/states/sidePanelPageInfoSelector';
 import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
+import type { WorkflowRunStepStatus } from '@/workflow/types/Workflow';
 import { WorkflowRunTabId } from '@/workflow/workflow-steps/types/WorkflowRunTabId';
-import { useCallback } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { type WorkflowRunStepStatus } from '@/workflow/types/Workflow';
-import { useStore } from 'jotai';
 
 export const useSetInitialWorkflowRunSidePanelTab = () => {
   const store = useStore();

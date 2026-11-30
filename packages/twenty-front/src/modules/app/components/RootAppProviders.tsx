@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
-
+import { PageFavicon } from '@/app/components/PageFavicon';
 import { SharedAppProviders } from '@/app/components/SharedAppProviders';
 import { InitializeQueryParamStateEffect } from '@/app/effect-components/InitializeQueryParamStateEffect';
 import { AuthProvider } from '@/auth/components/AuthProvider';
@@ -13,7 +13,6 @@ import { UserMetadataProviderInitialEffect } from '@/metadata-store/effect-compo
 import { DialogManager } from '@/ui/feedback/dialog-manager/components/DialogManager';
 import { DialogComponentInstanceContext } from '@/ui/feedback/dialog-manager/contexts/DialogComponentInstanceContext';
 import { AppToaster } from '@/ui/feedback/toast/components/AppToaster';
-import { PageFavicon } from '@/app/components/PageFavicon';
 import { PageTitle } from '@/ui/utilities/page-title/components/PageTitle';
 import { WorkspaceProviderEffect } from '@/workspace/components/WorkspaceProviderEffect';
 import { getPageTitleFromPath } from '~/utils/title-utils';

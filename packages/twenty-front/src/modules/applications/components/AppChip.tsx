@@ -1,13 +1,13 @@
-import { useApplicationChipData } from '@/applications/hooks/useApplicationChipData';
 import * as stylex from '@stylexjs/stylex';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { Avatar, type AvatarSize } from 'twenty-ui/primitives/data-display';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useApplicationChipData } from '@/applications/hooks/useApplicationChipData';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 type AppChipProps = {

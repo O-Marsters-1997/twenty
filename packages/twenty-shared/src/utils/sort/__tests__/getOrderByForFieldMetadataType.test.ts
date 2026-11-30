@@ -1,8 +1,8 @@
+import { FieldMetadataType } from '@/types';
 import {
   getOrderByForFieldMetadataType,
   type OrderByFieldMetadata,
 } from '@/utils/sort/getOrderByForFieldMetadataType';
-import { FieldMetadataType } from '@/types';
 
 const buildField = (
   overrides: Pick<OrderByFieldMetadata, 'type' | 'name'> &

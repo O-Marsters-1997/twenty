@@ -1,5 +1,5 @@
-import { clearAllSessionLocalStorageKeys } from '@/auth/utils/clearAllSessionLocalStorageKeys';
 import { createStore } from 'jotai';
+import { clearAllSessionLocalStorageKeys } from '@/auth/utils/clearAllSessionLocalStorageKeys';
 
 export let jotaiStore = createStore();
 

@@ -1,4 +1,4 @@
-import { type WorkflowTrigger } from '@/workflow/types/Workflow';
+import type { WorkflowTrigger } from '@/workflow/types/Workflow';
 import { getWorkflowDiagramTriggerNode } from '@/workflow/workflow-diagram/utils/getWorkflowDiagramTriggerNode';
 
 describe('getWorkflowDiagramTriggerNode', () => {

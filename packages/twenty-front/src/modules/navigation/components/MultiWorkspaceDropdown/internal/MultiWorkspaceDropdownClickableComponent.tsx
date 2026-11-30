@@ -1,3 +1,5 @@
+import { Avatar } from 'twenty-ui/primitives/data-display';
+import { useTheme } from 'twenty-ui/theme';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import {
   StyledContainer,
@@ -11,8 +13,6 @@ import { useIsNavigationDrawerContentExpanded } from '@/ui/navigation/navigation
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { getWorkspaceAvatarColorSeed } from '@/workspace/utils/getWorkspaceAvatarColorSeed';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
-import { Avatar } from 'twenty-ui/primitives/data-display';
-import { useTheme } from 'twenty-ui/theme';
 
 type MultiWorkspaceDropdownClickableComponentProps = {
   disabled?: boolean;

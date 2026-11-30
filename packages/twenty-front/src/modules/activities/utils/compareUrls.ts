@@ -1,5 +1,5 @@
-import { getAttachmentPath } from '@/activities/utils/getAttachmentPath';
 import { isDefined } from 'twenty-shared/utils';
+import { getAttachmentPath } from '@/activities/utils/getAttachmentPath';
 
 export const compareUrls = (
   firstAttachmentUrl: string | undefined,

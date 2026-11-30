@@ -1,5 +1,5 @@
-import { getRecordFormFieldInputSettings } from '@/object-record/record-form/utils/getRecordFormFieldInputSettings';
 import { FieldMetadataType } from 'twenty-shared/types';
+import { getRecordFormFieldInputSettings } from '@/object-record/record-form/utils/getRecordFormFieldInputSettings';
 
 describe('getRecordFormFieldInputSettings', () => {
   it('should take currency amounts in units', () => {

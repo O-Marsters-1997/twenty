@@ -1,9 +1,9 @@
 import { isNonEmptyString } from '@sniptt/guards';
 
-import {
-  type BaseOutputSchemaV2,
-  type Node,
-  type WorkflowClassifyQuestion,
+import type {
+  BaseOutputSchemaV2,
+  Node,
+  WorkflowClassifyQuestion,
 } from 'twenty-shared/workflow';
 
 const buildProbabilitiesNode = (keys: string[]): Node => ({

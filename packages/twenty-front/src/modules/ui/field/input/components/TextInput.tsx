@@ -1,20 +1,19 @@
 import * as stylex from '@stylexjs/stylex';
 import {
+  type ChangeEvent,
+  type ComponentProps,
   useEffect,
   useRef,
   useState,
-  type ChangeEvent,
-  type ComponentProps,
 } from 'react';
-
-import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
 import {
   font,
   fontColor,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
 
 const styles = stylex.create({
   input: {

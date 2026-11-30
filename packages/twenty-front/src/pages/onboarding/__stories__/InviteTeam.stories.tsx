@@ -1,11 +1,10 @@
-import { getOperationName } from '~/utils/getOperationName';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { HttpResponse, graphql } from 'msw';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { graphql, HttpResponse } from 'msw';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { AppPath } from 'twenty-shared/types';
+import { GET_CURRENT_USER } from '@/users/graphql/queries/getCurrentUser';
 
 import { OnboardingStatus } from '~/generated-metadata/graphql';
-import { GET_CURRENT_USER } from '@/users/graphql/queries/getCurrentUser';
 import { InviteTeam } from '~/pages/onboarding/InviteTeam';
 import {
   PageDecorator,
@@ -13,6 +12,7 @@ import {
 } from '~/testing/decorators/PageDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
 import { mockedOnboardingUserData } from '~/testing/mock-data/users';
+import { getOperationName } from '~/utils/getOperationName';
 
 const meta: Meta<PageDecoratorArgs> = {
   title: 'Pages/Onboarding/InviteTeam',

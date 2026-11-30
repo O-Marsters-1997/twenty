@@ -1,13 +1,10 @@
 import * as stylex from '@stylexjs/stylex';
-import { type MouseEvent } from 'react';
-import { type MenuItemSuggestionProps } from './types/MenuItemSuggestionProps';
-
 import { MenuItemLeftContent } from '@ui/components/navigation/MenuItem/parts/MenuItemLeftContent';
 import { StyledMenuItemLeftContent } from '@ui/components/navigation/MenuItem/parts/StyledMenuItemBase';
 import { handleClickableElementKeyDown } from '@ui/primitives/accessibility/utils/handleClickableElementKeyDown';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
-
+import type { MouseEvent } from 'react';
 import {
   backgroundTransparent,
   borderRadius,
@@ -15,6 +12,7 @@ import {
   fontSize,
   spacing,
 } from '../../../theme/tokens.stylex';
+import type { MenuItemSuggestionProps } from './types/MenuItemSuggestionProps';
 
 export const MenuItemSuggestion = ({
   LeftIcon,

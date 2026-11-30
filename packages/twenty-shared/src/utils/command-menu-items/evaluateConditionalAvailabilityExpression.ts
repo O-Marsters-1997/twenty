@@ -1,5 +1,5 @@
 import { isNonEmptyString } from '@sniptt/guards';
-import { type EvaluationContext } from 'expr-eval-fork';
+import type { EvaluationContext } from 'expr-eval-fork';
 
 import { conditionalAvailabilityParser } from './conditionalAvailabilityParser';
 

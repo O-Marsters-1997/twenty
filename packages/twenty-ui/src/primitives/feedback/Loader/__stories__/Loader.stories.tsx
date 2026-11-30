@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type CSSProperties } from 'react';
-import { expect } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Loader } from '@ui/primitives/feedback/Loader/Loader';
 import { Text } from '@ui/primitives/typography';
 import { ComponentDecorator } from '@ui/testing';
+import type { CSSProperties } from 'react';
+import { expect } from 'storybook/test';
 
 const meta: Meta<typeof Loader> = {
   title: 'UI/Feedback/Loader',

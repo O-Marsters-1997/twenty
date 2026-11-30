@@ -1,17 +1,16 @@
-import { SkeletonLoader } from '@/activities/components/SkeletonLoader';
-import { TaskList } from '@/activities/tasks/components/TaskList';
-import { type Task } from '@/activities/types/Task';
-import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
-import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
-import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import groupBy from 'lodash.groupby';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-
 import { IconPlus } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
+import { SkeletonLoader } from '@/activities/components/SkeletonLoader';
+import { TaskList } from '@/activities/tasks/components/TaskList';
+import type { Task } from '@/activities/types/Task';
+import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
+import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
+import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
 
 const styles = stylex.create({
   container: {

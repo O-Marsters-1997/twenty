@@ -1,19 +1,19 @@
-import { activityTargetableEntityArrayState } from '@/activities/states/activityTargetableEntityArrayState';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { type WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
+import { isDefined } from 'twenty-shared/utils';
+import { activityTargetableEntityArrayState } from '@/activities/states/activityTargetableEntityArrayState';
 
 import { isUpsertingActivityInDBState } from '@/activities/states/isCreatingActivityInDBState';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
-import { type Note } from '@/activities/types/Note';
-import { type Task } from '@/activities/types/Task';
-import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { Note } from '@/activities/types/Note';
+import type { Task } from '@/activities/types/Task';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
 import { useCreateManyRecords } from '@/object-record/hooks/useCreateManyRecords';
 import { useCreateOneRecord } from '@/object-record/hooks/useCreateOneRecord';
-import { findTargetFieldInfo } from '@/object-record/record-field/ui/utils/junction/findTargetFieldInfo';
 import { useObjectMorphJunctionConfigOrThrow } from '@/object-record/record-field/ui/hooks/useObjectMorphJunctionConfigOrThrow';
-import { isDefined } from 'twenty-shared/utils';
+import { findTargetFieldInfo } from '@/object-record/record-field/ui/utils/junction/findTargetFieldInfo';
+import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
+import type { WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
 
 export const useOpenCreateActivityDrawer = ({
   activityObjectNameSingular,

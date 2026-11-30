@@ -1,7 +1,6 @@
-import { type JSX, useEffect, useState } from 'react';
-
 import { IconsContext } from '@ui/icon/internal/IconsContext';
-import { type IconComponent } from '@ui/icon/types/IconComponent';
+import type { IconComponent } from '@ui/icon/types/IconComponent';
+import { type JSX, useEffect, useState } from 'react';
 
 type IconsProviderProps = {
   children: JSX.Element;

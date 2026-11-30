@@ -1,10 +1,20 @@
+import { useMutation } from '@apollo/client/react';
+import { t } from '@lingui/core/macro';
 import { useParams } from 'react-router-dom';
+import { CoreObjectNameSingular, SettingsPath } from 'twenty-shared/types';
+import { getSettingsPath, isDefined } from 'twenty-shared/utils';
+import { useToast } from 'twenty-ui/components/feedback';
+import { IconInfoCircle, IconLock } from 'twenty-ui/icon';
 import { useDebouncedCallback } from 'use-debounce';
-
+import { currentUserState } from '@/auth/states/currentUserState';
 import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
-import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
+import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
 import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
 import { SettingsTabBar } from '@/settings/components/layout/SettingsTabBar';
+import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
+import { MemberInfosTab } from '@/settings/members/components/MemberInfosTab';
+import { MemberPermissionsTab } from '@/settings/members/components/MemberPermissionsTab';
+import { useWorkspaceMemberRoles } from '@/settings/members/hooks/useWorkspaceMemberRoles';
 import { SettingsRolesQueryEffect } from '@/settings/roles/components/SettingsRolesQueryEffect';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
 import { ConfirmationDialog } from '@/ui/layout/dialog/components/ConfirmationDialog';
@@ -12,24 +22,12 @@ import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { t } from '@lingui/core/macro';
-import { CoreObjectNameSingular, SettingsPath } from 'twenty-shared/types';
-import { getSettingsPath, isDefined } from 'twenty-shared/utils';
-import { useToast } from 'twenty-ui/components/feedback';
-import { IconInfoCircle, IconLock } from 'twenty-ui/icon';
-import { useNavigateSettings } from '~/hooks/useNavigateSettings';
-
-import { currentUserState } from '@/auth/states/currentUserState';
-import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
-import { MemberInfosTab } from '@/settings/members/components/MemberInfosTab';
-import { MemberPermissionsTab } from '@/settings/members/components/MemberPermissionsTab';
-import { useWorkspaceMemberRoles } from '@/settings/members/hooks/useWorkspaceMemberRoles';
-import { type WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
-import { useMutation } from '@apollo/client/react';
+import type { WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
 import {
   DeleteUserWorkspaceDocument,
   PermissionFlagType,
 } from '~/generated-metadata/graphql';
+import { useNavigateSettings } from '~/hooks/useNavigateSettings';
 
 const SETTINGS_WORKSPACE_MEMBER_TABS = {
   COMPONENT_INSTANCE_ID: 'settings-workspace-member-tabs',

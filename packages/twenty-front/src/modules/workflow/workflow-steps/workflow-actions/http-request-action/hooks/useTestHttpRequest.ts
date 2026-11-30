@@ -1,21 +1,21 @@
-import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
-import {
-  type HttpRequestBody,
-  type HttpRequestFormData,
-} from '@/workflow/workflow-steps/workflow-actions/http-request-action/constants/HttpRequest';
-import { TEST_HTTP_REQUEST } from '@/workflow/workflow-steps/workflow-actions/http-request-action/graphql/mutations/testHttpRequest';
-import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
-import { useSetAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomFamilyState';
-import { httpRequestTestDataFamilyState } from '@/workflow/workflow-steps/workflow-actions/http-request-action/states/httpRequestTestDataFamilyState';
 import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { isObject, isString } from '@sniptt/guards';
 import { useState } from 'react';
 import { isDefined, parseJson, resolveInput } from 'twenty-shared/utils';
-import {
-  type TestHttpRequestInput,
-  type TestHttpRequestMutation,
-  type TestHttpRequestMutationVariables,
+import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
+import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
+import { useSetAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomFamilyState';
+import type {
+  HttpRequestBody,
+  HttpRequestFormData,
+} from '@/workflow/workflow-steps/workflow-actions/http-request-action/constants/HttpRequest';
+import { TEST_HTTP_REQUEST } from '@/workflow/workflow-steps/workflow-actions/http-request-action/graphql/mutations/testHttpRequest';
+import { httpRequestTestDataFamilyState } from '@/workflow/workflow-steps/workflow-actions/http-request-action/states/httpRequestTestDataFamilyState';
+import type {
+  TestHttpRequestInput,
+  TestHttpRequestMutation,
+  TestHttpRequestMutationVariables,
 } from '~/generated/graphql';
 
 const convertFlatVariablesToNestedContext = (flatVariables: {

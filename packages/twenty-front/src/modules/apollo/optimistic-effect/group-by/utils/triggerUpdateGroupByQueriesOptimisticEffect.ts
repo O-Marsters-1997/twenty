@@ -1,17 +1,16 @@
-import { type ApolloCache, type StoreObject } from '@apollo/client';
-
-import { normalizeGroupByDimensionValue } from '@/apollo/optimistic-effect/group-by/utils/normalizeGroupByDimensionValue';
-import { processGroupByConnectionWithRecords } from '@/apollo/optimistic-effect/group-by/utils/processGroupByConnectionWithRecords';
-import { type CachedObjectRecordQueryVariables } from '@/apollo/types/CachedObjectRecordQueryVariables';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
-import { createCacheEdgeWithRecordRef } from '@/object-record/cache/utils/createCacheEdgeWithRecordRef';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
-import { type RecordGqlGroupByConnection } from '@/object-record/graphql/types/RecordGqlOperationGroupByResult';
-import { type RecordGqlOperationGroupByVariables } from '@/object-record/graphql/types/RecordGqlOperationGroupByVariables';
-import { isRecordMatchingFilter } from '@/object-record/record-filter/utils/isRecordMatchingFilter';
+import type { ApolloCache, StoreObject } from '@apollo/client';
 import { isArray } from '@sniptt/guards';
 import { getGroupByConnectionTypename, isDefined } from 'twenty-shared/utils';
+import { normalizeGroupByDimensionValue } from '@/apollo/optimistic-effect/group-by/utils/normalizeGroupByDimensionValue';
+import { processGroupByConnectionWithRecords } from '@/apollo/optimistic-effect/group-by/utils/processGroupByConnectionWithRecords';
+import type { CachedObjectRecordQueryVariables } from '@/apollo/types/CachedObjectRecordQueryVariables';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
+import { createCacheEdgeWithRecordRef } from '@/object-record/cache/utils/createCacheEdgeWithRecordRef';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
+import type { RecordGqlGroupByConnection } from '@/object-record/graphql/types/RecordGqlOperationGroupByResult';
+import type { RecordGqlOperationGroupByVariables } from '@/object-record/graphql/types/RecordGqlOperationGroupByVariables';
+import { isRecordMatchingFilter } from '@/object-record/record-filter/utils/isRecordMatchingFilter';
 import { parseApolloStoreFieldName } from '~/utils/parseApolloStoreFieldName';
 
 type TriggerUpdateGroupByQueriesOptimisticEffectArgs = {
@@ -153,7 +152,7 @@ export const triggerUpdateGroupByQueriesOptimisticEffect = ({
 
             for (let i = 0; i < groupByFieldNames.length; i++) {
               const fieldName = groupByFieldNames[i];
-              let recordValue = record[fieldName];
+              const recordValue = record[fieldName];
 
               if (!isDefined(recordValue)) {
                 break;

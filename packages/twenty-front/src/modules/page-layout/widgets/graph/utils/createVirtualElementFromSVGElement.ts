@@ -1,4 +1,4 @@
-import { type VirtualElement } from '@floating-ui/react';
+import type { VirtualElement } from '@floating-ui/react';
 import { isDefined } from 'twenty-shared/utils';
 
 export const createVirtualElementFromSVGElement = (

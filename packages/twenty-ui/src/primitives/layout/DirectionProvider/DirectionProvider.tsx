@@ -1,7 +1,7 @@
 import { DirectionProvider as DirectionProviderPrimitive } from '@base-ui/react/direction-provider';
 
 import { TextDirectionContext } from './internal/TextDirectionContext';
-import { type DirectionProviderProps } from './types/DirectionProviderProps';
+import type { DirectionProviderProps } from './types/DirectionProviderProps';
 
 export const DirectionProvider = ({
   direction = 'ltr',

@@ -1,27 +1,25 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { atom, useAtomValue, useStore } from 'jotai';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-
-import { PlaceAutocompleteSelect } from '@/geo-map/components/PlaceAutocompleteSelect';
-import { SELECT_AUTOCOMPLETE_LIST_DROPDOWN_ID } from '@/geo-map/constants/SelectAutocompleteListDropDownId';
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
-import { type FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
-import { TextInput } from '@/ui/input/components/TextInput';
-import { AutocompleteRoot } from '@/ui/input/components/AutocompleteRoot';
-import { type AddressInputProps } from '@/ui/field/input/types/AddressInputProps';
-import { CountrySelect } from '@/ui/input/components/internal/country/components/CountrySelect';
+import type { AllowedAddressSubField } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { Autocomplete } from 'twenty-ui/primitives/input';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
-import { turnIntoEmptyStringIfWhitespacesOnly } from '~/utils/string/turnIntoEmptyStringIfWhitespacesOnly';
-
-import { t } from '@lingui/core/macro';
-import { type AllowedAddressSubField } from 'twenty-shared/types';
+import { PlaceAutocompleteSelect } from '@/geo-map/components/PlaceAutocompleteSelect';
+import { SELECT_AUTOCOMPLETE_LIST_DROPDOWN_ID } from '@/geo-map/constants/SelectAutocompleteListDropDownId';
+import type { FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
 import { useAddressAutocomplete } from '@/ui/field/input/hooks/useAddressAutocomplete';
 import { useAddressInputClickOutside } from '@/ui/field/input/hooks/useAddressInputClickOutside';
 import { useCountryUtils } from '@/ui/field/input/hooks/useCountryUtils';
 import { useFocusManagement } from '@/ui/field/input/hooks/useFocusManagement';
-import * as stylex from '@stylexjs/stylex';
+import type { AddressInputProps } from '@/ui/field/input/types/AddressInputProps';
+import { AutocompleteRoot } from '@/ui/input/components/AutocompleteRoot';
+import { CountrySelect } from '@/ui/input/components/internal/country/components/CountrySelect';
+import { TextInput } from '@/ui/input/components/TextInput';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
+import { turnIntoEmptyStringIfWhitespacesOnly } from '~/utils/string/turnIntoEmptyStringIfWhitespacesOnly';
 
 const styles = stylex.create({
   container: {

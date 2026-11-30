@@ -1,7 +1,7 @@
-import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { useLingui } from '@lingui/react/macro';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { listCampaignVariablesForFields } from 'twenty-shared/utils';
+import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 
 export const useCampaignEmailEditorVariables = () => {
   const { t } = useLingui();

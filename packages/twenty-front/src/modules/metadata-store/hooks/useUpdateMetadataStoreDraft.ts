@@ -1,14 +1,14 @@
+import { type createStore, useStore } from 'jotai';
+import { useCallback } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { isMinimalMetadataReadyState } from '@/metadata-store/states/isMinimalMetadataReadyState';
 import {
   ALL_METADATA_ENTITY_KEYS,
-  metadataStoreState,
   type MetadataEntityKey,
   type MetadataStoreItem,
+  metadataStoreState,
 } from '@/metadata-store/states/metadataStoreState';
-import { type MetadataEntityTypeMap } from '@/metadata-store/types/MetadataEntityTypeMap';
-import { useStore, type createStore } from 'jotai';
-import { useCallback } from 'react';
-import { isDefined } from 'twenty-shared/utils';
+import type { MetadataEntityTypeMap } from '@/metadata-store/types/MetadataEntityTypeMap';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
 
 type JotaiStore = ReturnType<typeof createStore>;

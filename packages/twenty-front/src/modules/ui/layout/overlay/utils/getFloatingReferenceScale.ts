@@ -1,4 +1,4 @@
-import { type MiddlewareState } from '@floating-ui/react';
+import type { MiddlewareState } from '@floating-ui/react';
 
 export const getFloatingReferenceScale = ({
   rects,

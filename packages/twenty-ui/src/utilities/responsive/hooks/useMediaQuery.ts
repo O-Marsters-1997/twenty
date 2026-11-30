@@ -1,6 +1,5 @@
-import { useSyncExternalStore } from 'react';
-
 import { getMediaQueryStore } from '@ui/utilities/responsive/internal/getMediaQueryStore';
+import { useSyncExternalStore } from 'react';
 
 const getServerSnapshot = () => false;
 

@@ -1,6 +1,6 @@
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import { useFilteredObjectMetadataItems } from '@/object-metadata/hooks/useFilteredObjectMetadataItems';
 import { useObjectMetadataSelectHelpers } from '@/object-metadata/hooks/useObjectMetadataSelectHelpers';
-import { type SelectOption } from 'twenty-ui/primitives/input';
 
 type UseObjectMetadataItemSelectOptionsProps = {
   selectedObjectNameSingular?: string;

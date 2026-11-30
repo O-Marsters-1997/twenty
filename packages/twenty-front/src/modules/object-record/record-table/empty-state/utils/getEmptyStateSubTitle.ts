@@ -1,5 +1,5 @@
-import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { t } from '@lingui/core/macro';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
 
 export const getEmptyStateSubTitle = (
   objectNameSingular: string,

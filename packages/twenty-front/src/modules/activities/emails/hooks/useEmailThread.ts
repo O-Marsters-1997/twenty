@@ -1,19 +1,18 @@
 import { useCallback, useEffect, useState } from 'react';
-
-import { fetchAllThreadMessagesOperationSignatureFactory } from '@/activities/emails/graphql/operation-signatures/factories/fetchAllThreadMessagesOperationSignatureFactory';
-import { useReplyConnectedAccount } from '@/activities/emails/hooks/useReplyConnectedAccount';
-import { type EmailThread } from '@/activities/emails/types/EmailThread';
-import { type EmailThreadMessage } from '@/activities/emails/types/EmailThreadMessage';
-import { type EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
-import { type EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
-import { type MessageChannelMessageAssociation } from '@/activities/emails/types/MessageChannelMessageAssociation';
-import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
-import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
-import { useUpsertRecordsInStore } from '@/object-record/record-store/hooks/useUpsertRecordsInStore';
 import {
   CoreObjectNameSingular,
   MessageParticipantRole,
 } from 'twenty-shared/types';
+import { fetchAllThreadMessagesOperationSignatureFactory } from '@/activities/emails/graphql/operation-signatures/factories/fetchAllThreadMessagesOperationSignatureFactory';
+import { useReplyConnectedAccount } from '@/activities/emails/hooks/useReplyConnectedAccount';
+import type { EmailThread } from '@/activities/emails/types/EmailThread';
+import type { EmailThreadMessage } from '@/activities/emails/types/EmailThreadMessage';
+import type { EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
+import type { EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
+import type { MessageChannelMessageAssociation } from '@/activities/emails/types/MessageChannelMessageAssociation';
+import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
+import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
+import { useUpsertRecordsInStore } from '@/object-record/record-store/hooks/useUpsertRecordsInStore';
 
 export const useEmailThread = (threadId: string | null) => {
   const { upsertRecordsInStore } = useUpsertRecordsInStore();

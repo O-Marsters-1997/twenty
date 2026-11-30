@@ -1,5 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { type StepFilterGroup } from 'twenty-shared/types';
+import type { StepFilterGroup } from 'twenty-shared/types';
 import { IconPlus } from 'twenty-ui/icon';
 
 import { CommandMenuButton } from '@/command-menu/components/CommandMenuButton';

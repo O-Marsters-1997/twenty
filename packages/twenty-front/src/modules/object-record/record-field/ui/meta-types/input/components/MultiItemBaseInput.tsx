@@ -1,13 +1,8 @@
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import { useRef, type KeyboardEvent, type Ref } from 'react';
-import { type MultiItemBaseInputProps } from '@/object-record/record-field/ui/meta-types/input/types/MultiItemBaseInputProps';
-import { isKeyboardEventComposing } from '@/ui/utilities/hotkey/utils/isKeyboardEventComposing';
-import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
-import { Key } from 'ts-key-enum';
 import { isNonEmptyString } from '@sniptt/guards';
-import { isDefined } from 'twenty-shared/utils';
-import { combineRefs } from '~/utils/combineRefs';
 import * as stylex from '@stylexjs/stylex';
+import { type KeyboardEvent, type Ref, useRef } from 'react';
+import { Key } from 'ts-key-enum';
+import { isDefined } from 'twenty-shared/utils';
 import {
   color,
   font,
@@ -15,6 +10,11 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { MultiItemBaseInputProps } from '@/object-record/record-field/ui/meta-types/input/types/MultiItemBaseInputProps';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import { isKeyboardEventComposing } from '@/ui/utilities/hotkey/utils/isKeyboardEventComposing';
+import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
+import { combineRefs } from '~/utils/combineRefs';
 
 const styles = stylex.create({
   input: {

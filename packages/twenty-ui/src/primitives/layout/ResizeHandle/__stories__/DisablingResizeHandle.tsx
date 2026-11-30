@@ -1,9 +1,8 @@
+import { Button } from '@ui/primitives/input/Button/Button';
 import { useState } from 'react';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-
 import { ResizeHandle } from '../ResizeHandle';
-import { type ResizeHandleProps } from '../types/ResizeHandleProps';
+import type { ResizeHandleProps } from '../types/ResizeHandleProps';
 
 export const DisablingResizeHandle = (props: ResizeHandleProps) => {
   const [disabled, setDisabled] = useState(false);

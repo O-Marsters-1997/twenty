@@ -2,7 +2,7 @@ import { t } from '@lingui/core/macro';
 import { AI_MODEL_EFFORT_LABELS, isAiModelEffort } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
+import type { ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
 import { getAiModelEffortLabel } from '@/ai/utils/getAiModelEffortLabel';
 
 export const getAiModelModeDescription = (

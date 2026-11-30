@@ -1,5 +1,5 @@
-import { getRecordCalendarDaysRange } from '@/object-record/record-calendar/utils/getRecordCalendarDaysRange';
 import { Temporal } from 'temporal-polyfill';
+import { getRecordCalendarDaysRange } from '@/object-record/record-calendar/utils/getRecordCalendarDaysRange';
 import { ViewCalendarLayout } from '~/generated-metadata/graphql';
 
 describe('getRecordCalendarDaysRange', () => {
@@ -13,14 +13,7 @@ describe('getRecordCalendarDaysRange', () => {
     [ViewCalendarLayout.MONTH, '2026-02-15', 0, '2026-02-01', '2026-02-28', 4],
   ])(
     '%s around %s with week start %s covers %s through %s in %s rows',
-    (
-      calendarLayout,
-      selectedDate,
-      weekStartsOnDayIndex,
-      firstDay,
-      lastDay,
-      rowCount,
-    ) => {
+    (calendarLayout, selectedDate, weekStartsOnDayIndex, firstDay, lastDay, rowCount) => {
       const range = getRecordCalendarDaysRange({
         selectedDate: Temporal.PlainDate.from(selectedDate),
         calendarLayout,

@@ -1,7 +1,7 @@
 import { isBoolean } from '@sniptt/guards';
-import {
-  type RecordGqlOperationFilter,
-  type RecordGqlOperationOrderBy,
+import type {
+  RecordGqlOperationFilter,
+  RecordGqlOperationOrderBy,
 } from 'twenty-shared/types';
 import { isDefined, isPlainObject } from 'twenty-shared/utils';
 

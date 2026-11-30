@@ -1,14 +1,14 @@
+import * as stylex from '@stylexjs/stylex';
+import { useContext } from 'react';
+import { useInView } from 'react-intersection-observer';
+import { isDefined } from 'twenty-shared/utils';
 import { RecordDragEndDropZone } from '@/object-record/record-drag/components/RecordDragEndDropZone';
 import { RecordGroupContext } from '@/object-record/record-group/states/context/RecordGroupContext';
 import { NO_RECORD_GROUP_FAMILY_KEY } from '@/object-record/record-index/states/selectors/recordIndexAllRecordIdsComponentSelector';
 import { RecordListAddNew } from '@/object-record/record-list/components/RecordListAddNew';
 import { RecordListDraggableRow } from '@/object-record/record-list/components/RecordListDraggableRow';
 import { RECORD_LIST_ROW_DND_TYPE } from '@/object-record/record-list/constants/RecordListRowDndType';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { useContext } from 'react';
-import { useInView } from 'react-intersection-observer';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 const styles = stylex.create({
   fetchMoreTrigger: {

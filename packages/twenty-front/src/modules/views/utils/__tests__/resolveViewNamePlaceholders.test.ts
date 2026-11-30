@@ -1,5 +1,5 @@
+import type { FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
 import { resolveViewNamePlaceholders } from '@/views/utils/resolveViewNamePlaceholders';
-import { type FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
 
 const objectMetadataItem = {
   labelSingular: 'widget',

@@ -1,8 +1,8 @@
 import { interpolateMessagePlaceholders } from 'twenty-shared/i18n';
-import { type CommandMenuContextApi, type Nullable } from 'twenty-shared/types';
+import type { CommandMenuContextApi, Nullable } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { getCommandMenuItemPlaceholderValues } from '@/command-menu-item/utils/getCommandMenuItemPlaceholderValues';
-import { type CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
+import type { CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
 
 type InterpolatedCommandMenuItemFields = {
   iconKey: Nullable<string>;

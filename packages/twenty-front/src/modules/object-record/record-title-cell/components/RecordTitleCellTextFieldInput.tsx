@@ -1,10 +1,9 @@
-import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
-import { useTextField } from '@/object-record/record-field/ui/meta-types/hooks/useTextField';
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
-
-import { TextInput } from '@/ui/input/components/TextInput';
 import { useContext, useRef } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
+import { useTextField } from '@/object-record/record-field/ui/meta-types/hooks/useTextField';
+import { TextInput } from '@/ui/input/components/TextInput';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
 import { turnIntoUndefinedIfWhitespacesOnly } from '~/utils/string/turnIntoUndefinedIfWhitespacesOnly';
 
 type RecordTitleCellTextFieldInputProps = {

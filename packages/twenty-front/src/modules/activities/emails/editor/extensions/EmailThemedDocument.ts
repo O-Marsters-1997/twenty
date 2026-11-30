@@ -1,8 +1,8 @@
 import { Document } from '@tiptap/extension-document';
 import { Plugin, PluginKey } from '@tiptap/pm/state';
 import {
-  EMAIL_DOCUMENT_SCHEMA_VERSION,
   CANVAS_THEME_DEFAULTS,
+  EMAIL_DOCUMENT_SCHEMA_VERSION,
 } from 'twenty-shared/utils';
 
 export const EmailThemedDocument = Document.extend({

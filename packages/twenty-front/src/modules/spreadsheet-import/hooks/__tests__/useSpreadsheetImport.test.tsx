@@ -1,13 +1,14 @@
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import React, { act } from 'react';
+import type React from 'react';
+import { act } from 'react';
 
 import { useOpenSpreadsheetImportDialog } from '@/spreadsheet-import/hooks/useOpenSpreadsheetImportDialog';
 import { spreadsheetImportDialogState } from '@/spreadsheet-import/states/spreadsheetImportDialogState';
 import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
-import {
-  type ImportedRow,
-  type SpreadsheetImportDialogOptions,
+import type {
+  ImportedRow,
+  SpreadsheetImportDialogOptions,
 } from '@/spreadsheet-import/types';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 

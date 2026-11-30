@@ -1,9 +1,9 @@
-import { AnimatedRotate } from '@/settings/roles/role-permissions/object-level-permissions/object-form/components/internal/AnimatedRotate/AnimatedRotate';
+import * as stylex from '@stylexjs/stylex';
 import { IconReload, IconX } from 'twenty-ui/icon';
 import { Checkbox } from 'twenty-ui/primitives/input';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { iconSize } from 'twenty-ui/theme/tokens.stylex';
+import { AnimatedRotate } from '@/settings/roles/role-permissions/object-level-permissions/object-form/components/internal/AnimatedRotate/AnimatedRotate';
 
 export type OverridableCheckboxType = 'default' | 'override' | 'no_cta';
 

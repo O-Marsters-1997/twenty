@@ -1,3 +1,7 @@
+import { useLingui } from '@lingui/react/macro';
+import { useCallback, useState } from 'react';
+import { AppPath, ConnectedAccountProvider } from 'twenty-shared/types';
+import { IconGoogle } from 'twenty-ui/icon';
 import { isCurrentUserLoadedState } from '@/auth/states/isCurrentUserLoadedState';
 import { clientConfigApiStatusState } from '@/client-config/states/clientConfigApiStatusState';
 import { isGoogleCalendarEnabledState } from '@/client-config/states/isGoogleCalendarEnabledState';
@@ -14,15 +18,11 @@ import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFla
 import { PageFocusId } from '@/types/PageFocusId';
 import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useLingui } from '@lingui/react/macro';
-import { useCallback, useState } from 'react';
-import { AppPath, ConnectedAccountProvider } from 'twenty-shared/types';
 import {
   CalendarChannelVisibility,
   MessageChannelVisibility,
   PermissionFlagType,
 } from '~/generated-metadata/graphql';
-import { IconGoogle } from 'twenty-ui/icon';
 import { ImportContacts } from '~/pages/onboarding/ImportContacts';
 
 export const SyncEmails = () => {

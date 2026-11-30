@@ -1,8 +1,6 @@
 import { useCallback } from 'react';
-
-import { useUnfocusRecordTableCell } from '@/object-record/record-table/record-table-cell/hooks/useUnfocusRecordTableCell';
-
 import { useMoveRecordField } from '@/object-record/record-field/hooks/useMoveRecordField';
+import { useUnfocusRecordTableCell } from '@/object-record/record-table/record-table-cell/hooks/useUnfocusRecordTableCell';
 
 type useRecordTableProps = {
   recordTableId: string;

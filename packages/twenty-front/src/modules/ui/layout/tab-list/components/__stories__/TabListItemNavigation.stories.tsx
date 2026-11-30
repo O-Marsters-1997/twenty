@@ -1,11 +1,11 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { MemoryRouter, useLocation } from 'react-router-dom';
 import { expect, fn, userEvent, within } from 'storybook/test';
-import { ComponentDecorator } from 'twenty-ui/testing';
 import { Text } from 'twenty-ui/primitives/typography';
+import { ComponentDecorator } from 'twenty-ui/testing';
 
 import { TabListItem } from '@/ui/layout/tab-list/components/TabListItem';
-import { type TabListItemProps } from '@/ui/layout/tab-list/types/TabListItemProps';
+import type { TabListItemProps } from '@/ui/layout/tab-list/types/TabListItemProps';
 
 type TabListItemNavigationExampleProps = Extract<
   TabListItemProps,

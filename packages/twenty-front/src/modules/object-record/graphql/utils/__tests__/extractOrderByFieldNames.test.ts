@@ -1,5 +1,5 @@
+import type { RecordGqlOperationOrderBy } from 'twenty-shared/types';
 import { extractOrderByFieldNames } from '@/object-record/graphql/utils/extractOrderByFieldNames';
-import { type RecordGqlOperationOrderBy } from 'twenty-shared/types';
 
 describe('extractOrderByFieldNames', () => {
   it('should always include the id field', () => {

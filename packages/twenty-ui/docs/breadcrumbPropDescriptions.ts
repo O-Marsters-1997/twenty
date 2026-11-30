@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type Breadcrumb } from '../src/primitives/navigation/Breadcrumb/Breadcrumb';
+import type { Breadcrumb } from '../src/primitives/navigation/Breadcrumb/Breadcrumb';
 
 export const BREADCRUMB_PROP_DESCRIPTIONS = {
   links:

@@ -1,7 +1,7 @@
+import type { MouseEvent } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { ContactLink } from '@/ui/field/display/components/internal/ContactLink/ContactLink';
 import { EllipsisDisplay } from '@/ui/field/display/components/internal/EllipsisDisplay/EllipsisDisplay';
-import { type MouseEvent } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 const validateEmail = (email: string) => {
   const emailParts = email.split('@');

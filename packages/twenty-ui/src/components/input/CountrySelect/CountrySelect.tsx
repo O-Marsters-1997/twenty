@@ -1,8 +1,6 @@
-import { type Popover as PopoverPrimitive } from '@base-ui/react/popover';
-import * as stylex from '@stylexjs/stylex';
+import type { Popover as PopoverPrimitive } from '@base-ui/react/popover';
 import { isFunction, isNonEmptyArray, isNonEmptyString } from '@sniptt/guards';
-import { useId, useState } from 'react';
-
+import * as stylex from '@stylexjs/stylex';
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
 import { IconChevronDown, IconCircleOff } from '@ui/icon';
 import { inputStyles } from '@ui/primitives/input/Input/Input.stylex';
@@ -11,9 +9,10 @@ import {
   selectTriggerStyles,
 } from '@ui/primitives/input/Select/Select.stylex';
 import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
+import { useId, useState } from 'react';
 import '@ui/primitives/input/Select/Select.css';
-import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { mergeClassNames } from '@ui/utilities/internal/mergeClassNames';
+import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import './CountrySelect.css';
@@ -21,7 +20,7 @@ import { countrySelectStyles } from './CountrySelect.stylex';
 import { CountrySelectAvailabilityEffect } from './internal/CountrySelectAvailabilityEffect';
 import { CountrySelectOptions } from './internal/CountrySelectOptions';
 import { getCountrySelectLabelledBy } from './internal/getCountrySelectLabelledBy';
-import { type CountrySelectProps } from './types/CountrySelectProps';
+import type { CountrySelectProps } from './types/CountrySelectProps';
 
 const skipTriggerActivation = (event: { preventBaseUIHandler?: () => void }) =>
   event.preventBaseUIHandler?.();

@@ -1,12 +1,12 @@
-import { CHART_SETTINGS_PALETTE_COLOR_GROUP_COUNT } from '@/side-panel/pages/page-layout/constants/ChartSettingsPaletteColorGroupCount';
+import * as stylex from '@stylexjs/stylex';
+import { ListItemButton } from 'twenty-ui/components/navigation';
+import { ColorSample } from 'twenty-ui/primitives/data-display';
+import { type ThemeColor, useTheme } from 'twenty-ui/theme';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { createGraphColorRegistry } from '@/page-layout/widgets/graph/utils/createGraphColorRegistry';
 import { generateGroupColor } from '@/page-layout/widgets/graph/utils/generateGroupColor';
+import { CHART_SETTINGS_PALETTE_COLOR_GROUP_COUNT } from '@/side-panel/pages/page-layout/constants/ChartSettingsPaletteColorGroupCount';
 import { SelectableListItem } from '@/ui/layout/selectable-list/components/SelectableListItem';
-import { ColorSample } from 'twenty-ui/primitives/data-display';
-import { ListItemButton } from 'twenty-ui/components/navigation';
-import { useTheme, type ThemeColor } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type ChartColorGradientOptionProps = {
   colorOption: {

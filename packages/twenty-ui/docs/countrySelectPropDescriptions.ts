@@ -1,4 +1,4 @@
-import { type CountrySelectProps } from '../src/components/input/CountrySelect/types/CountrySelectProps';
+import type { CountrySelectProps } from '../src/components/input/CountrySelect/types/CountrySelectProps';
 
 export const COUNTRY_SELECT_PROP_DESCRIPTIONS = {
   countries:

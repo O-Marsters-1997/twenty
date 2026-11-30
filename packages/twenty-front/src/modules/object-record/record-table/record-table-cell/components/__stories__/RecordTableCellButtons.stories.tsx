@@ -1,8 +1,8 @@
-import { RecordTableCellButtons } from '@/object-record/record-table/record-table-cell/components/RecordTableCellButtons';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { isDefined } from 'twenty-shared/utils';
 import { IconPencil, IconPlus } from 'twenty-ui/icon';
+import { RecordTableCellButtons } from '@/object-record/record-table/record-table-cell/components/RecordTableCellButtons';
 
 const meta: Meta<typeof RecordTableCellButtons> = {
   title: 'Modules/RecordTable/RecordTableCellButtons',

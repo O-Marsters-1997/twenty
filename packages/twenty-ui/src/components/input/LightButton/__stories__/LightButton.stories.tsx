@@ -1,6 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ButtonGroup } from '@ui/primitives/input/ButtonGroup/ButtonGroup';
 import {
@@ -9,9 +7,10 @@ import {
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import { expect, within } from 'storybook/test';
 
 import { LightButton } from '../LightButton';
-import { type LightButtonProps } from '../types/LightButtonProps';
+import type { LightButtonProps } from '../types/LightButtonProps';
 
 const meta: Meta<typeof LightButton> = {
   id: 'ui-components-lightbutton',

@@ -1,13 +1,6 @@
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
-import { useUpdateWorkspaceMemberSettings } from '@/workspace-member/hooks/useUpdateWorkspaceMemberSettings';
-import { persistedColorSchemeState } from '@/ui/theme/states/persistedColorSchemeState';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-
 import { useToast } from 'twenty-ui/components/feedback';
 import {
   type IconComponent,
@@ -15,7 +8,12 @@ import {
   IconSun,
   IconSunMoon,
 } from 'twenty-ui/icon';
-import { type ColorScheme } from '@/ui/theme/types/ColorScheme';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
+import { persistedColorSchemeState } from '@/ui/theme/states/persistedColorSchemeState';
+import type { ColorScheme } from '@/ui/theme/types/ColorScheme';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { useUpdateWorkspaceMemberSettings } from '@/workspace-member/hooks/useUpdateWorkspaceMemberSettings';
 
 export const useColorScheme = () => {
   const currentWorkspaceMember = useAtomStateValue(currentWorkspaceMemberState);

@@ -1,5 +1,5 @@
 import IconGoogleRaw from '@assets/icons/google.svg?react';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IconGoogleProps = Pick<IconComponentProps, 'size'>;

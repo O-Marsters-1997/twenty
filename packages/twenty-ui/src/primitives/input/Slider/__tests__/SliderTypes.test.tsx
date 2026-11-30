@@ -1,7 +1,6 @@
-import { type Slider as SliderPrimitive } from '@base-ui/react/slider';
-import { expectTypeOf, it } from 'vitest';
-
+import type { Slider as SliderPrimitive } from '@base-ui/react/slider';
 import { Slider, type SliderRootProps } from '@ui/primitives/input';
+import { expectTypeOf, it } from 'vitest';
 
 it('accepts the upstream default single or range props', () => {
   expectTypeOf<

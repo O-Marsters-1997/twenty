@@ -1,9 +1,9 @@
-import { isWidgetConfigurationOfType } from '@/side-panel/pages/page-layout/utils/isWidgetConfigurationOfType';
-import { type FieldConfiguration } from '@/page-layout/types/FieldConfiguration';
 import { isDefined } from 'twenty-shared/utils';
-import {
-  type FieldsConfiguration,
-  type WidgetConfiguration,
+import type { FieldConfiguration } from '@/page-layout/types/FieldConfiguration';
+import { isWidgetConfigurationOfType } from '@/side-panel/pages/page-layout/utils/isWidgetConfigurationOfType';
+import type {
+  FieldsConfiguration,
+  WidgetConfiguration,
 } from '~/generated-metadata/graphql';
 
 export const hasMinimalRequiredConfigForGraph = (

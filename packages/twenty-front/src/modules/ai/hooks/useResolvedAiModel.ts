@@ -5,7 +5,7 @@ import { useWorkspaceAiModelTiers } from '@/ai/hooks/useWorkspaceAiModelTiers';
 import { getAiModelTierForAgentModelId } from '@/ai/utils/getAiModelTierForAgentModelId';
 import { aiModelsState } from '@/client-config/states/aiModelsState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { type ClientAiModelConfig } from '~/generated-metadata/graphql';
+import type { ClientAiModelConfig } from '~/generated-metadata/graphql';
 
 export const useResolvedAiModel = (
   modelId: string | null | undefined,

@@ -1,20 +1,20 @@
+import { t } from '@lingui/core/macro';
+import { useEffect, useMemo, useState } from 'react';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import type { WorkflowConversation } from 'twenty-shared/workflow';
+import { useDebouncedCallback } from 'use-debounce';
 import { useGetToolIndex } from '@/ai/hooks/useGetToolIndex';
 import { FormSingleRecordPicker } from '@/object-record/record-field/ui/form-types/components/FormSingleRecordPicker';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
 import { Select } from '@/ui/input/components/Select';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { type WorkflowSendChatMessageAction } from '@/workflow/types/Workflow';
+import type { WorkflowSendChatMessageAction } from '@/workflow/types/Workflow';
 import { WorkflowStepBody } from '@/workflow/workflow-steps/components/WorkflowStepBody';
 import { WorkflowStepFooter } from '@/workflow/workflow-steps/components/WorkflowStepFooter';
 import { WorkflowConversationFields } from '@/workflow/workflow-steps/workflow-actions/components/WorkflowConversationFields';
 import { WorkflowSendChatMessageToolArguments } from '@/workflow/workflow-steps/workflow-actions/send-chat-message-action/components/WorkflowSendChatMessageToolArguments';
 import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
-import { t } from '@lingui/core/macro';
-import { useEffect, useMemo, useState } from 'react';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import { type WorkflowConversation } from 'twenty-shared/workflow';
-import { useDebouncedCallback } from 'use-debounce';
 
 type SendChatMessageFormData =
   WorkflowSendChatMessageAction['settings']['input'];

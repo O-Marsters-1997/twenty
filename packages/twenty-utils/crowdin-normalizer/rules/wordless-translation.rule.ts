@@ -1,4 +1,4 @@
-import { type NormalizationRule } from '../types/normalization-rule.type';
+import type { NormalizationRule } from '../types/normalization-rule.type';
 
 // \w is ASCII-only; only the Unicode letter and number categories hold across our scripts.
 const WORD_CHARACTER_REGEX = /[\p{L}\p{N}]/u;

@@ -1,10 +1,9 @@
-import { useCallback, useRef, useState } from 'react';
-
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
-import { DatePicker } from '@/ui/input/components/internal/date/components/DatePicker';
-import { currentFocusIdSelector } from '@/ui/utilities/focus/states/currentFocusIdSelector';
 import { useStore } from 'jotai';
-import { type Nullable } from 'twenty-shared/types';
+import { useCallback, useRef, useState } from 'react';
+import type { Nullable } from 'twenty-shared/types';
+import { DatePicker } from '@/ui/input/components/internal/date/components/DatePicker';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
+import { currentFocusIdSelector } from '@/ui/utilities/focus/states/currentFocusIdSelector';
 
 export type DateInputProps = {
   instanceId: string;

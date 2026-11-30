@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type Toast } from '../src/components/feedback/Toast/Toast';
+import type { Toast } from '../src/components/feedback/Toast/Toast';
 
 export const TOAST_PROP_DESCRIPTIONS = {
   children: 'Main message node. Callers own its content and accessible text.',

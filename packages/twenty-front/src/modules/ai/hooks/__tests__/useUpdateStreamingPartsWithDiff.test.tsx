@@ -1,17 +1,15 @@
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { Temporal } from 'temporal-polyfill';
-import { type ExtendedUIMessage } from 'twenty-shared/ai';
-
-import { sleep } from '~/utils/sleep';
-
+import type { ExtendedUIMessage } from 'twenty-shared/ai';
 import { useUpdateStreamingPartsWithDiff } from '@/ai/hooks/useUpdateStreamingPartsWithDiff';
 import { agentChatUISessionStartTimeState } from '@/ai/states/agentChatUISessionStartTimeState';
 import {
   jotaiStore,
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
+import { sleep } from '~/utils/sleep';
 
 const openRecordTarget = jest.fn();
 const openViewTarget = jest.fn();

@@ -1,9 +1,9 @@
 import { isSortable } from '@dnd-kit/react/sortable';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type DragDropItemData } from '@/ui/utilities/drag-and-drop/types/DragDropItemData';
-import { type DragDropItemDropTargetOrientation } from '@/ui/utilities/drag-and-drop/types/DragDropItemDropTargetOrientation';
-import { type DragDropProviderDropTarget } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDropTarget';
+import type { DragDropItemData } from '@/ui/utilities/drag-and-drop/types/DragDropItemData';
+import type { DragDropItemDropTargetOrientation } from '@/ui/utilities/drag-and-drop/types/DragDropItemDropTargetOrientation';
+import type { DragDropProviderDropTarget } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDropTarget';
 
 type DropTarget = DragDropProviderDropTarget<DragDropItemData>;
 

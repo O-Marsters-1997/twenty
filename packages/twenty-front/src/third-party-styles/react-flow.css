@@ -62,7 +62,7 @@
   }
 
   [data-workflow-handle-source] .react-flow__handle::after {
-    content: '' !important;
+    content: "" !important;
     height: calc(100% + var(--t-spacing-4)) !important;
     left: 50% !important;
     position: absolute !important;

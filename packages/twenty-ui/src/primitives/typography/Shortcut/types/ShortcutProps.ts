@@ -1,6 +1,6 @@
-import { type ComponentPropsWithRef } from 'react';
+import type { ComponentPropsWithRef } from 'react';
 
-import { type ShortcutFormatOptions } from './ShortcutFormatOptions';
+import type { ShortcutFormatOptions } from './ShortcutFormatOptions';
 
 export type ShortcutProps = Omit<
   ComponentPropsWithRef<'span'>,

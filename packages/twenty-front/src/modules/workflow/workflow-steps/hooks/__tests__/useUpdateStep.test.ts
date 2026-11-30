@@ -1,5 +1,5 @@
-import { useUpdateStep } from '@/workflow/workflow-steps/hooks/useUpdateStep';
 import { act, renderHook } from '@testing-library/react';
+import { useUpdateStep } from '@/workflow/workflow-steps/hooks/useUpdateStep';
 
 const mockUpdateWorkflowVersionStep = jest.fn();
 const mockGetUpdatableWorkflowVersion = jest.fn();

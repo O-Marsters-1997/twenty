@@ -1,10 +1,10 @@
-import { RsiContext } from '@/spreadsheet-import/components/ReactSpreadsheetImportContextProvider';
-import { SelectHeaderTable } from '@/spreadsheet-import/steps/components/SelectHeaderStep/components/SelectHeaderTable';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { ComponentDecorator } from 'twenty-ui/testing';
-import * as stylex from '@stylexjs/stylex';
+import { RsiContext } from '@/spreadsheet-import/components/ReactSpreadsheetImportContextProvider';
+import { SelectHeaderTable } from '@/spreadsheet-import/steps/components/SelectHeaderStep/components/SelectHeaderTable';
 
 const SelectHeaderTableExample = () => {
   const [selectedRowIndex, setSelectedRowIndex] = useState(0);

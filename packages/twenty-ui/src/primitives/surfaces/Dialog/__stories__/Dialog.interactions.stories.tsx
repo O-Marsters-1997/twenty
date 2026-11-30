@@ -1,14 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '@ui/primitives/input/Button/Button';
+import { Input } from '@ui/primitives/input/Input/Input';
+import { Text } from '@ui/primitives/typography/Text/Text';
+import { ComponentDecorator } from '@ui/testing';
 import { useRef, useState } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
-import { Input } from '@ui/primitives/input/Input/Input';
-import { ComponentDecorator } from '@ui/testing';
-
 import { Dialog } from '../Dialog';
 import { DialogExample } from './DialogExample';
-import { Button } from '@ui/primitives/input/Button/Button';
-import { Text } from '@ui/primitives/typography/Text/Text';
 import { waitForDialog } from './waitForDialog';
 
 const meta: Meta<typeof DialogExample> = {

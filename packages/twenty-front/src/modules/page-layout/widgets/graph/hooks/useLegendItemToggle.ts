@@ -1,6 +1,6 @@
+import { useCallback } from 'react';
 import { graphWidgetHiddenLegendIdsComponentState } from '@/page-layout/widgets/graph/states/graphWidgetHiddenLegendIdsComponentState';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { useCallback } from 'react';
 
 type UseLegendItemToggleProps = {
   itemIds: string[];

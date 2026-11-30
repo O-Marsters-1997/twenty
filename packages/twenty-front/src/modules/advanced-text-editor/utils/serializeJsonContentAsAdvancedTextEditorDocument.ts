@@ -1,4 +1,4 @@
-import { type JSONContent } from '@tiptap/core';
+import type { JSONContent } from '@tiptap/core';
 import { TIPTAP_DOCUMENT_SCHEMA_VERSION } from 'twenty-shared/utils';
 
 export const serializeJsonContentAsAdvancedTextEditorDocument = (

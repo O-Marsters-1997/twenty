@@ -1,11 +1,9 @@
 import { isNonEmptyArray } from '@sniptt/guards';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '@ui/primitives/input/Button/Button';
+import { ComponentDecorator } from '@ui/testing';
 import { useState } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
-import { Button } from '@ui/primitives/input/Button/Button';
-
-import { ComponentDecorator } from '@ui/testing';
 
 import { Dropdown } from '../Dropdown';
 import { DROPDOWN_STORY_A11Y_PARAMETERS } from './dropdownStoryA11yParameters';

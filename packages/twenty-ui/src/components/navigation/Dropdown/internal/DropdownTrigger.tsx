@@ -2,7 +2,7 @@ import { useMergedRefs } from '@base-ui/utils/useMergedRefs';
 
 import { Popover } from '@ui/primitives/surfaces/Popover/Popover';
 
-import { type DropdownTriggerProps } from '../types/DropdownTriggerProps';
+import type { DropdownTriggerProps } from '../types/DropdownTriggerProps';
 import { useDropdownContext } from './useDropdownContext';
 import { useRegisterDropdownLabelElement } from './useRegisterDropdownLabelElement';
 

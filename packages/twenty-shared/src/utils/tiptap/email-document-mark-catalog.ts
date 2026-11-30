@@ -1,4 +1,4 @@
-import { type EmailDocumentStringContext } from './email-document-string-context';
+import type { EmailDocumentStringContext } from './email-document-string-context';
 import { TIPTAP_MARK_TYPES, type TipTapMarkType } from './tiptap-mark-types';
 
 type EmailDocumentMarkDefinition = {

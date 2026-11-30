@@ -1,13 +1,13 @@
 import { isDefined, isNonEmptyArray } from '@/utils';
 import { WorkflowActionType } from '@/workflow/types/WorkflowActionType';
-import {
-  type IfElseStepInput,
-  type IteratorStepInput,
-  type ValidatableWorkflow,
-  type ValidatableWorkflowStep,
-  type WorkflowValidationIssue,
+import type {
+  IfElseStepInput,
+  IteratorStepInput,
+  ValidatableWorkflow,
+  ValidatableWorkflowStep,
+  WorkflowValidationIssue,
 } from '@/workflow/validation/types/WorkflowValidation';
-import { type WorkflowGraph } from '@/workflow/validation/utils/build-workflow-graph.util';
+import type { WorkflowGraph } from '@/workflow/validation/utils/build-workflow-graph.util';
 import { getStepInput } from '@/workflow/validation/utils/get-step-outgoing-step-ids.util';
 
 export const validateWorkflowGraph = ({

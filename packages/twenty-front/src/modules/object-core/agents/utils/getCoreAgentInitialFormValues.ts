@@ -1,6 +1,6 @@
-import { type FindOneAgentQuery } from '~/generated-metadata/graphql';
-import { type CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
+import type { CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
 import { coreAgentTriggerSchema } from '@/object-core/agents/validation-schemas/coreAgentTriggerSchema';
+import type { FindOneAgentQuery } from '~/generated-metadata/graphql';
 
 const parseAgentTriggers = (
   triggers: unknown[],

@@ -1,11 +1,10 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
-
 import { MenuItemIconBoxContainer } from '@ui/components/navigation/MenuItem/parts/MenuItemIconBoxContainer';
 import { IconGripVertical } from '@ui/icon';
 import { useTheme } from '@ui/theme';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { ReactNode } from 'react';
 
 import { animationDuration } from '../../../../theme/tokens.stylex';
 import { menuItemMarker } from './StyledMenuItemBase.stylex';

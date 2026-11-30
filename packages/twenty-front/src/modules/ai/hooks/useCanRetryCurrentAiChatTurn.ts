@@ -1,7 +1,7 @@
+import { isDefined } from 'twenty-shared/utils';
 import { agentChatDisplayedThreadMessagesSelector } from '@/ai/states/selectors/agentChatDisplayedThreadMessagesSelector';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useCanRetryCurrentAiChatTurn = () => {
   const agentChatDisplayedThreadMessages = useAtomStateValue(

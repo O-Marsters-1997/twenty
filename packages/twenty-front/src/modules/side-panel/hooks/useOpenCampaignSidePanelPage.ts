@@ -1,11 +1,11 @@
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 import { v4 } from 'uuid';
 
 import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
-import { type NonPageLayoutPurposeBuiltSidePanelPage } from '@/side-panel/types/SidePanelPage';
-import { type sendCampaignCampaignIdComponentState } from '@/side-panel/pages/send-campaign/states/sendCampaignCampaignIdComponentState';
+import type { sendCampaignCampaignIdComponentState } from '@/side-panel/pages/send-campaign/states/sendCampaignCampaignIdComponentState';
+import type { NonPageLayoutPurposeBuiltSidePanelPage } from '@/side-panel/types/SidePanelPage';
 
 type CampaignIdComponentState = typeof sendCampaignCampaignIdComponentState;
 

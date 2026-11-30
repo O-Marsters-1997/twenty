@@ -1,14 +1,13 @@
+import type { MouseEvent } from 'react';
+import { Link } from 'react-router-dom';
+import type { Nullable } from 'twenty-shared/types';
+import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
+import { IconButton } from 'twenty-ui/components/input';
+import type { IconComponent } from 'twenty-ui/icon';
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { getCommandMenuButtonLabel } from '@/command-menu/utils/getCommandMenuButtonLabel';
 import { NavigationButton } from '@/ui/input/components/NavigationButton';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-
-import { type MouseEvent } from 'react';
-import { Link } from 'react-router-dom';
-import { type Nullable } from 'twenty-shared/types';
-import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
-import { type IconComponent } from 'twenty-ui/icon';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { IconButton } from 'twenty-ui/components/input';
 
 export type CommandMenuButtonProps = {
   command: {

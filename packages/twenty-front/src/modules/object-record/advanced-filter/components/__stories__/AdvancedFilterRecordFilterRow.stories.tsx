@@ -1,17 +1,17 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { ComponentProps } from 'react';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { AdvancedFilterRecordFilterRow } from '@/object-record/advanced-filter/components/AdvancedFilterRecordFilterRow';
 import { currentRecordFiltersComponentState } from '@/object-record/record-filter/states/currentRecordFiltersComponentState';
 import { focusStackState } from '@/ui/utilities/focus/states/focusStackState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-import { type ComponentProps } from 'react';
-import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
-import { type PageDecoratorArgs } from '~/testing/decorators/PageDecorator';
-import { ADVANCED_FILTER_STORY_DATA } from '~/testing/mock-data/advanced-filter-story-data';
 import { AdvancedFilterViewDecorator } from '~/testing/decorators/AdvancedFilterViewDecorator';
+import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
 import { IconsProviderDecorator } from '~/testing/decorators/IconsProviderDecorator';
 import { ObjectMetadataItemsDecorator } from '~/testing/decorators/ObjectMetadataItemsDecorator';
+import type { PageDecoratorArgs } from '~/testing/decorators/PageDecorator';
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
+import { ADVANCED_FILTER_STORY_DATA } from '~/testing/mock-data/advanced-filter-story-data';
 
 const { instanceId, objectMetadataItem, recordFilterGroup, recordFilter } =
   ADVANCED_FILTER_STORY_DATA;

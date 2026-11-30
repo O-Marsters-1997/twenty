@@ -1,9 +1,9 @@
-import {
-  type AiChatModelMetadata,
-  type AiChatUsageMetadata,
+import type {
+  AiChatModelMetadata,
+  AiChatUsageMetadata,
 } from 'twenty-shared/ai';
 
-import { type AgentChatUsageState } from '@/ai/states/agentChatUsageFamilyState';
+import type { AgentChatUsageState } from '@/ai/states/agentChatUsageFamilyState';
 
 export const accumulateAgentChatUsage = (
   previousUsage: AgentChatUsageState | null,

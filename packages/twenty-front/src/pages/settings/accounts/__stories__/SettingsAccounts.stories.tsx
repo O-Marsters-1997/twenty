@@ -1,25 +1,23 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { HttpResponse, graphql } from 'msw';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { graphql, HttpResponse } from 'msw';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { isDefined } from 'twenty-shared/utils';
-
+import { isGoogleCalendarEnabledState } from '@/client-config/states/isGoogleCalendarEnabledState';
+import { isGoogleMessagingEnabledState } from '@/client-config/states/isGoogleMessagingEnabledState';
+import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
+import {
+  ACCOUNT_GROUPS_GRAPHQL_HANDLERS,
+  CONNECTED_ACCOUNTS,
+  deleteConnectedAccount,
+  GOOGLE_ACCOUNT_ID,
+  seedAccountGroupsStory,
+} from '~/pages/settings/accounts/__stories__/mockedAccountGroups';
+import { SettingsAccounts } from '~/pages/settings/accounts/SettingsAccounts';
 import {
   PageDecorator,
   type PageDecoratorArgs,
 } from '~/testing/decorators/PageDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
-
-import { isGoogleCalendarEnabledState } from '@/client-config/states/isGoogleCalendarEnabledState';
-import { isGoogleMessagingEnabledState } from '@/client-config/states/isGoogleMessagingEnabledState';
-import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { SettingsAccounts } from '~/pages/settings/accounts/SettingsAccounts';
-import {
-  ACCOUNT_GROUPS_GRAPHQL_HANDLERS,
-  CONNECTED_ACCOUNTS,
-  GOOGLE_ACCOUNT_ID,
-  deleteConnectedAccount,
-  seedAccountGroupsStory,
-} from '~/pages/settings/accounts/__stories__/mockedAccountGroups';
 
 const meta: Meta<PageDecoratorArgs> = {
   title: 'Pages/Settings/Accounts/SettingsAccounts',

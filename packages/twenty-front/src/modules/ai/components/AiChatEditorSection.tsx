@@ -1,24 +1,6 @@
-import { EditorContent } from '@tiptap/react';
 import { useLingui } from '@lingui/react/macro';
-
-import { AiChatInlineBanner } from '@/ai/components/AiChatInlineBanner';
-import { AiChatEmptyState } from '@/ai/components/AiChatEmptyState';
-import { AiChatParticipantMentionBar } from '@/ai/components/AiChatParticipantMentionBar';
-import { AiChatPendingAskGate } from '@/ai/components/AiChatPendingAskGate';
-import { AiChatStandaloneError } from '@/ai/components/AiChatStandaloneError';
-import { AgentChatContextPreview } from '@/ai/components/internal/AgentChatContextPreview';
-import { AiChatAddMenu } from '@/ai/components/AiChatAddMenu';
-import { AiChatComposerActionsRow } from '@/ai/components/internal/AiChatComposerActionsRow';
-import { AiChatEditorFocusEffect } from '@/ai/components/internal/AiChatEditorFocusEffect';
-import { AiChatSentMessageHandOffEffect } from '@/ai/components/internal/AiChatSentMessageHandOffEffect';
-import { SendMessageButton } from '@/ai/components/internal/SendMessageButton';
-import { useAiChatEditor } from '@/ai/hooks/useAiChatEditor';
-import { useIsAiChatComposerCentered } from '@/ai/hooks/useIsAiChatComposerCentered';
-import { agentChatHasMessageSelector } from '@/ai/states/selectors/agentChatHasMessageSelector';
-import { aiModelsState } from '@/client-config/states/aiModelsState';
-import { useIsMobile } from 'twenty-ui/utilities';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import * as stylex from '@stylexjs/stylex';
+import { EditorContent } from '@tiptap/react';
 import {
   animationDuration,
   background,
@@ -29,7 +11,24 @@ import {
   colorTransparent,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { AiChatAddMenu } from '@/ai/components/AiChatAddMenu';
+import { AiChatEmptyState } from '@/ai/components/AiChatEmptyState';
+import { AiChatInlineBanner } from '@/ai/components/AiChatInlineBanner';
+import { AiChatParticipantMentionBar } from '@/ai/components/AiChatParticipantMentionBar';
+import { AiChatPendingAskGate } from '@/ai/components/AiChatPendingAskGate';
+import { AiChatStandaloneError } from '@/ai/components/AiChatStandaloneError';
+import { AgentChatContextPreview } from '@/ai/components/internal/AgentChatContextPreview';
+import { AiChatComposerActionsRow } from '@/ai/components/internal/AiChatComposerActionsRow';
+import { AiChatEditorFocusEffect } from '@/ai/components/internal/AiChatEditorFocusEffect';
+import { AiChatSentMessageHandOffEffect } from '@/ai/components/internal/AiChatSentMessageHandOffEffect';
+import { SendMessageButton } from '@/ai/components/internal/SendMessageButton';
 import { aiChatContentContainerStyles } from '@/ai/components/StyledAiChatContentContainer';
+import { useAiChatEditor } from '@/ai/hooks/useAiChatEditor';
+import { useIsAiChatComposerCentered } from '@/ai/hooks/useIsAiChatComposerCentered';
+import { agentChatHasMessageSelector } from '@/ai/states/selectors/agentChatHasMessageSelector';
+import { aiModelsState } from '@/client-config/states/aiModelsState';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import '~/third-party-styles/ai-chat-content.css';
 import { media } from 'twenty-ui/theme/constants.stylex';
 

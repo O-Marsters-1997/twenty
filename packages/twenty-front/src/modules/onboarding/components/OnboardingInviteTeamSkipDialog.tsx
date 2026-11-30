@@ -1,3 +1,8 @@
+import { plural } from '@lingui/core/macro';
+import { useLingui } from '@lingui/react/macro';
+import type { ComponentProps } from 'react';
+import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
+import type { DialogPopupProps } from 'twenty-ui/primitives/surfaces';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { OnboardingSkipDialog } from '@/onboarding/components/OnboardingSkipDialog';
 import { OnboardingSkipDialogAvatars } from '@/onboarding/components/OnboardingSkipDialogAvatars';
@@ -5,11 +10,6 @@ import { ONBOARDING_INVITE_TEAM_EMPTY_SEATS_COUNT } from '@/onboarding/constants
 import { ONBOARDING_SKIP_DIALOG_IDS } from '@/onboarding/constants/OnboardingSkipDialogIds';
 import { onboardingInviteTeamValidEmailsSelector } from '@/onboarding/states/selectors/onboardingInviteTeamValidEmailsSelector';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { plural } from '@lingui/core/macro';
-import { useLingui } from '@lingui/react/macro';
-import { type ComponentProps } from 'react';
-import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
-import { type DialogPopupProps } from 'twenty-ui/primitives/surfaces';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 type OnboardingInviteTeamSkipDialogAvatar = ComponentProps<

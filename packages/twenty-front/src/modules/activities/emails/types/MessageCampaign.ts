@@ -1,4 +1,4 @@
-import { type MessageCampaignStatus } from 'twenty-shared/types';
+import type { MessageCampaignStatus } from 'twenty-shared/types';
 
 export type MessageCampaign = {
   __typename: 'MessageCampaign';

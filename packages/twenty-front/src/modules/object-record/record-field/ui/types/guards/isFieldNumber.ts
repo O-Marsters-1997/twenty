@@ -1,10 +1,9 @@
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldMetadata,
-  type FieldNumberMetadata,
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldMetadata,
+  FieldNumberMetadata,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 export const isFieldNumber = (
   field: Pick<FieldDefinition<FieldMetadata>, 'type'>,

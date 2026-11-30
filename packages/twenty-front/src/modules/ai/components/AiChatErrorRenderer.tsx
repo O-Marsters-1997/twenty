@@ -2,7 +2,7 @@ import { AiChatApiKeyNotConfiguredMessage } from '@/ai/components/AiChatApiKeyNo
 import { AiChatErrorMessage } from '@/ai/components/AiChatErrorMessage';
 import { useCanRetryCurrentAiChatTurn } from '@/ai/hooks/useCanRetryCurrentAiChatTurn';
 import { useRetryChatMessage } from '@/ai/hooks/useRetryChatMessage';
-import { type AiChatError } from '@/ai/types/AiChatError';
+import type { AiChatError } from '@/ai/types/AiChatError';
 import { AiChatErrorCode } from '@/ai/utils/aiChatErrorCode';
 import { isGraphqlErrorOfType } from '~/utils/is-graphql-error-of-type.util';
 

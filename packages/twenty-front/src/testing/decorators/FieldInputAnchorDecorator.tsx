@@ -1,7 +1,7 @@
+import type { Decorator } from '@storybook/react-vite';
+import { useRef } from 'react';
 import { FieldInputAnchorContextProvider } from '@/object-record/record-field/ui/contexts/FieldInputAnchorContext';
 import { getFieldInputAnchorPosition } from '@/object-record/record-field/ui/utils/getFieldInputAnchorPosition';
-import { type Decorator } from '@storybook/react-vite';
-import { useRef } from 'react';
 
 export const FieldInputAnchorDecorator: Decorator = (Story) => {
   const anchorRef = useRef<HTMLDivElement>(null);

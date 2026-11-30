@@ -1,8 +1,6 @@
-import { type ReactNode } from 'react';
-
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
-
 import { Autocomplete } from '@ui/primitives/input';
+import type { ReactNode } from 'react';
 
 const RootWrapper = ({ children }: { children: ReactNode }) => (
   <Autocomplete.Root>{children}</Autocomplete.Root>

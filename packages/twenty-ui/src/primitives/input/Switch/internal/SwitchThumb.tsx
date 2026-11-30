@@ -2,11 +2,11 @@ import { Switch as SwitchPrimitive } from '@base-ui/react/switch';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { media } from '../../../../theme/constants.stylex';
 import { background } from '../../../../theme/tokens.stylex';
-import { type SwitchThumbProps } from '../types/SwitchThumbProps';
+import type { SwitchThumbProps } from '../types/SwitchThumbProps';
 
 export const SwitchThumb = ({
   className,

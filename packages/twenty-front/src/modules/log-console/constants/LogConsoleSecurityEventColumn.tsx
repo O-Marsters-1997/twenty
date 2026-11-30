@@ -2,7 +2,7 @@ import { msg, t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
 import { Status } from 'twenty-ui/primitives/data-display';
 
-import { type LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
+import type { LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
 import { getLogConsoleSecurityEvent } from '@/log-console/utils/getLogConsoleSecurityEvent';
 import { SettingsTableTagCell } from '@/settings/components/SettingsTableTagCell';
 

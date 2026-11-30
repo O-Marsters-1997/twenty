@@ -6,10 +6,8 @@ const computeNiceStepInterval = (roughStepInterval: number): number => {
     return 0;
   }
 
-  const stepMagnitude = Math.pow(
-    10,
-    Math.floor(Math.log10(Math.abs(roughStepInterval))),
-  );
+  const stepMagnitude =
+    10 ** Math.floor(Math.log10(Math.abs(roughStepInterval)));
   const normalizedStepValue = roughStepInterval / stepMagnitude;
 
   if (normalizedStepValue >= NICE_STEP_NORMALIZED_VALUE_THRESHOLDS.LARGE)

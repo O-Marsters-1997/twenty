@@ -1,8 +1,8 @@
-import { type Input as InputPrimitive } from '@base-ui/react/input';
-import { type useRender } from '@base-ui/react/use-render';
-import { type StyleXStyles } from '@stylexjs/stylex';
+import type { Input as InputPrimitive } from '@base-ui/react/input';
+import type { useRender } from '@base-ui/react/use-render';
+import type { StyleXStyles } from '@stylexjs/stylex';
 
-import { type InputSize } from '@ui/primitives/input/types/InputSize';
+import type { InputSize } from '@ui/primitives/input/types/InputSize';
 
 export type TextareaProps = Omit<
   useRender.ComponentProps<

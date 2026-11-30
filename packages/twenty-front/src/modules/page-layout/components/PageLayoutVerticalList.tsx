@@ -1,20 +1,20 @@
+import type { Draggable } from '@dnd-kit/abstract';
+import { pointerIntersection } from '@dnd-kit/collision';
+import { useDroppable } from '@dnd-kit/react';
+import * as stylex from '@stylexjs/stylex';
+import { Fragment, type ReactNode, useCallback } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { PageLayoutVerticalListWidgetSlot } from '@/page-layout/components/PageLayoutVerticalListWidgetSlot';
 import { usePageLayoutContentContext } from '@/page-layout/contexts/PageLayoutContentContext';
 import { useIsSideColumnContext } from '@/page-layout/hooks/useIsSideColumnContext';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { type PageLayoutWidgetListDropData } from '@/page-layout/types/PageLayoutWidgetListDropData';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidgetListDropData } from '@/page-layout/types/PageLayoutWidgetListDropData';
 import { canVerticalListAcceptWidgetDrag } from '@/page-layout/utils/canVerticalListAcceptWidgetDrag';
 import { isViewportFillingWidget } from '@/page-layout/widgets/utils/isViewportFillingWidget';
 import { DragDropItemDropTarget } from '@/ui/utilities/drag-and-drop/components/DragDropItemDropTarget';
 import { WorkflowDiagramAllowPageScrollContext } from '@/workflow/workflow-diagram/contexts/WorkflowDiagramAllowPageScrollContext';
-import { type Draggable } from '@dnd-kit/abstract';
-import { pointerIntersection } from '@dnd-kit/collision';
-import { useDroppable } from '@dnd-kit/react';
-import { Fragment, type ReactNode, useCallback } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
-import { spacing, background } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

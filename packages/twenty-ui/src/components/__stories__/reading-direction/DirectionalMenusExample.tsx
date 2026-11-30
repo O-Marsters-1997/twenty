@@ -1,10 +1,9 @@
 import { Dropdown } from '@ui/components';
-import { Button } from '@ui/primitives/input';
 import { IconInfoCircle } from '@ui/icon';
+import { Button } from '@ui/primitives/input';
+import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
 import { Tooltip } from '@ui/primitives/surfaces';
 import { ThemeProvider } from '@ui/theme';
-
-import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
 
 export const DirectionalMenusExample = ({
   direction,

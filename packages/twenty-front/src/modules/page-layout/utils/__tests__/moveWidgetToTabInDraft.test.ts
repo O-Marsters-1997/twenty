@@ -1,10 +1,10 @@
-import { moveWidgetToTabInDraft } from '@/page-layout/utils/moveWidgetToTabInDraft';
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
 import {
   makeDraft,
   makeTab,
   makeWidget,
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import { moveWidgetToTabInDraft } from '@/page-layout/utils/moveWidgetToTabInDraft';
 import {
   PageLayoutTabLayoutMode,
   WidgetType,

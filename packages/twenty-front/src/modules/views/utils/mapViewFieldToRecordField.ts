@@ -1,5 +1,5 @@
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
-import { type ViewField } from '@/views/types/ViewField';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
+import type { ViewField } from '@/views/types/ViewField';
 
 export const mapViewFieldToRecordField = (viewField: ViewField) => {
   const recordField: RecordField = {

@@ -1,6 +1,6 @@
 import { renderHook } from '@testing-library/react';
-import { Provider as JotaiProvider, createStore } from 'jotai';
-import { type ReactNode } from 'react';
+import { createStore, Provider as JotaiProvider } from 'jotai';
+import type { ReactNode } from 'react';
 
 import { useEnterLayoutCustomizationMode } from '@/layout-customization/hooks/useEnterLayoutCustomizationMode';
 import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/states/isLayoutCustomizationModeEnabledState';

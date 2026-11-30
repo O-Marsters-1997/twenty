@@ -1,16 +1,15 @@
-import { useSidePanelUpdateNavigationMorphItemsByPage } from '@/side-panel/hooks/useSidePanelUpdateNavigationMorphItemsByPage';
-import { useNavigateSidePanel } from '@/side-panel/hooks/useNavigateSidePanel';
+import { msg, t } from '@lingui/core/macro';
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
+import { SidePanelPages } from 'twenty-shared/types';
+import { IconArrowMerge } from 'twenty-ui/icon';
+import { v4 } from 'uuid';
 import { contextStoreCurrentObjectMetadataItemIdComponentState } from '@/context-store/states/contextStoreCurrentObjectMetadataItemIdComponentState';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { useLazyFindManyRecords } from '@/object-record/hooks/useLazyFindManyRecords';
 import { useUpsertRecordsInStore } from '@/object-record/record-store/hooks/useUpsertRecordsInStore';
-import { SidePanelPages } from 'twenty-shared/types';
-
-import { msg, t } from '@lingui/core/macro';
-import { useCallback } from 'react';
-import { IconArrowMerge } from 'twenty-ui/icon';
-import { v4 } from 'uuid';
-import { useStore } from 'jotai';
+import { useNavigateSidePanel } from '@/side-panel/hooks/useNavigateSidePanel';
+import { useSidePanelUpdateNavigationMorphItemsByPage } from '@/side-panel/hooks/useSidePanelUpdateNavigationMorphItemsByPage';
 
 type UseOpenMergeRecordsPageInSidePanelProps = {
   objectNameSingular: string;

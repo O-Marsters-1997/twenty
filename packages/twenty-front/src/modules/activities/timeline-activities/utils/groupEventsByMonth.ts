@@ -1,5 +1,5 @@
-import { type TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
 import { isDefined } from 'twenty-shared/utils';
+import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
 
 export type EventGroup = {
   month: number;

@@ -6,11 +6,11 @@ import { IconDotsVertical } from 'twenty-ui/icon';
 import { v4 } from 'uuid';
 
 import { useWorkspaceRouteObjects } from '@/app/routing/components/WorkspaceRouteObjectsProvider';
-import { useNavigateSidePanel } from '@/side-panel/hooks/useNavigateSidePanel';
 import { isWorkspaceLocationAvailableOnSurface } from '@/app/routing/utils/isWorkspaceLocationAvailableOnSurface';
+import { useNavigateSidePanel } from '@/side-panel/hooks/useNavigateSidePanel';
+import { releaseRemovedRoutedFlowStateScopes } from '@/side-panel/routing/utils/releaseRemovedRoutedFlowStateScopes';
 import { toSidePanelLocation } from '@/side-panel/routing/utils/toSidePanelLocation';
 import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
-import { releaseRemovedRoutedFlowStateScopes } from '@/side-panel/routing/utils/releaseRemovedRoutedFlowStateScopes';
 
 export const useOpenRoutedPageInSidePanel = () => {
   const store = useStore();

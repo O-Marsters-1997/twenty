@@ -1,11 +1,11 @@
 @layer third-party {
-  @import 'react-datepicker/dist/react-datepicker.css';
+  @import "react-datepicker/dist/react-datepicker.css";
 
   [data-date-picker-container] .react-datepicker {
     background: transparent;
     border: none;
     display: block;
-    font-family: 'Inter';
+    font-family: "Inter";
     font-size: var(--t-font-size-md);
     font-weight: var(--t-font-weight-regular);
   }
@@ -133,15 +133,15 @@
     margin: 0;
   }
 
-  [data-date-picker-container][data-calendar-disabled='true']
+  [data-date-picker-container][data-calendar-disabled="true"]
     .react-datepicker__month {
     pointer-events: none;
     opacity: 0.5;
   }
 
-  [data-date-picker-container][data-hide-calendar='true']
+  [data-date-picker-container][data-hide-calendar="true"]
     .react-datepicker__month,
-  [data-date-picker-container][data-hide-calendar='true']
+  [data-date-picker-container][data-hide-calendar="true"]
     .react-datepicker__day-names {
     display: none;
   }

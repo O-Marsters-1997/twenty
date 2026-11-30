@@ -1,4 +1,4 @@
-import { type InputProps } from '../src/primitives/input/Input/types/InputProps';
+import type { InputProps } from '../src/primitives/input/Input/types/InputProps';
 
 export const INPUT_PROP_DESCRIPTIONS = {
   size: 'Visual size. Explicit input size takes precedence over the InputGroup default, then md applies. Group layout still sets the surrounding height.',

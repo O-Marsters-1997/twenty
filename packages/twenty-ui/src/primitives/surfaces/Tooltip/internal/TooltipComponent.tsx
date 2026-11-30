@@ -1,11 +1,10 @@
 import { Tooltip as TooltipPrimitive } from '@base-ui/react/tooltip';
 import { isFunction, isNumber, isString } from '@sniptt/guards';
-import { type ReactNode } from 'react';
-
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { ReactNode } from 'react';
 
-import { type TooltipProps } from '../types/TooltipProps';
+import type { TooltipProps } from '../types/TooltipProps';
 import { TooltipArrow } from './TooltipArrow';
 import { TooltipBody } from './TooltipBody';
 import { TooltipPopup } from './TooltipPopup';

@@ -1,14 +1,13 @@
 import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
-import { type CSSProperties } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { CSSProperties } from 'react';
 
 import { focusStyles } from '../../../../styles/focus.stylex';
 import { cardStyles } from '../Card.stylex';
-import { type CardRootProps } from '../types/CardRootProps';
+import type { CardRootProps } from '../types/CardRootProps';
 
 export const CardRoot = ({
   className,

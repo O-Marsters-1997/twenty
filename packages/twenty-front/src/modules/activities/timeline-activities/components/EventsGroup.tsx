@@ -1,7 +1,3 @@
-import { EventRow } from '@/activities/timeline-activities/components/EventRow';
-import { timelineIconSlot } from '../constants/TimelineIconSlotSize.stylex';
-import { type EventGroup } from '@/activities/timeline-activities/utils/groupEventsByMonth';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import * as stylex from '@stylexjs/stylex';
 import {
   background,
@@ -12,6 +8,10 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { EventRow } from '@/activities/timeline-activities/components/EventRow';
+import type { EventGroup } from '@/activities/timeline-activities/utils/groupEventsByMonth';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { timelineIconSlot } from '../constants/TimelineIconSlotSize.stylex';
 
 type EventsGroupProps = {
   group: EventGroup;

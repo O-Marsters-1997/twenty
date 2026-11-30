@@ -2,10 +2,10 @@ import { NumberField as NumberFieldPrimitive } from '@base-ui/react/number-field
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { spacing } from '../../../../theme/tokens.stylex';
-import { type NumberFieldGroupProps } from '../types/NumberFieldGroupProps';
+import type { NumberFieldGroupProps } from '../types/NumberFieldGroupProps';
 
 export const NumberFieldGroup = ({
   className,

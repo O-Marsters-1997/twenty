@@ -1,5 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { type Locale } from 'date-fns';
+import type { Locale } from 'date-fns';
 import { isDefined } from 'twenty-shared/utils';
 
 import { getDayOfMonthDescription } from './descriptors/getDayOfMonthDescription';

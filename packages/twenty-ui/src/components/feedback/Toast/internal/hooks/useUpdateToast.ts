@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 
-import { type ToastUpdate } from '../../types/ToastUpdate';
+import type { ToastUpdate } from '../../types/ToastUpdate';
 import { updateToastInStore } from '../utils/updateToastInStore';
 import { useToastContext } from './useToastContext';
 

@@ -1,4 +1,4 @@
-import { type ExtendedUIMessage } from 'twenty-shared/ai';
+import type { ExtendedUIMessage } from 'twenty-shared/ai';
 
 import { updateToolPartOutput } from '@/ai/utils/updateToolPartOutput';
 

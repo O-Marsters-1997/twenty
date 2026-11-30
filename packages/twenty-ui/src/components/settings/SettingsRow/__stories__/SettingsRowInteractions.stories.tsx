@@ -1,11 +1,10 @@
 import { mergeProps } from '@base-ui/react/merge-props';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type MouseEvent } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
+import type { MouseEvent } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { SettingsRow } from '../SettingsRow';
 import { ControlledSettingsRowExample } from './ControlledSettingsRowExample';

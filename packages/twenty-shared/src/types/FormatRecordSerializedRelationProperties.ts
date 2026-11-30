@@ -1,6 +1,6 @@
-import { type ExtractSerializedRelationProperties } from '@/types/ExtractSerializedRelationProperties';
-import { type IsSerializedRelation } from '@/types/IsSerializedRelation';
-import { type RemoveSuffix } from '@/types/RemoveSuffix';
+import type { ExtractSerializedRelationProperties } from '@/types/ExtractSerializedRelationProperties';
+import type { IsSerializedRelation } from '@/types/IsSerializedRelation';
+import type { RemoveSuffix } from '@/types/RemoveSuffix';
 
 // Determines if a property should be transformed to a universal identifier
 // A property is transformed only if:
@@ -25,16 +25,14 @@ export type FormatRecordSerializedRelationProperties<T> = T extends unknown
         : T
       : T extends object
         ? {
-            [
-              P in keyof T as ShouldTransformToUniversalIdentifier<
-                T,
-                P
-              > extends true
-                ? P extends string
-                  ? `${RemoveSuffix<P, 'Id'>}UniversalIdentifier`
-                  : P
+            [P in keyof T as ShouldTransformToUniversalIdentifier<
+              T,
+              P
+            > extends true
+              ? P extends string
+                ? `${RemoveSuffix<P, 'Id'>}UniversalIdentifier`
                 : P
-            ]: FormatRecordSerializedRelationProperties<T[P]>;
+              : P]: FormatRecordSerializedRelationProperties<T[P]>;
           }
         : T
   : never;

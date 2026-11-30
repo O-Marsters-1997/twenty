@@ -1,4 +1,4 @@
-import { type WorkflowIfElseAction } from '@/workflow/types/Workflow';
+import type { WorkflowIfElseAction } from '@/workflow/types/Workflow';
 import { createElseIfBranch } from './createElseIfBranch';
 
 export const prepareIfElseStepWithNewBranch = ({

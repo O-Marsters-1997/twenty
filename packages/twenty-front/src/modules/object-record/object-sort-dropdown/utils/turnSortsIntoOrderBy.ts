@@ -1,19 +1,15 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-
-import {
-  type OrderBy,
-  type RecordGqlOperationOrderBy,
-} from 'twenty-shared/types';
-import { mapArrayToObject } from '~/utils/array/mapArrayToObject';
+import type { OrderBy, RecordGqlOperationOrderBy } from 'twenty-shared/types';
+import { getOrderByForFieldMetadataType, isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 import { getOrderByForRelationField } from '@/object-metadata/utils/getOrderByForRelationField';
 import { hasObjectMetadataItemPositionField } from '@/object-metadata/utils/hasObjectMetadataItemPositionField';
-import { type RecordSort } from '@/object-record/record-sort/types/RecordSort';
-import { getOrderByForFieldMetadataType, isDefined } from 'twenty-shared/utils';
+import type { RecordSort } from '@/object-record/record-sort/types/RecordSort';
 import {
   FieldMetadataType,
   ViewSortDirection,
 } from '~/generated-metadata/graphql';
+import { mapArrayToObject } from '~/utils/array/mapArrayToObject';
 
 export const turnSortsIntoOrderBy = (
   objectMetadataItem: EnrichedObjectMetadataItem,

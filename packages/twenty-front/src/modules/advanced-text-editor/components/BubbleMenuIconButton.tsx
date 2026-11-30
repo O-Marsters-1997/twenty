@@ -1,7 +1,7 @@
-import React from 'react';
+import type React from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { LightIconButton } from 'twenty-ui/components/input';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 
 type BubbleMenuIconButtonProps = {
   label: string;

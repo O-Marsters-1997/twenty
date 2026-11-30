@@ -1,5 +1,5 @@
 import { CLIENT_CONFIG_CACHE_VERSION } from '@/client-config/constants/ClientConfigCacheVersion';
-import { type ClientConfig } from '@/client-config/types/ClientConfig';
+import type { ClientConfig } from '@/client-config/types/ClientConfig';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
 
 export const getClientConfig = async (): Promise<ClientConfig> => {

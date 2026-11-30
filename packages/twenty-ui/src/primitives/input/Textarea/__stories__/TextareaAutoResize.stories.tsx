@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '@ui/primitives/input/Button/Button';
+import type { InputSize } from '@ui/primitives/input/types/InputSize';
+import { ComponentDecorator } from '@ui/testing';
 import { useState } from 'react';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-import { type InputSize } from '@ui/primitives/input/types/InputSize';
-import { ComponentDecorator } from '@ui/testing';
-
 import { Textarea } from '../Textarea';
-import { type TextareaProps } from '../types/TextareaProps';
+import type { TextareaProps } from '../types/TextareaProps';
 
 const TextareaResizeExample = ({ style, ...props }: TextareaProps) => {
   const [autoResize, setAutoResize] = useState(true);

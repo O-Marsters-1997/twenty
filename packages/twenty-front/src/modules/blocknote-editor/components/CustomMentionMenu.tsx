@@ -1,16 +1,15 @@
 import { autoUpdate, useFloating } from '@floating-ui/react';
-import { motion } from 'framer-motion';
-import { type MouseEvent as ReactMouseEvent } from 'react';
-import { createPortal } from 'react-dom';
-
-import { MENTION_MENU_DROPDOWN_CLICK_OUTSIDE_ID } from '@/ui/input/constants/MentionMenuDropdownClickOutsideId';
-import { MentionMenuListItem } from '@/mention/components/MentionMenuListItem';
-import { type CustomMentionMenuProps } from '@/blocknote-editor/types/SuggestionMenuItems';
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { OverlayMenuList } from '@/ui/layout/overlay/components/OverlayMenuList';
-import { OverlayContainer } from '@/ui/layout/overlay/components/OverlayContainer';
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import { motion } from 'framer-motion';
+import type { MouseEvent as ReactMouseEvent } from 'react';
+import { createPortal } from 'react-dom';
+import { isDefined } from 'twenty-shared/utils';
+import type { CustomMentionMenuProps } from '@/blocknote-editor/types/SuggestionMenuItems';
+import { MentionMenuListItem } from '@/mention/components/MentionMenuListItem';
+import { MENTION_MENU_DROPDOWN_CLICK_OUTSIDE_ID } from '@/ui/input/constants/MentionMenuDropdownClickOutsideId';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
+import { OverlayContainer } from '@/ui/layout/overlay/components/OverlayContainer';
+import { OverlayMenuList } from '@/ui/layout/overlay/components/OverlayMenuList';
 
 const styles = stylex.create({
   container: {

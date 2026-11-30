@@ -1,7 +1,7 @@
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type CommandMenuContextType } from '@/command-menu-item/contexts/CommandMenuContext';
+import type { CommandMenuContextType } from '@/command-menu-item/contexts/CommandMenuContext';
 import { useCurrentCommandMenuContextApi } from '@/command-menu-item/hooks/useCurrentCommandMenuContextApi';
 
 import { CommandMenuContextProviderContent } from './CommandMenuContextProviderContent';

@@ -1,12 +1,12 @@
+import { isDefined } from 'twenty-shared/utils';
+import { v4 } from 'uuid';
 import { useUpdateRecordField } from '@/object-record/record-field/hooks/useUpdateRecordField';
 import { useUpsertRecordField } from '@/object-record/record-field/hooks/useUpsertRecordField';
 import { currentRecordFieldsComponentState } from '@/object-record/record-field/states/currentRecordFieldsComponentState';
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useSaveCurrentViewFields } from '@/views/hooks/useSaveCurrentViewFields';
 import { mapRecordFieldToViewField } from '@/views/utils/mapRecordFieldToViewField';
-import { isDefined } from 'twenty-shared/utils';
-import { v4 } from 'uuid';
 import { sortByProperty } from '~/utils/array/sortByProperty';
 
 export const useChangeRecordFieldVisibility = (

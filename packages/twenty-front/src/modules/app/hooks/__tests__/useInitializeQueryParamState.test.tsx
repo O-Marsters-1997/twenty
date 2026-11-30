@@ -1,7 +1,7 @@
 import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 import Cookies from 'js-cookie';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { useInitializeQueryParamState } from '@/app/hooks/useInitializeQueryParamState';
 import {

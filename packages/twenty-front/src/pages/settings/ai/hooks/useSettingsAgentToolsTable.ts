@@ -1,13 +1,12 @@
 import { useQuery } from '@apollo/client/react';
 import { useMemo } from 'react';
-
+import { ToolCategory } from 'twenty-shared/ai';
 import { useGetToolIndex } from '@/ai/hooks/useGetToolIndex';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { ToolCategory } from 'twenty-shared/ai';
-import { type FindManyApplicationsForToolTableQuery } from '~/generated-metadata/graphql';
+import type { FindManyApplicationsForToolTableQuery } from '~/generated-metadata/graphql';
 import { FIND_MANY_APPLICATIONS_FOR_TOOL_TABLE } from '~/pages/settings/ai/graphql/queries/findManyApplicationsForToolTable';
-import { type SettingsAgentToolItem } from '~/pages/settings/ai/types/SettingsAgentToolItem';
+import type { SettingsAgentToolItem } from '~/pages/settings/ai/types/SettingsAgentToolItem';
 
 export const useSettingsAgentToolsTable = () => {
   const currentWorkspace = useAtomStateValue(currentWorkspaceState);

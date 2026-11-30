@@ -1,5 +1,5 @@
-import { DEFAULT_OPEN_RECORD_IN_PREFERENCE } from '@/object-record/record-index/constants/DefaultOpenRecordInPreference';
 import { OpenRecordIn } from 'twenty-shared/types';
+import { DEFAULT_OPEN_RECORD_IN_PREFERENCE } from '@/object-record/record-index/constants/DefaultOpenRecordInPreference';
 
 export const isOpenRecordIn = (value: unknown): value is OpenRecordIn =>
   value === OpenRecordIn.SIDE_PANEL || value === OpenRecordIn.RECORD_PAGE;

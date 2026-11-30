@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type CommandBlock } from '../src/components/data-display/CommandBlock/CommandBlock';
+import type { CommandBlock } from '../src/components/data-display/CommandBlock/CommandBlock';
 
 export const COMMAND_BLOCK_PROP_DESCRIPTIONS = {
   commands:

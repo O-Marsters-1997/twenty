@@ -1,9 +1,9 @@
-import { type Input as InputPrimitive } from '@base-ui/react/input';
+import type { Input as InputPrimitive } from '@base-ui/react/input';
 import { mergeProps } from '@base-ui/react/merge-props';
 import { useRender } from '@base-ui/react/use-render';
-import { type ComponentPropsWithRef } from 'react';
+import type { ComponentPropsWithRef } from 'react';
 
-import { type TextareaProps } from '../types/TextareaProps';
+import type { TextareaProps } from '../types/TextareaProps';
 
 type TextareaControlProps = {
   controlProps: ComponentPropsWithRef<'textarea'>;

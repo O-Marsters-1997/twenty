@@ -1,6 +1,16 @@
+import { t } from '@lingui/core/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import { useEffect, useMemo, useState } from 'react';
+import { Key } from 'ts-key-enum';
+import { MAX_OPTIONS_TO_DISPLAY } from 'twenty-shared/constants';
+import { isDefined, parseJson } from 'twenty-shared/utils';
 import { ListItemButton } from 'twenty-ui/components/navigation';
+import { Tag } from 'twenty-ui/primitives/data-display';
+import { ListItem } from 'twenty-ui/primitives/navigation';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { z } from 'zod';
 import { fieldMetadataItemByIdSelector } from '@/object-metadata/states/fieldMetadataItemByIdSelector';
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 import { useApplyObjectFilterDropdownFilterValue } from '@/object-record/object-filter-dropdown/hooks/useApplyObjectFilterDropdownFilterValue';
 import { useOptionsForSelect } from '@/object-record/object-filter-dropdown/hooks/useOptionsForSelect';
 import { ObjectFilterDropdownComponentInstanceContext } from '@/object-record/object-filter-dropdown/states/contexts/ObjectFilterDropdownComponentInstanceContext';
@@ -17,16 +27,6 @@ import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/com
 import { useAtomComponentSelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorValue';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
-import { t } from '@lingui/core/macro';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useEffect, useMemo, useState } from 'react';
-import { Key } from 'ts-key-enum';
-import { MAX_OPTIONS_TO_DISPLAY } from 'twenty-shared/constants';
-import { isDefined, parseJson } from 'twenty-shared/utils';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { Tag } from 'twenty-ui/primitives/data-display';
-import { ListItem } from 'twenty-ui/primitives/navigation';
-import { z } from 'zod';
 
 export const EMPTY_FILTER_VALUE = '';
 

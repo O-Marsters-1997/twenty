@@ -1,9 +1,8 @@
 import gql from 'graphql-tag';
-
+import { capitalize, isDefined } from 'twenty-shared/utils';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { EMPTY_MUTATION } from '@/object-record/constants/EmptyMutation';
 import { getDestroyOneRecordMutationResponseField } from '@/object-record/utils/getDestroyOneRecordMutationResponseField';
-import { capitalize, isDefined } from 'twenty-shared/utils';
 
 export const useDestroyOneRecordMutation = ({
   objectNameSingular,

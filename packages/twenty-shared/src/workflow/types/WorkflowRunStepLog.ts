@@ -1,5 +1,5 @@
-import { type workflowRunStepLogSchema } from '@/workflow/schemas/workflow-run-step-log-schema';
 import type z from 'zod';
+import type { workflowRunStepLogSchema } from '@/workflow/schemas/workflow-run-step-log-schema';
 
 export type WorkflowRunStepLog = z.infer<typeof workflowRunStepLogSchema>;
 

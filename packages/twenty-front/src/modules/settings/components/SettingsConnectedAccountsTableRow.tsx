@@ -1,11 +1,11 @@
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
+import * as stylex from '@stylexjs/stylex';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 import { SettingsAccountsConnectedAccountsRowRightContainer } from '@/settings/accounts/components/SettingsAccountsConnectedAccountsRowRightContainer';
 import { SettingsConnectedAccountIcon } from '@/settings/accounts/components/SettingsConnectedAccountIcon';
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TableRow } from '@/ui/layout/table/components/TableRow';
-import * as stylex from '@stylexjs/stylex';
-import { themeCssVariables, useTheme } from 'twenty-ui/theme';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   nameCell: {

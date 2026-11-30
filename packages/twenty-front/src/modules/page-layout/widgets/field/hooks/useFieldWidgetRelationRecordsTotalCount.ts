@@ -1,8 +1,3 @@
-import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
-import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { useAggregateRecords } from '@/object-record/hooks/useAggregateRecords';
-import { type FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
 import {
   FieldMetadataType,
   type RecordGqlOperationFilter,
@@ -11,6 +6,11 @@ import {
   computeMorphRelationGqlFieldName,
   isDefined,
 } from 'twenty-shared/utils';
+import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
+import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
+import { useAggregateRecords } from '@/object-record/hooks/useAggregateRecords';
+import type { FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
 import { RelationType } from '~/generated-metadata/graphql';
 
 type UseFieldWidgetRelationRecordsTotalCountParams = {

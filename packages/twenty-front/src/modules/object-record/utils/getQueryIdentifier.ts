@@ -1,4 +1,4 @@
-import { type RecordGqlOperationVariables } from 'twenty-shared/types';
+import type { RecordGqlOperationVariables } from 'twenty-shared/types';
 
 export const getQueryIdentifier = ({
   objectNameSingular,

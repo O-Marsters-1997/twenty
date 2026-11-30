@@ -1,7 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
-import { fontColor, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { Separator } from 'twenty-ui/primitives/layout';
 import { Text } from 'twenty-ui/primitives/typography';
+import { fontColor, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

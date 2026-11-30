@@ -1,7 +1,7 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { isDefined } from 'twenty-shared/utils';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { isVerticalListPosition } from '@/page-layout/utils/isVerticalListPosition';
 import { sortWidgetsWithViewportFillingLast } from '@/page-layout/utils/sortWidgetsWithViewportFillingLast';
-import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';
 
 export const reindexWidgetsToVerticalListPositions = (

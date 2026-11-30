@@ -1,10 +1,11 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { type KeyboardEvent, useState } from 'react';
-import {
-  type AskQuestionAnswer,
-  type AskQuestionItem,
-  type AskQuestionToolResult,
-  type AskQuestionsToolResult,
+import type {
+  AskQuestionAnswer,
+  AskQuestionItem,
+  AskQuestionsToolResult,
+  AskQuestionToolResult,
 } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { IconButton, LightIconButton } from 'twenty-ui/components/input';
@@ -25,16 +26,7 @@ import {
   IconSquareNumber9,
 } from 'twenty-ui/icon';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
-
-import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
-import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
-import { AiChatComposerActionsRow } from '@/ai/components/internal/AiChatComposerActionsRow';
-import { AiChatQuestionOtherOption } from '@/ai/components/internal/AiChatQuestionOtherOption';
-import { useAnswerAgentChatToolCall } from '@/ai/hooks/useAnswerAgentChatToolCall';
-import { type AgentChatPendingQuestion } from '@/ai/types/AgentChatPendingQuestion';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import * as stylex from '@stylexjs/stylex';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
 import {
   backgroundTransparent,
   borderColor,
@@ -44,6 +36,13 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
+import { AiChatComposerActionsRow } from '@/ai/components/internal/AiChatComposerActionsRow';
+import { AiChatQuestionOtherOption } from '@/ai/components/internal/AiChatQuestionOtherOption';
+import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
+import { useAnswerAgentChatToolCall } from '@/ai/hooks/useAnswerAgentChatToolCall';
+import type { AgentChatPendingQuestion } from '@/ai/types/AgentChatPendingQuestion';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 
 const NUMBER_ICONS: IconComponent[] = [
   IconSquareNumber1,

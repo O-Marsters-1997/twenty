@@ -1,10 +1,9 @@
 import { render, screen, within } from '@testing-library/react';
-import { expect, it } from 'vitest';
-
 import { THEME_DARK } from '@ui/theme/constants/ThemeDark';
 import { THEME_LIGHT } from '@ui/theme/constants/ThemeLight';
 import { ThemeProvider } from '@ui/theme/ThemeProvider';
 import { useTheme } from '@ui/theme/useTheme';
+import { expect, it } from 'vitest';
 
 const SpacingReadout = () => {
   const theme = useTheme();

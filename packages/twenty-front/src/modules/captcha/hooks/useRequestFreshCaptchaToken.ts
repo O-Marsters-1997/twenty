@@ -1,12 +1,12 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
+import { assertIsDefinedOrThrow, isDefined } from 'twenty-shared/utils';
 import { captchaTokenState } from '@/captcha/states/captchaTokenState';
 import { isRequestingCaptchaTokenState } from '@/captcha/states/isRequestingCaptchaTokenState';
 import { isCaptchaRequiredForPath } from '@/captcha/utils/isCaptchaRequiredForPath';
 import { captchaState } from '@/client-config/states/captchaState';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { useCallback } from 'react';
-import { assertIsDefinedOrThrow, isDefined } from 'twenty-shared/utils';
 import { CaptchaDriverType } from '~/generated-metadata/graphql';
-import { useStore } from 'jotai';
 
 export const useRequestFreshCaptchaToken = () => {
   const store = useStore();

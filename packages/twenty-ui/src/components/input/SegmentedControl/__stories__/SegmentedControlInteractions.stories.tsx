@@ -1,15 +1,14 @@
 import { isFunction } from '@sniptt/guards';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { IconComment, IconHome } from '@ui/icon';
+import { Button } from '@ui/primitives/input/Button/Button';
+import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
+import { ComponentDecorator } from '@ui/testing';
 import { useState } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
-import { IconComment, IconHome } from '@ui/icon';
-import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
-import { Button } from '@ui/primitives/input/Button/Button';
-import { ComponentDecorator } from '@ui/testing';
-
 import { SegmentedControl } from '../SegmentedControl';
-import { type SegmentedControlProps } from '../types/SegmentedControlProps';
+import type { SegmentedControlProps } from '../types/SegmentedControlProps';
 
 const ControlledExample = (props: SegmentedControlProps<string>) => {
   const [appearance, setAppearance] = useState('system');

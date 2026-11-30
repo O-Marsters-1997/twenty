@@ -1,11 +1,11 @@
-import { type JSX } from 'react';
-import { PageHeader } from '@/ui/layout/page/components/PageHeader';
-import { layoutSize } from '@/ui/layout/constants/layout.stylex';
-import { Breadcrumb } from '@/ui/navigation/bread-crumb/components/Breadcrumb';
-import { type BreadcrumbProps } from '@/ui/navigation/bread-crumb/types/BreadcrumbProps';
-import { useIsMobile } from 'twenty-ui/utilities';
 import * as stylex from '@stylexjs/stylex';
+import type { JSX } from 'react';
 import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { layoutSize } from '@/ui/layout/constants/layout.stylex';
+import { PageHeader } from '@/ui/layout/page/components/PageHeader';
+import { Breadcrumb } from '@/ui/navigation/bread-crumb/components/Breadcrumb';
+import type { BreadcrumbProps } from '@/ui/navigation/bread-crumb/types/BreadcrumbProps';
 
 type FullScreenContainerProps = {
   children: JSX.Element | JSX.Element[];

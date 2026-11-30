@@ -1,18 +1,27 @@
+import {
+  addEdge,
+  type OnNodeDrag,
+  type OnReconnect,
+  ReactFlowProvider,
+  reconnectEdge as reconnectDiagramEdge,
+} from '@xyflow/react';
+import { useRef } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { flowComponentState } from '@/workflow/states/flowComponentState';
 import { useWorkflowWithCurrentVersion } from '@/workflow/hooks/useWorkflowWithCurrentVersion';
+import { flowComponentState } from '@/workflow/states/flowComponentState';
 import { workflowVisualizerWorkflowIdComponentState } from '@/workflow/states/workflowVisualizerWorkflowIdComponentState';
 import { WorkflowDiagramCanvasBase } from '@/workflow/workflow-diagram/components/WorkflowDiagramCanvasBase';
 import { WorkflowDiagramCanvasEditableEffect } from '@/workflow/workflow-diagram/components/WorkflowDiagramCanvasEditableEffect';
-import { useStartNodeCreation } from '@/workflow/workflow-diagram/hooks/useStartNodeCreation';
 import { useReconnectWorkflowEdge } from '@/workflow/workflow-diagram/hooks/useReconnectWorkflowEdge';
+import { useStartNodeCreation } from '@/workflow/workflow-diagram/hooks/useStartNodeCreation';
 import { workflowDiagramComponentState } from '@/workflow/workflow-diagram/states/workflowDiagramComponentState';
 import { workflowDiagramRightClickMenuPositionState } from '@/workflow/workflow-diagram/states/workflowDiagramRightClickMenuPositionState';
-import {
-  type WorkflowConnection,
-  type WorkflowDiagramEdge,
-  type WorkflowDiagramNode,
+import type {
+  WorkflowConnection,
+  WorkflowDiagramEdge,
+  WorkflowDiagramNode,
 } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 import { getWorkflowVersionStatusTagProps } from '@/workflow/workflow-diagram/utils/getWorkflowVersionStatusTagProps';
 import { WorkflowDiagramBlankEdge } from '@/workflow/workflow-diagram/workflow-edges/components/WorkflowDiagramBlankEdge';
@@ -25,15 +34,6 @@ import { useDeleteEdge } from '@/workflow/workflow-steps/hooks/useDeleteEdge';
 import { useUpdateStep } from '@/workflow/workflow-steps/hooks/useUpdateStep';
 import { prepareIfElseStepWithNewBranch } from '@/workflow/workflow-steps/workflow-actions/if-else-action/utils/prepareIfElseStepWithNewBranch';
 import { useUpdateWorkflowVersionTrigger } from '@/workflow/workflow-trigger/hooks/useUpdateWorkflowVersionTrigger';
-import {
-  addEdge,
-  ReactFlowProvider,
-  reconnectEdge as reconnectDiagramEdge,
-  type OnNodeDrag,
-  type OnReconnect,
-} from '@xyflow/react';
-import { useRef } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 export const WorkflowDiagramCanvasEditable = () => {
   const workflowVisualizerWorkflowId = useAtomComponentStateValue(
@@ -57,7 +57,6 @@ export const WorkflowDiagramCanvasEditable = () => {
   const { deleteEdge } = useDeleteEdge();
   const { reconnectEdge: persistReconnectedEdge } = useReconnectWorkflowEdge();
   // Queue UI and persistence so rollback starts from the last saved edge.
-  // oxlint-disable-next-line twenty/no-state-useref
   const reconnectionQueueRef = useRef<Promise<void>>(Promise.resolve());
 
   const { updateStep } = useUpdateStep();

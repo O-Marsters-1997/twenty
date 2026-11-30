@@ -5,15 +5,14 @@ import { useStore } from 'jotai';
 import { useCallback } from 'react';
 import { CrudOperationType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-
+import { useToast } from 'twenty-ui/components/feedback';
 import { commandMenuItemsDraftState } from '@/command-menu-item/edit/states/commandMenuItemsDraftState';
 import { RESET_COMMAND_MENU_ITEM } from '@/command-menu-item/graphql/mutations/resetCommandMenuItem';
 import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
 import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { useToast } from 'twenty-ui/components/feedback';
-import {
-  type ResetCommandMenuItemMutation,
-  type ResetCommandMenuItemMutationVariables,
+import type {
+  ResetCommandMenuItemMutation,
+  ResetCommandMenuItemMutationVariables,
 } from '~/generated-metadata/graphql';
 
 export const useResetCommandMenuItemToDefault = () => {

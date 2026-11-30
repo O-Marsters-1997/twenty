@@ -1,10 +1,10 @@
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
-import { type ToolUIPart } from 'ai';
+import type { ToolUIPart } from 'ai';
 
 import { AiChatToolCallApprovalStatusRenderer } from '@/ai/components/AiChatToolCallApprovalStatusRenderer';
-import { type ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
+import type { ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
 
 jest.mock('@/ai/components/ChatReferenceChip', () => ({
   ChatReferenceChip: ({ reference }: { reference: ChatReferenceMatch }) => (

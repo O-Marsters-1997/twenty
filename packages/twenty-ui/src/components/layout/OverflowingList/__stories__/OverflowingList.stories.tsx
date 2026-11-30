@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import { Section } from '@ui/components/layout/Section/Section';
 import { Text } from '@ui/primitives/typography/Text/Text';

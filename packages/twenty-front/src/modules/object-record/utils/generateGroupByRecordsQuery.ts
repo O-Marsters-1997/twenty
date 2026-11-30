@@ -1,12 +1,8 @@
 import { gql } from '@apollo/client';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { mapObjectMetadataToGraphQLQuery } from '@/object-metadata/utils/mapObjectMetadataToGraphQLQuery';
-import {
-  type ObjectPermissions,
-  type RecordGqlFields,
-} from 'twenty-shared/types';
+import type { ObjectPermissions, RecordGqlFields } from 'twenty-shared/types';
 import { capitalize } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { mapObjectMetadataToGraphQLQuery } from '@/object-metadata/utils/mapObjectMetadataToGraphQLQuery';
 
 export const generateGroupByRecordsQuery = ({
   objectMetadataItem,

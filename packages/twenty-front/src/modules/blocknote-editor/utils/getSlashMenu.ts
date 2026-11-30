@@ -1,8 +1,4 @@
 import { getDefaultReactSlashMenuItems } from '@blocknote/react';
-
-import { type SuggestionItem } from '@/blocknote-editor/types/SuggestionMenuItems';
-
-import { type BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
 import {
   IconBlockquote,
   IconCode,
@@ -26,6 +22,9 @@ import {
   IconTable,
   IconVideo,
 } from 'twenty-ui/icon';
+
+import type { BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
+import type { SuggestionItem } from '@/blocknote-editor/types/SuggestionMenuItems';
 
 const Icons: Record<string, IconComponent> = {
   'Heading 1': IconH1,

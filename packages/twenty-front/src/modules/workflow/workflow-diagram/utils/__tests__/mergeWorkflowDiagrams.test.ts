@@ -1,4 +1,4 @@
-import { type WorkflowDiagram } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
+import type { WorkflowDiagram } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 import { mergeWorkflowDiagrams } from '@/workflow/workflow-diagram/utils/mergeWorkflowDiagrams';
 
 it('Preserves the properties defined in the previous version but not in the next one', () => {
@@ -38,8 +38,9 @@ it('Preserves the properties defined in the previous version but not in the next
     edges: [],
   };
 
-  expect(mergeWorkflowDiagrams(previousDiagram, nextDiagram))
-    .toMatchInlineSnapshot(`
+  expect(
+    mergeWorkflowDiagrams(previousDiagram, nextDiagram),
+  ).toMatchInlineSnapshot(`
 {
   "edges": [],
   "nodes": [
@@ -103,8 +104,9 @@ it('Replaces duplicated properties with the next value', () => {
     edges: [],
   };
 
-  expect(mergeWorkflowDiagrams(previousDiagram, nextDiagram))
-    .toMatchInlineSnapshot(`
+  expect(
+    mergeWorkflowDiagrams(previousDiagram, nextDiagram),
+  ).toMatchInlineSnapshot(`
 {
   "edges": [],
   "nodes": [

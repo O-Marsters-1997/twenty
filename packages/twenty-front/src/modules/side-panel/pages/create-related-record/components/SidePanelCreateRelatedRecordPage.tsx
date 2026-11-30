@@ -1,6 +1,8 @@
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
-import { type RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
+import { t } from '@lingui/core/macro';
+import { isDefined } from 'twenty-shared/utils';
 import { useRelatedRecordActions } from '@/activities/hooks/useRelatedRecordActions';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
 import { CommandMenuItem } from '@/command-menu/components/CommandMenuItem';
 import { SidePanelGroup } from '@/side-panel/components/SidePanelGroup';
 import { SidePanelList } from '@/side-panel/components/SidePanelList';
@@ -8,8 +10,6 @@ import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 import { createRelatedRecordTargetComponentState } from '@/side-panel/pages/create-related-record/states/createRelatedRecordTargetComponentState';
 import { SelectableListItem } from '@/ui/layout/selectable-list/components/SelectableListItem';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { t } from '@lingui/core/macro';
-import { isDefined } from 'twenty-shared/utils';
 
 type SidePanelCreateRelatedRecordActionListProps = {
   actionBindings: RelatedRecordActionBinding[];

@@ -1,4 +1,4 @@
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 import { convertBulkTextToOptions } from '@/settings/data-model/fields/forms/select/utils/convertBulkTextToOptions';
 
 describe('convertBulkTextToOptions', () => {

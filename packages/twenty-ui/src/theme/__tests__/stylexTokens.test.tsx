@@ -2,8 +2,8 @@ import { isString } from '@sniptt/guards';
 import { render, screen } from '@testing-library/react';
 
 import { StylexTokenSample } from '@ui/theme/__stories__/StylexTokenSample';
-import * as tokens from '@ui/theme/tokens.stylex';
 import { themeCssVariables } from '@ui/theme/themeCssVariables';
+import * as tokens from '@ui/theme/tokens.stylex';
 
 const collectVarNames = (node: unknown): string[] =>
   isString(node)

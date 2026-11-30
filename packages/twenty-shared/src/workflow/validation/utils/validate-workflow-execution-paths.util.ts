@@ -1,11 +1,11 @@
 import { isDefined } from '@/utils/validation/isDefined';
 import { WorkflowActionType } from '@/workflow/types/WorkflowActionType';
 import { isIteratorStepInput } from '@/workflow/validation/guards/isIteratorStepInput';
-import {
-  type ValidatableWorkflow,
-  type WorkflowValidationIssue,
+import type {
+  ValidatableWorkflow,
+  WorkflowValidationIssue,
 } from '@/workflow/validation/types/WorkflowValidation';
-import { type WorkflowGraph } from '@/workflow/validation/utils/build-workflow-graph.util';
+import type { WorkflowGraph } from '@/workflow/validation/utils/build-workflow-graph.util';
 
 export const validateWorkflowExecutionPaths = ({
   workflow,

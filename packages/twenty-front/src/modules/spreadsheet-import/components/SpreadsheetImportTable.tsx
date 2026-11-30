@@ -1,11 +1,11 @@
 import * as stylex from '@stylexjs/stylex';
-import { type Key } from 'react';
-import { type SpreadsheetImportTableProps } from '@/spreadsheet-import/types/SpreadsheetImportTableProps';
+import type { Key } from 'react';
 import { DataGrid } from 'react-data-grid';
+import type { SpreadsheetImportTableProps } from '@/spreadsheet-import/types/SpreadsheetImportTableProps';
 import 'react-data-grid/lib/styles.css';
 import '~/third-party-styles/react-data-grid.css';
-import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
 import { useThemeColorScheme } from 'twenty-ui/theme';
+import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
 
 export const SpreadsheetImportTable = <TData, TRowKey extends Key = Key>({
   className,

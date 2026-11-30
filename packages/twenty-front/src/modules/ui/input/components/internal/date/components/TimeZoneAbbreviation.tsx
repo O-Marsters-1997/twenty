@@ -1,9 +1,9 @@
+import { isNonEmptyString, isString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { Temporal } from 'temporal-polyfill';
+import { fontColor, fontSize } from 'twenty-ui/theme/tokens.stylex';
 import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
 import { getTimezoneAbbreviationForZonedDateTime } from '@/ui/input/components/internal/date/utils/getTimeZoneAbbreviationForZonedDateTime';
-import { isNonEmptyString, isString } from '@sniptt/guards';
-import { Temporal } from 'temporal-polyfill';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, fontSize } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   timezoneAbbreviation: {

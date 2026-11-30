@@ -1,5 +1,5 @@
-import { isFieldActorValue } from '@/object-record/record-field/ui/types/guards/isFieldActorValue';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
+import { isFieldActorValue } from '@/object-record/record-field/ui/types/guards/isFieldActorValue';
 
 describe('isFieldActorValue', () => {
   it('accepts MANUAL actors whose context.provider is null (GraphQL ActorContext shape)', () => {

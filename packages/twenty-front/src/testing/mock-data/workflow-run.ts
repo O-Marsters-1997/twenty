@@ -1,7 +1,7 @@
-// oxlint-disable-next-line typescript/ban-ts-comment
-// @ts-ignore
-import { type WorkflowRun } from '@/workflow/types/Workflow';
+// @ts-expect-error
+
 import { StepStatus } from 'twenty-shared/workflow';
+import type { WorkflowRun } from '@/workflow/types/Workflow';
 
 export const oneSucceededWorkflowRunQueryResult = {
   workflowRun: {

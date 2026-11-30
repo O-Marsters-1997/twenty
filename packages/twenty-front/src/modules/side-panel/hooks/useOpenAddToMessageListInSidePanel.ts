@@ -2,8 +2,8 @@ import { t } from '@lingui/core/macro';
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
 import {
-  SidePanelPages,
   type RecordGqlOperationFilter,
+  SidePanelPages,
 } from 'twenty-shared/types';
 import { IconUserPlus } from 'twenty-ui/icon';
 import { v4 } from 'uuid';

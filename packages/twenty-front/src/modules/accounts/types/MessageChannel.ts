@@ -1,11 +1,11 @@
-import {
-  type MessageChannelType,
-  type MessageChannelContactAutoCreationPolicy,
-  type MessageChannelSyncStage,
-  type MessageChannelSyncStatus,
-  type MessageFolderImportPolicy,
+import type {
+  MessageChannelContactAutoCreationPolicy,
+  MessageChannelSyncStage,
+  MessageChannelSyncStatus,
+  MessageChannelType,
+  MessageFolderImportPolicy,
 } from 'twenty-shared/types';
-import { type MessageChannelVisibility } from '~/generated-metadata/graphql';
+import type { MessageChannelVisibility } from '~/generated-metadata/graphql';
 
 export type MessageChannel = {
   id: string;

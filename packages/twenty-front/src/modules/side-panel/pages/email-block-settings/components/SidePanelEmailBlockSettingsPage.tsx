@@ -1,10 +1,10 @@
 import { useLingui } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 import {
-  TIPTAP_NODE_TYPES,
   isDefined,
   resolveCanvasTheme,
+  TIPTAP_NODE_TYPES,
 } from 'twenty-shared/utils';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconTrash } from 'twenty-ui/icon';
@@ -18,17 +18,17 @@ import {
 import { activeEmailEditorState } from '@/activities/emails/states/activeEmailEditorState';
 import { ADVANCED_TEXT_EDITOR_BLOCK_CATALOG } from '@/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog';
 import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
-import { type AdvancedTextEditorBlockSetting } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
+import type { AdvancedTextEditorBlockSetting } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 import { getBlockSelectionTarget } from '@/advanced-text-editor/utils/getBlockSelectionTarget';
 import { getBlockStyle } from '@/advanced-text-editor/utils/getBlockStyle';
+import { useSidePanelHistory } from '@/side-panel/hooks/useSidePanelHistory';
 import { EmailBlockSettingsFieldInput } from '@/side-panel/pages/email-block-settings/components/EmailBlockSettingsFieldInput';
 import {
-  EmailBoxSidesInput,
   type CssBoxSides,
+  EmailBoxSidesInput,
 } from '@/side-panel/pages/email-block-settings/components/EmailBoxSidesInput';
 import { EmailSidePanelHint } from '@/side-panel/pages/email-block-settings/components/EmailSidePanelHint';
 import { getEffectiveSectionStyleValue } from '@/side-panel/pages/email-block-settings/utils/getEffectiveSectionStyleValue';
-import { useSidePanelHistory } from '@/side-panel/hooks/useSidePanelHistory';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({

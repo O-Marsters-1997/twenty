@@ -1,8 +1,8 @@
-import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
-import { DateAggregateOperations } from '@/object-record/record-table/constants/DateAggregateOperations';
-import { type ExtendedAggregateOperations } from '@/object-record/record-table/types/ExtendedAggregateOperations';
 import { msg } from '@lingui/core/macro';
 import { CustomError } from 'twenty-shared/utils';
+import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
+import { DateAggregateOperations } from '@/object-record/record-table/constants/DateAggregateOperations';
+import type { ExtendedAggregateOperations } from '@/object-record/record-table/types/ExtendedAggregateOperations';
 
 export const getAggregateOperationShortLabel = (
   operation: ExtendedAggregateOperations,

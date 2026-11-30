@@ -1,4 +1,4 @@
-import { type BaseOutputSchemaV2 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
+import type { BaseOutputSchemaV2 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
 
 import { getVariablePathSuggestions } from '../get-variable-path-suggestions.util';
 

@@ -1,8 +1,8 @@
-import { FullScreenContainer } from '@/ui/layout/fullscreen/components/FullScreenContainer';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { ComponentDecorator } from 'twenty-ui/testing';
-import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import * as stylex from '@stylexjs/stylex';
+import { ComponentDecorator } from 'twenty-ui/testing';
+import { FullScreenContainer } from '@/ui/layout/fullscreen/components/FullScreenContainer';
+import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
 
 const meta: Meta<typeof FullScreenContainer> = {
   title: 'UI/Layout/FullScreenContainer',

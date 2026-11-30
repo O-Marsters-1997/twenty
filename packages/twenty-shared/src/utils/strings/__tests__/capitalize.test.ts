@@ -1,4 +1,5 @@
 import { capitalize } from '@/utils/strings/capitalize';
+
 describe('capitalize', () => {
   it('should capitalize a string', () => {
     expect(capitalize('test')).toBe('Test');

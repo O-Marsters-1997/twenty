@@ -1,6 +1,6 @@
-import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { type RecordGqlOperationSignatureFactory } from '@/object-record/graphql/types/RecordGqlOperationSignatureFactory';
 import { QUERY_MAX_RECORDS } from 'twenty-shared/constants';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
+import type { RecordGqlOperationSignatureFactory } from '@/object-record/graphql/types/RecordGqlOperationSignatureFactory';
 
 type FetchAllThreadMessagesOperationSignatureFactory = {
   messageThreadId: string | null;

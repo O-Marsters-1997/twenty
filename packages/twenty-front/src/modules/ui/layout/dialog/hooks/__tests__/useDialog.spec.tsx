@@ -1,6 +1,6 @@
 import { renderHook } from '@testing-library/react';
 import { createStore, Provider } from 'jotai';
-import { type ReactNode, act } from 'react';
+import { act, type ReactNode } from 'react';
 
 import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { isDialogOpenedComponentState } from '@/ui/layout/dialog/states/isDialogOpenedComponentState';

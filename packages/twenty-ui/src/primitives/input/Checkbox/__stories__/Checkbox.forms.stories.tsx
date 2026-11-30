@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Checkbox } from '@ui/primitives/input/Checkbox/Checkbox';
 import { Field } from '@ui/primitives/input/Field/Field';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 const meta: Meta<typeof Checkbox> = {
   title: 'UI/Input/Checkbox/Forms',
@@ -172,7 +171,6 @@ const ClickableRowExample = ({
     onCheckedChange(value);
   };
   return (
-    // oxlint-disable-next-line jsx-a11y/click-events-have-key-events
     <div
       onClick={() => select(!checked)}
       role="group"

@@ -1,4 +1,4 @@
-import { type MessageFolder } from '@/accounts/types/MessageFolder';
+import type { MessageFolder } from '@/accounts/types/MessageFolder';
 
 export const computeToggleAllFoldersState = (folders: MessageFolder[]) => {
   const allSynced =

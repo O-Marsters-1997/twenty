@@ -1,6 +1,6 @@
-import { type AiModelTier } from 'twenty-shared/ai';
+import type { AiModelTier } from 'twenty-shared/ai';
 
-import { type ClientAiModelConfig } from '~/generated-metadata/graphql';
+import type { ClientAiModelConfig } from '~/generated-metadata/graphql';
 
 export type ResolvedAiModelTier = {
   tier: AiModelTier;

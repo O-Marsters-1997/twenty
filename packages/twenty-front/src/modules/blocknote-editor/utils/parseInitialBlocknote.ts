@@ -6,15 +6,13 @@ export const parseInitialBlocknote = (
   logContext?: string,
 ): PartialBlock[] | undefined => {
   if (isNonEmptyString(blocknote) && blocknote !== '{}') {
-    let parsedBody: PartialBlock[] | undefined = undefined;
+    let parsedBody: PartialBlock[] | undefined;
 
     // TODO: Remove this once we have removed the old rich text
     try {
       parsedBody = JSON.parse(blocknote);
     } catch {
-      // oxlint-disable-next-line no-console
       console.warn(logContext ?? `Failed to parse blocknote body`);
-      // oxlint-disable-next-line no-console
       console.warn(blocknote);
     }
 

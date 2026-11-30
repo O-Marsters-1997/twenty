@@ -1,4 +1,4 @@
-import { type CrowdinContext } from '../types/crowdin-context.type';
+import type { CrowdinContext } from '../types/crowdin-context.type';
 import { crowdinRequest } from './crowdin-request.util';
 
 const PAGE_SIZE = 500;

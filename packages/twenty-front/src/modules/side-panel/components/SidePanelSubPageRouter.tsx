@@ -1,9 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
+import React, { type ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { SIDE_PANEL_SUB_PAGES_CONFIG } from '@/side-panel/constants/SidePanelSubPagesConfig';
 import { useSidePanelSubPageHistory } from '@/side-panel/hooks/useSidePanelSubPageHistory';
 import { SidePanelSubPageNavigationHeader } from '@/side-panel/pages/common/components/SidePanelSubPageNavigationHeader';
-import React, { type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   subPageContainer: {

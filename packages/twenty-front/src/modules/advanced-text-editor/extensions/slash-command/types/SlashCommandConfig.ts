@@ -1,6 +1,6 @@
-import { type MessageDescriptor } from '@lingui/core';
-import { type Editor, type Range } from '@tiptap/core';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { MessageDescriptor } from '@lingui/core';
+import type { Editor, Range } from '@tiptap/core';
+import type { IconComponent } from 'twenty-ui/icon';
 
 export type SlashCommandConfig = {
   id: string;

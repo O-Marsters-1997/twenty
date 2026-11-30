@@ -1,10 +1,10 @@
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { SettingsSecurityEditableProfileFields } from '@/settings/security/components/SettingsSecurityEditableProfileFields';
-import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { graphql, HttpResponse } from 'msw';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { SettingsSecurityEditableProfileFields } from '@/settings/security/components/SettingsSecurityEditableProfileFields';
+import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
 import { mockedUserData } from '~/testing/mock-data/users';
 

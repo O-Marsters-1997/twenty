@@ -1,5 +1,5 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { type TabPresentation } from '@/page-layout/types/TabPresentation';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { TabPresentation } from '@/page-layout/types/TabPresentation';
 import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';
 
 type GetTabPresentationParams = {

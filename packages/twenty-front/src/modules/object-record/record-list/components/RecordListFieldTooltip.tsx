@@ -1,10 +1,10 @@
-import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
-import { TooltipTextContent } from '@/ui/layout/tooltip/components/TooltipTextContent';
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { useIcons } from 'twenty-ui/icon';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
+import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
+import { TooltipTextContent } from '@/ui/layout/tooltip/components/TooltipTextContent';
 
 const styles = stylex.create({
   positioner: {

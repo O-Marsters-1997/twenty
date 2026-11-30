@@ -1,4 +1,4 @@
-import { type AgentResponseSchema } from 'twenty-shared/ai';
+import type { AgentResponseSchema } from 'twenty-shared/ai';
 import { AGENT_TRIGGER_LIMITS } from 'twenty-shared/application';
 import { z } from 'zod';
 import { coreAgentTriggerSchema } from '@/object-core/agents/validation-schemas/coreAgentTriggerSchema';

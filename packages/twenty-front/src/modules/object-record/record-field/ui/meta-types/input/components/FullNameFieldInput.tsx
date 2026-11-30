@@ -1,15 +1,14 @@
+import { useContext } from 'react';
+import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
 import { useFullNameField } from '@/object-record/record-field/ui/meta-types/hooks/useFullNameField';
-import { type FieldDoubleText } from '@/object-record/record-field/ui/types/FieldDoubleText';
-import { DoubleTextInput } from '@/ui/field/input/components/DoubleTextInput';
 
 import { FIRST_NAME_PLACEHOLDER_WITH_SPECIAL_CHARACTER_TO_AVOID_PASSWORD_MANAGERS } from '@/object-record/record-field/ui/meta-types/input/constants/FirstNamePlaceholder';
 import { LAST_NAME_PLACEHOLDER_WITH_SPECIAL_CHARACTER_TO_AVOID_PASSWORD_MANAGERS } from '@/object-record/record-field/ui/meta-types/input/constants/LastNamePlaceholder';
 import { isDoubleTextFieldEmpty } from '@/object-record/record-field/ui/meta-types/input/utils/isDoubleTextFieldEmpty';
 import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
-
-import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
+import type { FieldDoubleText } from '@/object-record/record-field/ui/types/FieldDoubleText';
+import { DoubleTextInput } from '@/ui/field/input/components/DoubleTextInput';
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
-import { useContext } from 'react';
 
 export const FullNameFieldInput = () => {
   const { draftValue, setDraftValue } = useFullNameField();

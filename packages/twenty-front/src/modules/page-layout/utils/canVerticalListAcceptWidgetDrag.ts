@@ -1,7 +1,7 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { type PageLayoutWidgetDndData } from '@/page-layout/types/PageLayoutWidgetDndData';
+import type { Draggable } from '@dnd-kit/abstract';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidgetDndData } from '@/page-layout/types/PageLayoutWidgetDndData';
 import { canVerticalListAcceptWidget } from '@/page-layout/utils/canVerticalListAcceptWidget';
-import { type Draggable } from '@dnd-kit/abstract';
 
 type CanVerticalListAcceptWidgetDragParams = {
   destinationWidgets: PageLayoutWidget[];

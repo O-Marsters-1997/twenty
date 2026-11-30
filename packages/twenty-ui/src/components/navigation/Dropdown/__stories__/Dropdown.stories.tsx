@@ -1,9 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconArchive, IconCopy, IconDownload } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ComponentDecorator } from '@ui/testing';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 import { Dropdown } from '../Dropdown';
 import { DropdownContextMenuExample } from './DropdownContextMenuExample';

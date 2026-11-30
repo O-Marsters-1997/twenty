@@ -1,7 +1,6 @@
 import { cleanup, render, screen } from '@testing-library/react';
-import { afterEach, expect, it } from 'vitest';
-
 import { Skeleton } from '@ui/primitives/feedback';
+import { afterEach, expect, it } from 'vitest';
 
 afterEach(cleanup);
 

@@ -1,11 +1,11 @@
-import { useWorkflowEditorMutationErrorHandler } from '@/workflow/hooks/useWorkflowEditorMutationErrorHandler';
+import { useMutation } from '@apollo/client/react';
+import { isDefined } from 'twenty-shared/utils';
 import { invalidateCoreWorkflowVersions } from '@/object-core/workflows/versions/utils/invalidateCoreWorkflowVersions';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
+import { useWorkflowEditorMutationErrorHandler } from '@/workflow/hooks/useWorkflowEditorMutationErrorHandler';
 import { flowComponentState } from '@/workflow/states/flowComponentState';
 import { useStepsOutputSchema } from '@/workflow/workflow-variables/hooks/useStepsOutputSchema';
-import { useMutation } from '@apollo/client/react';
-import { isDefined } from 'twenty-shared/utils';
 import {
   UpdateCoreWorkflowVersionStepDocument,
   type UpdateCoreWorkflowVersionStepInput,

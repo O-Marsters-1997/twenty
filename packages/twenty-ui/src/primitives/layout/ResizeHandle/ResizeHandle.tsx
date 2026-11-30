@@ -3,11 +3,10 @@ import { useRender } from '@base-ui/react/use-render';
 import { clamp } from '@base-ui/utils/clamp';
 import { useControlled } from '@base-ui/utils/useControlled';
 import * as stylex from '@stylexjs/stylex';
-import { useState } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useState } from 'react';
 
 import { focusStyles } from '../../../styles/focus.stylex';
 import {
@@ -22,7 +21,7 @@ import { RESIZE_HANDLE_DEFAULTS } from './internal/ResizeHandleDefaults.constant
 import { RESIZE_HANDLE_EDGES } from './internal/ResizeHandleEdges.constant';
 import { useResizeHandleInteraction } from './internal/useResizeHandleInteraction';
 import { resizeHandleMarker } from './ResizeHandle.stylex';
-import { type ResizeHandleProps } from './types/ResizeHandleProps';
+import type { ResizeHandleProps } from './types/ResizeHandleProps';
 
 export const ResizeHandle = ({
   axis: requestedAxis = 'y',

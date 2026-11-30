@@ -1,7 +1,7 @@
-import { useJsonTreeContextOrThrow } from '@ui/components/data-display/JsonTree/internal/hooks/useJsonTreeContextOrThrow';
-import { type JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
-import { isDefined } from '@ui/utilities/utils/isDefined';
 import * as stylex from '@stylexjs/stylex';
+import { useJsonTreeContextOrThrow } from '@ui/components/data-display/JsonTree/internal/hooks/useJsonTreeContextOrThrow';
+import type { JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
+import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import { focusStyles } from '../../../../styles/focus.stylex';
 import { color, fontColor } from '../../../../theme/tokens.stylex';

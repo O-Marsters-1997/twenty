@@ -6,7 +6,7 @@ import {
   createSettingsRouteObjects,
   SettingsRouteOutlet,
 } from '@/app/components/SettingsRoutes';
-import { type WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
+import type { WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
 import { RecordIndexSkeletonLoader } from '@/object-record/record-index/components/RecordIndexSkeletonLoader';
 
 const AgentCoreIndexPage = lazy(() =>

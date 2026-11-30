@@ -1,5 +1,5 @@
-import { type ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
 import { assertUnreachable } from 'twenty-shared/utils';
+import type { ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
 
 export const getChatReferenceIdentitySegment = (
   identity: ChatReferenceIdentity,

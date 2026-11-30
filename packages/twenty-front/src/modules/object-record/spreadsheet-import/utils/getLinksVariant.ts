@@ -1,9 +1,9 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import {
   type FieldLinksVariant,
   type FieldMetadataSettings,
   FieldMetadataType,
 } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 
 export const getLinksVariant = (
   field: Pick<FieldMetadataItem, 'type' | 'settings'>,

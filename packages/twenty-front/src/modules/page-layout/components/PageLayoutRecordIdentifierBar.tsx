@@ -1,21 +1,21 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { IconButton } from 'twenty-ui/components/input';
+import { IconPinned } from 'twenty-ui/icon';
+import { media } from 'twenty-ui/theme/constants.stylex';
+import {
+  background,
+  borderColor,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { RecordIdentifierBarCreatedAt } from '@/object-record/record-show/components/RecordIdentifierBarCreatedAt';
 import { RecordIdentifierBarTitle } from '@/object-record/record-show/components/RecordIdentifierBarTitle';
 import { useOpenPageLayoutTabSettings } from '@/page-layout/hooks/useOpenPageLayoutTabSettings';
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
-import { type TargetRecordIdentifier } from '@/ui/layout/contexts/TargetRecordIdentifier';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { TargetRecordIdentifier } from '@/ui/layout/contexts/TargetRecordIdentifier';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import { useLingui } from '@lingui/react/macro';
-import { type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { IconPinned } from 'twenty-ui/icon';
-import { IconButton } from 'twenty-ui/components/input';
-import * as stylex from '@stylexjs/stylex';
-import {
-  spacing,
-  background,
-  borderColor,
-} from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
 
 const styles = stylex.create({
   bar: {

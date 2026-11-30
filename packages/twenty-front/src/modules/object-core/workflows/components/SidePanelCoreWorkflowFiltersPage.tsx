@@ -1,11 +1,11 @@
+import * as stylex from '@stylexjs/stylex';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { CoreWorkflowFiltersBuilder } from '@/object-core/workflows/components/CoreWorkflowFiltersBuilder';
 import {
   CORE_WORKFLOWS_FILTER_INSTANCE_ID,
   coreWorkflowsFilterSettingsState,
 } from '@/object-core/workflows/states/coreWorkflowsFilterSettingsState';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   pageContainer: {

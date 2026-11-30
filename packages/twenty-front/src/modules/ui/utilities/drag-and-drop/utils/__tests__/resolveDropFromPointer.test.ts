@@ -1,7 +1,7 @@
 import { SortableDroppable } from '@dnd-kit/dom/sortable';
 
-import { type DragDropItemData } from '@/ui/utilities/drag-and-drop/types/DragDropItemData';
-import { type DragDropProviderDropTarget } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDropTarget';
+import type { DragDropItemData } from '@/ui/utilities/drag-and-drop/types/DragDropItemData';
+import type { DragDropProviderDropTarget } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDropTarget';
 import { resolveDropFromPointer } from '@/ui/utilities/drag-and-drop/utils/resolveDropFromPointer';
 
 type DropTarget = DragDropProviderDropTarget<DragDropItemData>;

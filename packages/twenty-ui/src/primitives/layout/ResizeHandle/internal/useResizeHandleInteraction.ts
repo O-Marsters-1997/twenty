@@ -1,10 +1,9 @@
 import { useDirection } from '@base-ui/react/direction-provider';
 import { clamp } from '@base-ui/utils/clamp';
-import { type KeyboardEvent } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { KeyboardEvent } from 'react';
 
-import { type ResizeHandleProps } from '../types/ResizeHandleProps';
+import type { ResizeHandleProps } from '../types/ResizeHandleProps';
 
 import { useResizeHandlePointerInteraction } from './useResizeHandlePointerInteraction';
 

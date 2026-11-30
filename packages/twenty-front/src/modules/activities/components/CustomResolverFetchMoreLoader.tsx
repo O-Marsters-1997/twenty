@@ -1,6 +1,6 @@
 import { t } from '@lingui/core/macro';
-import { useInView } from 'react-intersection-observer';
 import * as stylex from '@stylexjs/stylex';
+import { useInView } from 'react-intersection-observer';
 import { grayScale, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type CustomResolverFetchMoreLoaderProps = {

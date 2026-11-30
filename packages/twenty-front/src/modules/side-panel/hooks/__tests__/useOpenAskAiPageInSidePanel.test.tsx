@@ -1,14 +1,13 @@
 import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
-
+import type { ReactNode } from 'react';
+import { SidePanelPages } from 'twenty-shared/types';
+import { IconSparkles } from 'twenty-ui/icon';
 import { agentChatUISessionStartTimeState } from '@/ai/states/agentChatUISessionStartTimeState';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { useOpenAskAiPageInSidePanel } from '@/side-panel/hooks/useOpenAskAiPageInSidePanel';
 import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { SidePanelPages } from 'twenty-shared/types';
-import { IconSparkles } from 'twenty-ui/icon';
 
 const navigateSidePanelMenuMock = jest.fn();
 

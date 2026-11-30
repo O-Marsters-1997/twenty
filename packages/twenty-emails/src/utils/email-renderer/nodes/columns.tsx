@@ -1,6 +1,6 @@
-import { Column, Row } from 'react-email';
-import { type JSONContent } from '@tiptap/core';
+import type { JSONContent } from '@tiptap/core';
 import { Fragment, type ReactNode } from 'react';
+import { Column, Row } from 'react-email';
 import { mappedNodeContent } from 'src/utils/email-renderer/renderers/render-node';
 import { blockStyle } from 'src/utils/email-renderer/utils/block-style';
 import {

@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 
 export type RecordInlineCellContextProps = {
   readonly?: boolean;

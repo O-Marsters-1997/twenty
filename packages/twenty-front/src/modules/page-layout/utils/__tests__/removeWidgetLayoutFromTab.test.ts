@@ -1,4 +1,4 @@
-import { type TabLayouts } from '@/page-layout/types/TabLayouts';
+import type { TabLayouts } from '@/page-layout/types/TabLayouts';
 import { removeWidgetLayoutFromTab } from '@/page-layout/utils/removeWidgetLayoutFromTab';
 
 describe('removeWidgetLayoutFromTab', () => {

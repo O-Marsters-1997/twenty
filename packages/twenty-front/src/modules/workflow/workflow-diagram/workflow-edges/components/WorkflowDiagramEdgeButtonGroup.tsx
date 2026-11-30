@@ -1,6 +1,6 @@
 import { useLingui } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { ButtonGroup } from 'twenty-ui/primitives/input';
 import { color } from 'twenty-ui/theme/tokens.stylex';
 

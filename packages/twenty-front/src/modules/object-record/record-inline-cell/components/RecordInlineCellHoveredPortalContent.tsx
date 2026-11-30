@@ -1,6 +1,6 @@
-import { RecordInlineCellHoveredPortal } from '@/object-record/record-inline-cell/components/RecordInlineCellHoveredPortal';
 import * as stylex from '@stylexjs/stylex';
 import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { RecordInlineCellHoveredPortal } from '@/object-record/record-inline-cell/components/RecordInlineCellHoveredPortal';
 
 const styles = stylex.create({
   inlineCellBaseContainer: {

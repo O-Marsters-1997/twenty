@@ -1,6 +1,6 @@
 import { Dropdown } from 'twenty-ui/components/navigation';
 
-import { type SettingsUnsubscribersFilterOption } from '@/settings/unsubscribers/components/filter-dropdown/types/SettingsUnsubscribersFilterOption';
+import type { SettingsUnsubscribersFilterOption } from '@/settings/unsubscribers/components/filter-dropdown/types/SettingsUnsubscribersFilterOption';
 
 type SettingsUnsubscribersFilterOptionsContentProps = {
   title: string;

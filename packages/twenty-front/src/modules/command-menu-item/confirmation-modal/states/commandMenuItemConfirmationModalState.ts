@@ -1,8 +1,8 @@
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
-import { type ConfirmationModalCaller } from 'twenty-shared/types';
+import type { ConfirmationModalCaller } from 'twenty-shared/types';
+import type { ButtonColor } from 'twenty-ui/primitives/input';
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
-import { type ButtonColor } from 'twenty-ui/primitives/input';
 
 export type CommandMenuItemConfirmationModalLinkButton = {
   title: string;

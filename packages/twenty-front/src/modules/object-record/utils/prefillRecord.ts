@@ -1,15 +1,14 @@
 import { isUndefined } from '@sniptt/guards';
-
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRelationField';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { generateEmptyFieldValue } from '@/object-record/utils/generateEmptyFieldValue';
 import {
   computeMorphRelationGqlFieldName,
   computeRelationGqlFieldJoinColumnName,
   isDefined,
 } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRelationField';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import { generateEmptyFieldValue } from '@/object-record/utils/generateEmptyFieldValue';
 import { FieldMetadataType, RelationType } from '~/generated-metadata/graphql';
 
 type PrefillRecordArgs = {
@@ -22,7 +21,7 @@ export const prefillRecord = <T extends ObjectRecord>({
 }: PrefillRecordArgs) => {
   return Object.fromEntries(
     objectMetadataItem.fields
-      .map((fieldMetadataItem) => {
+      .flatMap((fieldMetadataItem) => {
         const inputValue = input[fieldMetadataItem.name];
         const fieldValue = isUndefined(inputValue)
           ? generateEmptyFieldValue({ fieldMetadataItem })
@@ -69,7 +68,6 @@ export const prefillRecord = <T extends ObjectRecord>({
 
         return [[fieldMetadataItem.name, fieldValue]];
       })
-      .flat()
       .filter(isDefined),
   ) as T;
 };

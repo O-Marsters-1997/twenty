@@ -1,12 +1,12 @@
+import * as stylex from '@stylexjs/stylex';
+import type React from 'react';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
 import { AnimatedEaseIn } from '@/auth/components/internal/AnimatedEaseIn/AnimatedEaseIn';
-import React from 'react';
 
 type TitleProps = React.PropsWithChildren & {
   animate?: boolean;

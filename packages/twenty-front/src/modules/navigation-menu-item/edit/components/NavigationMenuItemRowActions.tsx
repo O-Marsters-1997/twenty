@@ -1,10 +1,10 @@
-import { rowMarker } from './NavigationMenuItemRow.stylex';
 import { useLingui } from '@lingui/react/macro';
-import { type ReactNode } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconDotsVertical } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { rowMarker } from './NavigationMenuItemRow.stylex';
 
 const styles = stylex.create({
   actions: {

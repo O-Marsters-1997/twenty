@@ -1,9 +1,6 @@
-import { type Autocomplete as AutocompletePrimitive } from '@base-ui/react/autocomplete';
+import type { Autocomplete as AutocompletePrimitive } from '@base-ui/react/autocomplete';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { createRef, useState } from 'react';
-import { expectTypeOf, vi } from 'vitest';
-
 import {
   Autocomplete,
   type AutocompleteRootChangeEventDetails,
@@ -12,6 +9,8 @@ import {
 } from '@ui/primitives/input';
 import { DirectionProvider } from '@ui/primitives/layout';
 import { ThemeProvider } from '@ui/theme';
+import { createRef, useState } from 'react';
+import { expectTypeOf, vi } from 'vitest';
 
 const FRUITS = ['Apple', 'Banana', 'Cherry'];
 const FruitSearch = (props: Omit<AutocompleteRootProps<string>, 'items'>) => (

@@ -1,15 +1,14 @@
 import { isFunction, isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { type CSSProperties } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { CSSProperties } from 'react';
 
 import { getProgressIndicatorPercentage } from '../Progress/internal/getProgressIndicatorPercentage';
 import { Progress } from '../Progress/Progress';
 
 import { progressBarStyles } from './ProgressBar.stylex';
-import { type ProgressBarProps } from './types/ProgressBarProps';
+import type { ProgressBarProps } from './types/ProgressBarProps';
 
 export const ProgressBar = ({
   size = 'md',

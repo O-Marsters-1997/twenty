@@ -1,5 +1,5 @@
 import { isDefined } from '../../src/utilities/utils/isDefined';
-import { type PublicExportInventory } from '../types/PublicExportInventory';
+import type { PublicExportInventory } from '../types/PublicExportInventory';
 
 export const getPublicExportErrors = ({
   actual,

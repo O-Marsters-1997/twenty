@@ -1,8 +1,8 @@
-import { type Ref } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { Ref } from 'react';
 import { createPortal } from 'react-dom';
 import { type IconComponent, IconPlus } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   blur,
   borderRadius,

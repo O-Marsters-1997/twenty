@@ -1,7 +1,7 @@
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 import { isDefined } from 'twenty-shared/utils';
 import { Avatar } from 'twenty-ui/primitives/data-display';
 import { useTheme } from 'twenty-ui/theme';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 export const TabAvatar = ({ tab }: { tab: SingleTabProps }) => {

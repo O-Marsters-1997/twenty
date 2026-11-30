@@ -1,6 +1,5 @@
+import type { ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
 import { createContext } from 'react';
-
-import { type ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
 
 type ButtonGroupContextValue = Pick<
   ButtonProps,

@@ -1,10 +1,8 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useDropzone } from 'react-dropzone';
-
-import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
 import { IconUpload } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -15,6 +13,7 @@ import {
   spacing,
   textLineHeight,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
 
 const styles = stylex.create({
   container: {
@@ -84,17 +83,10 @@ export const DropZone = ({
   });
 
   return (
-    <div
-      // oxlint-disable-next-line react/jsx-props-no-spreading
-      {...getRootProps()}
-      {...stylex.props(styles.container)}
-    >
+    <div {...getRootProps()} {...stylex.props(styles.container)}>
       {isDragActive && (
         <>
-          <input
-            // oxlint-disable-next-line react/jsx-props-no-spreading
-            {...getInputProps()}
-          />
+          <input {...getInputProps()} />
           <div {...stylex.props(styles.uploadIconContainer)}>
             <IconUpload
               stroke={theme.icon.stroke.sm}

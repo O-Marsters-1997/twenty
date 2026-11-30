@@ -1,10 +1,10 @@
 import { isNonEmptyString } from '@sniptt/guards';
-import { useId } from 'react';
-import { Card } from 'twenty-ui/primitives/surfaces';
-import { type IconComponent } from 'twenty-ui/icon';
-import { Radio } from 'twenty-ui/primitives/input';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import { useId } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
+import { Radio } from 'twenty-ui/primitives/input';
+import { Card } from 'twenty-ui/primitives/surfaces';
+import { useTheme } from 'twenty-ui/theme';
 import {
   backgroundTransparent,
   borderColor,

@@ -1,10 +1,7 @@
-import { type FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { MultiSelectInput } from '@/ui/field/input/components/MultiSelectInput';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { type ComponentProps, useRef, useState } from 'react';
-import { Dropdown } from 'twenty-ui/components/navigation';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
+import { Dropdown } from 'twenty-ui/components/navigation';
 import {
   IconBolt,
   IconBrandGoogle,
@@ -15,8 +12,11 @@ import {
   IconTag,
   IconTarget,
 } from 'twenty-ui/icon';
-import { type SelectOption } from 'twenty-ui/primitives/input';
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import type { FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { MultiSelectInput } from '@/ui/field/input/components/MultiSelectInput';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 
 const sampleOptions: SelectOption[] = [
   {

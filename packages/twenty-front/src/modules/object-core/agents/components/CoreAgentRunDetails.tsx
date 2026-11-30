@@ -1,17 +1,16 @@
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
 import { Tag } from 'twenty-ui/primitives/data-display';
-
-import { CoreAgentModelCell } from '@/object-core/agents/components/CoreAgentModelCell';
-import { type CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderColor,
   color,
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { CoreAgentModelCell } from '@/object-core/agents/components/CoreAgentModelCell';
+import type { CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
 
 const styles = stylex.create({
   details: {

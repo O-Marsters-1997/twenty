@@ -1,6 +1,6 @@
-import {
-  type FieldsWidgetGroup,
-  type FieldsWidgetGroupField,
+import type {
+  FieldsWidgetGroup,
+  FieldsWidgetGroupField,
 } from '@/page-layout/widgets/fields/types/FieldsWidgetGroup';
 
 export const getHiddenFieldsFromGroups = (

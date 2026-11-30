@@ -1,8 +1,8 @@
-import { UI_SCALE_MULTIPLIERS } from '@/ui/theme/constants/UiScaleMultipliers';
-import { useUiScale } from '@/workspace-member/hooks/useUiScale';
-import { Select } from '@/ui/input/components/Select';
 import { useLingui } from '@lingui/react/macro';
-import { type UiScale } from '@/ui/theme/types/UiScale';
+import { Select } from '@/ui/input/components/Select';
+import { UI_SCALE_MULTIPLIERS } from '@/ui/theme/constants/UiScaleMultipliers';
+import type { UiScale } from '@/ui/theme/types/UiScale';
+import { useUiScale } from '@/workspace-member/hooks/useUiScale';
 
 export const UiScalePicker = () => {
   const { t } = useLingui();

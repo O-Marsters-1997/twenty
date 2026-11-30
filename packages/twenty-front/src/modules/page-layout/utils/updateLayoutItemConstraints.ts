@@ -1,4 +1,4 @@
-import { type ResponsiveLayouts } from 'react-grid-layout';
+import type { ResponsiveLayouts } from 'react-grid-layout';
 
 export const updateLayoutItemConstraints = (
   layouts: ResponsiveLayouts,

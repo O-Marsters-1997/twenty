@@ -1,7 +1,7 @@
-import { objectColorsDraftState } from '@/layout-customization/states/objectColorsDraftState';
 import { isDefined } from 'twenty-shared/utils';
+import { objectColorsDraftState } from '@/layout-customization/states/objectColorsDraftState';
 import { objectMetadataItemsWithFieldsSelector } from '@/object-metadata/states/objectMetadataItemsWithFieldsSelector';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
 
 export const objectMetadataItemsSelector = createAtomSelector<

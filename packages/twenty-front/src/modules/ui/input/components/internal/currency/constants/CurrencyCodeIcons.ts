@@ -1,6 +1,7 @@
-import { type CurrencyCode } from 'twenty-shared/constants';
+import type { CurrencyCode } from 'twenty-shared/constants';
 import {
   IconCoins,
+  type IconComponent,
   IconCurrencyAfghani,
   IconCurrencyBahraini,
   IconCurrencyBaht,
@@ -51,7 +52,6 @@ import {
   IconCurrencyYen,
   IconCurrencyYuan,
   IconCurrencyZloty,
-  type IconComponent,
 } from 'twenty-ui/icon';
 export const CURRENCY_CODE_ICONS: Record<CurrencyCode, IconComponent> = {
   AED: IconCurrencyDirham,

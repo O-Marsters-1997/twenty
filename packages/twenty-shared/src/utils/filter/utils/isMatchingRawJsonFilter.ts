@@ -1,4 +1,4 @@
-import { type RawJsonFilter } from '@/types';
+import type { RawJsonFilter } from '@/types';
 import { isDefined } from '@/utils';
 import { convertLikePatternToRegexOrThrow } from '@/utils/filter/utils/convertLikePatternToRegexOrThrow';
 

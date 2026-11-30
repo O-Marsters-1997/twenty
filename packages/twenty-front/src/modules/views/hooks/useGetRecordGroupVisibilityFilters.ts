@@ -1,16 +1,16 @@
-import { flattenedFieldMetadataItemsSelector } from '@/object-metadata/states/flattenedFieldMetadataItemsSelector';
-import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRelationField';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { computeRecordGroupOptionsFilter } from '@/object-record/record-group/utils/computeRecordGroupOptionsFilter';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useGetCurrentViewOnly } from '@/views/hooks/useGetCurrentViewOnly';
 import { isNonEmptyArray, isNonEmptyString } from '@sniptt/guards';
 import {
   FieldMetadataType,
-  ViewFilterOperand,
   type RecordGqlOperationFilter,
+  ViewFilterOperand,
 } from 'twenty-shared/types';
 import { getFilterTypeFromFieldType, isDefined } from 'twenty-shared/utils';
+import { flattenedFieldMetadataItemsSelector } from '@/object-metadata/states/flattenedFieldMetadataItemsSelector';
+import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRelationField';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import { computeRecordGroupOptionsFilter } from '@/object-record/record-group/utils/computeRecordGroupOptionsFilter';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { useGetCurrentViewOnly } from '@/views/hooks/useGetCurrentViewOnly';
 
 type RecordGroupVisibilityFilters = {
   recordFilters: RecordFilter[];

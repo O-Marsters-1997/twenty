@@ -1,22 +1,21 @@
 import * as stylex from '@stylexjs/stylex';
 import {
+  type ChangeEvent,
+  type ClipboardEvent,
   useEffect,
   useRef,
   useState,
-  type ChangeEvent,
-  type ClipboardEvent,
 } from 'react';
 import { Key } from 'ts-key-enum';
-import { type FieldDoubleText } from '@/object-record/record-field/ui/types/FieldDoubleText';
-
+import { isDefined } from 'twenty-shared/utils';
+import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { FieldDoubleText } from '@/object-record/record-field/ui/types/FieldDoubleText';
 import { FieldInputContainer } from '@/ui/field/input/components/FieldInputContainer';
 import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
-import { isDefined } from 'twenty-shared/utils';
 import { splitFullName } from '~/utils/format/splitFullName';
 import { turnIntoEmptyStringIfWhitespacesOnly } from '~/utils/string/turnIntoEmptyStringIfWhitespacesOnly';
 import { StyledTextInput } from './TextInput';
-import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

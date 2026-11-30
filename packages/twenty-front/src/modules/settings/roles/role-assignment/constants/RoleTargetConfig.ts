@@ -1,11 +1,11 @@
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
 import { t } from '@lingui/core/macro';
-import { type Agent, type ApiKeyForRole } from '~/generated-metadata/graphql';
-import {
-  type PartialWorkspaceMember,
-  type RoleWithPartialMembers,
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { RoleMaps } from '@/settings/roles/role-assignment/types/RoleMaps';
+import type {
+  PartialWorkspaceMember,
+  RoleWithPartialMembers,
 } from '@/settings/roles/types/RoleWithPartialMembers';
-import { type RoleMaps } from '@/settings/roles/role-assignment/types/RoleMaps';
+import type { Agent, ApiKeyForRole } from '~/generated-metadata/graphql';
 
 export const ROLE_TARGET_CONFIG = {
   member: {

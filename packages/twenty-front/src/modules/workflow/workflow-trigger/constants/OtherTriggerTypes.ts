@@ -1,4 +1,4 @@
-import { type WorkflowTriggerType } from '@/workflow/types/Workflow';
+import type { WorkflowTriggerType } from '@/workflow/types/Workflow';
 import { CRON_TRIGGER } from '@/workflow/workflow-trigger/constants/triggers/CronTrigger';
 import { MANUAL_TRIGGER } from '@/workflow/workflow-trigger/constants/triggers/ManualTrigger';
 import { WEBHOOK_TRIGGER } from '@/workflow/workflow-trigger/constants/triggers/WebhookTrigger';

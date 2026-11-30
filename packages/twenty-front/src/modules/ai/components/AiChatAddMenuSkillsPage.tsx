@@ -1,7 +1,7 @@
 import { useQuery } from '@apollo/client/react';
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
-import { type Editor } from '@tiptap/react';
+import type { Editor } from '@tiptap/react';
 import { useId, useState } from 'react';
 import { SettingsPath } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
@@ -13,7 +13,7 @@ import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFla
 import { SkillSuggestionPreviewCard } from '@/skill-suggestion/components/SkillSuggestionPreviewCard';
 import { DEFAULT_SKILL_ICON } from '@/skill-suggestion/constants/DefaultSkillIcon';
 import { SKILL_SUGGESTION_PREVIEW_WIDTH } from '@/skill-suggestion/constants/SkillSuggestionPreviewWidth';
-import { type SkillSuggestionItem } from '@/skill-suggestion/types/SkillSuggestionItem';
+import type { SkillSuggestionItem } from '@/skill-suggestion/types/SkillSuggestionItem';
 import { getSkillSuggestionItems } from '@/skill-suggestion/utils/getSkillSuggestionItems';
 import { getSkillTagContent } from '@/skill-suggestion/utils/getSkillTagContent';
 import { SuggestionItemPreviewTooltip } from '@/ui/suggestion/components/SuggestionItemPreviewTooltip';

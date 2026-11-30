@@ -1,8 +1,8 @@
 import * as stylex from '@stylexjs/stylex';
 import { IconChevronRight } from 'twenty-ui/icon';
 import { themeCssVariables, useTheme } from 'twenty-ui/theme';
-import { animationDuration } from 'twenty-ui/theme/tokens.stylex';
 import { media } from 'twenty-ui/theme/constants.stylex';
+import { animationDuration } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

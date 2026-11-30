@@ -1,22 +1,12 @@
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
-import { type AgentTrigger } from 'twenty-shared/application';
+import * as stylex from '@stylexjs/stylex';
+import type { AgentTrigger } from 'twenty-shared/application';
 import { isDefined } from 'twenty-shared/utils';
 import { LightIconButton } from 'twenty-ui/components/input';
-import { IconClock, IconAddressBook, IconTrash } from 'twenty-ui/icon';
+import { IconAddressBook, IconClock, IconTrash } from 'twenty-ui/icon';
 import { Checkbox, type SelectOption } from 'twenty-ui/primitives/input';
 import { useTheme } from 'twenty-ui/theme';
-
-import { useFilteredObjectMetadataItems } from '@/object-metadata/hooks/useFilteredObjectMetadataItems';
-import { type FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { Select } from '@/ui/input/components/Select';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { TextArea } from '@/ui/input/components/TextArea';
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { WorkflowFieldsMultiSelect } from '@/workflow/components/WorkflowEditUpdateEventFieldsMultiSelect';
-import { useObjectMetadataItemSelectOptions } from '@/object-metadata/hooks/useObjectMetadataItemSelectOptions';
-import { describeCronExpression } from '~/utils/cron-to-human/describeCronExpression';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderColor,
   borderRadius,
@@ -26,6 +16,15 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useFilteredObjectMetadataItems } from '@/object-metadata/hooks/useFilteredObjectMetadataItems';
+import { useObjectMetadataItemSelectOptions } from '@/object-metadata/hooks/useObjectMetadataItemSelectOptions';
+import type { FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { Select } from '@/ui/input/components/Select';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { TextArea } from '@/ui/input/components/TextArea';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
+import { WorkflowFieldsMultiSelect } from '@/workflow/components/WorkflowEditUpdateEventFieldsMultiSelect';
+import { describeCronExpression } from '~/utils/cron-to-human/describeCronExpression';
 
 const styles = stylex.create({
   card: {

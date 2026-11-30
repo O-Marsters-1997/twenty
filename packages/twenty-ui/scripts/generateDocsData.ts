@@ -1,10 +1,10 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import {
-  type ComponentDoc,
-  type ParserOptions,
-  type PropItem,
+import type {
+  ComponentDoc,
+  ParserOptions,
+  PropItem,
 } from 'react-docgen-typescript';
 import ts from 'typescript';
 
@@ -19,10 +19,7 @@ import { getPublicComponentExports } from '../docs/getPublicComponentExports';
 import { isIconComponent } from '../docs/isIconComponent';
 import { normalizeDocumentationDefaultValue } from '../docs/normalizeDocumentationDefaultValue';
 import { normalizeDocumentationPropType } from '../docs/normalizeDocumentationPropType';
-import {
-  type ComponentDocumentation,
-  type TokenDocumentation,
-} from '../docs/types';
+import type { ComponentDocumentation, TokenDocumentation } from '../docs/types';
 import { isDefined } from '../src/utilities/utils/isDefined';
 
 const HIDDEN_PROP_TAGS = ['ignore', 'internal'];

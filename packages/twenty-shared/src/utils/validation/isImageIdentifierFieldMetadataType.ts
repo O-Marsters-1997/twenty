@@ -1,5 +1,5 @@
 import { IMAGE_IDENTIFIER_FIELD_METADATA_TYPES } from '@/constants/ImageIdentifierFieldMetadataTypes';
-import { type FieldMetadataType } from '@/types';
+import type { FieldMetadataType } from '@/types';
 
 export const isImageIdentifierFieldMetadataType = (
   value: FieldMetadataType,

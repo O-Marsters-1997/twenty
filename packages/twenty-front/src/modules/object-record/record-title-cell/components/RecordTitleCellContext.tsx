@@ -1,5 +1,5 @@
-import { type RecordTitleCellContainerType } from '@/object-record/record-title-cell/types/RecordTitleCellContainerType';
 import { createContext, type ReactElement } from 'react';
+import type { RecordTitleCellContainerType } from '@/object-record/record-title-cell/types/RecordTitleCellContainerType';
 
 export type RecordTitleCellContextProps = {
   editModeContent?: ReactElement;

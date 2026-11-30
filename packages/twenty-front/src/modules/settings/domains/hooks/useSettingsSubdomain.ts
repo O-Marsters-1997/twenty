@@ -1,15 +1,15 @@
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { useRedirectToWorkspaceDomain } from '@/domain-manager/hooks/useRedirectToWorkspaceDomain';
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
-import { getSubdomainValidationSchema } from '@/settings/domains/utils/getSubdomainValidationSchema';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
-import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { useMutation } from '@apollo/client/react';
 import { useLingui } from '@lingui/react/macro';
 import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components/feedback';
+import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { useRedirectToWorkspaceDomain } from '@/domain-manager/hooks/useRedirectToWorkspaceDomain';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
+import { getSubdomainValidationSchema } from '@/settings/domains/utils/getSubdomainValidationSchema';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { UpdateWorkspaceDocument } from '~/generated-metadata/graphql';
 
 export const SUBDOMAIN_CHANGE_CONFIRMATION_MODAL_ID =

@@ -1,4 +1,4 @@
-import { type GraphLabelData } from '@/page-layout/widgets/graph/types/GraphLabelData';
+import type { GraphLabelData } from '@/page-layout/widgets/graph/types/GraphLabelData';
 
 type GraphLabelStyles = {
   x: number;

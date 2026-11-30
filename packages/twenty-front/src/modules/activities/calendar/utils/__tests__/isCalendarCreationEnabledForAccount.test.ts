@@ -1,5 +1,5 @@
-import { isCalendarCreationEnabledForAccount } from '@/activities/calendar/utils/isCalendarCreationEnabledForAccount';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
+import { isCalendarCreationEnabledForAccount } from '@/activities/calendar/utils/isCalendarCreationEnabledForAccount';
 
 const makeAccount = (
   overrides: Partial<

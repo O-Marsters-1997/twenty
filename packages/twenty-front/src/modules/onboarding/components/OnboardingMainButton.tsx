@@ -1,9 +1,9 @@
-import { type OnboardingAction } from '@/onboarding/types/OnboardingAction';
-import { type Ref } from 'react';
+import type { Ref } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { MainButton } from 'twenty-ui/components/input';
 import { Loader } from 'twenty-ui/primitives/feedback';
 import { useTheme } from 'twenty-ui/theme';
+import type { OnboardingAction } from '@/onboarding/types/OnboardingAction';
 
 type OnboardingMainButtonProps = OnboardingAction & {
   disabled?: boolean;

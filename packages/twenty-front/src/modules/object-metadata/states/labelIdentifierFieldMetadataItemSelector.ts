@@ -1,7 +1,7 @@
+import { isDefined } from 'twenty-shared/utils';
 import { objectMetadataItemsWithFieldsSelector } from '@/object-metadata/states/objectMetadataItemsWithFieldsSelector';
 import { isLabelIdentifierField } from '@/object-metadata/utils/isLabelIdentifierField';
 import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
-import { isDefined } from 'twenty-shared/utils';
 
 export const labelIdentifierFieldMetadataItemSelector =
   createAtomFamilySelector({

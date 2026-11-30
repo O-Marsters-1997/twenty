@@ -1,7 +1,7 @@
+import type { createStore } from 'jotai';
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { splitCompositeObjectMetadataItems } from '@/metadata-store/utils/splitCompositeObjectMetadataItems';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type createStore } from 'jotai';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 type JotaiStore = ReturnType<typeof createStore>;
 

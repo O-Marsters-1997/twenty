@@ -1,7 +1,7 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { multipleRecordPickerShouldShowInitialLoadingComponentState } from '@/object-record/record-picker/multiple-record-picker/states/multipleRecordPickerShouldShowInitialLoadingComponentState';
 import { multipleRecordPickerShouldShowSkeletonComponentState } from '@/object-record/record-picker/multiple-record-picker/states/multipleRecordPickerShouldShowSkeletonComponentState';
-import { useCallback } from 'react';
-import { useStore } from 'jotai';
 
 export const useMultipleRecordPickerOpen = () => {
   const store = useStore();

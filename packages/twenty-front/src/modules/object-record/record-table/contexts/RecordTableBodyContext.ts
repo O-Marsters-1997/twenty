@@ -1,7 +1,7 @@
-import { type OpenTableCellArgs } from '@/object-record/record-table/types/OpenTableCellArgs';
-import { type CommandMenuDropdownTriggerEvent } from '@/command-menu-item/hooks/useOpenCommandMenuDropdownAtCursor';
-import { type MoveFocusDirection } from '@/object-record/record-table/types/MoveFocusDirection';
-import { type TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
+import type { CommandMenuDropdownTriggerEvent } from '@/command-menu-item/hooks/useOpenCommandMenuDropdownAtCursor';
+import type { MoveFocusDirection } from '@/object-record/record-table/types/MoveFocusDirection';
+import type { OpenTableCellArgs } from '@/object-record/record-table/types/OpenTableCellArgs';
+import type { TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
 import { createRequiredContext } from '~/utils/createRequiredContext';
 
 export type RecordTableBodyContextProps = {

@@ -1,4 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
+import type { ComponentProps } from 'react';
 import {
   backgroundTransparent,
   blur,
@@ -6,7 +7,6 @@ import {
   borderRadius,
   boxShadow,
 } from 'twenty-ui/theme/tokens.stylex';
-import { type ComponentProps } from 'react';
 
 const styles = stylex.create({
   root: {

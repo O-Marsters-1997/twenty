@@ -3,8 +3,8 @@ import { Provider as JotaiProvider } from 'jotai';
 
 import { useAiModelTiers } from '@/ai/hooks/useAiModelTiers';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { aiModelTiersState } from '@/client-config/states/aiModelTiersState';
 import { aiModelsState } from '@/client-config/states/aiModelsState';
+import { aiModelTiersState } from '@/client-config/states/aiModelTiersState';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import {
   jotaiStore,

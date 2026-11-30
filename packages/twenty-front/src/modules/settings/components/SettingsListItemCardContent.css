@@ -9,10 +9,10 @@
     input,
     select,
     textarea,
-    [role='button'],
-    [role='checkbox'],
-    [role='link'],
-    [role='switch']
+    [role="button"],
+    [role="checkbox"],
+    [role="link"],
+    [role="switch"]
   ) {
   pointer-events: auto;
 }

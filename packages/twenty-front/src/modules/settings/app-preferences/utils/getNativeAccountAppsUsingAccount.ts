@@ -1,10 +1,10 @@
-import { type CalendarChannel } from '@/accounts/types/CalendarChannel';
-import { type MessageChannel } from '@/accounts/types/MessageChannel';
-import { NATIVE_ACCOUNT_APPS } from '@/settings/app-preferences/constants/NativeAccountApps';
 import {
   type ConnectedAccountProvider,
   MessageChannelType,
 } from 'twenty-shared/types';
+import type { CalendarChannel } from '@/accounts/types/CalendarChannel';
+import type { MessageChannel } from '@/accounts/types/MessageChannel';
+import { NATIVE_ACCOUNT_APPS } from '@/settings/app-preferences/constants/NativeAccountApps';
 
 export const getNativeAccountAppsUsingAccount = (
   account:

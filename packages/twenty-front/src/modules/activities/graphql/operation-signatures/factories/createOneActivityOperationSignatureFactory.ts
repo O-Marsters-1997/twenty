@@ -2,7 +2,7 @@ import {
   CoreObjectNameSingular,
   type RecordGqlFields,
 } from 'twenty-shared/types';
-import { type RecordGqlOperationSignatureFactory } from '@/object-record/graphql/types/RecordGqlOperationSignatureFactory';
+import type { RecordGqlOperationSignatureFactory } from '@/object-record/graphql/types/RecordGqlOperationSignatureFactory';
 
 type CreateOneActivityOperationSignatureFactory = {
   objectNameSingular: CoreObjectNameSingular;

@@ -41,8 +41,6 @@
         "buffer",
         "dotenv-cli",
         "esbuild",
-        "oxlint",
-        "oxlint-tsgolint",
         "playwright",
         "rollup-plugin-node-polyfills"
       ]

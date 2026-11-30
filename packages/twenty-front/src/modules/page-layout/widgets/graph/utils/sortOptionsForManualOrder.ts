@@ -1,5 +1,5 @@
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 
 export const sortOptionsForManualOrder = (
   options: FieldMetadataItemOption[],

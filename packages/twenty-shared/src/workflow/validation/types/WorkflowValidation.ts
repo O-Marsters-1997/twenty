@@ -1,6 +1,6 @@
-import { type workflowIfElseActionSettingsSchema } from '@/workflow/schemas/if-else-action-settings-schema';
-import { type workflowIteratorActionSettingsSchema } from '@/workflow/schemas/iterator-action-settings-schema';
-import { type z } from 'zod';
+import type { z } from 'zod';
+import type { workflowIfElseActionSettingsSchema } from '@/workflow/schemas/if-else-action-settings-schema';
+import type { workflowIteratorActionSettingsSchema } from '@/workflow/schemas/iterator-action-settings-schema';
 
 export type IfElseStepInput = z.infer<
   typeof workflowIfElseActionSettingsSchema

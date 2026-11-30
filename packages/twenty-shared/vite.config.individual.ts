@@ -1,5 +1,5 @@
 import path from 'path';
-import { type UserConfig, defineConfig } from 'vite';
+import { defineConfig, type UserConfig } from 'vite';
 import packageJson from './package.json';
 
 const submodules = Object.keys((packageJson as any).exports || {})

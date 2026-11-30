@@ -1,4 +1,4 @@
-import { type WorkflowStep } from '@/workflow/types/Workflow';
+import type { WorkflowStep } from '@/workflow/types/Workflow';
 import { getIsDescendantOfIterator } from '@/workflow/workflow-steps/utils/getIsDescendantOfIterator';
 
 describe('getIsDescendantOfIterator', () => {

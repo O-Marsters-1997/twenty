@@ -1,6 +1,6 @@
-import { type ToolCategory } from 'twenty-shared/ai';
+import type { ToolCategory } from 'twenty-shared/ai';
 
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 type ToolIndexInfo = {
   category: ToolCategory;

@@ -1,15 +1,13 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Field } from '@ui/primitives/input/Field/Field';
+import { Radio } from '@ui/primitives/input/Radio/Radio';
+import { RadioGroup } from '@ui/primitives/input/RadioGroup/RadioGroup';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
-
-import { Field } from '@ui/primitives/input/Field/Field';
-import { Radio } from '@ui/primitives/input/Radio/Radio';
-import { RadioGroup } from '@ui/primitives/input/RadioGroup/RadioGroup';
 
 const meta: Meta<typeof Field.Root> = {
   title: 'UI/Input/Field',

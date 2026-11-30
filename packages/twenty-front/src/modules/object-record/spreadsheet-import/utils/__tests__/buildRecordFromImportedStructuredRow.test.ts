@@ -1,9 +1,9 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
 import { buildRecordFromImportedStructuredRow } from '@/object-record/spreadsheet-import/utils/buildRecordFromImportedStructuredRow';
-import {
-  type ImportedStructuredRow,
-  type SpreadsheetImportField,
+import type {
+  ImportedStructuredRow,
+  SpreadsheetImportField,
 } from '@/spreadsheet-import/types';
 import { FieldMetadataType, RelationType } from '~/generated-metadata/graphql';
 

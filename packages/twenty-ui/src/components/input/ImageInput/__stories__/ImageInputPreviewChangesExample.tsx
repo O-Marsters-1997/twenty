@@ -1,9 +1,8 @@
+import { Button } from '@ui/primitives/input/Button/Button';
 import { useState } from 'react';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-
 import { ImageInput } from '../ImageInput';
-import { type ImageInputProps } from '../types/ImageInputProps';
+import type { ImageInputProps } from '../types/ImageInputProps';
 import { IMAGE_INPUT_PREVIEW_URL } from './imageInputPreviewUrl';
 
 const INVALID_IMAGE_URL = 'data:image/png;base64,invalid';

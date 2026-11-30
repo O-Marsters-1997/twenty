@@ -1,11 +1,11 @@
-import { CommandMenuButton } from '@/command-menu/components/CommandMenuButton';
-import { RecordExportConnectionEffect } from '@/record-export/components/RecordExportConnectionEffect';
-import { createRecordExportConnection } from '@/record-export/utils/createRecordExportConnection';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { http, HttpResponse } from 'msw';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { HttpResponse, http } from 'msw';
 import { useState } from 'react';
 import { expect, spyOn, userEvent, waitFor, within } from 'storybook/test';
 import { IconFileExport } from 'twenty-ui/icon';
+import { CommandMenuButton } from '@/command-menu/components/CommandMenuButton';
+import { RecordExportConnectionEffect } from '@/record-export/components/RecordExportConnectionEffect';
+import { createRecordExportConnection } from '@/record-export/utils/createRecordExportConnection';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
 
 const ExportExample = () => {

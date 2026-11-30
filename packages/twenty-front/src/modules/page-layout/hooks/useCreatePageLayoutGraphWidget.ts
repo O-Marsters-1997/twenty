@@ -1,16 +1,16 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
 import { useCreatePageLayoutWidget } from '@/page-layout/hooks/useCreatePageLayoutWidget';
 import { PageLayoutComponentInstanceContext } from '@/page-layout/states/contexts/PageLayoutComponentInstanceContext';
 import { pageLayoutDraftComponentState } from '@/page-layout/states/pageLayoutDraftComponentState';
-import { type GraphWidgetFieldSelection } from '@/page-layout/types/GraphWidgetFieldSelection';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { GraphWidgetFieldSelection } from '@/page-layout/types/GraphWidgetFieldSelection';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { buildDefaultBarChartConfiguration } from '@/page-layout/utils/buildDefaultBarChartConfiguration';
 import { getWidgetTitle } from '@/page-layout/utils/getWidgetTitle';
 import { isWidgetConfigurationOfType } from '@/side-panel/pages/page-layout/utils/isWidgetConfigurationOfType';
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
-import { useStore } from 'jotai';
-import { useCallback } from 'react';
 import {
   BarChartLayout,
   WidgetConfigurationType,

@@ -1,13 +1,12 @@
 import { type FocusEventHandler, useEffect, useRef, useState } from 'react';
 import { Key } from 'ts-key-enum';
-
+import { isDefined } from 'twenty-shared/utils';
 import { TextInput } from '@/ui/input/components/TextInput';
-import { type TextInputComponentProps } from '@/ui/input/types/TextInputComponentProps';
+import type { TextInputComponentProps } from '@/ui/input/types/TextInputComponentProps';
 import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
 import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
 import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
 import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
-import { isDefined } from 'twenty-shared/utils';
 
 export type SettingsTextInputProps = TextInputComponentProps & {
   instanceId: string;
@@ -121,7 +120,6 @@ export const SettingsTextInput = ({
     <TextInput
       ref={inputRef}
       fullWidth
-      // oxlint-disable-next-line react/jsx-props-no-spreading
       {...props}
       dataTestId={dataTestId}
       onFocus={handleFocus}

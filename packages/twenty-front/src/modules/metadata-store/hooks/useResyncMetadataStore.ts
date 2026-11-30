@@ -1,6 +1,6 @@
-import { metadataLoadedVersionState } from '@/metadata-store/states/metadataLoadedVersionState';
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
+import { metadataLoadedVersionState } from '@/metadata-store/states/metadataLoadedVersionState';
 
 export const useResyncMetadataStore = () => {
   const store = useStore();

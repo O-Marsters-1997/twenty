@@ -1,11 +1,10 @@
 import { useQuery } from '@apollo/client/react';
-
-import { type MessageChannel } from '@/accounts/types/MessageChannel';
-import { getEmailChannelDomain } from '@/settings/accounts/utils/getEmailChannelDomain';
-import { GetEmailingDomainsDocument } from '~/generated-metadata/graphql';
-import { getEmailingDomainStatusDisplay } from '@/settings/emailing-domains/utils/getEmailingDomainStatusDisplay';
 import { isDefined } from 'twenty-shared/utils';
 import { Status } from 'twenty-ui/primitives/data-display';
+import type { MessageChannel } from '@/accounts/types/MessageChannel';
+import { getEmailChannelDomain } from '@/settings/accounts/utils/getEmailChannelDomain';
+import { getEmailingDomainStatusDisplay } from '@/settings/emailing-domains/utils/getEmailingDomainStatusDisplay';
+import { GetEmailingDomainsDocument } from '~/generated-metadata/graphql';
 
 type SettingsWorkspaceEmailChannelDomainStatusCellProps = {
   item: MessageChannel;

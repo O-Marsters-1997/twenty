@@ -4,7 +4,7 @@ import { escapeText } from 'entities';
 import { isVariableReference } from '@/utils/variable-resolver';
 import { isStandaloneVariableString } from '@/workflow/utils/isStandaloneVariableString';
 
-import { type EmailDocument } from './email-document-schema';
+import type { EmailDocument } from './email-document-schema';
 import { EMAIL_DOCUMENT_SCHEMA_VERSION } from './email-document-schema-version';
 import { looksLikeHtml } from './looks-like-html';
 import { TIPTAP_NODE_TYPES } from './tiptap-node-types';

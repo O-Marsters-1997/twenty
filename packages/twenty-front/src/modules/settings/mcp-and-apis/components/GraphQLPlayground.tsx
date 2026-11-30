@@ -1,18 +1,18 @@
+import { explorerPlugin } from '@graphiql/plugin-explorer';
 import {
   isPlaygroundApiKeyFresh,
   playgroundApiKeyState,
 } from '@/settings/mcp-and-apis/states/playgroundApiKeyState';
 import { PlaygroundSchemas } from '@/settings/mcp-and-apis/types/PlaygroundSchemas';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { explorerPlugin } from '@graphiql/plugin-explorer';
 import '@graphiql/plugin-explorer/style.css';
 import { createGraphiQLFetcher } from '@graphiql/toolkit';
 import { GraphiQL } from 'graphiql';
 import 'graphiql/style.css';
 import '~/third-party-styles/graphiql.css';
 import * as stylex from '@stylexjs/stylex';
-import { REACT_APP_SERVER_BASE_URL } from '~/config';
 import { useThemeColorScheme } from 'twenty-ui/theme';
+import { REACT_APP_SERVER_BASE_URL } from '~/config';
 
 type GraphQLPlaygroundProps = {
   onError(): void;

@@ -1,7 +1,7 @@
-import { type createStore } from 'jotai';
+import type { createStore } from 'jotai';
 
 import { agentChatThreadListState } from '@/ai/states/agentChatThreadListState';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
 
 export const setAgentChatThreadList = (

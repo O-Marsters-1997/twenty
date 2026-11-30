@@ -1,9 +1,8 @@
 import { cleanup, render, screen } from '@testing-library/react';
-import { afterEach, expect, it } from 'vitest';
-
 import { ProgressBar, ProgressRing } from '@ui/primitives/feedback';
 import { ThemeProvider } from '@ui/theme';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { afterEach, expect, it } from 'vitest';
 
 afterEach(cleanup);
 

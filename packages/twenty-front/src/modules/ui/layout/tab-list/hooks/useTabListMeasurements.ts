@@ -1,8 +1,8 @@
 import { useCallback, useMemo, useState } from 'react';
 
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
-import { type TabListDimensions } from '@/ui/layout/tab-list/types/TabListDimension';
-import { type TabWidthsById } from '@/ui/layout/tab-list/types/TabWidthsById';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
+import type { TabListDimensions } from '@/ui/layout/tab-list/types/TabListDimension';
+import type { TabWidthsById } from '@/ui/layout/tab-list/types/TabWidthsById';
 import { calculateVisibleTabCount } from '@/ui/layout/tab-list/utils/calculateVisibleTabCount';
 
 type UseTabListMeasurementsOptions = {

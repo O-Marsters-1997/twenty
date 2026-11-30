@@ -1,16 +1,16 @@
-import { isKeyboardEventComposing } from '@/ui/utilities/hotkey/utils/isKeyboardEventComposing';
-import { Dropdown } from 'twenty-ui/components/navigation';
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { type KeyboardEvent, useState } from 'react';
 import { Key } from 'ts-key-enum';
-import { type FieldDoubleText } from '@/object-record/record-field/ui/types/FieldDoubleText';
-import { useLingui } from '@lingui/react/macro';
 import { isDefined, isSafeInternalPath, isValidUrl } from 'twenty-shared/utils';
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
-import { DoubleTextInput } from '@/ui/field/input/components/DoubleTextInput';
+import { Dropdown } from 'twenty-ui/components/navigation';
+import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { getLinkNavigationMenuItemComputedLink } from '@/navigation-menu-item/common/utils/getLinkNavigationMenuItemComputedLink';
 import { useNavigationMenuItemEditController } from '@/navigation-menu-item/edit/hooks/useNavigationMenuItemEditController';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { FieldDoubleText } from '@/object-record/record-field/ui/types/FieldDoubleText';
+import { DoubleTextInput } from '@/ui/field/input/components/DoubleTextInput';
+import { isKeyboardEventComposing } from '@/ui/utilities/hotkey/utils/isKeyboardEventComposing';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   error: {

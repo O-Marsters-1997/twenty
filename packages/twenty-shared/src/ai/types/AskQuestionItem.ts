@@ -1,4 +1,4 @@
-import { type AskQuestionOption } from '@/ai/types/AskQuestionOption';
+import type { AskQuestionOption } from '@/ai/types/AskQuestionOption';
 
 export type AskQuestionItem = {
   header: string;

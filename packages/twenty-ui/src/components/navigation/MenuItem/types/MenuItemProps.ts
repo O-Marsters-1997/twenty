@@ -1,8 +1,8 @@
-import { type ShortcutDefinition } from '@ui/primitives/typography/Shortcut/types/ShortcutDefinition';
-import { type MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
-import { type IconComponent } from '@ui/icon';
-import { type ThemeColor } from '@ui/theme';
-import { type MouseEvent, type ReactNode } from 'react';
+import type { MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
+import type { IconComponent } from '@ui/icon';
+import type { ShortcutDefinition } from '@ui/primitives/typography/Shortcut/types/ShortcutDefinition';
+import type { ThemeColor } from '@ui/theme';
+import type { MouseEvent, ReactNode } from 'react';
 
 export type MenuItemProps = {
   accent?: MenuItemAccent;

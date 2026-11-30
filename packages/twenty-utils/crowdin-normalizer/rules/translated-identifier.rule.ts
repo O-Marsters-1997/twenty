@@ -1,4 +1,4 @@
-import { type NormalizationRule } from '../types/normalization-rule.type';
+import type { NormalizationRule } from '../types/normalization-rule.type';
 
 // Only identifier-shaped spans are restored; prose-shaped ones are UI labels the reader sees translated.
 const INLINE_CODE_REGEX = /`[^`\n]+`/g;

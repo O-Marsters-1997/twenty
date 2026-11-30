@@ -1,4 +1,4 @@
-import { type TextDirection } from '@/translations/types/TextDirection';
+import type { TextDirection } from '@/translations/types/TextDirection';
 
 // RTL languages by ISO 639-1 subtag, beyond the shipped Arabic and Hebrew so enabling another in Crowdin
 // does not lay the app out backwards.

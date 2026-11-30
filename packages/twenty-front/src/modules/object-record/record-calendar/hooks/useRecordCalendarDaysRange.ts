@@ -1,13 +1,13 @@
+import { format } from 'date-fns';
+import type { Temporal } from 'temporal-polyfill';
+import { CalendarStartDay } from 'twenty-shared/constants';
+import { turnPlainDateToShiftedDateInSystemTimeZone } from 'twenty-shared/utils';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
 import { getRecordCalendarDaysRange } from '@/object-record/record-calendar/utils/getRecordCalendarDaysRange';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { format } from 'date-fns';
-import { type Temporal } from 'temporal-polyfill';
-import { CalendarStartDay } from 'twenty-shared/constants';
-import { turnPlainDateToShiftedDateInSystemTimeZone } from 'twenty-shared/utils';
-import { type ViewCalendarLayout } from '~/generated-metadata/graphql';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import type { ViewCalendarLayout } from '~/generated-metadata/graphql';
 
 export const useRecordCalendarDaysRange = (
   selectedDate: Temporal.PlainDate,

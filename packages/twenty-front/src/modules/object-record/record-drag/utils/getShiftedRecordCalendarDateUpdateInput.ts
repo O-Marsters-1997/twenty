@@ -1,5 +1,5 @@
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { getShiftedRecordCalendarDate } from '@/object-record/record-drag/utils/getShiftedRecordCalendarDate';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 type GetShiftedRecordCalendarDateUpdateInputArgs = {
   record: ObjectRecord;

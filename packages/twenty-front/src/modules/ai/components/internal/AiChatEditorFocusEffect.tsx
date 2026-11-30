@@ -1,4 +1,4 @@
-import { type Editor } from '@tiptap/react';
+import type { Editor } from '@tiptap/react';
 import { useLayoutEffect } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 

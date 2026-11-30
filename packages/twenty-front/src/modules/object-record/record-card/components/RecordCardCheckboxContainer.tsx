@@ -1,7 +1,7 @@
-import { recordCardMarker } from './RecordCardMarker.stylex';
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { recordCardMarker } from './RecordCardMarker.stylex';
 
 const isCardHovered = stylex.when.ancestor(':hover', recordCardMarker);
 const isCardSelected = stylex.when.ancestor(

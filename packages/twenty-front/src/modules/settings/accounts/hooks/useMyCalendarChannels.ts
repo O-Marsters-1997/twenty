@@ -1,6 +1,6 @@
-import { type CalendarChannel } from '@/accounts/types/CalendarChannel';
-import { GET_MY_CALENDAR_CHANNELS } from '@/settings/accounts/graphql/queries/getMyCalendarChannels';
 import { useApolloClient, useQuery } from '@apollo/client/react';
+import type { CalendarChannel } from '@/accounts/types/CalendarChannel';
+import { GET_MY_CALENDAR_CHANNELS } from '@/settings/accounts/graphql/queries/getMyCalendarChannels';
 
 export const useMyCalendarChannels = () => {
   const apolloClient = useApolloClient();

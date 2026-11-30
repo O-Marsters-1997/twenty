@@ -1,11 +1,11 @@
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
+import * as stylex from '@stylexjs/stylex';
+import type { ComponentPropsWithRef } from 'react';
+import { media } from 'twenty-ui/theme/constants.stylex';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 import { RECORD_TABLE_COLUMN_CHECKBOX_WIDTH } from '@/object-record/record-table/constants/RecordTableColumnCheckboxWidth';
 import { RECORD_TABLE_COLUMN_DRAG_AND_DROP_WIDTH } from '@/object-record/record-table/constants/RecordTableColumnDragAndDropWidth';
 import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import * as stylex from '@stylexjs/stylex';
-import { type ComponentPropsWithRef } from 'react';
-import { media } from 'twenty-ui/theme/constants.stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { recordTableCssVariable } from '../constants/recordTableLayout.stylex';
 
 import './RecordTableStyleWrapper.css';

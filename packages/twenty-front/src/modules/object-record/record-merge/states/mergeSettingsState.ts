@@ -1,4 +1,4 @@
-import { type MergeManySettings } from '@/object-record/hooks/useMergeManyRecords';
+import type { MergeManySettings } from '@/object-record/hooks/useMergeManyRecords';
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 
 export const mergeSettingsState = createAtomState<MergeManySettings>({

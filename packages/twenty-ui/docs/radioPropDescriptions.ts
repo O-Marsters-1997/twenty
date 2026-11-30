@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type Radio } from '../src/primitives/input/Radio/Radio';
+import type { Radio } from '../src/primitives/input/Radio/Radio';
 
 export const RADIO_PROP_DESCRIPTIONS = {
   children:

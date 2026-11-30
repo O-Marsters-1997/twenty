@@ -5,8 +5,8 @@ import {
   buildLmStudioInstallLink,
   buildMcpConfig,
   buildMcpServerUrl,
-  buildReplitInstallLink,
   buildRemoteMcpServerConfig,
+  buildReplitInstallLink,
   buildVsCodeInstallLink,
   isHttpsUrl,
 } from '@/settings/mcp-and-apis/utils/mcpSetup';

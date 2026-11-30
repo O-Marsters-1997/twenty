@@ -1,4 +1,3 @@
-import { type AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
 import {
   type IconComponent,
   IconFile,
@@ -10,6 +9,7 @@ import {
   IconTable,
   IconVideo,
 } from 'twenty-ui/icon';
+import type { AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
 
 export const IconMapping: {
   [key in AttachmentFileCategory]: IconComponent;

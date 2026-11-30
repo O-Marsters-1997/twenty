@@ -1,5 +1,12 @@
+import { useLingui } from '@lingui/react/macro';
+import type { CountryCode } from 'libphonenumber-js';
 import { Controller, useFormContext } from 'react-hook-form';
-
+import {
+  IconCircleOff,
+  type IconComponentProps,
+  IconMap,
+} from 'twenty-ui/icon';
+import { z } from 'zod';
 import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
 import { phonesFieldDefaultValueSchema } from '@/object-record/record-field/ui/validation-schemas/phonesFieldDefaultValueSchema';
 import { SettingsOptionCardContentSelect } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSelect';
@@ -7,16 +14,8 @@ import { mergeSettingsSchemas } from '@/settings/data-model/fields/forms/utils/m
 import { settingsDataModelFieldMaxValuesSchema } from '@/settings/data-model/fields/forms/utils/settingsDataModelFieldMaxValuesSchema';
 import { settingsDataModelFieldOnClickActionSchema } from '@/settings/data-model/fields/forms/utils/settingsDataModelFieldOnClickActionSchema';
 import { countryCodeToCallingCode } from '@/settings/data-model/fields/preview/utils/getPhonesFieldPreviewValue';
-import { Select } from '@/ui/input/components/Select';
 import { useCountries } from '@/ui/input/components/internal/hooks/useCountries';
-import { useLingui } from '@lingui/react/macro';
-import type { CountryCode } from 'libphonenumber-js';
-import {
-  IconCircleOff,
-  IconMap,
-  type IconComponentProps,
-} from 'twenty-ui/icon';
-import { z } from 'zod';
+import { Select } from '@/ui/input/components/Select';
 import { applySimpleQuotesToString } from '~/utils/string/applySimpleQuotesToString';
 import { stripSimpleQuotesFromString } from '~/utils/string/stripSimpleQuotesFromString';
 

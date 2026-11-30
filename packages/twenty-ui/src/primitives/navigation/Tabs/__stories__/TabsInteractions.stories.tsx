@@ -1,18 +1,16 @@
 import { DirectionProvider } from '@base-ui/react/direction-provider';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconInfoCircle } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Input } from '@ui/primitives/input/Input/Input';
-
 import { ComponentDecorator } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { Tabs } from '../Tabs';
-import { type TabsListProps } from '../types/TabsListProps';
-import { type TabsRootProps } from '../types/TabsRootProps';
-import { type TabsTabProps } from '../types/TabsTabProps';
+import type { TabsListProps } from '../types/TabsListProps';
+import type { TabsRootProps } from '../types/TabsRootProps';
+import type { TabsTabProps } from '../types/TabsTabProps';
 
 type TabsInteractionExampleProps = TabsRootProps & {
   activateOnFocus?: TabsListProps['activateOnFocus'];

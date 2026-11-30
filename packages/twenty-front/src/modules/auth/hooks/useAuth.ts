@@ -3,9 +3,47 @@ import {
   useLazyQuery,
   useMutation,
 } from '@apollo/client/react';
+import { i18n } from '@lingui/core';
+import { isNonEmptyString } from '@sniptt/guards';
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
+import { SOURCE_LOCALE } from 'twenty-shared/translations';
 import { AppPath } from 'twenty-shared/types';
-
+import { isDefined } from 'twenty-shared/utils';
+import { useMarkSessionActive } from '@/auth/hooks/useMarkSessionActive';
+import { currentUserState } from '@/auth/states/currentUserState';
+import { currentUserWorkspaceState } from '@/auth/states/currentUserWorkspaceState';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { isAppEffectRedirectEnabledState } from '@/auth/states/isAppEffectRedirectEnabledState';
+import { isCookieAuthActiveState } from '@/auth/states/isCookieAuthActiveState';
+import { isPendingServerSignOutState } from '@/auth/states/isPendingServerSignOutState';
+import { loginTokenState } from '@/auth/states/loginTokenState';
+import { returnToPathState } from '@/auth/states/returnToPathState';
+import {
+  SignInUpStep,
+  signInUpStepState,
+} from '@/auth/states/signInUpStepState';
+import { workspacePublicDataState } from '@/auth/states/workspacePublicDataState';
+import {
+  countAvailableWorkspaces,
+  getFirstAvailableWorkspaces,
+} from '@/auth/utils/availableWorkspacesUtils';
+import { clearSessionGeneration } from '@/auth/utils/clearSessionGeneration';
+import { clearSessionLocalStorageKeys } from '@/auth/utils/clearSessionLocalStorageKeys';
+import { broadcastSignOutToOtherTabs } from '@/auth/utils/crossTabSignOut';
+import { isChooseWorkspaceActionRequested } from '@/auth/utils/isChooseWorkspaceActionRequested';
+import { isValidReturnToPath } from '@/auth/utils/isValidReturnToPath';
+import { isEmailVerificationRequiredState } from '@/client-config/states/isEmailVerificationRequiredState';
+import { isMultiWorkspaceEnabledState } from '@/client-config/states/isMultiWorkspaceEnabledState';
+import { useLastAuthenticatedWorkspaceDomain } from '@/domain-manager/hooks/useLastAuthenticatedWorkspaceDomain';
+import { useOrigin } from '@/domain-manager/hooks/useOrigin';
+import { useRedirect } from '@/domain-manager/hooks/useRedirect';
+import { useRedirectToWorkspaceDomain } from '@/domain-manager/hooks/useRedirectToWorkspaceDomain';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
+import { useLoadCurrentUser } from '@/users/hooks/useLoadCurrentUser';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
 import {
   type AuthToken,
@@ -17,54 +55,13 @@ import {
   GetWorkspaceCreationDefaultsDocument,
   SignInDocument,
   SignOutDocument,
-  SignUpInWorkspaceDocument,
   SignUpDocument,
+  SignUpInWorkspaceDocument,
   VerifyEmailAndGetLoginTokenDocument,
   VerifyEmailAndGetWorkspaceAgnosticTokenDocument,
 } from '~/generated-metadata/graphql';
-
-import { useMarkSessionActive } from '@/auth/hooks/useMarkSessionActive';
-import { currentUserState } from '@/auth/states/currentUserState';
-import { isCookieAuthActiveState } from '@/auth/states/isCookieAuthActiveState';
-import { isPendingServerSignOutState } from '@/auth/states/isPendingServerSignOutState';
-import { currentUserWorkspaceState } from '@/auth/states/currentUserWorkspaceState';
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { returnToPathState } from '@/auth/states/returnToPathState';
-import { clearSessionLocalStorageKeys } from '@/auth/utils/clearSessionLocalStorageKeys';
-import { broadcastSignOutToOtherTabs } from '@/auth/utils/crossTabSignOut';
-import { clearSessionGeneration } from '@/auth/utils/clearSessionGeneration';
-import { isValidReturnToPath } from '@/auth/utils/isValidReturnToPath';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-
-import { isAppEffectRedirectEnabledState } from '@/auth/states/isAppEffectRedirectEnabledState';
-import { loginTokenState } from '@/auth/states/loginTokenState';
-import {
-  SignInUpStep,
-  signInUpStepState,
-} from '@/auth/states/signInUpStepState';
-import { workspacePublicDataState } from '@/auth/states/workspacePublicDataState';
-import {
-  countAvailableWorkspaces,
-  getFirstAvailableWorkspaces,
-} from '@/auth/utils/availableWorkspacesUtils';
-import { isEmailVerificationRequiredState } from '@/client-config/states/isEmailVerificationRequiredState';
-import { isMultiWorkspaceEnabledState } from '@/client-config/states/isMultiWorkspaceEnabledState';
-import { useLastAuthenticatedWorkspaceDomain } from '@/domain-manager/hooks/useLastAuthenticatedWorkspaceDomain';
-import { useOrigin } from '@/domain-manager/hooks/useOrigin';
-import { useRedirect } from '@/domain-manager/hooks/useRedirect';
-import { useRedirectToWorkspaceDomain } from '@/domain-manager/hooks/useRedirectToWorkspaceDomain';
-import { isChooseWorkspaceActionRequested } from '@/auth/utils/isChooseWorkspaceActionRequested';
-import { useLoadCurrentUser } from '@/users/hooks/useLoadCurrentUser';
-import { i18n } from '@lingui/core';
-import { useNavigate, useSearchParams } from 'react-router-dom';
-import { SOURCE_LOCALE } from 'twenty-shared/translations';
-import { isDefined } from 'twenty-shared/utils';
 import { getWorkspaceUrl } from '~/utils/getWorkspaceUrl';
 import { isGraphqlErrorOfType } from '~/utils/is-graphql-error-of-type.util';
-import { useStore } from 'jotai';
 
 export const useAuth = () => {
   const store = useStore();

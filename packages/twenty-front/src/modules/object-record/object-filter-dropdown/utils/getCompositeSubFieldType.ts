@@ -1,9 +1,9 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import {
   compositeTypeDefinitions,
   type FieldMetadataType,
 } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 
 export const getCompositeSubFieldType = (
   fieldMetadataItem: FieldMetadataItem,

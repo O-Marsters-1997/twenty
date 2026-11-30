@@ -1,7 +1,6 @@
-import { type ReactNode } from 'react';
-import { type LinkMarkAttributes, type TipTapMark } from 'twenty-shared/utils';
-
+import type { ReactNode } from 'react';
 import { safeUrl } from 'src/utils/email-renderer/utils/safe-url';
+import type { LinkMarkAttributes, TipTapMark } from 'twenty-shared/utils';
 
 export const link = (mark: TipTapMark, children: ReactNode): ReactNode => {
   const {
@@ -11,12 +10,7 @@ export const link = (mark: TipTapMark, children: ReactNode): ReactNode => {
   } = (mark.attrs as LinkMarkAttributes) || {};
 
   return (
-    <a
-      href={safeUrl(href)}
-      target={target}
-      rel={rel}
-      className="underline"
-    >
+    <a href={safeUrl(href)} target={target} rel={rel} className="underline">
       {children}
     </a>
   );

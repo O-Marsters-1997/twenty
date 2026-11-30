@@ -1,7 +1,8 @@
-import { type z } from 'zod';
+import type { z } from 'zod';
 
 import { ViewFilterOperand } from '@/types';
 import { relativeDateFilterStringifiedSchema } from '@/utils/filter/dates/utils/relativeDateFilterStringifiedSchema';
+import type { FILTER_OPERANDS_MAP } from '@/utils/filter/utils/filterOperandsMap';
 import { arrayOfStringsOrVariablesSchema } from '@/utils/filter/utils/validation-schemas/arrayOfStringsOrVariablesSchema';
 import { strictArrayOfUuidOrVariableSchema } from '@/utils/filter/utils/validation-schemas/arrayOfUuidsOrVariablesSchema';
 import {
@@ -14,7 +15,6 @@ import {
   plainDateOrInstantFilterValueSchema,
 } from '@/utils/filter/utils/validation-schemas/filterValueScalarSchemas';
 import { jsonRelationFilterValueSchema } from '@/utils/filter/utils/validation-schemas/jsonRelationFilterValueSchema';
-import { type FILTER_OPERANDS_MAP } from '@/utils/filter/utils/filterOperandsMap';
 
 type ValuelessOperand =
   | ViewFilterOperand.IS_NOT_NULL

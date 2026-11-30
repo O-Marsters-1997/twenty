@@ -1,8 +1,8 @@
+import { isDefined } from 'twenty-shared/utils';
 import { TAB_LIST_GAP } from '@/ui/layout/tab-list/constants/TabListGap';
 import { TAB_LIST_HORIZONTAL_PADDING } from '@/ui/layout/tab-list/constants/TabListPadding';
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
-import { type TabWidthsById } from '@/ui/layout/tab-list/types/TabWidthsById';
-import { isDefined } from 'twenty-shared/utils';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
+import type { TabWidthsById } from '@/ui/layout/tab-list/types/TabWidthsById';
 
 type CalculateVisibleTabCountParams = {
   visibleTabs: SingleTabProps[];

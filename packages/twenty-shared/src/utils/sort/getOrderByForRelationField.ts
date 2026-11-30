@@ -1,4 +1,4 @@
-import { type OrderBy, type RecordGqlOperationOrderBy } from '@/types';
+import type { OrderBy, RecordGqlOperationOrderBy } from '@/types';
 import {
   getOrderByForFieldMetadataType,
   type OrderByFieldMetadata,

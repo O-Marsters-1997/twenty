@@ -1,4 +1,4 @@
-import { type Instruction } from 'expr-eval-fork';
+import type { Instruction } from 'expr-eval-fork';
 
 const BRACKET_ACCESS_OPERATOR = '[';
 

@@ -1,7 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconArrowRight, IconDownload, IconPlus } from '@ui/icon';
 import { Badge } from '@ui/primitives/data-display';
 import { Text } from '@ui/primitives/typography';
@@ -11,10 +8,12 @@ import {
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 import { Button } from '../Button';
-import { type ButtonProps } from '../types/ButtonProps';
-import { type ButtonVariant } from '../types/ButtonVariant';
-import { type ButtonColor } from '../types/ButtonColor';
+import type { ButtonColor } from '../types/ButtonColor';
+import type { ButtonProps } from '../types/ButtonProps';
+import type { ButtonVariant } from '../types/ButtonVariant';
 
 const meta: Meta<typeof Button> = {
   title: 'UI/Input/Button/Button',

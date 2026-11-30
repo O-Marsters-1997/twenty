@@ -1,8 +1,7 @@
-import { type StoreValue } from '@apollo/client';
-import { z } from 'zod';
-
-import { type RecordGqlRefConnection } from '@/object-record/cache/types/RecordGqlRefConnection';
+import type { StoreValue } from '@apollo/client';
 import { capitalize, getConnectionTypename } from 'twenty-shared/utils';
+import { z } from 'zod';
+import type { RecordGqlRefConnection } from '@/object-record/cache/types/RecordGqlRefConnection';
 
 export const isObjectRecordConnectionWithRefs = (
   objectNameSingular: string,

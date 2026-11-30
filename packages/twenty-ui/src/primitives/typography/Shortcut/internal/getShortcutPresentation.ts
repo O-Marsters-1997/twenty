@@ -1,10 +1,9 @@
 import { isNonEmptyArray, isString } from '@sniptt/guards';
-
-import { isDefined } from '@ui/utilities/utils/isDefined';
 import { getUserDevice } from '@ui/utilities/device/getUserDevice';
+import { isDefined } from '@ui/utilities/utils/isDefined';
 
-import { type ShortcutDefinition } from '../types/ShortcutDefinition';
-import { type ShortcutFormatOptions } from '../types/ShortcutFormatOptions';
+import type { ShortcutDefinition } from '../types/ShortcutDefinition';
+import type { ShortcutFormatOptions } from '../types/ShortcutFormatOptions';
 
 const ACCESSIBLE_KEY_LABELS = new Map<string, string>([
   ['⌘', 'Command'],

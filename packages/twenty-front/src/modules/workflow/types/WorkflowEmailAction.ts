@@ -1,6 +1,6 @@
-import {
-  type WorkflowDraftEmailAction,
-  type WorkflowSendEmailAction,
+import type {
+  WorkflowDraftEmailAction,
+  WorkflowSendEmailAction,
 } from '@/workflow/types/Workflow';
 
 export type WorkflowEmailAction =

@@ -1,4 +1,4 @@
-import { type MultiSelectFilter } from '@/types';
+import type { MultiSelectFilter } from '@/types';
 import { isNonEmptyArray } from '@/utils/array/isNonEmptyArray';
 
 export const isMatchingMultiSelectFilter = ({

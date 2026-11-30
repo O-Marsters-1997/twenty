@@ -1,10 +1,10 @@
+import { t } from '@lingui/core/macro';
+import { IconRefresh } from 'twenty-ui/icon';
 import { InformationBanner } from '@/information-banner/components/InformationBanner';
 import { useAccountToReconnect } from '@/information-banner/hooks/useAccountToReconnect';
 import { useDismissReconnectAccountBanner } from '@/information-banner/hooks/useDismissReconnectAccountBanner';
 import { InformationBannerKeys } from '@/information-banner/types/InformationBannerKeys';
 import { useTriggerProviderReconnect } from '@/settings/accounts/hooks/useTriggerProviderReconnect';
-import { t } from '@lingui/core/macro';
-import { IconRefresh } from 'twenty-ui/icon';
 
 const COMPONENT_INSTANCE_ID =
   'information-banner-reconnect-account-insufficient-permissions';

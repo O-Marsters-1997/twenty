@@ -1,6 +1,6 @@
 import { DEFAULT_WIDGET_SIZE } from 'twenty-shared/constants';
 import { WIDGET_SIZES } from '@/page-layout/constants/WidgetSizes';
-import { type PageLayout } from '@/page-layout/types/PageLayout';
+import type { PageLayout } from '@/page-layout/types/PageLayout';
 import { convertPageLayoutToTabLayouts } from '@/page-layout/utils/convertPageLayoutToTabLayouts';
 import {
   AggregateOperations,

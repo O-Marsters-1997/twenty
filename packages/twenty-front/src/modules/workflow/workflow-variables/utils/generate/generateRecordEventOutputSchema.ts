@@ -1,18 +1,18 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { getRelationIdFieldNames } from '@/object-metadata/utils/getRelationIdFieldNames';
-import { type DatabaseEventTriggerOutputSchema } from '@/workflow/workflow-variables/types/DatabaseEventTriggerOutputSchema';
-import {
-  type FieldOutputSchemaV2,
-  type RecordFieldLeaf,
-  type RecordOutputSchemaV2,
-} from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
-import { generateFakeValue } from '@/workflow/workflow-variables/utils/generate/generateFakeValue';
 import {
   compositeTypeDefinitions,
   FieldMetadataType,
   RelationType,
 } from 'twenty-shared/types';
 import { capitalize, isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { getRelationIdFieldNames } from '@/object-metadata/utils/getRelationIdFieldNames';
+import type { DatabaseEventTriggerOutputSchema } from '@/workflow/workflow-variables/types/DatabaseEventTriggerOutputSchema';
+import type {
+  FieldOutputSchemaV2,
+  RecordFieldLeaf,
+  RecordOutputSchemaV2,
+} from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
+import { generateFakeValue } from '@/workflow/workflow-variables/utils/generate/generateFakeValue';
 import { DatabaseEventAction } from '~/generated-metadata/graphql';
 
 const camelToTitleCase = (camelCaseText: string): string =>

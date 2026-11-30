@@ -1,5 +1,5 @@
-import { type WorkflowHttpRequestAction } from '@/workflow/types/Workflow';
 import { act, renderHook } from '@testing-library/react';
+import type { WorkflowHttpRequestAction } from '@/workflow/types/Workflow';
 import { useHttpRequestForm } from '@/workflow/workflow-steps/workflow-actions/http-request-action/hooks/useHttpRequestForm';
 
 describe('useHttpRequestForm', () => {

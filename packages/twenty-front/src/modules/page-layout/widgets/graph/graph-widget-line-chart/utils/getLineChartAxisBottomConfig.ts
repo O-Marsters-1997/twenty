@@ -1,9 +1,9 @@
+import { isNonEmptyArray } from '@sniptt/guards';
 import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 import { truncateTickLabel } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/truncateTickLabel';
-import { type LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
+import type { LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
 import { computeLineChartCategoryTickValues } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/computeLineChartCategoryTickValues';
 import { getTickRotationConfig } from '@/page-layout/widgets/graph/utils/getTickRotationConfig';
-import { isNonEmptyArray } from '@sniptt/guards';
 
 export type LineChartAxisBottomResult = {
   config: {

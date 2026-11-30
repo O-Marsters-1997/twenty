@@ -1,9 +1,9 @@
+import { useQuery } from '@apollo/client/react';
 import { useRefetchOnApplicationOperation } from '@/applications/hooks/useRefetchOnApplicationOperation';
 import { applicationsSelector } from '@/applications/states/applicationsSelector';
+import type { ApplicationWithoutRelation } from '@/applications/types/ApplicationWithoutRelation';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useQuery } from '@apollo/client/react';
 import { FindManyApplicationsDocument } from '~/generated-metadata/graphql';
-import { type ApplicationWithoutRelation } from '@/applications/types/ApplicationWithoutRelation';
 
 export const useInstalledApplications = (): ApplicationWithoutRelation[] => {
   const { data, refetch } = useQuery(FindManyApplicationsDocument);

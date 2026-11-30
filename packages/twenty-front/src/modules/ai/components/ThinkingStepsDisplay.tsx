@@ -1,17 +1,8 @@
 import { plural, t } from '@lingui/core/macro';
-import { useState } from 'react';
-import { IconChevronRight, IconCpu } from 'twenty-ui/icon';
-import { isDefined } from 'twenty-shared/utils';
-
-import { AiChatThinkingRow } from '@/ai/components/AiChatThinkingRow';
-import { LazyMarkdownRenderer } from '@/ai/components/LazyMarkdownRenderer';
-import { ThinkingToolStepRow } from '@/ai/components/ThinkingToolStepRow';
-import { getActiveReasoningContent } from '@/ai/utils/getActiveReasoningContent';
-import { getLastReasoningContent } from '@/ai/utils/getLastReasoningContent';
-import { isThinkingStepPartActive } from '@/ai/utils/isThinkingStepPartActive';
-import { type ThinkingStepPart } from '@/ai/types/ThinkingStepPart';
-import { formatRoundedDuration } from '~/utils/format/formatRoundedDuration';
 import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { IconChevronRight, IconCpu } from 'twenty-ui/icon';
 import {
   animationDuration,
   borderRadius,
@@ -24,6 +15,14 @@ import {
   spacing,
   textLineHeight,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AiChatThinkingRow } from '@/ai/components/AiChatThinkingRow';
+import { LazyMarkdownRenderer } from '@/ai/components/LazyMarkdownRenderer';
+import { ThinkingToolStepRow } from '@/ai/components/ThinkingToolStepRow';
+import type { ThinkingStepPart } from '@/ai/types/ThinkingStepPart';
+import { getActiveReasoningContent } from '@/ai/utils/getActiveReasoningContent';
+import { getLastReasoningContent } from '@/ai/utils/getLastReasoningContent';
+import { isThinkingStepPartActive } from '@/ai/utils/isThinkingStepPartActive';
+import { formatRoundedDuration } from '~/utils/format/formatRoundedDuration';
 import '~/third-party-styles/ai-chat-content.css';
 
 const styles = stylex.create({

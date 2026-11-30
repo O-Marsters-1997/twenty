@@ -1,5 +1,5 @@
-import * as stylex from '@stylexjs/stylex';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { Badge } from 'twenty-ui/primitives/data-display';
 import {
   accent,

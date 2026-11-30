@@ -1,5 +1,5 @@
-import * as stylex from '@stylexjs/stylex';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 
 import { EventCard } from '@/activities/timeline-activities/rows/components/EventCard';
@@ -8,8 +8,8 @@ import { EventRowDate } from '@/activities/timeline-activities/rows/components/E
 import { EventRowItem } from '@/activities/timeline-activities/rows/components/EventRowItem';
 import { eventRowStyles } from '@/activities/timeline-activities/rows/components/EventRowStyles';
 import { EventFieldDiffContainer } from '@/activities/timeline-activities/rows/main-object/components/EventFieldDiffContainer';
-import { type TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 type EventRowMainObjectUpdatedProps = {
   mainObjectMetadataItem: EnrichedObjectMetadataItem;

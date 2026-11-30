@@ -1,4 +1,4 @@
-import { type Decorator } from '@storybook/react-vite';
+import type { Decorator } from '@storybook/react-vite';
 import { ToastProvider } from 'twenty-ui/components/feedback';
 
 export const ToastDecorator: Decorator = (Story) => (

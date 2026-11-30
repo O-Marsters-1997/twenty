@@ -2,8 +2,8 @@ import { ADVANCED_TEXT_EDITOR_BLOCK_CATALOG } from '@/advanced-text-editor/const
 import { ADVANCED_TEXT_EDITOR_BLOCK_EXTENSIONS } from '@/advanced-text-editor/constants/AdvancedTextEditorBlockExtensions';
 import { ADVANCED_TEXT_EDITOR_BLOCK_INSERTION_RECIPES } from '@/advanced-text-editor/constants/AdvancedTextEditorBlockInsertionRecipes';
 import { ADVANCED_TEXT_EDITOR_BLOCK_SLASH_COMMANDS } from '@/advanced-text-editor/constants/AdvancedTextEditorBlockSlashCommands';
-import { ADVANCED_TEXT_EDITOR_BLOCK_NODE_TYPES } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 import { DEFAULT_SLASH_COMMANDS } from '@/advanced-text-editor/extensions/slash-command/DefaultSlashCommands';
+import { ADVANCED_TEXT_EDITOR_BLOCK_NODE_TYPES } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 
 describe('ADVANCED_TEXT_EDITOR_BLOCK_CATALOG', () => {
   it('defines every shared block exactly once', () => {

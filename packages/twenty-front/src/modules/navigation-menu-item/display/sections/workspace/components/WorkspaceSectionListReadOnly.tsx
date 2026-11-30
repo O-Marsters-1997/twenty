@@ -1,10 +1,9 @@
 import * as stylex from '@stylexjs/stylex';
-import { general } from 'twenty-ui/theme/tokens.stylex';
-
-import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 import { NavigationMenuItemType } from 'twenty-shared/types';
-import type { NavigationMenuItemSectionListDndKitProps } from '@/navigation-menu-item/display/sections/types/NavigationMenuItemSectionListDndKitProps';
+import { general } from 'twenty-ui/theme/tokens.stylex';
 import { NavigationMenuItemDisplay } from '@/navigation-menu-item/display/components/NavigationMenuItemDisplay';
+import type { NavigationMenuItemSectionListDndKitProps } from '@/navigation-menu-item/display/sections/types/NavigationMenuItemSectionListDndKitProps';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   list: {

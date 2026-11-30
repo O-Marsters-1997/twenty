@@ -1,4 +1,4 @@
-import { type WelcomeHalftoneParticle } from '@/onboarding/components/WelcomeOverlay/welcomeHalftoneParticle.type';
+import type { WelcomeHalftoneParticle } from '@/onboarding/components/WelcomeOverlay/welcomeHalftoneParticle.type';
 
 const TAU = Math.PI * 2;
 const VIEWBOX_WIDTH = 297.037;

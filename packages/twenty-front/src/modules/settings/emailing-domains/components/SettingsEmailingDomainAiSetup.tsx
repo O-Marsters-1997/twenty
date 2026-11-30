@@ -1,18 +1,9 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { IconX } from 'twenty-ui/icon';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { useTheme } from 'twenty-ui/theme';
-
-import ClaudeLogo from '@/settings/mcp-and-apis/assets/mcp-clients/claude-color.png';
-import CursorLogo from '@/settings/mcp-and-apis/assets/mcp-clients/cursor.svg';
-import GeminiCliLogo from '@/settings/mcp-and-apis/assets/mcp-clients/gemini-cli.svg';
-import OpenAiLogo from '@/settings/mcp-and-apis/assets/mcp-clients/openai.svg';
-import { McpClientLogo } from '@/settings/mcp-and-apis/components/McpClientLogo';
-import { buildEmailingDomainAiSetupPrompt } from '@/settings/emailing-domains/utils/buildEmailingDomainAiSetupPrompt';
-import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
-import { containerMarker } from './SettingsEmailingDomainAiSetup.stylex';
 import {
   animationDuration,
   backgroundTransparent,
@@ -22,6 +13,14 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { buildEmailingDomainAiSetupPrompt } from '@/settings/emailing-domains/utils/buildEmailingDomainAiSetupPrompt';
+import ClaudeLogo from '@/settings/mcp-and-apis/assets/mcp-clients/claude-color.png';
+import CursorLogo from '@/settings/mcp-and-apis/assets/mcp-clients/cursor.svg';
+import GeminiCliLogo from '@/settings/mcp-and-apis/assets/mcp-clients/gemini-cli.svg';
+import OpenAiLogo from '@/settings/mcp-and-apis/assets/mcp-clients/openai.svg';
+import { McpClientLogo } from '@/settings/mcp-and-apis/components/McpClientLogo';
+import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
+import { containerMarker } from './SettingsEmailingDomainAiSetup.stylex';
 
 type SettingsEmailingDomainAiSetupProps = {
   domain: string;

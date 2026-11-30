@@ -1,12 +1,11 @@
 import { useMemo } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { useEmailThread } from '@/activities/emails/hooks/useEmailThread';
-import {
-  type ReplyContext,
-  type ReplyContextReady,
+import type {
+  ReplyContext,
+  ReplyContextReady,
 } from '@/activities/emails/types/ReplyContext';
 import { getReplyToRecipients } from '@/activities/emails/utils/getReplyToRecipients';
-import { isDefined } from 'twenty-shared/utils';
 
 export type { ReplyContext, ReplyContextReady };
 

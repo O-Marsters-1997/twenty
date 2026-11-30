@@ -3,7 +3,7 @@ import { isDefined } from 'twenty-shared/utils';
 
 import { createWelcomeHalftoneMainThreadController } from '@/onboarding/components/WelcomeOverlay/createWelcomeHalftoneMainThreadController';
 import { createWelcomeHalftoneWorkerController } from '@/onboarding/components/WelcomeOverlay/createWelcomeHalftoneWorkerController';
-import { type WelcomeHalftoneController } from '@/onboarding/components/WelcomeOverlay/welcomeHalftoneController.type';
+import type { WelcomeHalftoneController } from '@/onboarding/components/WelcomeOverlay/welcomeHalftoneController.type';
 
 type WelcomeHalftoneCanvasEffectProps = {
   canvasRef: RefObject<HTMLCanvasElement | null>;

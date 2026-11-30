@@ -1,7 +1,7 @@
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
-import { type CalendarChannel } from '@/accounts/types/CalendarChannel';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { CalendarChannel } from '@/accounts/types/CalendarChannel';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 
 const CALENDAR_CREATION_PROVIDERS = new Set([ConnectedAccountProvider.GOOGLE]);
 

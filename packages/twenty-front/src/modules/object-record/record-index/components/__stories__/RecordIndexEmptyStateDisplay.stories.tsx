@@ -1,8 +1,8 @@
-import { RecordIndexEmptyStateDisplay } from '@/object-record/record-index/components/RecordIndexEmptyStateDisplay';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { IconFilterOff, IconPlus, IconSettings } from 'twenty-ui/icon';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { RecordIndexEmptyStateDisplay } from '@/object-record/record-index/components/RecordIndexEmptyStateDisplay';
 
 const onButtonClick = fn();
 

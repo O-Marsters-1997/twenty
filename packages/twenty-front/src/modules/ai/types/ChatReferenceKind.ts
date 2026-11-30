@@ -1,3 +1,3 @@
-import { type ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
+import type { ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
 
 export type ChatReferenceKind = ChatReferenceIdentity['kind'];

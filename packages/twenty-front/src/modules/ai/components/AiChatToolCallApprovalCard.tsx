@@ -1,4 +1,4 @@
-import { type ProposedToolCall } from 'twenty-shared/ai';
+import type { ProposedToolCall } from 'twenty-shared/ai';
 
 import { AiChatToolCallApprovalArgumentsCard } from '@/ai/components/internal/AiChatToolCallApprovalArgumentsCard';
 import { AiChatToolCallApprovalEmailCard } from '@/ai/components/internal/AiChatToolCallApprovalEmailCard';

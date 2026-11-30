@@ -1,5 +1,5 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type FormEvent } from 'react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { FormEvent } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { FILE_CATEGORIES } from 'twenty-shared/types';
 import { Button } from 'twenty-ui/primitives/input';

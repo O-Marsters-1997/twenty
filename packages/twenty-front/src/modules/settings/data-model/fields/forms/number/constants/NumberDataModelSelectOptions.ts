@@ -1,12 +1,12 @@
-import { type FieldNumberVariant } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type MessageDescriptor } from '@lingui/core';
+import type { MessageDescriptor } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
 import {
+  type IconComponent,
   IconLetterK,
   IconNumber9,
   IconPercentage,
-  type IconComponent,
 } from 'twenty-ui/icon';
+import type { FieldNumberVariant } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 type NumberDataModelSelectOptions = {
   Icon: IconComponent;

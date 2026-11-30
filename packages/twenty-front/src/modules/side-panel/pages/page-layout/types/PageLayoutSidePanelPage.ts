@@ -1,4 +1,4 @@
-import { type SidePanelPages } from 'twenty-shared/types';
+import type { SidePanelPages } from 'twenty-shared/types';
 
 export type PageLayoutSidePanelPage =
   | SidePanelPages.PageLayoutDashboardWidgetTypeSelect

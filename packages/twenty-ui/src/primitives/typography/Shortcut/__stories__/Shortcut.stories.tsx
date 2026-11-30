@@ -1,11 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input';
 import { ListItem } from '@ui/primitives/navigation';
-import { Shortcut, formatShortcut } from '@ui/primitives/typography';
+import { formatShortcut, Shortcut } from '@ui/primitives/typography';
 import { ComponentDecorator, overrideMediaQueryMatches } from '@ui/testing';
 import { MOBILE_MEDIA_QUERY } from '@ui/utilities';
+import { expect, within } from 'storybook/test';
 
 const meta: Meta<typeof Shortcut> = {
   title: 'UI/Typography/Shortcut',

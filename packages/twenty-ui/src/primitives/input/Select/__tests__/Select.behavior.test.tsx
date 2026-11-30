@@ -1,13 +1,12 @@
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { ThemeProvider } from '@ui/theme/ThemeProvider';
 import { createRef, type ReactNode } from 'react';
 import { describe, expect, it, vi } from 'vitest';
 
-import { ThemeProvider } from '@ui/theme/ThemeProvider';
-
 import { Select } from '../Select';
-import { type SelectPositionerProps } from '../types/SelectPositionerProps';
-import { type SelectRootProps } from '../types/SelectRootProps';
+import type { SelectPositionerProps } from '../types/SelectPositionerProps';
+import type { SelectRootProps } from '../types/SelectRootProps';
 
 const ITEMS = [
   { value: 'alpha', label: 'Alpha' },

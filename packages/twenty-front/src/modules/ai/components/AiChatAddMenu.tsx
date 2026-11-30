@@ -1,5 +1,5 @@
 import { useLingui } from '@lingui/react/macro';
-import { type Editor } from '@tiptap/react';
+import type { Editor } from '@tiptap/react';
 import { useId, useRef } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { IconButton } from 'twenty-ui/components/input';

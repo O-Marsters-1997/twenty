@@ -1,10 +1,10 @@
+import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { useComposeCalendarEventRelatedRecordAction } from '@/activities/calendar/hooks/useComposeCalendarEventRelatedRecordAction';
 import { useComposeEmailRelatedRecordAction } from '@/activities/emails/hooks/useComposeEmailRelatedRecordAction';
 import { useAttachFileRelatedRecordAction } from '@/activities/files/hooks/useAttachFileRelatedRecordAction';
 import { useCreateActivityRelatedRecordAction } from '@/activities/hooks/useCreateActivityRelatedRecordAction';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
-import { type RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
 
 type UseRelatedRecordActionsParams = {
   targetRecord: ActivityTargetableObject;

@@ -1,8 +1,8 @@
-import { type CalendarEventFormData } from '@/workflow/types/CalendarEventFormData';
-import { type WorkflowCreateCalendarEventAction } from '@/workflow/types/Workflow';
 import { useState } from 'react';
-import { type JsonValue } from 'type-fest';
+import type { JsonValue } from 'type-fest';
 import { useDebouncedCallback } from 'use-debounce';
+import type { CalendarEventFormData } from '@/workflow/types/CalendarEventFormData';
+import type { WorkflowCreateCalendarEventAction } from '@/workflow/types/Workflow';
 
 type UseCalendarEventFormParams = {
   action: WorkflowCreateCalendarEventAction;

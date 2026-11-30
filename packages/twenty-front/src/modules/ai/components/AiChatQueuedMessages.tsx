@@ -1,15 +1,8 @@
-import { aiChatContentContainerStyles } from '@/ai/components/StyledAiChatContentContainer';
 import { plural, t } from '@lingui/core/macro';
-
-import { useDeleteQueuedMessage } from '@/ai/hooks/useDeleteQueuedMessage';
-import { agentChatQueuedMessagesFamilyState } from '@/ai/states/agentChatQueuedMessagesFamilyState';
-import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconX } from 'twenty-ui/icon';
-import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderRadius,
@@ -17,6 +10,12 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { aiChatContentContainerStyles } from '@/ai/components/StyledAiChatContentContainer';
+import { useDeleteQueuedMessage } from '@/ai/hooks/useDeleteQueuedMessage';
+import { agentChatQueuedMessagesFamilyState } from '@/ai/states/agentChatQueuedMessagesFamilyState';
+import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
+import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({
   queueContainer: {

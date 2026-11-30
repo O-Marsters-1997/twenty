@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type PhoneCountryPicker } from '../src/components/input/PhoneCountryPicker/PhoneCountryPicker';
+import type { PhoneCountryPicker } from '../src/components/input/PhoneCountryPicker/PhoneCountryPicker';
 
 export const PHONE_COUNTRY_PICKER_PART_PROP_DESCRIPTIONS = {
   Trigger: {

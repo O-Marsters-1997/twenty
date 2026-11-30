@@ -1,9 +1,9 @@
-import { type MessageDescriptor } from '@lingui/core';
-import { type ReactNode } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { MessageDescriptor } from '@lingui/core';
+import type { ReactNode } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
 
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 
 export type LogConsoleDetailField = {
   label: MessageDescriptor;

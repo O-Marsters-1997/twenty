@@ -2,8 +2,8 @@ import { isNonEmptyString } from '@sniptt/guards';
 
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
-import { type DropdownType } from '../types/DropdownType';
-import { type DropdownFocusTarget } from './DropdownFocusTarget';
+import type { DropdownType } from '../types/DropdownType';
+import type { DropdownFocusTarget } from './DropdownFocusTarget';
 import { getDropdownItemLabel } from './getDropdownItemLabel';
 import { getDropdownItems } from './getDropdownItems';
 

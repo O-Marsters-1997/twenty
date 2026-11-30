@@ -1,4 +1,4 @@
-import { type ConnectedAccountEmailFields, type EmailOperation } from '@/types';
+import type { ConnectedAccountEmailFields, EmailOperation } from '@/types';
 import { getEmailProvidersForOperation } from '@/utils/email/getEmailProvidersForOperation';
 
 export const canConnectedAccountPerformEmailOperation = ({

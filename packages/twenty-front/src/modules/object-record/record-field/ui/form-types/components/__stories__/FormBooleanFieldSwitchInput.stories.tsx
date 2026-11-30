@@ -1,6 +1,6 @@
-import { FormBooleanFieldSwitchInput } from '@/object-record/record-field/ui/form-types/components/FormBooleanFieldSwitchInput';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
+import { FormBooleanFieldSwitchInput } from '@/object-record/record-field/ui/form-types/components/FormBooleanFieldSwitchInput';
 
 const meta: Meta<typeof FormBooleanFieldSwitchInput> = {
   title: 'UI/Data/Field/Form/Input/FormBooleanFieldSwitchInput',

@@ -1,4 +1,4 @@
-import { type AllowedAddressSubField } from '@/types/AddressFieldsType';
+import type { AllowedAddressSubField } from '@/types/AddressFieldsType';
 
 export const DEFAULT_VISIBLE_ADDRESS_SUBFIELDS = [
   'addressStreet1',

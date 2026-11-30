@@ -1,5 +1,5 @@
-import { hasCurrencyValueChanged } from '@/object-record/record-field/ui/meta-types/input/utils/hasCurrencyValueChanged';
 import { CurrencyCode } from 'twenty-shared/constants';
+import { hasCurrencyValueChanged } from '@/object-record/record-field/ui/meta-types/input/utils/hasCurrencyValueChanged';
 
 describe('hasCurrencyValueChanged', () => {
   it('should not report a change when reopening a field leaves the value untouched', () => {

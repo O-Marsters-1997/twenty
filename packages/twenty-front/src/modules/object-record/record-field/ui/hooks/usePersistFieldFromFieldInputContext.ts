@@ -1,7 +1,7 @@
+import { useContext } from 'react';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { usePersistField } from '@/object-record/record-field/ui/hooks/usePersistField';
-import { useContext } from 'react';
 
 export const usePersistFieldFromFieldInputContext = () => {
   const { fieldDefinition, recordId } = useContext(FieldContext);

@@ -1,14 +1,13 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
+import type {
+  Hotkey,
+  OptionsOrDependencyArray,
+} from 'react-hotkeys-hook/dist/types';
+import { Key } from 'ts-key-enum';
 import { DEBUG_FOCUS_STACK } from '@/ui/utilities/focus/constants/DebugFocusStack';
 import { currentGlobalHotkeysConfigSelector } from '@/ui/utilities/focus/states/currentGlobalHotkeysConfigSelector';
 import { isKeyboardEventComposing } from '@/ui/utilities/hotkey/utils/isKeyboardEventComposing';
-import { useStore } from 'jotai';
-import { Key } from 'ts-key-enum';
-import {
-  type Hotkey,
-  type OptionsOrDependencyArray,
-} from 'react-hotkeys-hook/dist/types';
 import { logDebug } from '~/utils/logDebug';
 
 export const useGlobalHotkeysCallback = (
@@ -89,7 +88,6 @@ export const useGlobalHotkeysCallback = (
 
       return callback(keyboardEvent, hotkeysEvent);
     },
-    // oxlint-disable-next-line react-hooks/exhaustive-deps
     [...dependencyArray, store],
   );
 };

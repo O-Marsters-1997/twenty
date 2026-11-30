@@ -1,8 +1,8 @@
-import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
-import { RecordShowPageResourceEffect } from '@/object-record/record-show/components/RecordShowPageResourceEffect';
-import { useRecordShowPageResource } from '@/object-record/record-show/hooks/useRecordShowPageResource';
 import { render, renderHook } from '@testing-library/react';
 import { createStore, Provider } from 'jotai';
+import { RecordShowPageResourceEffect } from '@/object-record/record-show/components/RecordShowPageResourceEffect';
+import { useRecordShowPageResource } from '@/object-record/record-show/hooks/useRecordShowPageResource';
+import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
 
 const mockUseFindOneRecord = jest.fn();
 

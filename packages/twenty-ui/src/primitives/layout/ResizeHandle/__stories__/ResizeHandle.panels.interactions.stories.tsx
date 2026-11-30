@@ -1,5 +1,7 @@
 import { DirectionProvider } from '@base-ui/react/direction-provider';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { withMockPointerCapture } from '@ui/primitives/layout/ResizeHandle/__stories__/withMockPointerCapture';
+import { ComponentDecorator } from '@ui/testing';
 import {
   expect,
   fireEvent,
@@ -8,9 +10,6 @@ import {
   waitFor,
   within,
 } from 'storybook/test';
-
-import { withMockPointerCapture } from '@ui/primitives/layout/ResizeHandle/__stories__/withMockPointerCapture';
-import { ComponentDecorator } from '@ui/testing';
 
 import { ResizeHandle } from '../ResizeHandle';
 

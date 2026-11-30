@@ -1,13 +1,13 @@
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 import {
-  spacing,
   background,
   borderColor,
   borderRadius,
   fontColor,
   fontSize,
   fontWeight,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

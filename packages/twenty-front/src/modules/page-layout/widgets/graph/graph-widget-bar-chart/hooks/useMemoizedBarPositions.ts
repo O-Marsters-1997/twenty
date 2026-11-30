@@ -1,10 +1,10 @@
-import { type BarChartEnrichedKey } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartEnrichedKey';
-import { type BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
-import { type BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
-import { computeBarPositions } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeBarPositions';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { useMemo } from 'react';
-import { type BarChartLayout } from '~/generated-metadata/graphql';
+import type { BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
+import type { BarChartEnrichedKey } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartEnrichedKey';
+import type { BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
+import { computeBarPositions } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeBarPositions';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { BarChartLayout } from '~/generated-metadata/graphql';
 
 type UseBarPositionsParams = {
   data: BarChartDatum[];

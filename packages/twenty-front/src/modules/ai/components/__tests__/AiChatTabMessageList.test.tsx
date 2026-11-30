@@ -3,7 +3,7 @@ import { render } from '@testing-library/react';
 import { AiChatTabMessageList } from '@/ai/components/AiChatTabMessageList';
 import { AI_CHAT_SURFACE } from '@/ai/constants/AiChatSurface';
 import { AiChatSurfaceContext } from '@/ai/contexts/AiChatSurfaceContext';
-import { type AiChatSurface } from '@/ai/types/AiChatSurface';
+import type { AiChatSurface } from '@/ai/types/AiChatSurface';
 
 const mockUseAtomStateValue = jest.fn();
 const mockUseIsWorkspaceSetupChat = jest.fn(() => false);

@@ -1,24 +1,23 @@
-import { json2csv } from 'json-2-csv';
-import { useMemo } from 'react';
-
-import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
-import { EXPORT_TABLE_DATA_DEFAULT_PAGE_SIZE } from '@/object-record/object-options-dropdown/constants/ExportTableDataDefaultPageSize';
-import { useExportProcessRecordsForCSV } from '@/object-record/object-options-dropdown/hooks/useExportProcessRecordsForCSV';
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import {
-  useRecordIndexLazyFetchRecords,
-  type UseRecordDataOptions,
-} from '@/object-record/record-index/export/hooks/useRecordIndexLazyFetchRecords';
-import { type ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { t } from '@lingui/core/macro';
 import { saveAs } from 'file-saver';
+import { json2csv } from 'json-2-csv';
+import { useMemo } from 'react';
 import { COMPOSITE_FIELD_SUB_FIELD_LABELS } from 'twenty-shared/constants';
 import {
   formatValueForCSV,
   isDefined,
   sanitizeValueForCSVExport,
 } from 'twenty-shared/utils';
+import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
+import { EXPORT_TABLE_DATA_DEFAULT_PAGE_SIZE } from '@/object-record/object-options-dropdown/constants/ExportTableDataDefaultPageSize';
+import { useExportProcessRecordsForCSV } from '@/object-record/object-options-dropdown/hooks/useExportProcessRecordsForCSV';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import {
+  type UseRecordDataOptions,
+  useRecordIndexLazyFetchRecords,
+} from '@/object-record/record-index/export/hooks/useRecordIndexLazyFetchRecords';
+import type { ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { FieldMetadataType, RelationType } from '~/generated-metadata/graphql';
 
 type GenerateExportOptions = {

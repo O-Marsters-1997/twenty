@@ -1,13 +1,13 @@
-import { InformationBannerWrapper } from '@/information-banner/components/InformationBannerWrapper';
-import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
-import { type ReactNode } from 'react';
-import { media } from 'twenty-ui/theme/constants.stylex';
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   background,
   borderColor,
   boxShadow,
 } from 'twenty-ui/theme/tokens.stylex';
+import { InformationBannerWrapper } from '@/information-banner/components/InformationBannerWrapper';
+import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
 
 type PageCardLayoutProps = {
   header: ReactNode;

@@ -1,4 +1,4 @@
-import { type SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
+import type { SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
 
 // An item under the workspace settings is configured once for everyone, while a
 // user item is configured by each member for themselves.

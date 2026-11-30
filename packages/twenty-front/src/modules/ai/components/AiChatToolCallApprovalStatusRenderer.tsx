@@ -1,17 +1,16 @@
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
-import { type DynamicToolUIPart, type ToolUIPart } from 'ai';
-import {
-  type ProposeToolCallToolResult,
-  type ProposeToolCallToolStatus,
+import * as stylex from '@stylexjs/stylex';
+import type { DynamicToolUIPart, ToolUIPart } from 'ai';
+import type {
+  ProposeToolCallToolResult,
+  ProposeToolCallToolStatus,
 } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { IconMail, IconTool } from 'twenty-ui/icon';
-
 import { AiChatAskStatusRow } from '@/ai/components/AiChatAskStatusRow';
 import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
 import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
-import * as stylex from '@stylexjs/stylex';
 
 export const AiChatToolCallApprovalStatusRenderer = ({
   toolPart,

@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { type ToolInput } from '@/ai/types/ToolInput';
+import type { ToolInput } from '@/ai/types/ToolInput';
 
 const DirectQuerySchema = z.object({ query: z.string() });
 const NestedQuerySchema = z.object({

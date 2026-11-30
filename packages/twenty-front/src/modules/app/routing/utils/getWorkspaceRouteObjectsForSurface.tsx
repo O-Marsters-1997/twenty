@@ -1,6 +1,6 @@
-import {
-  type WorkspaceRouteObject,
-  type WorkspaceSurfaceType,
+import type {
+  WorkspaceRouteObject,
+  WorkspaceSurfaceType,
 } from '@/app/routing/types/WorkspaceRouteObject';
 import { RouteContextStoreProvider } from '@/context-store/components/RouteContextStoreProvider';
 

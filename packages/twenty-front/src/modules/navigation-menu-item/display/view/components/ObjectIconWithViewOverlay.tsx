@@ -1,6 +1,6 @@
-import { ColoredIcon } from '@/ui/icon/components/ColoredIcon';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 import { NavigationMenuItemIconWithOverlay } from '@/navigation-menu-item/display/components/NavigationMenuItemIconWithOverlay';
+import { ColoredIcon } from '@/ui/icon/components/ColoredIcon';
 
 export type ObjectIconWithViewOverlayProps = {
   ObjectIcon: IconComponent;

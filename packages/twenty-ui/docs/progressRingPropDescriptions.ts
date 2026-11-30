@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type ProgressRing } from '../src/primitives/feedback/ProgressRing/ProgressRing';
+import type { ProgressRing } from '../src/primitives/feedback/ProgressRing/ProgressRing';
 
 export const PROGRESS_RING_PROP_DESCRIPTIONS = {
   value:

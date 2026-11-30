@@ -1,6 +1,4 @@
 import * as stylex from '@stylexjs/stylex';
-import { type NavigationDrawerSubItemState } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerSubItemState';
-import { NavigationMenuItemInsertionPreview } from '@/navigation-menu-item/edit/components/NavigationMenuItemInsertionPreview';
 import { type ReactNode, useContext } from 'react';
 import {
   backgroundTransparent,
@@ -8,9 +6,10 @@ import {
   color,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-
-import { type NavigationSections } from '@/navigation-menu-item/common/constants/NavigationSections';
+import type { NavigationSections } from '@/navigation-menu-item/common/constants/NavigationSections';
 import { NavigationDropTargetContext } from '@/navigation-menu-item/common/contexts/NavigationDropTargetContext';
+import { NavigationMenuItemInsertionPreview } from '@/navigation-menu-item/edit/components/NavigationMenuItemInsertionPreview';
+import type { NavigationDrawerSubItemState } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerSubItemState';
 
 const styles = stylex.create({
   dropTarget: {

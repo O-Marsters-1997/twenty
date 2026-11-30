@@ -1,5 +1,5 @@
+import type { RecordGqlOperationOrderBy } from 'twenty-shared/types';
 import { reverseOrderBy } from '@/object-record/graphql/utils/reverseOrderBy';
-import { type RecordGqlOperationOrderBy } from 'twenty-shared/types';
 
 describe('reverseOrderBy', () => {
   it('should reverse top-level directions', () => {

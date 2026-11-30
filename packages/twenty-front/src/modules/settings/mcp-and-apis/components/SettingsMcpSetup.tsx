@@ -1,7 +1,10 @@
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { Fragment } from 'react';
-
-import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
+import { CodeEditor, CodeEditorHeader } from 'twenty-ui/components/code-editor';
+import { Section } from 'twenty-ui/components/layout';
+import { media } from 'twenty-ui/theme/constants.stylex';
+import { iconSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 import ModelContextProtocolLogo from '@/settings/mcp-and-apis/assets/model-context-protocol-logo.svg?react';
 import { SettingsMcpSetupCard } from '@/settings/mcp-and-apis/components/SettingsMcpSetupCard';
 import { buildMcpSetupCategories } from '@/settings/mcp-and-apis/utils/buildMcpSetupCategories';
@@ -10,12 +13,8 @@ import {
   buildMcpServerUrl,
   isHttpsUrl,
 } from '@/settings/mcp-and-apis/utils/mcpSetup';
-import { Section } from 'twenty-ui/components/layout';
-import { CodeEditor, CodeEditorHeader } from 'twenty-ui/components/code-editor';
+import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
-import * as stylex from '@stylexjs/stylex';
-import { iconSize, spacing } from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
 
 const styles = stylex.create({
   mcpEditorHeaderTitle: {

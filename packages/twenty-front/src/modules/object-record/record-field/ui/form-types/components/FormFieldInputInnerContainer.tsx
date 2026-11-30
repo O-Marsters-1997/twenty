@@ -1,16 +1,16 @@
-import { type FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
-import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
-import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
-import { useRemoveFocusItemFromFocusStackOnUnmount } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackOnUnmount';
-import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
 import * as stylex from '@stylexjs/stylex';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import { forwardRef, type HTMLAttributes, type Ref } from 'react';
 import {
   backgroundTransparent,
   borderColor,
   borderRadius,
 } from 'twenty-ui/theme/tokens.stylex';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import type { FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
+import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
+import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
+import { useRemoveFocusItemFromFocusStackOnUnmount } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackOnUnmount';
+import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
 
 type FormFieldInputInnerContainerProps = {
   hasRightElement: boolean;

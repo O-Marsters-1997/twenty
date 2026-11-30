@@ -1,9 +1,9 @@
-import { type WorkflowFilterAction } from '@/workflow/types/Workflow';
+import { themeCssVariables } from 'twenty-ui/theme';
+import type { WorkflowFilterAction } from '@/workflow/types/Workflow';
 import { WorkflowStepBody } from '@/workflow/workflow-steps/components/WorkflowStepBody';
 import { WorkflowStepFooter } from '@/workflow/workflow-steps/components/WorkflowStepFooter';
 import { WorkflowStepFilterBuilder } from '@/workflow/workflow-steps/filters/components/WorkflowStepFilterBuilder';
-import { type FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
-import { themeCssVariables } from 'twenty-ui/theme';
+import type { FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
 
 type WorkflowEditActionFilterProps = {
   action: WorkflowFilterAction;

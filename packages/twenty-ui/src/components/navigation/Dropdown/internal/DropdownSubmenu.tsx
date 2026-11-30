@@ -1,4 +1,4 @@
-import { type DropdownSubmenuProps } from '../types/DropdownSubmenuProps';
+import type { DropdownSubmenuProps } from '../types/DropdownSubmenuProps';
 import { DropdownRoot } from './DropdownRoot';
 
 export const DropdownSubmenu = ({

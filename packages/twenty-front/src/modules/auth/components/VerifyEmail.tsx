@@ -1,11 +1,11 @@
+import { useLingui } from '@lingui/react/macro';
+import { useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { StyledAuthContent } from '@/auth/components/StyledAuthContent';
 import { SubTitle } from '@/auth/components/SubTitle';
 import { VerifyEmailEffect } from '@/auth/components/VerifyEmailEffect';
 import { EmailVerificationSent } from '@/auth/sign-in-up/components/EmailVerificationSent';
 import { OnboardingVerifyLayout } from '@/onboarding/components/OnboardingVerifyLayout';
-import { useLingui } from '@lingui/react/macro';
-import { useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
 
 export const VerifyEmail = () => {
   const { t } = useLingui();

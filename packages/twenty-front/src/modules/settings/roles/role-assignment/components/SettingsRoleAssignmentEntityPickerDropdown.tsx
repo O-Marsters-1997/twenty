@@ -1,16 +1,16 @@
+import { useQuery } from '@apollo/client/react';
 import { useLingui } from '@lingui/react/macro';
 import { useMemo, useState } from 'react';
-import { useQuery } from '@apollo/client/react';
+import { Dropdown } from 'twenty-ui/components/navigation';
+import { normalizeSearchText } from 'twenty-ui/utilities';
 import { isAdvancedModeEnabledState } from '@/ui/navigation/navigation-drawer/states/isAdvancedModeEnabledState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { Dropdown } from 'twenty-ui/components/navigation';
 import {
   type Agent,
   type ApiKeyForRole,
   FindManyAgentsDocument,
   GetApiKeysDocument,
 } from '~/generated-metadata/graphql';
-import { normalizeSearchText } from 'twenty-ui/utilities';
 
 type EntityData = Agent | ApiKeyForRole;
 

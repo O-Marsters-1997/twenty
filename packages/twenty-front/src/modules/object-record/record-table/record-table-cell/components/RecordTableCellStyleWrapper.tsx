@@ -1,12 +1,12 @@
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import {
   accent,
   background,
   borderColor,
   fontColor,
 } from 'twenty-ui/theme/tokens.stylex';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 
 export const RecordTableCellStyleWrapper = ({
   children,
@@ -35,7 +35,6 @@ export const RecordTableCellStyleWrapper = ({
 
   return (
     <div
-      // oxlint-disable-next-line react/jsx-props-no-spreading
       {...divProps}
       {...mergeClassName(stylexProps, `table-cell ${widthClassName}`)}
     >

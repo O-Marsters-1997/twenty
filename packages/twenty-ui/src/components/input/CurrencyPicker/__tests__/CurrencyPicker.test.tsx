@@ -1,8 +1,6 @@
-import { type ReactNode } from 'react';
-
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
-
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
+import type { ReactNode } from 'react';
 
 import { CurrencyPicker } from '../CurrencyPicker';
 

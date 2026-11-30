@@ -1,6 +1,6 @@
 import { t } from '@lingui/core/macro';
-import { MenuItemWithOptionDropdown } from '@/ui/navigation/menu-item/components/MenuItemWithOptionDropdown';
-import React, { useState } from 'react';
+import type React from 'react';
+import { useState } from 'react';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import {
   IconBookmark,
@@ -9,6 +9,7 @@ import {
   IconPencil,
   IconTrash,
 } from 'twenty-ui/icon';
+import { MenuItemWithOptionDropdown } from '@/ui/navigation/menu-item/components/MenuItemWithOptionDropdown';
 
 type MultiItemFieldMenuItemProps<TValue> = {
   dropdownId: string;

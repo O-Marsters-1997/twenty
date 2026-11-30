@@ -1,10 +1,9 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Section } from '@ui/components/layout/Section/Section';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { ComponentDecorator } from '@ui/testing';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 const LONG_DESCRIPTION =
   'Manage your workspace name, members, preferences, connected accounts, and notification settings. These settings apply to everyone in your workspace.';

@@ -1,9 +1,9 @@
-import { Dropdown } from 'twenty-ui/components/navigation';
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
-import { useOpenRecordInPreference } from '@/settings/experience/hooks/useOpenRecordInPreference';
-import { OPEN_RECORD_IN_OPTIONS } from '@/navigation/constants/OpenRecordInOptions';
 import { useLingui } from '@lingui/react/macro';
 import { OpenRecordIn } from 'twenty-shared/types';
+import { Dropdown } from 'twenty-ui/components/navigation';
+import { OPEN_RECORD_IN_OPTIONS } from '@/navigation/constants/OpenRecordInOptions';
+import { useOpenRecordInPreference } from '@/settings/experience/hooks/useOpenRecordInPreference';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 
 export const MultiWorkspaceDropdownOpenRecordInComponents = () => {
   const { t } = useLingui();

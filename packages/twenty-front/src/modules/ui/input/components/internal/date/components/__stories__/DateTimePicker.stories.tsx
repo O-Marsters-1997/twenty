@@ -1,9 +1,9 @@
-import { DateTimePicker } from '@/ui/input/components/internal/date/components/DateTimePicker';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { Temporal } from 'temporal-polyfill';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { DateTimePicker } from '@/ui/input/components/internal/date/components/DateTimePicker';
 
 const INITIAL_DATE = Temporal.ZonedDateTime.from(
   '2023-01-01T02:00:00+00:00[UTC]',

@@ -1,19 +1,18 @@
-import { useApolloClient, useMutation } from '@apollo/client/react';
-import {
-  type UpdateOneObjectInput,
-  FindManyCommandMenuItemsDocument,
-  UpdateOneObjectMetadataItemDocument,
-} from '~/generated-metadata/graphql';
-
-import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
-import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { type FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
+import { useApolloClient, useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { CrudOperationType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components/feedback';
+import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
+import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
+import type { FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import {
+  FindManyCommandMenuItemsDocument,
+  type UpdateOneObjectInput,
+  UpdateOneObjectMetadataItemDocument,
+} from '~/generated-metadata/graphql';
 
 // TODO: Slice the Apollo store synchronously in the update function instead of subscribing, so we can use update after read in the same function call
 export const useUpdateOneObjectMetadataItem = () => {

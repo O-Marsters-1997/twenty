@@ -1,8 +1,7 @@
-import prettier from '@prettier/sync';
+import { spawnSync } from 'child_process';
 import * as fs from 'fs';
 import { globSync } from 'glob';
 import path from 'path';
-import { type Options } from 'prettier';
 import slash from 'slash';
 import ts from 'typescript';
 
@@ -39,22 +38,17 @@ const STANDALONE_MODULES = [
 ];
 const PACKAGE_JSON_PATH = path.join(PACKAGE_PATH, PACKAGE_JSON_FILENAME);
 
-const prettierConfigFile = prettier.resolveConfigFile();
-if (prettierConfigFile == null) {
-  throw new Error('Prettier config file not found');
-}
-const prettierConfiguration = prettier.resolveConfig(prettierConfigFile);
-const prettierFormat = ({
-  content,
-  parser,
-}: {
-  content: string;
-  parser: Options['parser'];
-}) =>
-  prettier.format(content, {
-    ...prettierConfiguration,
-    parser,
-  });
+const biomeFormat = (content: string, filePath: string) => {
+  const result = spawnSync(
+    'biome',
+    ['check', '--write', `--stdin-file-path=${filePath}`],
+    { input: content, encoding: 'utf-8' },
+  );
+  if (result.status !== 0) {
+    throw new Error(`biome failed to format ${filePath}: ${result.stderr}`);
+  }
+  return result.stdout;
+};
 type createTypeScriptFileArgs = {
   path: string;
   content: string;
@@ -75,10 +69,10 @@ const createTypeScriptFile = ({
  *                              |___/
  */
 `;
-  const formattedContent = prettierFormat({
-    content: `${header}\n${content}\n`,
-    parser: 'typescript',
-  });
+  const formattedContent = biomeFormat(
+    `${header}\n${content}\n`,
+    path.join(filePath, `${filename}.ts`),
+  );
   writeGeneratedFile({
     file: path.join(filePath, `${filename}.ts`),
     content: formattedContent,
@@ -197,10 +191,7 @@ type WriteInJsonFileArgs = {
 };
 const updateJsonFile = ({ content, file }: WriteInJsonFileArgs) => {
   const updatedJsonFile = JSON.stringify(content);
-  const formattedContent = prettier.format(updatedJsonFile, {
-    ...prettierConfiguration,
-    filepath: file,
-  });
+  const formattedContent = biomeFormat(updatedJsonFile, file);
   writeGeneratedFile({ file, content: formattedContent });
 };
 

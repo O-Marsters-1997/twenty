@@ -1,14 +1,13 @@
-import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
-
 import { EmailsCardContent } from '@/activities/emails/components/EmailsCardContent';
 import { TIMELINE_THREADS_DEFAULT_PAGE_SIZE } from '@/activities/emails/constants/Messaging';
 import { getTimelineThreadsFromObjectRecord } from '@/activities/emails/graphql/queries/getTimelineThreadsFromObjectRecord';
 import { useCustomResolver } from '@/activities/hooks/useCustomResolver';
 import { useSubscribeTimelineToParticipantChanges } from '@/activities/hooks/useSubscribeTimelineToParticipantChanges';
+import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
 import { WidgetHeaderCountEffect } from '@/page-layout/widgets/components/WidgetHeaderCountEffect';
 import { useTargetRecord } from '@/ui/layout/contexts/useTargetRecord';
-import { type TimelineThreadsWithTotal } from '~/generated/graphql';
+import type { TimelineThreadsWithTotal } from '~/generated/graphql';
 
 export const EmailsCard = () => {
   const targetRecord = useTargetRecord();

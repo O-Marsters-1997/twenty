@@ -1,5 +1,5 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import { isNonEmptyString } from '@sniptt/guards';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 
 type AssertPageLayoutTabHasDefinedLayoutModeOrThrow = (
   tab: PageLayoutTab | undefined,

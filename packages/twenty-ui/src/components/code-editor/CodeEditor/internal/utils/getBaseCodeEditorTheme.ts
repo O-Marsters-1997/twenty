@@ -1,6 +1,6 @@
-import { type ThemeType } from '@ui/theme';
-import { type editor } from 'monaco-editor';
+import type { ThemeType } from '@ui/theme';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { editor } from 'monaco-editor';
 
 const convertColorToHex = (color: string): string => {
   if (color.trim() === 'transparent') {

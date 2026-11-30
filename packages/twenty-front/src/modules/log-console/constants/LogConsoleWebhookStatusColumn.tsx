@@ -1,7 +1,7 @@
 import { msg, t } from '@lingui/core/macro';
 import { Status } from 'twenty-ui/primitives/data-display';
 
-import { type LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
+import type { LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
 import { SettingsTableTagCell } from '@/settings/components/SettingsTableTagCell';
 
 export const LOG_CONSOLE_WEBHOOK_STATUS_COLUMN: LogConsoleColumn = {

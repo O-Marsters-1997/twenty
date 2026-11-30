@@ -1,5 +1,5 @@
-import { type Meta } from '@storybook/react-vite';
-
+import type { Meta } from '@storybook/react-vite';
+import { Provider as JotaiProvider } from 'jotai';
 import {
   headerSelectionTableFields,
   mockRsiValues,
@@ -11,7 +11,6 @@ import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/Spre
 import { DialogComponentInstanceContext } from '@/ui/feedback/dialog-manager/contexts/DialogComponentInstanceContext';
 import { isDialogOpenedComponentState } from '@/ui/layout/dialog/states/isDialogOpenedComponentState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { Provider as JotaiProvider } from 'jotai';
 
 const meta: Meta<typeof SelectHeaderStep> = {
   title: 'Modules/SpreadsheetImport/SelectHeaderStep',

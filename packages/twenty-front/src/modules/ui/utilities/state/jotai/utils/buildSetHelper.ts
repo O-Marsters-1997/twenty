@@ -1,7 +1,7 @@
-import { type Setter } from 'jotai';
+import type { Setter } from 'jotai';
 
-import { type FamilyState } from '@/ui/utilities/state/jotai/types/FamilyState';
-import { type State } from '@/ui/utilities/state/jotai/types/State';
+import type { FamilyState } from '@/ui/utilities/state/jotai/types/FamilyState';
+import type { State } from '@/ui/utilities/state/jotai/types/State';
 
 export const buildSetHelper =
   (jotaiSet: Setter) =>

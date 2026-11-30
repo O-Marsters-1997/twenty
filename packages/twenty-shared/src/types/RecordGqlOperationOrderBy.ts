@@ -1,4 +1,4 @@
-import { type OrderBy } from './OrderBy';
+import type { OrderBy } from './OrderBy';
 
 // Supports: OrderBy | { field: OrderBy } | { field: { subField: OrderBy } } | ...
 type OrderByValue = OrderBy | { [fieldName: string]: OrderByValue };

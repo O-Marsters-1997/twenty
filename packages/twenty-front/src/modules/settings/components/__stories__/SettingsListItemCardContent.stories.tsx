@@ -1,9 +1,9 @@
-import { SettingsListItemCardContent } from '@/settings/components/SettingsListItemCardContent';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { Button } from 'twenty-ui/primitives/input';
 import { Text } from 'twenty-ui/primitives/typography';
+import { SettingsListItemCardContent } from '@/settings/components/SettingsListItemCardContent';
 
 const meta: Meta<typeof SettingsListItemCardContent> = {
   title: 'Modules/Settings/SettingsListItemCardContent',
