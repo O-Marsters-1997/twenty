@@ -174,6 +174,9 @@ jobs:
           sleep 20
           curl -sf http://localhost:4001/preview/test.email > /dev/null || { kill $SERVER_PID; exit 1; }
           kill $SERVER_PID
+      - name: Emails test
+        if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.emails == 'true' }}
+        run: npx moon run twenty-emails:test
       - name: Utils test
         if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.utils == 'true' }}
         run: npx moon run twenty-utils:test

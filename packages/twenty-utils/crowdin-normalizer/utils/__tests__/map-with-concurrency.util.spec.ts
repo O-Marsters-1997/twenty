@@ -36,12 +36,12 @@ describe('mapWithConcurrency', () => {
 
   it('rejects a limit that would leave every item unhandled', async () => {
     await expect(
-      mapWithConcurrency({ items: [1], limit: 0, handler: jest.fn() }),
+      mapWithConcurrency({ items: [1], limit: 0, handler: vi.fn() }),
     ).rejects.toThrow('at least 1');
   });
 
   it('returns an empty array without spawning workers', async () => {
-    const handler = jest.fn();
+    const handler = vi.fn();
 
     expect(await mapWithConcurrency({ items: [], limit: 5, handler })).toEqual(
       [],
