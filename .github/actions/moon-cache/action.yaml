@@ -9,6 +9,12 @@ outputs:
 runs:
   using: 'composite'
   steps:
+    - name: Restore and save proto toolchain
+      uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+      with:
+        key: proto-${{ runner.os }}-${{ hashFiles('bun.lock', '.moon/toolchains.yml') }}
+        restore-keys: proto-${{ runner.os }}-
+        path: ~/.proto
     - name: Restore and save moon cache
       id: cache
       uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
