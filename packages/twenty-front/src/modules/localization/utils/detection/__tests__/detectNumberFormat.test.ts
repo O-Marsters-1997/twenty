@@ -82,15 +82,15 @@ describe('detectNumberFormat', () => {
     (global.Intl as any).NumberFormat = Object.assign(
       vi.fn().mockImplementation(function () {
         return {
-        formatToParts: () => [
-          { type: 'integer', value: '1' },
-          { type: 'group', value: '\u00A0' }, // non-breaking space
-          { type: 'integer', value: '234' },
-          { type: 'group', value: '\u00A0' },
-          { type: 'integer', value: '567' },
-          { type: 'decimal', value: ',' },
-          { type: 'fraction', value: '89' },
-        ],
+          formatToParts: () => [
+            { type: 'integer', value: '1' },
+            { type: 'group', value: '\u00A0' }, // non-breaking space
+            { type: 'integer', value: '234' },
+            { type: 'group', value: '\u00A0' },
+            { type: 'integer', value: '567' },
+            { type: 'decimal', value: ',' },
+            { type: 'fraction', value: '89' },
+          ],
         };
       }),
       { supportedLocalesOf: vi.fn() },
@@ -105,15 +105,15 @@ describe('detectNumberFormat', () => {
     (global.Intl as any).NumberFormat = Object.assign(
       vi.fn().mockImplementation(function () {
         return {
-        formatToParts: () => [
-          { type: 'integer', value: '1' },
-          { type: 'group', value: '\u202F' }, // narrow no-break space
-          { type: 'integer', value: '234' },
-          { type: 'group', value: '\u202F' },
-          { type: 'integer', value: '567' },
-          { type: 'decimal', value: ',' },
-          { type: 'fraction', value: '89' },
-        ],
+          formatToParts: () => [
+            { type: 'integer', value: '1' },
+            { type: 'group', value: '\u202F' }, // narrow no-break space
+            { type: 'integer', value: '234' },
+            { type: 'group', value: '\u202F' },
+            { type: 'integer', value: '567' },
+            { type: 'decimal', value: ',' },
+            { type: 'fraction', value: '89' },
+          ],
         };
       }),
       { supportedLocalesOf: vi.fn() },
@@ -128,15 +128,15 @@ describe('detectNumberFormat', () => {
     // @ts-expect-error - Mocking for test
     global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
       return {
-      formatToParts: () => [
-        { type: 'integer', value: '1' },
-        { type: 'group', value: "'" }, // apostrophe
-        { type: 'integer', value: '234' },
-        { type: 'group', value: "'" },
-        { type: 'integer', value: '567' },
-        { type: 'decimal', value: '.' },
-        { type: 'fraction', value: '89' },
-      ],
+        formatToParts: () => [
+          { type: 'integer', value: '1' },
+          { type: 'group', value: "'" }, // apostrophe
+          { type: 'integer', value: '234' },
+          { type: 'group', value: "'" },
+          { type: 'integer', value: '567' },
+          { type: 'decimal', value: '.' },
+          { type: 'fraction', value: '89' },
+        ],
       };
     });
 
@@ -149,15 +149,15 @@ describe('detectNumberFormat', () => {
     // @ts-expect-error - Mocking for test
     global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
       return {
-      formatToParts: () => [
-        { type: 'integer', value: '1' },
-        { type: 'group', value: '\u2019' }, // right single quotation mark
-        { type: 'integer', value: '234' },
-        { type: 'group', value: '\u2019' },
-        { type: 'integer', value: '567' },
-        { type: 'decimal', value: '.' },
-        { type: 'fraction', value: '89' },
-      ],
+        formatToParts: () => [
+          { type: 'integer', value: '1' },
+          { type: 'group', value: '\u2019' }, // right single quotation mark
+          { type: 'integer', value: '234' },
+          { type: 'group', value: '\u2019' },
+          { type: 'integer', value: '567' },
+          { type: 'decimal', value: '.' },
+          { type: 'fraction', value: '89' },
+        ],
       };
     });
 
@@ -170,9 +170,9 @@ describe('detectNumberFormat', () => {
     // @ts-expect-error - Mocking for test
     global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
       return {
-      formatToParts: () => {
-        throw new Error('formatToParts failed');
-      },
+        formatToParts: () => {
+          throw new Error('formatToParts failed');
+        },
       };
     });
 
@@ -196,10 +196,10 @@ describe('detectNumberFormat', () => {
     // @ts-expect-error - Mocking for test
     global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
       return {
-      formatToParts: () => [
-        { type: 'integer', value: '1234567' },
-        { type: 'fraction', value: '89' },
-      ],
+        formatToParts: () => [
+          { type: 'integer', value: '1234567' },
+          { type: 'fraction', value: '89' },
+        ],
       };
     });
 
@@ -212,13 +212,13 @@ describe('detectNumberFormat', () => {
     // @ts-expect-error - Mocking for test
     global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
       return {
-      formatToParts: () => [
-        { type: 'integer', value: '1' },
-        { type: 'group', value: '|' }, // unknown separator
-        { type: 'integer', value: '234' },
-        { type: 'decimal', value: ':' }, // unknown decimal
-        { type: 'fraction', value: '89' },
-      ],
+        formatToParts: () => [
+          { type: 'integer', value: '1' },
+          { type: 'group', value: '|' }, // unknown separator
+          { type: 'integer', value: '234' },
+          { type: 'decimal', value: ':' }, // unknown decimal
+          { type: 'fraction', value: '89' },
+        ],
       };
     });
 

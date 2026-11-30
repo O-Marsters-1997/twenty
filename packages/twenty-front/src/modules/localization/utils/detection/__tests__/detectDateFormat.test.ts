@@ -4,12 +4,12 @@ describe('detectDateFormat', () => {
   it('should return MONTH_FIRST if the detected format starts with month', () => {
     const mockDateTimeFormat = vi.fn().mockImplementation(function () {
       return {
-      formatToParts: () => [
-        { type: 'month', value: '01' },
-        { type: 'day', value: '01' },
-        { type: 'year', value: '2022' },
-      ],
-      supportedLocalesOf: () => [],
+        formatToParts: () => [
+          { type: 'month', value: '01' },
+          { type: 'day', value: '01' },
+          { type: 'year', value: '2022' },
+        ],
+        supportedLocalesOf: () => [],
       };
     }) as any;
     global.Intl.DateTimeFormat = mockDateTimeFormat;
@@ -22,11 +22,11 @@ describe('detectDateFormat', () => {
   it('should return DAY_FIRST if the detected format starts with day', () => {
     const mockDateTimeFormat = vi.fn().mockImplementation(function () {
       return {
-      formatToParts: () => [
-        { type: 'day', value: '01' },
-        { type: 'month', value: '01' },
-        { type: 'year', value: '2022' },
-      ],
+        formatToParts: () => [
+          { type: 'day', value: '01' },
+          { type: 'month', value: '01' },
+          { type: 'year', value: '2022' },
+        ],
       };
     }) as any;
     global.Intl.DateTimeFormat = mockDateTimeFormat;
@@ -39,11 +39,11 @@ describe('detectDateFormat', () => {
   it('should return YEAR_FIRST if the detected format starts with year', () => {
     const mockDateTimeFormat = vi.fn().mockImplementation(function () {
       return {
-      formatToParts: () => [
-        { type: 'year', value: '2022' },
-        { type: 'month', value: '01' },
-        { type: 'day', value: '01' },
-      ],
+        formatToParts: () => [
+          { type: 'year', value: '2022' },
+          { type: 'month', value: '01' },
+          { type: 'day', value: '01' },
+        ],
       };
     }) as any;
     global.Intl.DateTimeFormat = mockDateTimeFormat;
@@ -56,11 +56,11 @@ describe('detectDateFormat', () => {
   it('should return MONTH_FIRST by default if the detected format does not match any specific order', () => {
     const mockDateTimeFormat = vi.fn().mockImplementation(function () {
       return {
-      formatToParts: () => [
-        { type: 'hour', value: '12' },
-        { type: 'minute', value: '00' },
-        { type: 'second', value: '00' },
-      ],
+        formatToParts: () => [
+          { type: 'hour', value: '12' },
+          { type: 'minute', value: '00' },
+          { type: 'second', value: '00' },
+        ],
       };
     }) as any;
     global.Intl.DateTimeFormat = mockDateTimeFormat;
