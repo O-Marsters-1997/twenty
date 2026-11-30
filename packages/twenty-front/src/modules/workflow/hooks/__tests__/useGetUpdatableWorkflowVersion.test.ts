@@ -1,5 +1,6 @@
 import { renderHook } from '@testing-library/react';
 import { useGetUpdatableWorkflowVersionOrThrow } from '@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow';
+import { useWorkflowWithCurrentVersion } from '@/workflow/hooks/useWorkflowWithCurrentVersion';
 import type { WorkflowWithCurrentVersion } from '@/workflow/types/Workflow';
 
 const mockCreateDraftFromWorkflowVersion = vi.fn().mockResolvedValue('457');
@@ -53,10 +54,9 @@ describe('useGetUpdatableWorkflowVersionOrThrow', () => {
       },
     } as WorkflowWithCurrentVersion;
 
-    const {
-      useWorkflowWithCurrentVersion,
-    } = require('@/workflow/hooks/useWorkflowWithCurrentVersion');
-    useWorkflowWithCurrentVersion.mockReturnValue(mockActiveWorkflow);
+    vi.mocked(useWorkflowWithCurrentVersion).mockReturnValue(
+      mockActiveWorkflow,
+    );
 
     const { result } = renderHook(() =>
       useGetUpdatableWorkflowVersionOrThrow(),
@@ -72,10 +72,7 @@ describe('useGetUpdatableWorkflowVersionOrThrow', () => {
   });
 
   it('should throw an error when workflow is not found', async () => {
-    const {
-      useWorkflowWithCurrentVersion,
-    } = require('@/workflow/hooks/useWorkflowWithCurrentVersion');
-    useWorkflowWithCurrentVersion.mockReturnValue(undefined);
+    vi.mocked(useWorkflowWithCurrentVersion).mockReturnValue(undefined);
 
     const { result } = renderHook(() =>
       useGetUpdatableWorkflowVersionOrThrow(),

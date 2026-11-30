@@ -452,12 +452,7 @@ describe('csvDownloader', () => {
   });
 
   const readBlob = async (blob: Blob): Promise<ArrayBuffer> =>
-    new Promise<ArrayBuffer>((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onload = () => resolve(reader.result as ArrayBuffer);
-      reader.onerror = reject;
-      reader.readAsArrayBuffer(blob);
-    });
+    blob.arrayBuffer();
 
   const columns: Pick<
     ColumnDefinition<FieldMetadata>,

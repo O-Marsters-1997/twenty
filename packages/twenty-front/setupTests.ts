@@ -62,6 +62,28 @@ if (globalThis.ResizeObserver === undefined) {
     ResizeObserverMock as unknown as typeof ResizeObserver;
 }
 
+if (typeof window !== 'undefined' && window.localStorage === undefined) {
+  const storageEntries = new Map<string, string>();
+
+  Object.defineProperty(globalThis, 'localStorage', {
+    configurable: true,
+    value: {
+      getItem: (key: string) => storageEntries.get(key) ?? null,
+      setItem: (key: string, value: string) => {
+        storageEntries.set(key, String(value));
+      },
+      removeItem: (key: string) => {
+        storageEntries.delete(key);
+      },
+      clear: () => storageEntries.clear(),
+      key: (index: number) => [...storageEntries.keys()][index] ?? null,
+      get length() {
+        return storageEntries.size;
+      },
+    },
+  });
+}
+
 declare global {
   namespace Vi {
     interface Assertion {
