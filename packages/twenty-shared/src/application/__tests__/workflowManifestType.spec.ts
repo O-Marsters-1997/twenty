@@ -1,4 +1,4 @@
-/** @jest-environment node */
+// @vitest-environment node
 
 import { APPLICATION_WORKFLOW_UNAVAILABLE_STEP_TYPES } from '@/application/constants/ApplicationWorkflowUnavailableStepTypes';
 import { isDefined } from '@/utils/validation/isDefined';
