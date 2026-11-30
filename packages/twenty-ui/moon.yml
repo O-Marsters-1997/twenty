@@ -34,6 +34,14 @@ tasks:
     options:
       cache: true
 
+  build-individual:
+    command: npx vite build -c vite.config.individual.ts
+    deps: ['build']
+    inputs: ['src/**/*', '!src/**/*.{spec,test}.{ts,tsx}', 'vite.config.individual.ts']
+    outputs: ['dist/individual']
+    options:
+      cache: true
+
   lint:
     script: |-
       npx oxlint -c .oxlintrc.json . && (npx oxfmt --check . || (echo 'ERROR: oxfmt formatting check failed! Fix with: npx oxfmt .' && false))
