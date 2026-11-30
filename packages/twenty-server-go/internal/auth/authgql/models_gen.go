@@ -61,8 +61,16 @@ type DeleteTwoFactorAuthenticationMethod struct {
 	Success bool `json:"success"`
 }
 
+type EmailPasswordResetLink struct {
+	Success bool `json:"success"`
+}
+
 type InitiateTwoFactorAuthenticationProvisioning struct {
 	URI string `json:"uri"`
+}
+
+type InvalidatePassword struct {
+	Success bool `json:"success"`
 }
 
 type LoginToken struct {
@@ -88,6 +96,26 @@ type PublicWorkspaceDataSummary struct {
 }
 
 type Query struct {
+}
+
+type ResendEmailVerificationToken struct {
+	Success bool `json:"success"`
+}
+
+type SignUpInNewWorkspaceInput struct {
+	DisplayName *string `json:"displayName,omitempty"`
+	Partner     *string `json:"partner,omitempty"`
+	Subdomain   *string `json:"subdomain,omitempty"`
+}
+
+type SignUpOutput struct {
+	LoginToken *AuthToken       `json:"loginToken"`
+	Workspace  *SignUpWorkspace `json:"workspace"`
+}
+
+type SignUpWorkspace struct {
+	ID            string         `json:"id"`
+	WorkspaceUrls *WorkspaceUrls `json:"workspaceUrls"`
 }
 
 type SubdomainAvailability struct {
@@ -127,6 +155,17 @@ type UserSession struct {
 	LastActiveAt metadata.Timestamp `json:"lastActiveAt"`
 	ExpiresAt    metadata.Timestamp `json:"expiresAt"`
 	IsCurrent    bool               `json:"isCurrent"`
+}
+
+type ValidatePasswordResetToken struct {
+	ID          string `json:"id"`
+	Email       string `json:"email"`
+	HasPassword bool   `json:"hasPassword"`
+}
+
+type VerifyEmailAndGetLoginToken struct {
+	LoginToken    *AuthToken     `json:"loginToken"`
+	WorkspaceUrls *WorkspaceUrls `json:"workspaceUrls"`
 }
 
 type VerifyTwoFactorAuthenticationMethod struct {

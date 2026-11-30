@@ -1,0 +1,221 @@
+scalar UUID
+scalar DateTime
+scalar JSON
+scalar JSONObject
+
+enum OnboardingStatus {
+  WORKSPACE_ACTIVATION
+  PROFILE_CREATION
+  SYNC_EMAIL
+  INVITE_TEAM
+  COMPLETED
+}
+
+enum WorkspaceActivationStatus {
+  ACTIVE
+  CREATED
+  INACTIVE
+  ONGOING_CREATION
+  PENDING_CREATION
+}
+
+enum WorkspaceDiscoverability {
+  PUBLIC
+  MEMBERS_AND_INVITEES
+  HIDDEN
+}
+
+enum AiModelTier {
+  extraFast
+  fast
+  balanced
+  smart
+  extraSmart
+}
+
+type WorkspaceUrls {
+  subdomainUrl: String!
+}
+
+type AvailableWorkspace {
+  id: UUID!
+  displayName: String
+  loginToken: String
+  personalInviteToken: String
+  inviteHash: String
+  workspaceUrls: WorkspaceUrls!
+  logo: String
+}
+
+type AvailableWorkspaces {
+  availableWorkspacesForSignIn: [AvailableWorkspace!]!
+  availableWorkspacesForSignUp: [AvailableWorkspace!]!
+}
+
+type FeatureFlag {
+  key: String!
+  value: Boolean!
+}
+
+type Role {
+  id: UUID!
+  label: String!
+  description: String
+  icon: String
+  canUpdateAllSettings: Boolean!
+  canAccessAllTools: Boolean!
+  isEditable: Boolean!
+  canReadAllObjectRecords: Boolean!
+  canUpdateAllObjectRecords: Boolean!
+  canSoftDeleteAllObjectRecords: Boolean!
+  canDestroyAllObjectRecords: Boolean!
+  canBeAssignedToUsers: Boolean!
+  canBeAssignedToAgents: Boolean!
+  canBeAssignedToApiKeys: Boolean!
+}
+
+type Application {
+  id: UUID!
+  name: String!
+  description: String
+  logoUrl: String
+  version: String
+  universalIdentifier: String!
+  createdAt: DateTime!
+  defaultRoleId: String
+}
+
+type Workspace {
+  id: UUID!
+  displayName: String
+  logo: String
+  inviteHash: String
+  allowImpersonation: Boolean!
+  activationStatus: WorkspaceActivationStatus!
+  isPublicInviteLinkEnabled: Boolean!
+  isCampaignClickTrackingEnabled: Boolean!
+  isCampaignOpenTrackingEnabled: Boolean!
+  workspaceDiscoverability: WorkspaceDiscoverability!
+  isGoogleAuthEnabled: Boolean!
+  isPasswordAuthEnabled: Boolean!
+  isGoogleAuthBypassEnabled: Boolean!
+  isPasswordAuthBypassEnabled: Boolean!
+  subdomain: String!
+  workspaceCustomApplication: Application
+  installedApplications: [Application!]!
+  workspaceUrls: WorkspaceUrls!
+  featureFlags: [FeatureFlag!]
+  workspaceMembersCount: Float
+  defaultRole: Role
+  aiChatModelTier: AiModelTier!
+  aiAgentModelTier: AiModelTier!
+  isAutoModelSelectionEnabled: Boolean!
+  aiModelIdByTier: JSON!
+  aiAdditionalInstructions: String
+  isTwoFactorAuthenticationEnforced: Boolean!
+  trashRetentionDays: Float!
+  eventLogRetentionDays: Float!
+  editableProfileFields: [String!]
+  isInternalMessagesImportEnabled: Boolean!
+}
+
+type FullName {
+  firstName: String!
+  lastName: String!
+}
+
+type WorkspaceMember {
+  id: UUID!
+  name: FullName!
+  colorScheme: String!
+  uiScale: String!
+  openRecordIn: String!
+  avatarUrl: String
+  locale: String
+  userEmail: String!
+  userId: UUID!
+  userWorkspaceId: UUID
+  timeZone: String
+  dateFormat: String
+  timeFormat: String
+  calendarStartDay: Int
+  numberFormat: String
+}
+
+type DeletedWorkspaceMember {
+  id: UUID!
+  name: FullName!
+  avatarUrl: String
+  userEmail: String!
+  userWorkspaceId: UUID
+}
+
+type RowLevelPermissionPredicate {
+  id: String!
+  fieldMetadataId: String!
+  objectMetadataId: String!
+  operand: String!
+  subFieldName: String
+  workspaceMemberFieldMetadataId: String
+  workspaceMemberSubFieldName: String
+  rowLevelPermissionPredicateGroupId: String
+  positionInRowLevelPermissionPredicateGroup: Float
+  roleId: String!
+  value: JSON
+}
+
+type RowLevelPermissionPredicateGroup {
+  id: String!
+  parentRowLevelPermissionPredicateGroupId: String
+  logicalOperator: String!
+  positionInRowLevelPermissionPredicateGroup: Float
+  roleId: String!
+  objectMetadataId: String!
+}
+
+type ObjectPermission {
+  objectMetadataId: UUID!
+  canReadObjectRecords: Boolean
+  canUpdateObjectRecords: Boolean
+  canSoftDeleteObjectRecords: Boolean
+  canDestroyObjectRecords: Boolean
+  restrictedFields: JSON
+  rowLevelPermissionPredicates: [RowLevelPermissionPredicate!]
+  rowLevelPermissionPredicateGroups: [RowLevelPermissionPredicateGroup!]
+}
+
+type TwoFactorAuthenticationMethodSummary {
+  twoFactorAuthenticationMethodId: UUID!
+  status: String!
+  strategy: String!
+}
+
+type UserWorkspace {
+  id: UUID!
+  permissionFlags: [String!]
+  objectsPermissions: [ObjectPermission!]
+  twoFactorAuthenticationMethodSummary: [TwoFactorAuthenticationMethodSummary!]
+}
+
+type User {
+  id: UUID!
+  firstName: String!
+  lastName: String!
+  email: String!
+  hasPassword: Boolean!
+  supportUserHash: String
+  onboardingStatus: OnboardingStatus
+  previousOnboardingStatus: OnboardingStatus
+  isWorkspaceCreator: Boolean
+  workspaceMember: WorkspaceMember
+  workspaceMembers: [WorkspaceMember!]
+  deletedWorkspaceMembers: [DeletedWorkspaceMember!]
+  currentUserWorkspace: UserWorkspace
+  currentWorkspace: Workspace
+  availableWorkspaces: AvailableWorkspaces!
+  userVars: JSONObject
+}
+
+type Query {
+  currentUser: User!
+}

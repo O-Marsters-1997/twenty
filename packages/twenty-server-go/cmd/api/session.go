@@ -14,6 +14,8 @@ import (
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/auth"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/auth/authgql"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/config"
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/membership"
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/systemmail"
 )
 
 const seedWorkspaceID = "20202020-1c25-4d02-bf25-6aeccf7ea419"
@@ -77,18 +79,37 @@ func newAuthStack(pool *pgxpool.Pool, cfg config.Config, logger *slog.Logger) (a
 	return authStack{issuer: issuer, origins: origins, sessions: sessions, frontURL: frontURL, serverURL: cfg.ServerURL}, nil
 }
 
+func newPublicData(pool *pgxpool.Pool, cfg config.Config, passwordLogin *auth.PasswordLogin) *auth.PublicData {
+	return auth.NewPublicData(pool, passwordLogin, auth.PublicDataConfig{
+		GoogleAuthEnabled:   os.Getenv("AUTH_GOOGLE_ENABLED") == "true",
+		PasswordAuthEnabled: os.Getenv("AUTH_PASSWORD_ENABLED") != "false",
+		DefaultSubdomain:    cfg.DefaultSubdomain,
+	})
+}
+
+func smtpConfigFromEnv() systemmail.SMTPConfig {
+	return systemmail.SMTPConfig{
+		Host:        os.Getenv("EMAIL_SMTP_HOST"),
+		Port:        os.Getenv("EMAIL_SMTP_PORT"),
+		User:        os.Getenv("EMAIL_SMTP_USER"),
+		Password:    os.Getenv("EMAIL_SMTP_PASSWORD"),
+		FromName:    os.Getenv("EMAIL_FROM_NAME"),
+		FromAddress: os.Getenv("EMAIL_FROM_ADDRESS"),
+	}
+}
+
 func newAuthResolver(pool *pgxpool.Pool, cfg config.Config, twoFactor *auth.TwoFactor, passwordLogin *auth.PasswordLogin, stack authStack) *authgql.Resolver {
+	sender := systemmail.NewSMTPSender(smtpConfigFromEnv())
 	return &authgql.Resolver{
-		Public: auth.NewPublicData(pool, passwordLogin, auth.PublicDataConfig{
-			GoogleAuthEnabled:   os.Getenv("AUTH_GOOGLE_ENABLED") == "true",
-			PasswordAuthEnabled: os.Getenv("AUTH_PASSWORD_ENABLED") != "false",
-			DefaultSubdomain:    cfg.DefaultSubdomain,
-		}),
-		TwoFactor:     twoFactor,
-		PasswordLogin: passwordLogin,
-		Sessions:      stack.sessions,
-		Tokens:        stack.issuer,
-		Login:         auth.NewTwoFactorLogin(pool, twoFactor, stack.issuer, stack.origins, stack.sessions),
+		Public:            newPublicData(pool, cfg, passwordLogin),
+		PasswordReset:     auth.NewPasswordReset(pool, auth.NewPasswordHasher(), sender, stack.frontURL),
+		EmailVerification: auth.NewEmailVerification(pool, passwordLogin, sender),
+		TwoFactor:         twoFactor,
+		PasswordLogin:     passwordLogin,
+		SignUpFlow:        auth.NewSignUp(passwordLogin, membership.New(pool)),
+		Sessions:          stack.sessions,
+		Tokens:            stack.issuer,
+		Login:             auth.NewTwoFactorLogin(pool, twoFactor, stack.issuer, stack.origins, stack.sessions),
 		Exchange: &auth.SignIn{
 			Pool:                      pool,
 			Issuer:                    stack.issuer,

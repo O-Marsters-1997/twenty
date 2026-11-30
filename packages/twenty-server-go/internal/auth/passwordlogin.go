@@ -115,6 +115,10 @@ func (l *PasswordLogin) SignIn(ctx context.Context, email, password string) (Sig
 	if err := l.checkPassword(user, password); err != nil {
 		return SignInResult{}, err
 	}
+	return l.sessionFor(ctx, user)
+}
+
+func (l *PasswordLogin) sessionFor(ctx context.Context, user loginUser) (SignInResult, error) {
 	forSignIn, forSignUp, err := l.availableWorkspaces(ctx, user)
 	if err != nil {
 		return SignInResult{}, err
@@ -247,6 +251,21 @@ func (l *PasswordLogin) availableWorkspaces(ctx context.Context, user loginUser)
 	return forSignIn, forSignUp, nil
 }
 
+func (l *PasswordLogin) AvailableWorkspacesForUser(ctx context.Context, userID string) (forSignIn, forSignUp []AvailableWorkspace, err error) {
+	var user loginUser
+	err = l.pool.QueryRow(ctx, `SELECT id::text, email::text, "passwordHash", "isEmailVerified" FROM core."user" WHERE id = $1::uuid AND "deletedAt" IS NULL`, userID).
+		Scan(&user.id, &user.email, &user.passwordHash, &user.verified)
+	if errors.Is(err, pgx.ErrNoRows) {
+		return nil, nil, ErrUnauthenticated
+	}
+	if err != nil {
+		return nil, nil, fmt.Errorf("look up user: %w", err)
+	}
+	return l.availableWorkspaces(ctx, user)
+}
+
+func (l *PasswordLogin) WorkspaceURL(subdomain string) string { return l.workspaceURL(subdomain) }
+
 func (l *PasswordLogin) availableWorkspaceRows(ctx context.Context, user loginUser) (members, signUp []workspaceRow, err error) {
 	members, err = l.queryWorkspaces(ctx,
 		`SELECT `+workspaceColumns+`, NULL::text FROM core."userWorkspace" uw JOIN core.workspace w ON w.id = uw."workspaceId"
@@ -319,7 +338,7 @@ func (l *PasswordLogin) present(ctx context.Context, user loginUser, rows []work
 			SubdomainURL:        l.workspaceURL(row.subdomain),
 		}
 		if row.logoFileID != nil {
-			logo, err := l.logoURL(ctx, row.id, *row.logoFileID)
+			logo, err := l.LogoURL(ctx, row.id, *row.logoFileID)
 			if err != nil {
 				return nil, err
 			}
@@ -337,7 +356,7 @@ func (l *PasswordLogin) present(ctx context.Context, user loginUser, rows []work
 	return workspaces, nil
 }
 
-func (l *PasswordLogin) logoURL(ctx context.Context, workspaceID, fileID string) (string, error) {
+func (l *PasswordLogin) LogoURL(ctx context.Context, workspaceID, fileID string) (string, error) {
 	token, err := l.issuer.IssueFileToken(ctx, workspaceID, fileID, l.config.FileTokenTTL)
 	if err != nil {
 		return "", err
