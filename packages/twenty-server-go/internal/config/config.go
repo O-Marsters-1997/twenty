@@ -18,8 +18,6 @@ type Config struct {
 	FallbackEncryptionKey string
 	RecoveryCodeTTL       time.Duration
 
-	RedisURL             string
-	RedisCachePrefix     string
 	ServerURL            string
 	FrontendURL          string
 	CookieAllowedOrigins []string
@@ -40,8 +38,6 @@ func Load(getenv func(string) string) (Config, error) {
 		EncryptionKey:         getenv("ENCRYPTION_KEY"),
 		FallbackEncryptionKey: getenv("FALLBACK_ENCRYPTION_KEY"),
 
-		RedisURL:         getenv("REDIS_URL"),
-		RedisCachePrefix: getenv("REDIS_CACHE_PREFIX"),
 		ServerURL:        valueOr(getenv("SERVER_URL"), "http://localhost:3000"),
 		FrontendURL:      getenv("FRONTEND_URL"),
 		CookieSameSite:   valueOr(getenv("AUTH_COOKIE_SAME_SITE"), "lax"),
