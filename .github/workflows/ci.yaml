@@ -37,6 +37,7 @@ jobs:
         env:
           MOON_BASE: ${{ github.event.pull_request.base.sha }}
         run: |
+          set -o pipefail
           everything=false
           affected=
           if [ "$GITHUB_EVENT_NAME" = push ]; then
@@ -44,7 +45,7 @@ jobs:
           else
             outside_projects='^(\.github|\.moon|scripts)/|^(package\.json|bun\.lock|knip\.json|tsconfig\.base\.json|jest\.preset\.js|\.oxfmtrc\.jsonc|bunfig\.toml)$'
             everything=$(npx moon query changed-files | jq --arg pattern "$outside_projects" '[.files[] | select(test($pattern))] | length > 0')
-            affected=$(npx moon query projects --affected --downstream deep --json | jq -r '.projects[].id')
+            affected=$(npx moon query projects --affected --downstream deep | jq -r '.projects[].id')
           fi
           emit() {
             output=$1
