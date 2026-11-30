@@ -249,27 +249,26 @@ export const useLoadRecordIndexStates = () => {
         flattenedFieldMetadataItems,
       );
 
-      let recordIndexGroupFieldMetadataItemValue;
-      if (isDefined(view.mainGroupByFieldMetadataId)) {
-        const { fieldMetadataItem } = getFieldMetadataItemByIdOrThrow(
-          view.mainGroupByFieldMetadataId,
-        );
-        recordIndexGroupFieldMetadataItemValue = fieldMetadataItem;
-      }
+      const recordIndexGroupFieldMetadataItemValue = isDefined(
+        view.mainGroupByFieldMetadataId,
+      )
+        ? getFieldMetadataItemByIdOrThrow(view.mainGroupByFieldMetadataId)
+            .fieldMetadataItem
+        : undefined;
 
       const recordIndexGroupAggregateFieldMetadataItemValue =
         objectMetadataItem.fields?.find(
           (field) => field.id === view.kanbanAggregateOperationFieldMetadataId,
         );
 
-      let convertedAggregateOperation;
-      if (isDefined(view.kanbanAggregateOperation)) {
-        convertedAggregateOperation =
-          convertAggregateOperationToExtendedAggregateOperation(
+      const convertedAggregateOperation = isDefined(
+        view.kanbanAggregateOperation,
+      )
+        ? convertAggregateOperationToExtendedAggregateOperation(
             view.kanbanAggregateOperation,
             recordIndexGroupAggregateFieldMetadataItemValue?.type,
-          );
-      }
+          )
+        : undefined;
 
       const recordIndexId =
         options?.recordIndexId ??
