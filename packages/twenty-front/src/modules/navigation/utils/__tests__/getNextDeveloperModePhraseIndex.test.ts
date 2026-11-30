@@ -2,11 +2,11 @@ import { getNextDeveloperModePhraseIndex } from '@/navigation/utils/getNextDevel
 
 describe('getNextDeveloperModePhraseIndex', () => {
   afterEach(() => {
-    jest.restoreAllMocks();
+    vi.restoreAllMocks();
   });
 
   it('can pick any phrase the first time', () => {
-    jest.spyOn(Math, 'random').mockReturnValue(0.99);
+    vi.spyOn(Math, 'random').mockReturnValue(0.99);
 
     expect(
       getNextDeveloperModePhraseIndex({
@@ -20,7 +20,7 @@ describe('getNextDeveloperModePhraseIndex', () => {
     const randomValues = [0, 0.2, 0.5, 0.8, 0.99];
 
     randomValues.forEach((randomValue) => {
-      jest.spyOn(Math, 'random').mockReturnValue(randomValue);
+      vi.spyOn(Math, 'random').mockReturnValue(randomValue);
 
       for (
         let previousPhraseIndex = 0;

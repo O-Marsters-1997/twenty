@@ -1,10 +1,10 @@
 import { useUpdateStep } from '@/workflow/workflow-steps/hooks/useUpdateStep';
 import { act, renderHook } from '@testing-library/react';
 
-const mockUpdateWorkflowVersionStep = jest.fn();
-const mockGetUpdatableWorkflowVersion = jest.fn();
+const mockUpdateWorkflowVersionStep = vi.fn();
+const mockGetUpdatableWorkflowVersion = vi.fn();
 
-jest.mock(
+vi.mock(
   '@/workflow/workflow-steps/hooks/useUpdateWorkflowVersionStep',
   () => ({
     useUpdateWorkflowVersionStep: () => ({
@@ -13,7 +13,7 @@ jest.mock(
   }),
 );
 
-jest.mock('@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow', () => ({
+vi.mock('@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow', () => ({
   useGetUpdatableWorkflowVersionOrThrow: () => ({
     getUpdatableWorkflowVersion: mockGetUpdatableWorkflowVersion,
   }),
@@ -21,7 +21,7 @@ jest.mock('@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow', () => ({
 
 describe('useUpdateStep', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should update step in workflow version', async () => {

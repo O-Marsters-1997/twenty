@@ -33,7 +33,7 @@ const RetentionCounter = ({
 };
 
 it('associates settings copy and persists the minimum once a cleared field loses focus', async () => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(
@@ -61,7 +61,7 @@ it('associates settings copy and persists the minimum once a cleared field loses
 });
 
 it('keeps Home and End as caret navigation without persisting a bound', async () => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(
@@ -81,7 +81,7 @@ it('keeps Home and End as caret navigation without persisting a bound', async ()
 });
 
 it('accepts only whole numbers when typing or pasting', async () => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(
@@ -108,7 +108,7 @@ it('accepts only whole numbers when typing or pasting', async () => {
 });
 
 it('persists a single change when stepping from a below-minimum draft', async () => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(
@@ -129,7 +129,7 @@ it('persists a single change when stepping from a below-minimum draft', async ()
 });
 
 it('ignores below-minimum drafts and persists valid retention edits immediately', async () => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(
@@ -160,7 +160,7 @@ it('ignores below-minimum drafts and persists valid retention edits immediately'
 });
 
 it('restores the saved value when a below-minimum draft loses focus', async () => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(
@@ -180,7 +180,7 @@ it('restores the saved value when a below-minimum draft loses focus', async () =
 });
 
 it('clamps a pasted retention value to the maximum exactly once', async () => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(
@@ -204,7 +204,7 @@ it('clamps a pasted retention value to the maximum exactly once', async () => {
 });
 
 it('persists each pointer and keyboard adjustment once', async () => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(
@@ -231,7 +231,7 @@ it('persists each pointer and keyboard adjustment once', async () => {
 });
 
 it('restores an already saved minimum without persisting another change', async () => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(
@@ -258,7 +258,7 @@ it('restores an already saved minimum without persisting another change', async 
 
 it('isolates input focus and restores global hotkeys when Escape blurs it', async () => {
   const store = createStore();
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const user = userEvent.setup();
 
   render(

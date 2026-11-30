@@ -1,3 +1,4 @@
+import type { Mock } from 'vitest';
 import { renderHook, waitFor } from '@testing-library/react';
 import { act } from 'react';
 
@@ -14,9 +15,9 @@ import { mockedPersonRecords } from '~/testing/mock-data/generated/data/people/m
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
-jest.mock('@/object-record/hooks/useRefetchAggregateQueries');
-const mockRefetchAggregateQueries = jest.fn();
-(useRefetchAggregateQueries as jest.Mock).mockReturnValue({
+vi.mock('@/object-record/hooks/useRefetchAggregateQueries');
+const mockRefetchAggregateQueries = vi.fn();
+(useRefetchAggregateQueries as Mock).mockReturnValue({
   refetchAggregateQueries: mockRefetchAggregateQueries,
 });
 
@@ -52,7 +53,7 @@ describe('useDeleteOneRecord', () => {
         variables: { idToDelete: personRecord.id },
         query,
       },
-      result: jest.fn((variables) => ({
+      result: vi.fn((variables) => ({
         data: {
           deletePerson: {
             __typename: 'Person',
@@ -68,7 +69,7 @@ describe('useDeleteOneRecord', () => {
   const defaultMocks = getDefaultMocks();
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   describe('A. Starting from empty cache', () => {

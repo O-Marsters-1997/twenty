@@ -31,7 +31,7 @@ const renderHooks = () => {
 describe('useCommandMenuOnItemClick', () => {
   it('onItemClick', () => {
     const { result } = renderHooks();
-    const onClickMock = jest.fn();
+    const onClickMock = vi.fn();
 
     act(() => {
       result.current.onItemClick({

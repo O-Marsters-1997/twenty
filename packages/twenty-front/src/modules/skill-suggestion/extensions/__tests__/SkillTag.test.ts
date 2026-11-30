@@ -7,8 +7,8 @@ import { SkillTag } from '@/skill-suggestion/extensions/SkillTag';
 import { getSkillTagContent } from '@/skill-suggestion/utils/getSkillTagContent';
 
 // Mock ReactNodeViewRenderer since we're testing in a non-DOM environment
-jest.mock('@tiptap/react', () => ({
-  mergeAttributes: jest.requireActual('@tiptap/react').mergeAttributes,
+vi.mock('@tiptap/react', async () => ({
+  mergeAttributes: (await vi.importActual('@tiptap/react')).mergeAttributes,
   ReactNodeViewRenderer: () => () => ({}),
 }));
 

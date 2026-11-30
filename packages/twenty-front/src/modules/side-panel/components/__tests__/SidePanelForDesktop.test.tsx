@@ -12,11 +12,11 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 
-const sidePanelCloseAnimationCompleteCleanupMock = jest.fn();
+const sidePanelCloseAnimationCompleteCleanupMock = vi.fn();
 
 let capturedOnContinueChatFromFullWidth: (() => void) | undefined;
 
-jest.mock('@/side-panel/components/SidePanelAskAiHandoffEffect', () => ({
+vi.mock('@/side-panel/components/SidePanelAskAiHandoffEffect', () => ({
   SidePanelAskAiHandoffEffect: ({
     onContinueChatFromFullWidth,
   }: {
@@ -27,24 +27,24 @@ jest.mock('@/side-panel/components/SidePanelAskAiHandoffEffect', () => ({
   },
 }));
 
-jest.mock('framer-motion', () => ({
+vi.mock('framer-motion', () => ({
   useReducedMotion: () => false,
 }));
 
-jest.mock('@/side-panel/components/SidePanelRouter', () => ({
+vi.mock('@/side-panel/components/SidePanelRouter', () => ({
   SidePanelRouter: () => <div data-testid="side-panel-content" />,
 }));
 
-jest.mock('@/side-panel/components/SidePanelWidthEffect', () => ({
+vi.mock('@/side-panel/components/SidePanelWidthEffect', () => ({
   SidePanelWidthEffect: () => null,
 }));
 
-jest.mock('twenty-ui/primitives/layout', () => ({
-  ...jest.requireActual('twenty-ui/primitives/layout'),
+vi.mock('twenty-ui/primitives/layout', async () => ({
+  ...(await vi.importActual('twenty-ui/primitives/layout')),
   ResizeHandle: () => null,
 }));
 
-jest.mock(
+vi.mock(
   '@/side-panel/hooks/useSidePanelCloseAnimationCompleteCleanup',
   () => ({
     useSidePanelCloseAnimationCompleteCleanup: () => ({
@@ -54,8 +54,8 @@ jest.mock(
   }),
 );
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
-  useSidePanelMenu: () => ({ closeSidePanelMenu: jest.fn() }),
+vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
+  useSidePanelMenu: () => ({ closeSidePanelMenu: vi.fn() }),
 }));
 
 const Wrapper = ({ children }: { children: ReactNode }) => (
@@ -72,7 +72,7 @@ const startHandoffShrink = () => {
 
 describe('SidePanelForDesktop', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     capturedOnContinueChatFromFullWidth = undefined;
     sidePanelCloseAnimationCompleteCleanupMock.mockImplementation(() => {

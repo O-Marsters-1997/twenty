@@ -1,3 +1,4 @@
+import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 
@@ -7,21 +8,21 @@ import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { act } from 'react';
 import { ObjectOpenRecordIn, OpenRecordIn } from 'twenty-shared/types';
 
-jest.mock('twenty-ui/utilities', () => ({
-  ...jest.requireActual('twenty-ui/utilities'),
-  useIsMobile: jest.fn().mockReturnValue(false),
+vi.mock('twenty-ui/utilities', async () => ({
+  ...(await vi.importActual('twenty-ui/utilities')),
+  useIsMobile: vi.fn().mockReturnValue(false),
 }));
 
-jest.mock(
+vi.mock(
   '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue',
   () => ({
-    useAtomFamilySelectorValue: jest.fn(),
+    useAtomFamilySelectorValue: vi.fn(),
   }),
 );
 
-const mockUseAtomFamilySelectorValue = jest.requireMock(
+const mockUseAtomFamilySelectorValue = (await vi.importMock(
   '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue',
-).useAtomFamilySelectorValue as jest.Mock;
+)).useAtomFamilySelectorValue as Mock;
 
 const setObjectOpenRecordIn = (
   openRecordIn: ObjectOpenRecordIn | undefined,

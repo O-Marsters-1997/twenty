@@ -25,22 +25,22 @@ import {
   PageLayoutTestWrapper,
 } from './PageLayoutTestWrapper';
 
-jest.mock('uuid', () => ({
-  ...jest.requireActual('uuid'),
-  v4: jest.fn(),
+vi.mock('uuid', async () => ({
+  ...(await vi.importActual('uuid')),
+  v4: vi.fn(),
 }));
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({
-    closeSidePanelMenu: jest.fn(),
+    closeSidePanelMenu: vi.fn(),
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel',
   () => ({
     useNavigatePageLayoutSidePanel: () => ({
-      navigatePageLayoutSidePanel: jest.fn(),
+      navigatePageLayoutSidePanel: vi.fn(),
     }),
   }),
 );
@@ -161,7 +161,7 @@ describe('useDuplicatePageLayoutTab', () => {
     });
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should clone record-table widget views when duplicating a tab', () => {

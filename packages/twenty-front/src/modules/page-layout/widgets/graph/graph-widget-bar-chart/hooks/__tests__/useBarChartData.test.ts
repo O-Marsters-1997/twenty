@@ -4,8 +4,8 @@ import { type BarChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-
 import { type GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
 import { renderHook } from '@testing-library/react';
 
-const mockUseAtomComponentStateValue = jest.fn();
-jest.mock(
+const mockUseAtomComponentStateValue = vi.fn();
+vi.mock(
   '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
   () => ({
     useAtomComponentStateValue: () => mockUseAtomComponentStateValue(),
@@ -14,7 +14,7 @@ jest.mock(
 
 describe('useBarChartData', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockUseAtomComponentStateValue.mockReturnValue([]);
   });
 

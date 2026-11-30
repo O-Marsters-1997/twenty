@@ -20,30 +20,30 @@ import {
 } from '@/ui/utilities/state/jotai/jotaiStore';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
-const mockGetAuthTokensFromTwoFactorAuthenticationRecoveryCode = jest.fn();
-const mockEnqueueToast = jest.fn();
+const mockGetAuthTokensFromTwoFactorAuthenticationRecoveryCode = vi.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('@/auth/hooks/useAuth', () => ({
+vi.mock('@/auth/hooks/useAuth', () => ({
   useAuth: () => ({
     getAuthTokensFromTwoFactorAuthenticationRecoveryCode:
       mockGetAuthTokensFromTwoFactorAuthenticationRecoveryCode,
   }),
 }));
 
-jest.mock('@/captcha/hooks/useReadCaptchaToken', () => ({
+vi.mock('@/captcha/hooks/useReadCaptchaToken', () => ({
   useReadCaptchaToken: () => ({ readCaptchaToken: () => 'captcha-token' }),
 }));
 
-jest.mock('@/client-config/hooks/useCaptcha', () => ({
+vi.mock('@/client-config/hooks/useCaptcha', () => ({
   useCaptcha: () => ({ isCaptchaReady: true }),
 }));
 
-jest.mock('~/hooks/useNavigateApp', () => ({
-  useNavigateApp: () => jest.fn(),
+vi.mock('~/hooks/useNavigateApp', () => ({
+  useNavigateApp: () => vi.fn(),
 }));
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
@@ -85,7 +85,7 @@ const submitRecoveryCode = async (recoveryCode: string) => {
 
 describe('SignInUpTwoFactorAuthenticationRecovery', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     jotaiStore.set(loginTokenState.atom, 'login-token');
     jotaiStore.set(

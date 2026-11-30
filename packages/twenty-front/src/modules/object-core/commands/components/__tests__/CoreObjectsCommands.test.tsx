@@ -9,11 +9,11 @@ import { CoreObjectsCommands } from '@/object-core/commands/components/CoreObjec
 import { SelectableList } from '@/ui/layout/selectable-list/components/SelectableList';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 
-const mockDeleteSelectedCoreWorkflows = jest.fn();
-const mockCloseSidePanelMenu = jest.fn();
+const mockDeleteSelectedCoreWorkflows = vi.fn();
+const mockCloseSidePanelMenu = vi.fn();
 let mockSelectedCoreWorkflowIds: string[] = [];
 
-jest.mock('@/object-core/commands/hooks/useCoreObjectsCommands', () => ({
+vi.mock('@/object-core/commands/hooks/useCoreObjectsCommands', () => ({
   useCoreObjectsCommands: () => ({
     coreWorkflowFiltersCommandLabel: 'Filter workflows',
     shouldDisplayCoreWorkflowFiltersCommand: false,
@@ -22,7 +22,7 @@ jest.mock('@/object-core/commands/hooks/useCoreObjectsCommands', () => ({
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/object-core/workflows/hooks/useDeleteSelectedCoreWorkflows',
   () => ({
     useDeleteSelectedCoreWorkflows: () => ({
@@ -32,16 +32,16 @@ jest.mock(
   }),
 );
 
-jest.mock(
+vi.mock(
   '@/object-core/workflows/hooks/useOpenCoreWorkflowFiltersSidePanel',
   () => ({
     useOpenCoreWorkflowFiltersSidePanel: () => ({
-      openCoreWorkflowFiltersSidePanel: jest.fn(),
+      openCoreWorkflowFiltersSidePanel: vi.fn(),
     }),
   }),
 );
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({ closeSidePanelMenu: mockCloseSidePanelMenu }),
 }));
 
@@ -68,7 +68,7 @@ const renderSelectionCommands = () => {
 };
 
 beforeEach(() => {
-  jest.clearAllMocks();
+  vi.clearAllMocks();
   mockSelectedCoreWorkflowIds = ['workflow-1'];
   mockDeleteSelectedCoreWorkflows.mockResolvedValue(true);
 });

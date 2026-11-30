@@ -37,7 +37,7 @@ describe('PointerSensorWithSourceGuard', () => {
 
   afterEach(() => {
     manager.destroy();
-    jest.restoreAllMocks();
+    vi.restoreAllMocks();
   });
 
   const createUnregisteredDraggable = () =>
@@ -83,8 +83,7 @@ describe('PointerSensorWithSourceGuard', () => {
     // An aborted controller makes the base handleStart return before pointer capture, which jsdom does not implement
     const abortedController = new AbortController();
     abortedController.abort();
-    const startSpy = jest
-      .spyOn(manager.actions, 'start')
+    const startSpy = vi.spyOn(manager.actions, 'start')
       .mockReturnValue(abortedController);
 
     sensor.startFromActivation(source, createActivationEvent());

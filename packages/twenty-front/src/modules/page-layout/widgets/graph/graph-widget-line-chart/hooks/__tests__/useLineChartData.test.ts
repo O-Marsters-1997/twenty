@@ -5,8 +5,8 @@ import { renderHook } from '@testing-library/react';
 
 import { useLineChartData } from '@/page-layout/widgets/graph/graph-widget-line-chart/hooks/useLineChartData';
 
-const mockUseAtomComponentStateValue = jest.fn();
-jest.mock(
+const mockUseAtomComponentStateValue = vi.fn();
+vi.mock(
   '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
   () => ({
     useAtomComponentStateValue: () => mockUseAtomComponentStateValue(),
@@ -15,7 +15,7 @@ jest.mock(
 
 describe('useLineChartData', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockUseAtomComponentStateValue.mockReturnValue([]);
   });
 

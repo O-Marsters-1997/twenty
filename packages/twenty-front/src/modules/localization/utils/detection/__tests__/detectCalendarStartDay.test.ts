@@ -16,7 +16,7 @@ describe('detectCalendarStartDay', () => {
 
     // Store original and mock Intl.Locale to force fallback logic
     originalIntlLocale = global.Intl.Locale;
-    (global.Intl as any).Locale = jest.fn().mockImplementation(() => {
+    (global.Intl as any).Locale = vi.fn().mockImplementation(() => {
       throw new Error('Force fallback');
     });
   });
@@ -90,7 +90,7 @@ describe('detectCalendarStartDay', () => {
   });
 
   it('should handle Intl.Locale with weekInfo support', () => {
-    (global.Intl as any).Locale = jest.fn().mockImplementation(() => ({
+    (global.Intl as any).Locale = vi.fn().mockImplementation(() => ({
       weekInfo: { firstDay: 1 }, // Monday
     }));
 
@@ -98,7 +98,7 @@ describe('detectCalendarStartDay', () => {
   });
 
   it('should handle Intl.Locale with Saturday firstDay', () => {
-    (global.Intl as any).Locale = jest.fn().mockImplementation(() => ({
+    (global.Intl as any).Locale = vi.fn().mockImplementation(() => ({
       weekInfo: { firstDay: 6 }, // Saturday
     }));
 

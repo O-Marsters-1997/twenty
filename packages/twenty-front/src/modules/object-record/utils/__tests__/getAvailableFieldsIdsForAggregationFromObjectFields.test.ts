@@ -18,10 +18,10 @@ const FIELDS_MOCKS = [
   { id: ACTIVE_FIELD_ID, type: FieldMetadataType.BOOLEAN, name: 'active' },
 ];
 
-jest.mock(
+vi.mock(
   '@/object-record/utils/getAvailableAggregationsFromObjectFields',
   () => ({
-    getAvailableAggregationsFromObjectFields: jest.fn().mockReturnValue({
+    getAvailableAggregationsFromObjectFields: vi.fn().mockReturnValue({
       active: {
         [AggregateOperations.COUNT_TRUE]: 'countTrueActive',
         [AggregateOperations.COUNT_FALSE]: 'CountFalseActive',

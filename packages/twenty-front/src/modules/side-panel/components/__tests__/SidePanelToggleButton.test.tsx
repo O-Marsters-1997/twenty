@@ -20,7 +20,7 @@ import { IconDotsVertical } from 'twenty-ui/icon';
 
 let mockIsMobile = false;
 
-jest.mock('twenty-ui/utilities', () => ({
+vi.mock('twenty-ui/utilities', () => ({
   useIsMobile: () => mockIsMobile,
 }));
 
@@ -64,12 +64,11 @@ const renderSidePanelToggleButton = ({
 describe('SidePanelToggleButton', () => {
   beforeEach(() => {
     mockIsMobile = false;
-    jest
-      .spyOn(window.navigator, 'userAgent', 'get')
+    vi.spyOn(window.navigator, 'userAgent', 'get')
       .mockReturnValue('Macintosh; Intel Mac OS X');
   });
 
-  afterEach(() => jest.restoreAllMocks());
+  afterEach(() => vi.restoreAllMocks());
 
   it('opens the command menu when the side panel is closed', () => {
     const { store } = renderSidePanelToggleButton();

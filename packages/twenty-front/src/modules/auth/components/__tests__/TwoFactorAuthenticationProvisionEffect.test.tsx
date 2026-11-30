@@ -18,10 +18,10 @@ import {
 } from '@/ui/utilities/state/jotai/jotaiStore';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
-const mockInitiateCurrentUserWorkspaceOtpProvisioning = jest.fn();
-const mockEnqueueToast = jest.fn();
+const mockInitiateCurrentUserWorkspaceOtpProvisioning = vi.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock(
+vi.mock(
   '@/settings/two-factor-authentication/hooks/useCurrentUserWorkspaceTwoFactorAuthentication',
   () => ({
     useCurrentUserWorkspaceTwoFactorAuthentication: () => ({
@@ -31,16 +31,16 @@ jest.mock(
   }),
 );
 
-jest.mock('@/domain-manager/hooks/useOrigin', () => ({
+vi.mock('@/domain-manager/hooks/useOrigin', () => ({
   useOrigin: () => ({ origin: 'https://apple.twenty.com' }),
 }));
 
-jest.mock('~/hooks/useNavigateApp', () => ({
-  useNavigateApp: () => jest.fn(),
+vi.mock('~/hooks/useNavigateApp', () => ({
+  useNavigateApp: () => vi.fn(),
 }));
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
@@ -57,7 +57,7 @@ const renderEffect = () =>
 
 describe('TwoFactorAuthenticationSetupEffect', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     jotaiStore.set(loginTokenState.atom, 'login-token');
     jotaiStore.set(

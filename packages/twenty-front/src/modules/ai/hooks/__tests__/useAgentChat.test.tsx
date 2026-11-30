@@ -16,9 +16,9 @@ import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomState
 import { SendChatMessageDocument } from '~/generated-metadata/graphql';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 
-const attachChatThreadToRecord = jest.fn();
+const attachChatThreadToRecord = vi.fn();
 
-jest.mock('@/ai/hooks/useAttachChatThreadToRecord', () => ({
+vi.mock('@/ai/hooks/useAttachChatThreadToRecord', () => ({
   useAttachChatThreadToRecord: () => ({ attachChatThreadToRecord }),
 }));
 
@@ -111,7 +111,7 @@ const send = async (result: {
 
 describe('useAgentChat', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('files a chat started from a record under it once its message is sent', async () => {

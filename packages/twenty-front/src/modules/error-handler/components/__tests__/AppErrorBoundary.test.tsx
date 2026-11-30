@@ -1,13 +1,14 @@
+import type { MockInstance } from 'vitest';
 import { render, screen, waitFor } from '@testing-library/react';
 
 import { AppErrorBoundary } from '@/error-handler/components/AppErrorBoundary';
 import { STALE_CHUNK_RELOAD_TIMESTAMP_KEY } from '@/error-handler/constants/StaleChunkReloadTimestampKey';
 
-jest.mock('~/utils/reloadWindow', () => ({
-  reloadWindow: jest.fn(),
+vi.mock('~/utils/reloadWindow', () => ({
+  reloadWindow: vi.fn(),
 }));
 
-const { reloadWindow } = jest.requireMock('~/utils/reloadWindow');
+const { reloadWindow } = (await vi.importMock('~/utils/reloadWindow'));
 
 const STALE_CHUNK_ERROR_MESSAGE =
   'Failed to fetch dynamically imported module: /assets/Page.js';
@@ -33,18 +34,18 @@ const renderWithBoundary = (error: Error) =>
   );
 
 describe('AppErrorBoundary', () => {
-  let consoleErrorSpy: jest.SpyInstance;
+  let consoleErrorSpy: MockInstance;
 
   beforeEach(() => {
     window.sessionStorage.clear();
-    consoleErrorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+    consoleErrorSpy = vi.spyOn(console, 'error').mockImplementation(() => {});
   });
 
   afterEach(() => {
     consoleErrorSpy.mockRestore();
-    jest.restoreAllMocks();
-    jest.clearAllMocks();
-    jest.useRealTimers();
+    vi.restoreAllMocks();
+    vi.clearAllMocks();
+    vi.useRealTimers();
   });
 
   it('should reload on a stale chunk error when no reload happened recently', async () => {
@@ -73,7 +74,7 @@ describe('AppErrorBoundary', () => {
   });
 
   it('should not reload on a stale chunk error when the reload timestamp cannot be stored', async () => {
-    jest.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
+    vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
       throw new Error('sessionStorage access denied');
     });
 

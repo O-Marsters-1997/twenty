@@ -12,23 +12,21 @@ import { useCreateManyRecords } from '@/object-record/hooks/useCreateManyRecords
 import { useRefetchAggregateQueries } from '@/object-record/hooks/useRefetchAggregateQueries';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 
-jest.mock('uuid', () => ({
-  ...jest.requireActual('uuid'),
-  v4: jest.fn(),
+vi.mock('uuid', async () => ({
+  ...(await vi.importActual('uuid')),
+  v4: vi.fn(),
 }));
 
-jest.mock('@/object-record/hooks/useRefetchAggregateQueries');
-jest.mock(
+vi.mock('@/object-record/hooks/useRefetchAggregateQueries');
+vi.mock(
   '@/apollo/optimistic-effect/utils/triggerCreateRecordsOptimisticEffect',
 );
-const mockRefetchAggregateQueries = jest.fn();
-jest.mocked(useRefetchAggregateQueries).mockReturnValue({
+const mockRefetchAggregateQueries = vi.fn();
+vi.mocked(useRefetchAggregateQueries).mockReturnValue({
   refetchAggregateQueries: mockRefetchAggregateQueries,
 });
 
-jest
-  // uuid v11+ adds a Uint8Array overload to v4; pin the string signature for the mocks.
-  .mocked(v4 as () => string)
+vi.mocked(v4 as () => string)
   .mockReturnValueOnce(variables.data[0].id)
   .mockReturnValueOnce(variables.data[1].id);
 
@@ -40,7 +38,7 @@ const mocks = [
       query,
       variables,
     },
-    result: jest.fn(() => ({
+    result: vi.fn(() => ({
       data: {
         createPeople: response,
       },
@@ -54,7 +52,7 @@ const mocks = [
         upsert: true,
       },
     },
-    result: jest.fn(() => ({
+    result: vi.fn(() => ({
       data: {
         createPeople: response,
       },
@@ -68,7 +66,7 @@ const Wrapper = getJestMetadataAndApolloMocksWrapper({
 
 describe('useCreateManyRecords', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
   it('works as expected', async () => {
     const { result } = renderHook(

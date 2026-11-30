@@ -11,22 +11,22 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 
-const updateAgentChatThreadInboxState = jest.fn();
-const onSnoozed = jest.fn();
+const updateAgentChatThreadInboxState = vi.fn();
+const onSnoozed = vi.fn();
 
-jest.mock('@/ai/hooks/useUpdateAgentChatThreadInboxState', () => ({
+vi.mock('@/ai/hooks/useUpdateAgentChatThreadInboxState', () => ({
   useUpdateAgentChatThreadInboxState: () => ({
     updateAgentChatThreadInboxState,
   }),
 }));
 
-jest.mock('@/ui/input/components/internal/date/hooks/useUserTimezone', () => ({
+vi.mock('@/ui/input/components/internal/date/hooks/useUserTimezone', () => ({
   useUserTimezone: () => ({
     userTimezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/ui/input/components/internal/date/components/DateTimePicker',
   () => ({
     DateTimePicker: ({
@@ -58,14 +58,14 @@ const Wrapper = ({ children }: { children: ReactNode }) => (
 
 describe('SnoozeAiChatUntilDatePicker', () => {
   beforeEach(() => {
-    jest.useFakeTimers();
-    jest.setSystemTime(new Date(2026, 9, 1, 17, 59));
-    jest.clearAllMocks();
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date(2026, 9, 1, 17, 59));
+    vi.clearAllMocks();
     resetJotaiStore();
   });
 
   afterEach(() => {
-    jest.useRealTimers();
+    vi.useRealTimers();
   });
 
   it('snoozes the chat until tomorrow morning by default', () => {
@@ -117,7 +117,7 @@ describe('SnoozeAiChatUntilDatePicker', () => {
       { wrapper: Wrapper },
     );
 
-    jest.setSystemTime(new Date(2026, 9, 2, 9, 1));
+    vi.setSystemTime(new Date(2026, 9, 2, 9, 1));
 
     fireEvent.click(screen.getByRole('button', { name: /Snooze until/ }));
 

@@ -91,7 +91,7 @@ describe('buildAdvancedTextEditorExtensions', () => {
   });
 
   it('should pass image upload callbacks to the upload extension', () => {
-    const onImageUpload = jest.fn();
+    const onImageUpload = vi.fn();
 
     const extensions = buildAdvancedTextEditorExtensions({
       profile: createProfile({

@@ -1,11 +1,11 @@
 import { type Editor, type Range } from '@tiptap/core';
 
-const mockUpdateProps = jest.fn();
-const mockDestroy = jest.fn();
+const mockUpdateProps = vi.fn();
+const mockDestroy = vi.fn();
 let mockElement: HTMLElement;
 
-jest.mock('@tiptap/react', () => ({
-  ReactRenderer: jest.fn().mockImplementation(() => {
+vi.mock('@tiptap/react', () => ({
+  ReactRenderer: vi.fn().mockImplementation(() => {
     mockElement = document.createElement('div');
     return {
       element: mockElement,
@@ -52,7 +52,7 @@ const createMockCallbackProps = (
   }> = {},
 ) => ({
   items: [{ id: '1', label: 'Item A' }],
-  command: jest.fn(),
+  command: vi.fn(),
   clientRect: () => new DOMRect(0, 0, 100, 20),
   range: { from: 0, to: 5 } as Range,
   query: '',
@@ -61,34 +61,34 @@ const createMockCallbackProps = (
 
 describe('createSuggestionRenderLifecycle', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   describe('onStart', () => {
-    it('should not create renderer when clientRect is missing', () => {
+    it('should not create renderer when clientRect is missing', async () => {
       const lifecycle = createTestLifecycle();
 
       lifecycle.onStart(createMockCallbackProps({ clientRect: undefined }));
 
-      const { ReactRenderer } = jest.requireMock('@tiptap/react');
+      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
       expect(ReactRenderer).not.toHaveBeenCalled();
     });
 
-    it('should not create renderer when items are empty', () => {
+    it('should not create renderer when items are empty', async () => {
       const lifecycle = createTestLifecycle();
 
       lifecycle.onStart(createMockCallbackProps({ items: [] }));
 
-      const { ReactRenderer } = jest.requireMock('@tiptap/react');
+      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
       expect(ReactRenderer).not.toHaveBeenCalled();
     });
 
-    it('should create renderer and append element to body', () => {
+    it('should create renderer and append element to body', async () => {
       const lifecycle = createTestLifecycle();
 
       lifecycle.onStart(createMockCallbackProps());
 
-      const { ReactRenderer } = jest.requireMock('@tiptap/react');
+      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
       expect(ReactRenderer).toHaveBeenCalledTimes(1);
       expect(document.body.contains(mockElement)).toBe(true);
 
@@ -163,13 +163,13 @@ describe('createSuggestionRenderLifecycle', () => {
   });
 
   describe('command wrapping', () => {
-    it('should call original command and close menu on select', () => {
+    it('should call original command and close menu on select', async () => {
       const lifecycle = createTestLifecycle();
-      const originalCommand = jest.fn();
+      const originalCommand = vi.fn();
 
       lifecycle.onStart(createMockCallbackProps({ command: originalCommand }));
 
-      const { ReactRenderer } = jest.requireMock('@tiptap/react');
+      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
       const constructorCall = ReactRenderer.mock.calls[0];
       const menuProps = constructorCall[1].props;
 
@@ -184,10 +184,10 @@ describe('createSuggestionRenderLifecycle', () => {
   });
 
   describe('local items', () => {
-    it('opens with the local items while searched items load, then lists them first', () => {
+    it('opens with the local items while searched items load, then lists them first', async () => {
       const localItem = { id: 'local', label: 'Local' };
       const searchedItem = { id: 'searched', label: 'Searched' };
-      const { ReactRenderer } = jest.requireMock('@tiptap/react');
+      const { ReactRenderer } = (await vi.importMock('@tiptap/react'));
       const lifecycle = createSuggestionRenderLifecycle<
         TestItem,
         TestMenuProps

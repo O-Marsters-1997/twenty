@@ -64,8 +64,8 @@ const COMPANY_OBJECT = {
   ],
 };
 
-const updatePageLayoutWidgetsIsActive = jest.fn();
-const goBackFromSidePanel = jest.fn(() =>
+const updatePageLayoutWidgetsIsActive = vi.fn();
+const goBackFromSidePanel = vi.fn(() =>
   jotaiStore.set(sidePanelNavigationStackState.atom, (navigationStack) =>
     navigationStack.slice(0, -1),
   ),
@@ -74,7 +74,7 @@ const getNavigationStackPageIds = () =>
   jotaiStore
     .get(sidePanelNavigationStackState.atom)
     .map((navigationStackItem) => navigationStackItem.pageId);
-const removePageFromSidePanelHistory = jest.fn((pageId: string) =>
+const removePageFromSidePanelHistory = vi.fn((pageId: string) =>
   jotaiStore.set(sidePanelNavigationStackState.atom, (navigationStack) =>
     navigationStack.filter(
       (navigationStackItem) => navigationStackItem.pageId !== pageId,
@@ -82,11 +82,11 @@ const removePageFromSidePanelHistory = jest.fn((pageId: string) =>
   ),
 );
 
-jest.mock('@/object-metadata/hooks/useObjectMetadataItemById', () => ({
+vi.mock('@/object-metadata/hooks/useObjectMetadataItemById', () => ({
   useObjectMetadataItemById: () => ({ objectMetadataItem: COMPANY_OBJECT }),
 }));
 
-jest.mock('@/object-record/hooks/useObjectPermissionsForObject', () => ({
+vi.mock('@/object-record/hooks/useObjectPermissionsForObject', () => ({
   useObjectPermissionsForObject: () => ({
     restrictedFields: {
       'field-secret': { canRead: true, canUpdate: false },
@@ -94,13 +94,13 @@ jest.mock('@/object-record/hooks/useObjectPermissionsForObject', () => ({
   }),
 }));
 
-jest.mock('@/page-layout/hooks/useUpdatePageLayoutWidgetsIsActive', () => ({
+vi.mock('@/page-layout/hooks/useUpdatePageLayoutWidgetsIsActive', () => ({
   useUpdatePageLayoutWidgetsIsActive: () => ({
     updatePageLayoutWidgetsIsActive,
   }),
 }));
 
-jest.mock('@/side-panel/hooks/useSidePanelHistory', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelHistory', () => ({
   useSidePanelHistory: () => ({
     goBackFromSidePanel,
     removePageFromSidePanelHistory,
@@ -183,7 +183,7 @@ const renderPage = () =>
 
 describe('SidePanelRecordCreationFormSettingsPage', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     updatePageLayoutWidgetsIsActive.mockResolvedValue({
       status: 'successful',

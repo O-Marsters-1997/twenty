@@ -9,8 +9,8 @@ import { MenuItemWithOptionDropdown } from '@/ui/navigation/menu-item/components
 describe('MenuItemWithOptionDropdown', () => {
   it('activates the main native button with Enter and Space and preserves its explicit event boundary', async () => {
     const user = userEvent.setup();
-    const onParentClick = jest.fn();
-    const onClick = jest.fn((event: MouseEvent<HTMLButtonElement>) => ({
+    const onParentClick = vi.fn();
+    const onClick = vi.fn((event: MouseEvent<HTMLButtonElement>) => ({
       tagName: event.currentTarget.tagName,
       defaultPrevented: event.defaultPrevented,
     }));
@@ -44,9 +44,9 @@ describe('MenuItemWithOptionDropdown', () => {
 
   it('opens the trailing menu and activates its item without activating the main button or its ancestor', async () => {
     const user = userEvent.setup();
-    const onClick = jest.fn();
-    const onRename = jest.fn();
-    const onParentClick = jest.fn();
+    const onClick = vi.fn();
+    const onRename = vi.fn();
+    const onParentClick = vi.fn();
 
     render(
       <Provider store={createStore()}>

@@ -30,8 +30,8 @@ const Wrapper = ({ children, i18nInstance = i18n }: WrapperProps) => (
 
 describe('AppToaster', () => {
   it('should preserve actions and dismiss a notification through the shared toaster', async () => {
-    const onAction = jest.fn();
-    const onClose = jest.fn();
+    const onAction = vi.fn();
+    const onClose = vi.fn();
     const { result } = renderHook(() => useToast(), { wrapper: Wrapper });
 
     act(() => {
@@ -117,8 +117,8 @@ describe('AppToaster', () => {
         },
       },
     });
-    const onClose = jest.fn();
-    const onCancel = jest.fn();
+    const onClose = vi.fn();
+    const onCancel = vi.fn();
     const { result } = renderHook(() => useToast(), {
       wrapper: ({ children }) => (
         <Wrapper i18nInstance={testI18n}>{children}</Wrapper>

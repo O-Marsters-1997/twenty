@@ -11,15 +11,15 @@ import {
 import { AiChatPendingAskGate } from '@/ai/components/AiChatPendingAskGate';
 import { type AgentChatPendingQuestion } from '@/ai/types/AgentChatPendingQuestion';
 
-const useAgentChatPendingToolCalls = jest.fn();
+const useAgentChatPendingToolCalls = vi.fn();
 let displayedThreadId = 'thread-1';
-jest.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', () => ({
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', () => ({
   useAtomStateValue: () => displayedThreadId,
 }));
-jest.mock('@/ai/hooks/useAgentChatPendingToolCalls', () => ({
+vi.mock('@/ai/hooks/useAgentChatPendingToolCalls', () => ({
   useAgentChatPendingToolCalls: () => useAgentChatPendingToolCalls(),
 }));
-jest.mock('@/ai/components/AiChatQuestionCard', () => ({
+vi.mock('@/ai/components/AiChatQuestionCard', () => ({
   AiChatQuestionCard: ({
     pendingQuestion,
   }: {
@@ -32,14 +32,14 @@ jest.mock('@/ai/components/AiChatQuestionCard', () => ({
     </div>
   ),
 }));
-jest.mock('@/ai/components/AiChatFormCard', () => ({
+vi.mock('@/ai/components/AiChatFormCard', () => ({
   AiChatFormCard: ({ fields }: { fields: RequestFormField[] }) => (
     <div role="group" aria-label="Form">
       {fields[0].label}
     </div>
   ),
 }));
-jest.mock('@/ai/components/AiChatToolCallApprovalCard', () => ({
+vi.mock('@/ai/components/AiChatToolCallApprovalCard', () => ({
   AiChatToolCallApprovalCard: ({
     proposal,
   }: {

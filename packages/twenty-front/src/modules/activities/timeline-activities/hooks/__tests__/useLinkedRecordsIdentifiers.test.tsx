@@ -8,7 +8,7 @@ const linkedRecordsResult = {
   notes: [{ id: 'note-id', __typename: 'Note', title: 'Quarterly plan' }],
 };
 
-jest.mock(
+vi.mock(
   '@/object-record/multiple-objects/hooks/useCombinedFindManyRecords',
   () => ({
     useCombinedFindManyRecords: () => ({

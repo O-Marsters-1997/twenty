@@ -155,7 +155,7 @@ describe('DragDropItemSortableCell', () => {
 
   it('starts a keyboard drag after dragging is enabled again', async () => {
     const user = userEvent.setup();
-    const handleDragActivation = jest.fn();
+    const handleDragActivation = vi.fn();
     // Cancelling right after activation keeps the drag out of jsdom's missing
     // layout observers.
     const onBeforeDragStart: DragDropEvents['beforedragstart'] = (event) => {

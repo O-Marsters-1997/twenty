@@ -6,13 +6,13 @@ const CORE_RECORD_REFERENCE_FIELDS: CoreRecordReferenceField[] = [
     objectNameSingular: 'company',
     fieldName: 'owner',
     coreRecordIdFieldName: 'coreOwnerId',
-    CoreRecordDisplay: jest.fn(),
+    CoreRecordDisplay: vi.fn(),
   },
   {
     objectNameSingular: 'company',
     fieldName: 'parent',
     coreRecordIdFieldName: 'coreParentId',
-    CoreRecordDisplay: jest.fn(),
+    CoreRecordDisplay: vi.fn(),
   },
 ];
 

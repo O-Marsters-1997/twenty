@@ -11,7 +11,7 @@ import { useCreateNewIndexRecord } from '@/object-record/record-table/hooks/useC
 import { type OnRecordCreated } from '@/object-record/types/OnRecordCreated';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
-jest.mock('@/object-record/hooks/useCreateNewRecord', () => ({
+vi.mock('@/object-record/hooks/useCreateNewRecord', () => ({
   useCreateNewRecord: ({
     onRecordCreated,
   }: {
@@ -25,7 +25,7 @@ jest.mock('@/object-record/hooks/useCreateNewRecord', () => ({
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/object-record/record-table/hooks/useBuildRecordInputFromFilters',
   () => ({
     useBuildRecordInputFromFilters: () => ({

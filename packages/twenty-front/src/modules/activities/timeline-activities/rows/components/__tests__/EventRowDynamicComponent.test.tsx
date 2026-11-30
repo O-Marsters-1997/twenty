@@ -6,7 +6,7 @@ import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
-jest.mock(
+vi.mock(
   '@/activities/timeline-activities/rows/main-object/components/EventRowMainObject',
   () => ({ EventRowMainObject: () => <div>Native timeline row</div> }),
 );

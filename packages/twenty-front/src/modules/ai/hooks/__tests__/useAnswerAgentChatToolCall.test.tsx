@@ -14,15 +14,15 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 
-const mutate = jest.fn();
-jest.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
+const mutate = vi.fn();
+vi.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
   useApolloCoreClient: () => ({ mutate }),
 }));
-const enqueueToast = jest.fn();
-jest.mock('twenty-ui/components/feedback', () => ({
+const enqueueToast = vi.fn();
+vi.mock('twenty-ui/components/feedback', () => ({
   useToast: () => ({ enqueueToast }),
 }));
-jest.mock('@/ai/hooks/useAgentChatModelId', () => ({
+vi.mock('@/ai/hooks/useAgentChatModelId', () => ({
   useAgentChatModelId: () => ({ modelIdForRequest: 'model-id' }),
 }));
 
@@ -66,7 +66,7 @@ const answer = async () => {
 
 describe('useAnswerAgentChatToolCall', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     jotaiStore.set(agentChatDisplayedThreadState.atom, 'thread-id');
     jotaiStore.set(messagesAtom, [
@@ -126,7 +126,7 @@ describe('useAnswerAgentChatToolCall', () => {
   });
 
   it('refetches the conversation instead when the call was already answered elsewhere', async () => {
-    const refetchListener = jest.fn();
+    const refetchListener = vi.fn();
     window.addEventListener(
       AGENT_CHAT_REFETCH_MESSAGES_EVENT_NAME,
       refetchListener,

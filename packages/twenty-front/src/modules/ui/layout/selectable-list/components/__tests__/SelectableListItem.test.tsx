@@ -10,7 +10,7 @@ const selectableListInstanceId = 'test-selectable-list';
 const originalScrollIntoView = HTMLElement.prototype.scrollIntoView;
 
 describe('SelectableListItem', () => {
-  const scrollIntoViewMock = jest.fn();
+  const scrollIntoViewMock = vi.fn();
 
   beforeEach(() => {
     scrollIntoViewMock.mockClear();

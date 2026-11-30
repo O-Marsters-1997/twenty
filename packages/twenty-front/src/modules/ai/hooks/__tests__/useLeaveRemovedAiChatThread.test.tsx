@@ -15,14 +15,14 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 
-const projectAiChatThreadToUrl = jest.fn();
-const loadAgentChatThread = jest.fn();
+const projectAiChatThreadToUrl = vi.fn();
+const loadAgentChatThread = vi.fn();
 
-jest.mock('@/ai/hooks/useProjectAiChatThreadToUrl', () => ({
+vi.mock('@/ai/hooks/useProjectAiChatThreadToUrl', () => ({
   useProjectAiChatThreadToUrl: () => ({ projectAiChatThreadToUrl }),
 }));
 
-jest.mock('@/ai/hooks/useRefreshAgentChatThreads', () => ({
+vi.mock('@/ai/hooks/useRefreshAgentChatThreads', () => ({
   useRefreshAgentChatThreads: () => ({ loadAgentChatThread }),
 }));
 
@@ -65,7 +65,7 @@ const leave = async () => {
 
 describe('useLeaveRemovedAiChatThread', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     loadAgentChatThread.mockResolvedValue(null);
     jotaiStore.set(newAiChatThreadIdState.atom, NEW_CHAT_ID);

@@ -28,7 +28,7 @@ const buildThread = (id: string, title: string): AgentChatThreadRecord => ({
 const mockFavoriteThreadsAtom = atom<AgentChatThreadListItem[]>([]);
 let mockThreads: AgentChatThreadRecord[] = [];
 
-jest.mock('@/ai/states/selectors/agentChatFavoriteThreadsSelector', () => ({
+vi.mock('@/ai/states/selectors/agentChatFavoriteThreadsSelector', () => ({
   agentChatFavoriteThreadsSelector: {
     type: 'Selector',
     key: 'agentChatFavoriteThreadsSelector',
@@ -38,36 +38,36 @@ jest.mock('@/ai/states/selectors/agentChatFavoriteThreadsSelector', () => ({
   },
 }));
 
-jest.mock('@/ai/hooks/useChatThreads', () => ({
+vi.mock('@/ai/hooks/useChatThreads', () => ({
   useChatThreads: () => ({ threads: mockThreads, loading: false }),
 }));
 
-jest.mock('@/ai/hooks/useAiChatThreadClick', () => ({
-  useAiChatThreadClick: () => ({ handleThreadClick: jest.fn() }),
+vi.mock('@/ai/hooks/useAiChatThreadClick', () => ({
+  useAiChatThreadClick: () => ({ handleThreadClick: vi.fn() }),
 }));
 
-jest.mock(
+vi.mock(
   '@/ui/navigation/navigation-drawer/hooks/useIsNavigationDrawerContentExpanded',
   () => ({
     useIsNavigationDrawerContentExpanded: () => true,
   }),
 );
 
-jest.mock('@/ai/components/NavigationDrawerAiChatTriageSection', () => ({
+vi.mock('@/ai/components/NavigationDrawerAiChatTriageSection', () => ({
   NavigationDrawerAiChatTriageSection: () => <nav aria-label="Triage" />,
 }));
 
 let mockIsAiChatInboxEnabled = true;
 
-jest.mock('@/workspace/hooks/useIsFeatureEnabled', () => ({
+vi.mock('@/workspace/hooks/useIsFeatureEnabled', () => ({
   useIsFeatureEnabled: () => mockIsAiChatInboxEnabled,
 }));
 
-jest.mock('@/ai/components/AgentChatThreadsFetchMoreTrigger', () => ({
+vi.mock('@/ai/components/AgentChatThreadsFetchMoreTrigger', () => ({
   AgentChatThreadsFetchMoreTrigger: () => null,
 }));
 
-jest.mock('@/ai/components/NavigationDrawerAiChatThreadSection', () => ({
+vi.mock('@/ai/components/NavigationDrawerAiChatThreadSection', () => ({
   NavigationDrawerAiChatThreadSection: ({
     title,
     threads,

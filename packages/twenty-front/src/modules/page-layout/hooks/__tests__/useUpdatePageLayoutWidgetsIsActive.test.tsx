@@ -8,17 +8,17 @@ import { GraphQLError } from 'graphql';
 import { createStore, Provider as JotaiProvider } from 'jotai';
 import { type ReactNode } from 'react';
 
-const handleMetadataError = jest.fn();
+const handleMetadataError = vi.fn();
 
-jest.mock('@/metadata-error-handler/hooks/useMetadataErrorHandler', () => ({
+vi.mock('@/metadata-error-handler/hooks/useMetadataErrorHandler', () => ({
   useMetadataErrorHandler: () => ({ handleMetadataError }),
 }));
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  useToast: () => ({ enqueueToast: jest.fn() }),
+vi.mock('twenty-ui/components/feedback', () => ({
+  useToast: () => ({ enqueueToast: vi.fn() }),
 }));
 
-const updatePageLayoutWidgetIsActiveResult = jest.fn(
+const updatePageLayoutWidgetIsActiveResult = vi.fn(
   (variables: { id: string; isActive: boolean }) => ({
     data: {
       updatePageLayoutWidget: {
@@ -56,7 +56,7 @@ describe('useUpdatePageLayoutWidgetsIsActive', () => {
   let store: ReturnType<typeof createStore>;
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     store = createStore();
     store.set(metadataStoreState.atomFamily('pageLayoutWidgets'), {
       current: [

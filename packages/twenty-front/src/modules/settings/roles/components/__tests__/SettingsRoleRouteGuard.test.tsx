@@ -14,11 +14,11 @@ import {
   type WorkspaceSurfaceContextValue,
 } from '@/ui/layout/contexts/WorkspaceSurfaceContext';
 
-jest.mock('@/settings/roles/components/SettingsRolesQueryEffect', () => ({
+vi.mock('@/settings/roles/components/SettingsRolesQueryEffect', () => ({
   SettingsRolesQueryEffect: () => null,
 }));
 
-jest.mock('@/ui/layout/page/components/WorkspaceRouteUnavailable', () => ({
+vi.mock('@/ui/layout/page/components/WorkspaceRouteUnavailable', () => ({
   WorkspaceRouteUnavailable: () => <div data-testid="route-unavailable" />,
 }));
 

@@ -15,10 +15,10 @@ import {
 } from '~/generated-metadata/graphql';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
-const enqueueToast = jest.fn();
+const enqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast }),
 }));
 
@@ -67,7 +67,7 @@ const renderSection = (mocks: MockedResponse[]) =>
     </Provider>,
   );
 
-beforeEach(() => jest.clearAllMocks());
+beforeEach(() => vi.clearAllMocks());
 
 it('explains that there is nothing to recover when the member has no authenticator', async () => {
   renderSection([
@@ -102,7 +102,7 @@ it('lets the admin issue a new code to a member who has not finished setting up 
 });
 
 it('shows a pending code and revokes it', async () => {
-  const revoke = jest.fn(() => ({
+  const revoke = vi.fn(() => ({
     data: { revokeTwoFactorAuthenticationRecoveryCode: true },
   }));
 

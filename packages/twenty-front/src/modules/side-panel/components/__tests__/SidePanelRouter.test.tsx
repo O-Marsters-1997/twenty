@@ -29,12 +29,12 @@ import {
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
-// The full page configs pull in the BlockNote editor, which jest cannot parse
-jest.mock('@/side-panel/constants/SidePanelPagesConfig', () => {
-  const { SidePanelPages: Pages } = jest.requireActual('twenty-shared/types');
-  const { SidePanelDashboardRecordTableSettings } = jest.requireActual(
+// The full page configs pull in the BlockNote editor, which the unit environment cannot parse
+vi.mock('@/side-panel/constants/SidePanelPagesConfig', async () => {
+  const { SidePanelPages: Pages } = (await vi.importActual('twenty-shared/types'));
+  const { SidePanelDashboardRecordTableSettings } = (await vi.importActual(
     '@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings',
-  );
+  ));
 
   return {
     SIDE_PANEL_PAGES_CONFIG: new Map([
@@ -46,7 +46,7 @@ jest.mock('@/side-panel/constants/SidePanelPagesConfig', () => {
   };
 });
 
-jest.mock(
+vi.mock(
   '@/object-record/record-field/ui/form-types/components/FormRecordRichTextFieldInput',
   () => ({ FormRecordRichTextFieldInput: () => null }),
 );

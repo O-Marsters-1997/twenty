@@ -17,11 +17,11 @@ const PARTICIPANT_OBJECT_METADATA_ITEM = {
   nameSingular: CoreObjectNameSingular.AgentChatThreadParticipant,
 };
 
-jest.mock('@/sse-db-event/hooks/useListenToEventsForQuery', () => ({
-  useListenToEventsForQuery: jest.fn(),
+vi.mock('@/sse-db-event/hooks/useListenToEventsForQuery', () => ({
+  useListenToEventsForQuery: vi.fn(),
 }));
 
-jest.mock(
+vi.mock(
   '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue',
   () => ({
     useAtomFamilySelectorValue: (selector: unknown) =>

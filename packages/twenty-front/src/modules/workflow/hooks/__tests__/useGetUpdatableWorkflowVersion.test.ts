@@ -2,7 +2,7 @@ import { useGetUpdatableWorkflowVersionOrThrow } from '@/workflow/hooks/useGetUp
 import { type WorkflowWithCurrentVersion } from '@/workflow/types/Workflow';
 import { renderHook } from '@testing-library/react';
 
-const mockCreateDraftFromWorkflowVersion = jest.fn().mockResolvedValue('457');
+const mockCreateDraftFromWorkflowVersion = vi.fn().mockResolvedValue('457');
 const mockWorkflowId = '123';
 const mockWorkflow = {
   id: mockWorkflowId,
@@ -12,28 +12,28 @@ const mockWorkflow = {
   },
 } as WorkflowWithCurrentVersion;
 
-jest.mock('@/workflow/hooks/useCreateDraftFromWorkflowVersion', () => ({
+vi.mock('@/workflow/hooks/useCreateDraftFromWorkflowVersion', () => ({
   useCreateDraftFromWorkflowVersion: () => ({
     createDraftFromWorkflowVersion: mockCreateDraftFromWorkflowVersion,
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
   () => ({
-    useAtomComponentStateValue: jest.fn(() => mockWorkflowId),
+    useAtomComponentStateValue: vi.fn(() => mockWorkflowId),
   }),
 );
 
-jest.mock('@/workflow/hooks/useWorkflowWithCurrentVersion', () => ({
-  useWorkflowWithCurrentVersion: jest.fn((workflowId) =>
+vi.mock('@/workflow/hooks/useWorkflowWithCurrentVersion', () => ({
+  useWorkflowWithCurrentVersion: vi.fn((workflowId) =>
     workflowId === mockWorkflowId ? mockWorkflow : undefined,
   ),
 }));
 
 describe('useGetUpdatableWorkflowVersionOrThrow', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should return draft version id when current version is draft', async () => {

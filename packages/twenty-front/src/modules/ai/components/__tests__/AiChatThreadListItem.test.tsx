@@ -17,18 +17,18 @@ import { messages } from '~/locales/generated/en';
 i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
-jest.mock('@/ai/components/AiChatThreadActionsDropdown', () => ({
+vi.mock('@/ai/components/AiChatThreadActionsDropdown', () => ({
   AiChatThreadActionsDropdown: () => null,
 }));
 
-jest.mock('@/ai/hooks/useAiChatThreadRename', () => ({
+vi.mock('@/ai/hooks/useAiChatThreadRename', () => ({
   useAiChatThreadRename: () => ({
     isRenaming: false,
     draftTitle: '',
-    setDraftTitle: jest.fn(),
-    startRename: jest.fn(),
-    cancelRename: jest.fn(),
-    commitRename: jest.fn(),
+    setDraftTitle: vi.fn(),
+    startRename: vi.fn(),
+    cancelRename: vi.fn(),
+    commitRename: vi.fn(),
   }),
 }));
 
@@ -49,7 +49,7 @@ const renderListItem = (
   thread: AgentChatThreadRecord,
   {
     isChecked = false,
-    onClick = jest.fn(),
+    onClick = vi.fn(),
     onCheckboxClick,
   }: Pick<
     ComponentProps<typeof AiChatThreadListItem>,
@@ -119,8 +119,8 @@ describe('AiChatThreadListItem', () => {
   });
 
   it('checks the chat from its checkbox without opening it', async () => {
-    const onClick = jest.fn();
-    const onCheckboxClick = jest.fn();
+    const onClick = vi.fn();
+    const onCheckboxClick = vi.fn();
     const thread = buildThread({});
 
     renderListItem(thread, { onClick, onCheckboxClick });
@@ -137,7 +137,7 @@ describe('AiChatThreadListItem', () => {
   it('shows a checked chat as checked', () => {
     renderListItem(buildThread({}), {
       isChecked: true,
-      onCheckboxClick: jest.fn(),
+      onCheckboxClick: vi.fn(),
     });
 
     expect(screen.getByRole('checkbox', { name: 'Select chat' })).toBeChecked();

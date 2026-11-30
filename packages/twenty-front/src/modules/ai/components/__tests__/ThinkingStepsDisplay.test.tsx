@@ -5,13 +5,13 @@ import { ThemeProvider } from 'twenty-ui/theme';
 import { ThinkingStepsDisplay } from '@/ai/components/ThinkingStepsDisplay';
 import { type ThinkingStepPart } from '@/ai/types/ThinkingStepPart';
 
-jest.mock('~/hooks/useCopyToClipboard', () => ({
+vi.mock('~/hooks/useCopyToClipboard', () => ({
   useCopyToClipboard: () => ({
-    copyToClipboard: jest.fn(),
+    copyToClipboard: vi.fn(),
   }),
 }));
 
-jest.mock('@/ai/hooks/useGetToolIndex', () => ({
+vi.mock('@/ai/hooks/useGetToolIndex', () => ({
   useGetToolIndex: () => ({
     toolIndex: [],
     loading: false,
@@ -19,14 +19,14 @@ jest.mock('@/ai/hooks/useGetToolIndex', () => ({
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorValue',
   () => ({
     useAtomComponentSelectorValue: () => 'output',
   }),
 );
 
-jest.mock('@/ui/layout/tab-list/components/TabList', () => ({
+vi.mock('@/ui/layout/tab-list/components/TabList', () => ({
   TabList: ({
     tabs,
     onTabChange,
@@ -48,13 +48,13 @@ jest.mock('@/ui/layout/tab-list/components/TabList', () => ({
   ),
 }));
 
-jest.mock('@/ai/components/LazyMarkdownRenderer', () => ({
+vi.mock('@/ai/components/LazyMarkdownRenderer', () => ({
   LazyMarkdownRenderer: ({ text }: { text: string }) => (
     <div data-testid="markdown-renderer">{text}</div>
   ),
 }));
 
-jest.mock('@/ai/components/ToolRecordsWidget', () => ({
+vi.mock('@/ai/components/ToolRecordsWidget', () => ({
   ToolRecordsWidget: ({
     recordReferences,
   }: {

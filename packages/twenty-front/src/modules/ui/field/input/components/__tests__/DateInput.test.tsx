@@ -13,8 +13,8 @@ import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMeta
 const DATE_INPUT_INSTANCE_ID = 'date-input';
 
 const renderDateInput = () => {
-  const onEnter = jest.fn();
-  const onChange = jest.fn();
+  const onEnter = vi.fn();
+  const onChange = vi.fn();
   const BaseWrapper = getJestMetadataAndApolloMocksWrapper({
     onInitializeJotaiStore: (store) => {
       store.set(focusStackState.atom, [
@@ -41,8 +41,8 @@ const renderDateInput = () => {
       instanceId={DATE_INPUT_INSTANCE_ID}
       value="2026-01-15"
       onEnter={onEnter}
-      onEscape={jest.fn()}
-      onClickOutside={jest.fn()}
+      onEscape={vi.fn()}
+      onClickOutside={vi.fn()}
       onChange={onChange}
     />,
     { wrapper: Wrapper },

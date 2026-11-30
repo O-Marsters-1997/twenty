@@ -6,37 +6,37 @@ import { useUpdateWorkflowVersionStep } from '@/workflow/workflow-steps/hooks/us
 import { act, renderHook } from '@testing-library/react';
 import { createElement, type ReactNode } from 'react';
 
-const mockMutate = jest.fn();
+const mockMutate = vi.fn();
 let mockOnCoreError: (error: Error) => void;
 const jotaiStore = createStore();
-const mockInvalidate = jest.fn();
-jest.mock(
+const mockInvalidate = vi.fn();
+vi.mock(
   '@/object-core/workflows/versions/utils/invalidateCoreWorkflowVersions',
   () => ({
     invalidateCoreWorkflowVersions: (...args: unknown[]) =>
       mockInvalidate(...args),
   }),
 );
-const mockMarkStepForRecomputation = jest.fn();
+const mockMarkStepForRecomputation = vi.fn();
 
-jest.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
+vi.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
   useApolloCoreClient: () => ({ cache: {} }),
 }));
 
-const mockEnqueueToast = jest.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
-jest.mock('@/workflow/workflow-variables/hooks/useStepsOutputSchema', () => ({
+vi.mock('@/workflow/workflow-variables/hooks/useStepsOutputSchema', () => ({
   useStepsOutputSchema: () => ({
     markStepForRecomputation: mockMarkStepForRecomputation,
   }),
 }));
 
-jest.mock('@apollo/client/react', () => ({
+vi.mock('@apollo/client/react', () => ({
   useMutation: (
     _document: unknown,
     options: { onError?: (error: Error) => void },
@@ -59,7 +59,7 @@ const Wrapper = ({ children }: { children: ReactNode }) =>
 
 describe('useUpdateWorkflowVersionStep', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     jotaiStore.set(
       flowComponentState.atomFamily({ instanceId: 'workflow-visualizer-test' }),
       undefined,

@@ -34,40 +34,40 @@ const companyTargetField = getMockFieldMetadataItemOrThrow({
   fieldName: 'company',
 });
 
-const attachChatThreadToRecord = jest.fn(() => Promise.resolve(true));
-const detachChatThreadFromRecord = jest.fn((_linkIds: string[]) =>
+const attachChatThreadToRecord = vi.fn(() => Promise.resolve(true));
+const detachChatThreadFromRecord = vi.fn((_linkIds: string[]) =>
   Promise.resolve(),
 );
-const performSearch = jest.fn();
+const performSearch = vi.fn();
 const mockThread: { current: ObjectRecord | undefined } = {
   current: undefined,
 };
 
-jest.mock('@/ai/hooks/useAttachChatThreadToRecord', () => ({
+vi.mock('@/ai/hooks/useAttachChatThreadToRecord', () => ({
   useAttachChatThreadToRecord: () => ({ attachChatThreadToRecord }),
 }));
 
-jest.mock('@/ai/hooks/useDetachChatThreadFromRecord', () => ({
+vi.mock('@/ai/hooks/useDetachChatThreadFromRecord', () => ({
   useDetachChatThreadFromRecord: () => ({
     detachChatThreadFromRecord: (linkIds: string[]) =>
       detachChatThreadFromRecord(linkIds),
   }),
 }));
 
-const refetchThread = jest.fn(() => Promise.resolve());
+const refetchThread = vi.fn(() => Promise.resolve());
 
-jest.mock('@/object-record/hooks/useFindOneRecord', () => ({
+vi.mock('@/object-record/hooks/useFindOneRecord', () => ({
   useFindOneRecord: () => ({
     record: mockThread.current,
     refetch: refetchThread,
   }),
 }));
 
-jest.mock('@/sse-db-event/hooks/useListenToEventsForQuery', () => ({
-  useListenToEventsForQuery: jest.fn(),
+vi.mock('@/sse-db-event/hooks/useListenToEventsForQuery', () => ({
+  useListenToEventsForQuery: vi.fn(),
 }));
 
-jest.mock(
+vi.mock(
   '@/object-record/record-field/ui/hooks/useObjectMorphJunctionConfig',
   () => ({
     useObjectMorphJunctionConfig: () => ({
@@ -81,14 +81,14 @@ jest.mock(
 );
 
 // MockedProvider can't answer the picker's network search.
-jest.mock(
+vi.mock(
   '@/object-record/record-picker/multiple-record-picker/hooks/useMultipleRecordPickerPerformSearch',
   () => ({
     useMultipleRecordPickerPerformSearch: () => ({ performSearch }),
   }),
 );
 
-jest.mock(
+vi.mock(
   '@/object-record/record-picker/multiple-record-picker/components/MultipleRecordPicker',
   () => ({
     MultipleRecordPicker: ({
@@ -225,7 +225,7 @@ const renderDetails = async ({
 
 describe('AiChatThreadDetailsDropdown', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockThread.current = buildThread();
   });
 

@@ -38,7 +38,7 @@ const setup = (
     defaultValue: string | null;
   }> = {},
 ) => {
-  const onUpdate = jest.fn();
+  const onUpdate = vi.fn();
   const { result, unmount } = renderHook(() =>
     useTextVariableEditor({
       placeholder: 'Enter text',

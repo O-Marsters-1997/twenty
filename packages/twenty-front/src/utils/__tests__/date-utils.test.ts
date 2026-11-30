@@ -19,8 +19,8 @@ import { logError } from '~/utils/logError';
 i18n.load(SOURCE_LOCALE, enMessages);
 i18n.activate(SOURCE_LOCALE);
 
-jest.mock('~/utils/logError');
-jest.useFakeTimers().setSystemTime(new Date('2024-01-01T00:00:00.000Z'));
+vi.mock('~/utils/logError');
+vi.useFakeTimers().setSystemTime(new Date('2024-01-01T00:00:00.000Z'));
 
 describe('beautifyExactDateTime', () => {
   it('should return the date in the correct format with time', () => {

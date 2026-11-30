@@ -7,7 +7,7 @@ const COMPANY_OWNER_CORE_RECORD_REFERENCE_FIELD: CoreRecordReferenceField = {
   objectNameSingular: 'company',
   fieldName: 'owner',
   coreRecordIdFieldName: 'coreOwnerId',
-  CoreRecordDisplay: jest.fn(),
+  CoreRecordDisplay: vi.fn(),
 };
 
 const OWNER_FIELD_DEFINITION = {

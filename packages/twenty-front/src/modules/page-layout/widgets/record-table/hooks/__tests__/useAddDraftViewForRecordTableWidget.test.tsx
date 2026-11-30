@@ -27,14 +27,13 @@ const getWrapper =
 
 describe('useAddDraftViewForRecordTableWidget', () => {
   afterEach(() => {
-    jest.restoreAllMocks();
+    vi.restoreAllMocks();
   });
 
   it('merges the new view id into the latest widget configuration', () => {
     let scheduledFrame: FrameRequestCallback | undefined;
 
-    jest
-      .spyOn(globalThis, 'requestAnimationFrame')
+    vi.spyOn(globalThis, 'requestAnimationFrame')
       .mockImplementation((callback: FrameRequestCallback) => {
         scheduledFrame = callback;
         return 1;

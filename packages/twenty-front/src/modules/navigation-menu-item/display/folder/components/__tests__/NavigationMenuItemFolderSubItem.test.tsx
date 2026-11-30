@@ -25,11 +25,11 @@ const linkNavigationMenuItem = {
 
 describe('NavigationMenuItemFolderSubItem', () => {
   afterEach(() => {
-    jest.restoreAllMocks();
+    vi.restoreAllMocks();
   });
 
   it('opens a link item in a new tab instead of routing to its absolute URL', async () => {
-    const windowOpen = jest.spyOn(window, 'open').mockImplementation();
+    const windowOpen = vi.spyOn(window, 'open').mockImplementation();
 
     render(
       <I18nProvider i18n={i18n}>

@@ -16,14 +16,14 @@ import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestE
 
 const NEW_CHAT_THREAD_ID = '20202020-7c1e-4a0f-9d2b-3f4e5a6b7c8d';
 
-const useAiChatEditor = jest.fn();
-jest.mock('@/ai/hooks/useAiChatEditor', () => ({
+const useAiChatEditor = vi.fn();
+vi.mock('@/ai/hooks/useAiChatEditor', () => ({
   useAiChatEditor: () => useAiChatEditor(),
 }));
-jest.mock('@/ai/components/AiChatStandaloneError', () => ({
+vi.mock('@/ai/components/AiChatStandaloneError', () => ({
   AiChatStandaloneError: () => null,
 }));
-jest.mock('@/ai/components/AiChatPendingAskGate', () => ({
+vi.mock('@/ai/components/AiChatPendingAskGate', () => ({
   AiChatPendingAskGate: ({ children }: { children: ReactNode }) => children,
 }));
 
@@ -53,7 +53,7 @@ describe('AiChatEditorSection', () => {
 
   beforeEach(() => {
     editor = new Editor({ extensions: [Document, Paragraph, Text] });
-    useAiChatEditor.mockReturnValue({ editor, handleSendAndClear: jest.fn() });
+    useAiChatEditor.mockReturnValue({ editor, handleSendAndClear: vi.fn() });
   });
 
   afterEach(() => {

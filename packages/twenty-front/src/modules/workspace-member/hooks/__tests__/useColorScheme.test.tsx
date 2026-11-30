@@ -9,16 +9,16 @@ import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 
-const mockUpdateWorkspaceMemberSettings = jest.fn();
+const mockUpdateWorkspaceMemberSettings = vi.fn();
 
-jest.mock('@apollo/client/react', () => ({
+vi.mock('@apollo/client/react', () => ({
   useMutation: () => [mockUpdateWorkspaceMemberSettings],
 }));
 
-const mockEnqueueToast = jest.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
@@ -47,7 +47,7 @@ const renderColorSchemeHook = () => {
 
 describe('useColorScheme', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockUpdateWorkspaceMemberSettings.mockResolvedValue({
       data: { updateWorkspaceMemberSettings: true },
     });

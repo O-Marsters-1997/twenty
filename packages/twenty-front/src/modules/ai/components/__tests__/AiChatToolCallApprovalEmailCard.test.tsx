@@ -7,22 +7,22 @@ import { type ProposedToolCall } from 'twenty-shared/ai';
 
 import { AiChatToolCallApprovalCard } from '@/ai/components/AiChatToolCallApprovalCard';
 
-const answerAgentChatToolCall = jest.fn();
-jest.mock('@/ai/hooks/useAnswerAgentChatToolCall', () => ({
+const answerAgentChatToolCall = vi.fn();
+vi.mock('@/ai/hooks/useAnswerAgentChatToolCall', () => ({
   useAnswerAgentChatToolCall: () => ({ answerAgentChatToolCall }),
 }));
 
-jest.mock(
+vi.mock(
   '@/ai/components/internal/AiChatToolCallApprovalArgumentsCard',
   () => ({ AiChatToolCallApprovalArgumentsCard: () => null }),
 );
-jest.mock(
+vi.mock(
   '@/activities/emails/editor/constants/InlineEmailBodyEditorProfile',
   () => ({ INLINE_EMAIL_BODY_EDITOR_PROFILE: {} }),
 );
 
 // the rich editor is replaced by a textarea that writes its text as a one-paragraph document
-jest.mock(
+vi.mock(
   '@/advanced-text-editor/components/FormAdvancedTextFieldInput',
   () => ({
     FormAdvancedTextFieldInput: ({

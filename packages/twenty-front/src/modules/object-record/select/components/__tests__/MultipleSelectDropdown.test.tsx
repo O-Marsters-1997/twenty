@@ -28,7 +28,7 @@ const renderDropdown = () => {
       },
     },
   ]);
-  const onChange = jest.fn();
+  const onChange = vi.fn();
 
   render(
     <Provider store={store}>

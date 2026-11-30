@@ -24,7 +24,7 @@ describe('createCacheEdgeWithRecordRef', () => {
       __ref: 'Person:123',
     };
 
-    const toReference: ToReferenceFunction = jest.fn(() => mockReference);
+    const toReference: ToReferenceFunction = vi.fn(() => mockReference);
 
     const result = createCacheEdgeWithRecordRef({
       record,
@@ -51,7 +51,7 @@ describe('createCacheEdgeWithRecordRef', () => {
       nameSingular: 'person',
     } as EnrichedObjectMetadataItem;
 
-    const toReference: ToReferenceFunction = jest.fn(() => undefined);
+    const toReference: ToReferenceFunction = vi.fn(() => undefined);
 
     const result = createCacheEdgeWithRecordRef({
       record,

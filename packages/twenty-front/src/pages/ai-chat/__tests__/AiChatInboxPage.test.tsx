@@ -56,13 +56,13 @@ const chatObjectMetadataItemAtom = atom<Pick<EnrichedObjectMetadataItem, 'id'>>(
   { id: 'chat-object' },
 );
 
-jest.mock('@/object-metadata/states/objectMetadataItemFamilySelector', () => ({
+vi.mock('@/object-metadata/states/objectMetadataItemFamilySelector', () => ({
   objectMetadataItemFamilySelector: {
     selectorFamily: () => chatObjectMetadataItemAtom,
   },
 }));
 
-jest.mock('@/ai/components/AiChatThreadList', () => ({
+vi.mock('@/ai/components/AiChatThreadList', () => ({
   AiChatThreadList: ({
     threads,
     selectedThreadIds,
@@ -108,24 +108,24 @@ jest.mock('@/ai/components/AiChatThreadList', () => ({
     )),
 }));
 
-jest.mock('@/ai/components/AgentChatThreadsFetchMoreTrigger', () => ({
+vi.mock('@/ai/components/AgentChatThreadsFetchMoreTrigger', () => ({
   AgentChatThreadsFetchMoreTrigger: () => null,
 }));
 
-jest.mock('@/ai/hooks/useRefreshAgentChatThreads', () => ({
-  useRefreshAgentChatThreads: () => ({ fetchMoreAgentChatThreads: jest.fn() }),
+vi.mock('@/ai/hooks/useRefreshAgentChatThreads', () => ({
+  useRefreshAgentChatThreads: () => ({ fetchMoreAgentChatThreads: vi.fn() }),
 }));
 
-jest.mock('@/ai/hooks/useSwitchToNewAiChat', () => ({
-  useSwitchToNewAiChat: () => ({ switchToNewChat: jest.fn() }),
+vi.mock('@/ai/hooks/useSwitchToNewAiChat', () => ({
+  useSwitchToNewAiChat: () => ({ switchToNewChat: vi.fn() }),
 }));
 
-jest.mock('~/pages/ai-chat/AiChatPageEffects', () => ({
+vi.mock('~/pages/ai-chat/AiChatPageEffects', () => ({
   AiChatPageEffects: () => null,
 }));
 
 // Sending stands in for the composer with what a send applies right away
-jest.mock('~/pages/ai-chat/AiChatThreadPageContent', () => ({
+vi.mock('~/pages/ai-chat/AiChatThreadPageContent', () => ({
   AiChatThreadPageContent: ({
     threadId,
     headerTitlePrefix,
@@ -159,18 +159,18 @@ jest.mock('~/pages/ai-chat/AiChatThreadPageContent', () => ({
 
 let isMobile = false;
 
-jest.mock('twenty-ui/utilities', () => ({
-  ...jest.requireActual('twenty-ui/utilities'),
+vi.mock('twenty-ui/utilities', async () => ({
+  ...(await vi.importActual('twenty-ui/utilities')),
   useIsMobile: () => isMobile,
 }));
 
-jest.mock('@/information-banner/components/InformationBannerWrapper', () => ({
+vi.mock('@/information-banner/components/InformationBannerWrapper', () => ({
   InformationBannerWrapper: () => null,
 }));
 
 // Command menu items throw without the context store and command menu
 // instances, so the stand-in requires them too
-jest.mock('@/command-menu-item/contexts/CommandMenuContextProvider', () => ({
+vi.mock('@/command-menu-item/contexts/CommandMenuContextProvider', () => ({
   CommandMenuContextProvider: ({ children }: { children: ReactNode }) => {
     useAvailableComponentInstanceIdOrThrow(
       ContextStoreComponentInstanceContext,
@@ -180,14 +180,14 @@ jest.mock('@/command-menu-item/contexts/CommandMenuContextProvider', () => ({
   },
 }));
 
-jest.mock(
+vi.mock(
   '@/command-menu-item/display/components/PinnedCommandMenuItemButtons',
   () => ({ PinnedCommandMenuItemButtons: () => null }),
 );
 
 let mockIsAiChatInboxEnabled = true;
 
-jest.mock('@/workspace/hooks/useIsFeatureEnabled', () => ({
+vi.mock('@/workspace/hooks/useIsFeatureEnabled', () => ({
   useIsFeatureEnabled: () => mockIsAiChatInboxEnabled,
 }));
 
@@ -228,7 +228,7 @@ const getTargetedThreadIds = (contextStoreInstanceId: string) =>
 
 describe('AiChatInboxPage', () => {
   beforeAll(() => {
-    Element.prototype.scrollIntoView = jest.fn();
+    Element.prototype.scrollIntoView = vi.fn();
   });
 
   beforeEach(() => {

@@ -12,9 +12,9 @@ import { createStore, Provider as JotaiProvider } from 'jotai';
 import { type ReactNode } from 'react';
 import { PageLayoutType, WidgetType } from '~/generated-metadata/graphql';
 
-const mockExitLayoutCustomizationMode = jest.fn();
+const mockExitLayoutCustomizationMode = vi.fn();
 
-jest.mock(
+vi.mock(
   '@/layout-customization/hooks/useExitLayoutCustomizationMode',
   () => ({
     useExitLayoutCustomizationMode: () => ({
@@ -33,7 +33,7 @@ const getWrapper =
 
 describe('useCancelLayoutCustomization', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('restores the persisted order in the draft', () => {

@@ -7,8 +7,8 @@ const getWidgetContext = (
   isPageLayoutInEditMode: false,
   pageLayoutId: 'page-layout-id',
   widgetId: 'widget-id',
-  updateViewDraftField: jest.fn(),
-  updateViewDraft: jest.fn(),
+  updateViewDraftField: vi.fn(),
+  updateViewDraft: vi.fn(),
   ...overrides,
 });
 

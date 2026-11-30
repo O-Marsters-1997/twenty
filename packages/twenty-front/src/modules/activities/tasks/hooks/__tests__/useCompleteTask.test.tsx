@@ -40,7 +40,7 @@ const mocks: MockedResponse[] = [
         input: { status: task.status },
       },
     },
-    result: jest.fn(() => ({
+    result: vi.fn(() => ({
       data: {
         updateTask: {
           __typename: 'Task',

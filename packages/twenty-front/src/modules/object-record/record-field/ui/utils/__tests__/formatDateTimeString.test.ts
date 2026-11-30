@@ -52,9 +52,8 @@ describe('formatDateTimeString', () => {
     const mockDate = '2023-01-01T12:00:00Z';
     const mockFormattedDate = '1 Jan, 2023 12:00';
 
-    jest.mock('@/localization/utils/formatDateISOStringToDateTime', () => ({
-      formatDateISOStringToDateTime: jest
-        .fn()
+    vi.mock('@/localization/utils/formatDateISOStringToDateTime', () => ({
+      formatDateISOStringToDateTime: vi.fn()
         .mockReturnValue(mockFormattedDate),
     }));
 
@@ -74,11 +73,10 @@ describe('formatDateTimeString', () => {
     const mockDate = '2023-01-01T12:00:00Z';
     const mockFormattedDate = '2023';
 
-    jest.mock(
+    vi.mock(
       '@/localization/utils/formatDateISOStringToCustomUnicodeFormat',
       () => ({
-        formatDateISOStringToCustomUnicodeFormat: jest
-          .fn()
+        formatDateISOStringToCustomUnicodeFormat: vi.fn()
           .mockReturnValue(mockFormattedDate),
       }),
     );
@@ -100,9 +98,8 @@ describe('formatDateTimeString', () => {
     const mockDate = '2023-01-01T12:00:00Z';
     const mockFormattedDate = '1 Jan, 2023 12:00';
 
-    jest.mock('@/localization/utils/formatDateISOStringToDateTime', () => ({
-      formatDateISOStringToDateTime: jest
-        .fn()
+    vi.mock('@/localization/utils/formatDateISOStringToDateTime', () => ({
+      formatDateISOStringToDateTime: vi.fn()
         .mockReturnValue(mockFormattedDate),
     }));
 

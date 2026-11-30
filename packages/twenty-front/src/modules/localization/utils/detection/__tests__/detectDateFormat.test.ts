@@ -2,7 +2,7 @@ import { detectDateFormat } from '@/localization/utils/detection/detectDateForma
 
 describe('detectDateFormat', () => {
   it('should return MONTH_FIRST if the detected format starts with month', () => {
-    const mockDateTimeFormat = jest.fn().mockReturnValue({
+    const mockDateTimeFormat = vi.fn().mockReturnValue({
       formatToParts: () => [
         { type: 'month', value: '01' },
         { type: 'day', value: '01' },
@@ -18,7 +18,7 @@ describe('detectDateFormat', () => {
   });
 
   it('should return DAY_FIRST if the detected format starts with day', () => {
-    const mockDateTimeFormat = jest.fn().mockReturnValue({
+    const mockDateTimeFormat = vi.fn().mockReturnValue({
       formatToParts: () => [
         { type: 'day', value: '01' },
         { type: 'month', value: '01' },
@@ -33,7 +33,7 @@ describe('detectDateFormat', () => {
   });
 
   it('should return YEAR_FIRST if the detected format starts with year', () => {
-    const mockDateTimeFormat = jest.fn().mockReturnValue({
+    const mockDateTimeFormat = vi.fn().mockReturnValue({
       formatToParts: () => [
         { type: 'year', value: '2022' },
         { type: 'month', value: '01' },
@@ -48,7 +48,7 @@ describe('detectDateFormat', () => {
   });
 
   it('should return MONTH_FIRST by default if the detected format does not match any specific order', () => {
-    const mockDateTimeFormat = jest.fn().mockReturnValue({
+    const mockDateTimeFormat = vi.fn().mockReturnValue({
       formatToParts: () => [
         { type: 'hour', value: '12' },
         { type: 'minute', value: '00' },

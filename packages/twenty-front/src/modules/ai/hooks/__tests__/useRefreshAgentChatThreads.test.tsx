@@ -12,10 +12,10 @@ import { agentChatThreadsSelector } from '@/ai/states/selectors/agentChatThreads
 import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 
-const queryMock = jest.fn();
+const queryMock = vi.fn();
 const mockApolloCoreClient = { query: queryMock };
 
-jest.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
+vi.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
   useApolloCoreClient: () => mockApolloCoreClient,
 }));
 
@@ -27,13 +27,13 @@ const chatObjectMetadataItemAtom = atom<unknown>({
   readableFields: [{ name: 'title' }],
 });
 
-jest.mock('@/object-metadata/states/objectMetadataItemFamilySelector', () => ({
+vi.mock('@/object-metadata/states/objectMetadataItemFamilySelector', () => ({
   objectMetadataItemFamilySelector: {
     selectorFamily: () => chatObjectMetadataItemAtom,
   },
 }));
 
-jest.mock('@/object-record/utils/generateFindManyRecordsQuery', () => ({
+vi.mock('@/object-record/utils/generateFindManyRecordsQuery', () => ({
   generateFindManyRecordsQuery: () => 'find-many-agent-chat-threads',
 }));
 
@@ -78,7 +78,7 @@ const renderRefresh = (store: ReturnType<typeof createStore>) =>
 
 describe('useRefreshAgentChatThreads', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('keeps the refresh callback stable so render updates do not restart subscriptions', () => {

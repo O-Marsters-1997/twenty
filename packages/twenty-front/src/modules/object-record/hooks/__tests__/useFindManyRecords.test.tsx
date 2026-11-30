@@ -26,7 +26,7 @@ describe('useFindManyRecords', () => {
       userEmail: 'userEmail',
     });
 
-    const onCompleted = jest.fn();
+    const onCompleted = vi.fn();
 
     const { result } = renderHook(
       () => {

@@ -22,16 +22,16 @@ const READ_PARTICIPANT = {
   updatedAt: '2026-10-01T10:00:00.000Z',
 };
 
-const mutate = jest.fn();
-const enqueueToast = jest.fn();
+const mutate = vi.fn();
+const enqueueToast = vi.fn();
 
-jest.mock('@apollo/client/react', () => ({
-  ...jest.requireActual('@apollo/client/react'),
+vi.mock('@apollo/client/react', async () => ({
+  ...(await vi.importActual('@apollo/client/react')),
   useApolloClient: () => ({ mutate }),
 }));
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast }),
 }));
 
@@ -56,7 +56,7 @@ const renderUpdateInboxState = () => {
 
 describe('useUpdateAgentChatThreadInboxState', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('reads a thread up to its last activity before the server answers, without following it', async () => {

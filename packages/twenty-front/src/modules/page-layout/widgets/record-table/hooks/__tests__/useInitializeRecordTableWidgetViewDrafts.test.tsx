@@ -27,8 +27,8 @@ const view = constructViewFromRecordTableWidgetViewSnapshot(
   ),
 );
 
-jest.mock('@/views/states/selectors/viewsSelector', () => {
-  const { atom } = jest.requireActual('jotai');
+vi.mock('@/views/states/selectors/viewsSelector', async () => {
+  const { atom } = (await vi.importActual('jotai'));
   return {
     viewsSelector: {
       type: 'Selector',

@@ -5,16 +5,17 @@ import { rotateSessionGeneration } from '@/auth/utils/rotateSessionGeneration';
 import { gql } from '@apollo/client';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { act, renderHook } from '@testing-library/react';
-import fetchMock, { enableFetchMocks } from 'jest-fetch-mock';
+import createFetchMock from 'vitest-fetch-mock';
 import { MemoryRouter, useLocation } from 'react-router-dom';
 import { ToastProvider } from 'twenty-ui/components/feedback';
 
-enableFetchMocks();
+const fetchMock = createFetchMock(vi);
+fetchMock.enableMocks();
 
-const mockNavigate = jest.fn();
+const mockNavigate = vi.fn();
 
-jest.mock('react-router-dom', () => {
-  const initialRouter = jest.requireActual('react-router-dom');
+vi.mock('react-router-dom', async () => {
+  const initialRouter = (await vi.importActual('react-router-dom'));
 
   return {
     ...initialRouter,
@@ -33,7 +34,7 @@ const Wrapper = ({ children }: { children: React.ReactNode }) => (
 
 describe('useApolloFactory', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     fetchMock.resetMocks();
     clearSessionGeneration();
   });

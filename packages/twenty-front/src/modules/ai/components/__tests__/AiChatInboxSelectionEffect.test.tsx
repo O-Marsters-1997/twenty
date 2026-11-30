@@ -4,9 +4,9 @@ import { AppPath } from 'twenty-shared/types';
 import { AiChatInboxSelectionEffect } from '@/ai/components/AiChatInboxSelectionEffect';
 import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 
-const navigate = jest.fn();
+const navigate = vi.fn();
 
-jest.mock('~/hooks/useNavigateApp', () => ({
+vi.mock('~/hooks/useNavigateApp', () => ({
   useNavigateApp: () => navigate,
 }));
 

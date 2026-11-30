@@ -1,3 +1,4 @@
+import type { MockedFunction } from 'vitest';
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 import { type ReactNode } from 'react';
@@ -20,20 +21,20 @@ const Wrapper = ({ children }: { children: ReactNode }) => {
   );
 };
 
-jest.mock('twenty-ui/icon', () => ({
-  useIcons: jest.fn(),
+vi.mock('twenty-ui/icon', () => ({
+  useIcons: vi.fn(),
 }));
 
 describe('useBuildSpreadSheetImportFields', () => {
-  const mockGetIcon = jest.fn().mockReturnValue('MockIcon');
-  const mockUseIcons = useIcons as jest.MockedFunction<typeof useIcons>;
+  const mockGetIcon = vi.fn().mockReturnValue('MockIcon');
+  const mockUseIcons = useIcons as MockedFunction<typeof useIcons>;
 
   beforeEach(() => {
     mockUseIcons.mockReturnValue({
       getIcon: mockGetIcon,
       getIcons: () => ({}),
     });
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     setTestObjectMetadataItemsInMetadataStore(jotaiStore, []);
   });
 

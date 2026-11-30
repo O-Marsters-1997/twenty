@@ -39,7 +39,7 @@ const renderHooks = () => {
 
 describe('useSidePanelMenu', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should open and close the command menu', () => {

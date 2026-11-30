@@ -20,11 +20,11 @@ import { AiChatPage } from '~/pages/ai-chat/AiChatPage';
 i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
-jest.mock('@/ai/components/AiChatTab', () => {
-  const { useContext } = jest.requireActual('react');
-  const { AiChatSurfaceContext } = jest.requireActual(
+vi.mock('@/ai/components/AiChatTab', async () => {
+  const { useContext } = (await vi.importActual('react'));
+  const { AiChatSurfaceContext } = (await vi.importActual(
     '@/ai/contexts/AiChatSurfaceContext',
-  );
+  ));
   return {
     AiChatTab: () => (
       <div data-testid="ai-chat-tab">{useContext(AiChatSurfaceContext)}</div>
@@ -32,34 +32,34 @@ jest.mock('@/ai/components/AiChatTab', () => {
   };
 });
 
-jest.mock('@/ai/components/AiChatPageHeader', () => ({
+vi.mock('@/ai/components/AiChatPageHeader', () => ({
   AiChatPageHeader: () => <div>Chat header</div>,
 }));
 
-jest.mock('@/ai/components/AiChatPageThreadUrlSyncEffect', () => ({
+vi.mock('@/ai/components/AiChatPageThreadUrlSyncEffect', () => ({
   AiChatPageThreadUrlSyncEffect: () => null,
 }));
 
-jest.mock('@/ai/components/AiChatPageCloseSidePanelChatEffect', () => ({
+vi.mock('@/ai/components/AiChatPageCloseSidePanelChatEffect', () => ({
   AiChatPageCloseSidePanelChatEffect: () => null,
 }));
 
 let mockIsMobile = false;
 
-jest.mock('twenty-ui/utilities', () => ({
-  ...jest.requireActual('twenty-ui/utilities'),
+vi.mock('twenty-ui/utilities', async () => ({
+  ...(await vi.importActual('twenty-ui/utilities')),
   useIsMobile: () => mockIsMobile,
 }));
 
-jest.mock('@/ai/components/AiChatCloseButton', () => ({
+vi.mock('@/ai/components/AiChatCloseButton', () => ({
   AiChatCloseButton: () => <button>Close chat</button>,
 }));
 
-jest.mock('@/information-banner/components/InformationBannerWrapper', () => ({
+vi.mock('@/information-banner/components/InformationBannerWrapper', () => ({
   InformationBannerWrapper: () => null,
 }));
 
-jest.mock('~/pages/object-record/RecordShowPageContent', () => ({
+vi.mock('~/pages/object-record/RecordShowPageContent', () => ({
   RecordShowPageContent: ({
     parameters,
     headerActions,
@@ -97,7 +97,7 @@ const renderAt = (path: string) =>
 
 describe('AiChatPage', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockIsMobile = false;
     sessionStorage.clear();
     resetJotaiStore();

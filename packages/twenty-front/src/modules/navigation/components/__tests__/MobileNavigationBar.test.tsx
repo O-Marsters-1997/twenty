@@ -8,7 +8,7 @@ import { MemoryRouter } from 'react-router-dom';
 import { IconHome, IconSearch } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
 
-jest.mock('@/navigation/hooks/useMobileNavigationBarItems');
+vi.mock('@/navigation/hooks/useMobileNavigationBarItems');
 
 const renderMobileNavigationBar = (pathname = '/home') => {
   const store = createStore();
@@ -26,15 +26,15 @@ const renderMobileNavigationBar = (pathname = '/home') => {
   return { store };
 };
 
-const onSearchClick = jest.fn();
+const onSearchClick = vi.fn();
 
 describe('MobileNavigationBar', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
-    jest.mocked(useMobileNavigationBarItems).mockReturnValue({
+    vi.clearAllMocks();
+    vi.mocked(useMobileNavigationBarItems).mockReturnValue({
       activeItemName: 'home',
       items: [
-        { name: 'home', label: 'Home', Icon: IconHome, onClick: jest.fn() },
+        { name: 'home', label: 'Home', Icon: IconHome, onClick: vi.fn() },
         {
           name: 'search',
           label: 'Search',

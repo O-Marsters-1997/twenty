@@ -13,15 +13,15 @@ import { usePageChangeEffectNavigateLocation } from '@/app/hooks/usePageChangeEf
 import { UNTESTED_APP_PATHS } from '~/testing/constants/UntestedAppPaths';
 import { isMatchingLocation } from '~/utils/isMatchingLocation';
 
-jest.mock('@/onboarding/hooks/useOnboardingStatus');
+vi.mock('@/onboarding/hooks/useOnboardingStatus');
 const setupMockOnboardingStatus = (
   onboardingStatus: OnboardingStatus | undefined,
 ) => {
-  jest.mocked(useOnboardingStatus).mockReturnValueOnce(onboardingStatus);
+  vi.mocked(useOnboardingStatus).mockReturnValueOnce(onboardingStatus);
 };
 
-jest.mock('~/utils/isMatchingLocation');
-const mockIsMatchingLocation = jest.mocked(isMatchingLocation);
+vi.mock('~/utils/isMatchingLocation');
+const mockIsMatchingLocation = vi.mocked(isMatchingLocation);
 
 const setupMockIsMatchingLocation = (pathname: string) => {
   mockIsMatchingLocation.mockImplementation(
@@ -29,36 +29,36 @@ const setupMockIsMatchingLocation = (pathname: string) => {
   );
 };
 
-jest.mock('@/auth/hooks/useIsLogged');
+vi.mock('@/auth/hooks/useIsLogged');
 const setupMockIsLogged = (isLogged: boolean) => {
-  jest.mocked(useIsLogged).mockReturnValueOnce(isLogged);
+  vi.mocked(useIsLogged).mockReturnValueOnce(isLogged);
 };
 
 const defaultHomePagePath = '/objects/companies';
 
-jest.mock('@/navigation/hooks/useDefaultHomePagePath');
-jest.mocked(useDefaultHomePagePath).mockReturnValue({
+vi.mock('@/navigation/hooks/useDefaultHomePagePath');
+vi.mocked(useDefaultHomePagePath).mockReturnValue({
   defaultHomePagePath,
 });
 
-jest.mock('@/domain-manager/hooks/useIsCurrentLocationOnAWorkspace');
+vi.mock('@/domain-manager/hooks/useIsCurrentLocationOnAWorkspace');
 const setupMockIsOnAWorkspace = (isOnAWorkspace: boolean) => {
-  jest.mocked(useIsCurrentLocationOnAWorkspace).mockReturnValue({
+  vi.mocked(useIsCurrentLocationOnAWorkspace).mockReturnValue({
     isOnAWorkspace,
   });
 };
 
-jest.mock('@apollo/client/react');
+vi.mock('@apollo/client/react');
 const setupMockUseQuery = (result?: { data?: unknown; loading?: boolean }) => {
-  jest.mocked(useQuery).mockReturnValueOnce({
+  vi.mocked(useQuery).mockReturnValueOnce({
     data: result?.data ?? undefined,
     loading: result?.loading ?? false,
   } as ReturnType<typeof useQuery>);
 };
 
-jest.mock('react-router-dom', () => ({
-  ...jest.requireActual('react-router-dom'),
-  useLocation: jest.fn(),
+vi.mock('react-router-dom', async () => ({
+  ...(await vi.importActual('react-router-dom')),
+  useLocation: vi.fn(),
 }));
 
 const setupMockUseLocation = (
@@ -77,7 +77,7 @@ const setupMockUseLocation = (
           ? '/page-layout'
           : loc;
 
-  jest.mocked(useLocation).mockReturnValueOnce({
+  vi.mocked(useLocation).mockReturnValueOnce({
     pathname,
     search: '',
     hash: '',
@@ -86,15 +86,14 @@ const setupMockUseLocation = (
   });
 };
 
-jest.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue');
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue');
 const setupMockState = (
   objectNamePlural?: string,
   returnToPath?: string,
   currentWorkspace: object | null = { id: 'mock-workspace-id' },
   isMinimalMetadataReady: boolean = true,
 ) => {
-  jest
-    .mocked(useAtomStateValue)
+  vi.mocked(useAtomStateValue)
     .mockReturnValueOnce(currentWorkspace)
     .mockReturnValueOnce([{ namePlural: objectNamePlural ?? '' }])
     .mockReturnValueOnce(isMinimalMetadataReady)
