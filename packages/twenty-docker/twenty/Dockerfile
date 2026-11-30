@@ -4,18 +4,19 @@ WORKDIR /app
 
 RUN npm install --global bun@1.3.11
 
-COPY ./package.json ./bun.lock ./bunfig.toml ./tsconfig.base.json ./nx.json /app/
+COPY ./package.json ./bun.lock ./bunfig.toml ./tsconfig.base.json /app/
+COPY ./.moon /app/.moon
 COPY ./patches /app/patches
 
-COPY ./packages/twenty-e2e-testing/package.json /app/packages/twenty-e2e-testing/
-COPY ./packages/twenty-emails/package.json /app/packages/twenty-emails/
+COPY ./packages/twenty-e2e-testing/package.json ./packages/twenty-e2e-testing/moon.yml /app/packages/twenty-e2e-testing/
+COPY ./packages/twenty-emails/package.json ./packages/twenty-emails/moon.yml /app/packages/twenty-emails/
 COPY ./packages/twenty-front/package.json /app/packages/twenty-front/
-COPY ./packages/twenty-oxlint-rules/package.json /app/packages/twenty-oxlint-rules/
+COPY ./packages/twenty-oxlint-rules/package.json ./packages/twenty-oxlint-rules/moon.yml /app/packages/twenty-oxlint-rules/
 COPY ./packages/twenty-shared/package.json /app/packages/twenty-shared/
 COPY ./packages/twenty-ui/package.json /app/packages/twenty-ui/
-COPY ./packages/twenty-utils/package.json /app/packages/twenty-utils/
+COPY ./packages/twenty-utils/package.json ./packages/twenty-utils/moon.yml /app/packages/twenty-utils/
 
-RUN bun install --frozen-lockfile --filter . --filter twenty-front --filter twenty-ui --filter twenty-shared && bun pm cache rm && npx nx reset
+RUN bun install --frozen-lockfile --filter . --filter twenty-front --filter twenty-ui --filter twenty-shared && bun pm cache rm
 
 
 FROM front-deps AS front-build
@@ -23,9 +24,10 @@ FROM front-deps AS front-build
 COPY ./packages/twenty-front /app/packages/twenty-front
 COPY ./packages/twenty-ui /app/packages/twenty-ui
 COPY ./packages/twenty-shared /app/packages/twenty-shared
-RUN npx nx run twenty-front:lingui:extract && \
-    npx nx run twenty-front:lingui:compile
-RUN NODE_OPTIONS="--max-old-space-size=8192" npx nx build twenty-front
+COPY ./packages/twenty-oxlint-rules /app/packages/twenty-oxlint-rules
+ENV MOON_TOOLCHAIN_FORCE_GLOBALS=true
+RUN npx moon run twenty-front:lingui-extract twenty-front:lingui-compile
+RUN npx moon run twenty-front:build
 
 
 FROM golang:1.26-alpine3.23 AS go-build
