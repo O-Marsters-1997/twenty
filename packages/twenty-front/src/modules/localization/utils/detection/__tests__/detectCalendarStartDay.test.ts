@@ -90,17 +90,17 @@ describe('detectCalendarStartDay', () => {
   });
 
   it('should handle Intl.Locale with weekInfo support', () => {
-    (global.Intl as any).Locale = vi.fn().mockImplementation(() => ({
-      weekInfo: { firstDay: 1 }, // Monday
-    }));
+    (global.Intl as any).Locale = vi.fn().mockImplementation(function () {
+      return { weekInfo: { firstDay: 1 } };
+    });
 
     expect(detectCalendarStartDay()).toBe('MONDAY');
   });
 
   it('should handle Intl.Locale with Saturday firstDay', () => {
-    (global.Intl as any).Locale = vi.fn().mockImplementation(() => ({
-      weekInfo: { firstDay: 6 }, // Saturday
-    }));
+    (global.Intl as any).Locale = vi.fn().mockImplementation(function () {
+      return { weekInfo: { firstDay: 6 } };
+    });
 
     expect(detectCalendarStartDay()).toBe('SATURDAY');
   });

@@ -79,7 +79,7 @@ const renderTriage = ({
 
 describe('NavigationDrawerAiChatTriageSection', () => {
   beforeEach(() => {
-    localStorage.clear();
+    window.localStorage.clear();
     resetJotaiStore();
     navigate.mockClear();
 

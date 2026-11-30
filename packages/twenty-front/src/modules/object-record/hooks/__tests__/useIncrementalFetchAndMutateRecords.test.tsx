@@ -141,13 +141,12 @@ describe('useIncrementalFetchAndMutateRecords', () => {
 
     const abortMock = vi.fn();
 
-    vi.spyOn(global, 'AbortController').mockImplementation(
-      () =>
-        ({
-          signal: { aborted: true } as unknown as AbortSignal,
-          abort: abortMock,
-        }) as unknown as AbortController,
-    );
+    vi.spyOn(global, 'AbortController').mockImplementation(function () {
+      return {
+        signal: { aborted: true } as unknown as AbortSignal,
+        abort: abortMock,
+      } as unknown as AbortController;
+    });
 
     await result.current.incrementalFetchAndMutate(vi.fn());
 

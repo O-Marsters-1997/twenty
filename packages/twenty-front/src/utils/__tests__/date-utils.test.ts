@@ -65,21 +65,19 @@ describe('parseDate', () => {
   it('should log an error and return empty string when passed an invalid date string', () => {
     expect(() => {
       parseDate('invalid-date-string');
-    }).toThrow(
-      Error('Invalid date passed to formatPastDate: "invalid-date-string"'),
-    );
+    }).toThrow('Invalid date passed to formatPastDate: "invalid-date-string"');
   });
 
   it('should log an error and return empty string when passed NaN', () => {
     expect(() => {
       parseDate(NaN);
-    }).toThrow(Error('Invalid date passed to formatPastDate: "NaN"'));
+    }).toThrow('Invalid date passed to formatPastDate: "NaN"');
   });
 
   it('should log an error and return empty string when passed invalid Date object', () => {
     expect(() => {
       parseDate(new Date(NaN));
-    }).toThrow(Error('Invalid date passed to formatPastDate: "Invalid Date"'));
+    }).toThrow('Invalid date passed to formatPastDate: "Invalid Date"');
   });
 });
 
@@ -97,7 +95,9 @@ describe('beautifyPastDateRelativeToNow', () => {
     const result = beautifyPastDateRelativeToNow('invalid-date-string');
 
     expect(logError).toHaveBeenCalledWith(
-      Error('Invalid date passed to formatPastDate: "invalid-date-string"'),
+      expect.objectContaining({
+        message: 'Invalid date passed to formatPastDate: "invalid-date-string"',
+      }),
     );
     expect(result).toEqual('');
   });
@@ -106,7 +106,9 @@ describe('beautifyPastDateRelativeToNow', () => {
     const result = beautifyPastDateRelativeToNow(NaN);
 
     expect(logError).toHaveBeenCalledWith(
-      Error('Invalid date passed to formatPastDate: "NaN"'),
+      expect.objectContaining({
+        message: 'Invalid date passed to formatPastDate: "NaN"',
+      }),
     );
     expect(result).toEqual('');
   });
@@ -117,7 +119,9 @@ describe('beautifyPastDateRelativeToNow', () => {
     );
 
     expect(logError).toHaveBeenCalledWith(
-      Error('Invalid date passed to formatPastDate: "Invalid Date"'),
+      expect.objectContaining({
+        message: 'Invalid date passed to formatPastDate: "Invalid Date"',
+      }),
     );
     expect(result).toEqual('');
   });
@@ -177,7 +181,9 @@ describe('beautifyPastDateRelativeToNowShort', () => {
     const result = beautifyPastDateRelativeToNowShort('invalid-date-string');
 
     expect(logError).toHaveBeenCalledWith(
-      Error('Invalid date passed to formatPastDate: "invalid-date-string"'),
+      expect.objectContaining({
+        message: 'Invalid date passed to formatPastDate: "invalid-date-string"',
+      }),
     );
     expect(result).toBe('');
   });
@@ -188,7 +194,9 @@ describe('hasDatePassed', () => {
     const result = hasDatePassed('invalid-date-string');
 
     expect(logError).toHaveBeenCalledWith(
-      Error('Invalid date passed to formatPastDate: "invalid-date-string"'),
+      expect.objectContaining({
+        message: 'Invalid date passed to formatPastDate: "invalid-date-string"',
+      }),
     );
     expect(result).toEqual(false);
   });
@@ -197,7 +205,9 @@ describe('hasDatePassed', () => {
     const result = hasDatePassed(NaN);
 
     expect(logError).toHaveBeenCalledWith(
-      Error('Invalid date passed to formatPastDate: "NaN"'),
+      expect.objectContaining({
+        message: 'Invalid date passed to formatPastDate: "NaN"',
+      }),
     );
     expect(result).toEqual(false);
   });
@@ -206,7 +216,9 @@ describe('hasDatePassed', () => {
     const result = hasDatePassed(new Date(NaN));
 
     expect(logError).toHaveBeenCalledWith(
-      Error('Invalid date passed to formatPastDate: "Invalid Date"'),
+      expect.objectContaining({
+        message: 'Invalid date passed to formatPastDate: "Invalid Date"',
+      }),
     );
     expect(result).toEqual(false);
   });

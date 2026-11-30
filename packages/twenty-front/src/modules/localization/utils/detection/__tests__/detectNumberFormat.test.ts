@@ -80,7 +80,8 @@ describe('detectNumberFormat', () => {
   it('should detect SPACES_AND_COMMA format for locales using non-breaking space separator', () => {
     const originalNumberFormat = Intl.NumberFormat;
     (global.Intl as any).NumberFormat = Object.assign(
-      vi.fn().mockImplementation(() => ({
+      vi.fn().mockImplementation(function () {
+        return {
         formatToParts: () => [
           { type: 'integer', value: '1' },
           { type: 'group', value: '\u00A0' }, // non-breaking space
@@ -90,7 +91,8 @@ describe('detectNumberFormat', () => {
           { type: 'decimal', value: ',' },
           { type: 'fraction', value: '89' },
         ],
-      })),
+        };
+      }),
       { supportedLocalesOf: vi.fn() },
     );
 
@@ -101,7 +103,8 @@ describe('detectNumberFormat', () => {
   it('should detect SPACES_AND_COMMA format for locales using narrow no-break space separator', () => {
     const originalNumberFormat = Intl.NumberFormat;
     (global.Intl as any).NumberFormat = Object.assign(
-      vi.fn().mockImplementation(() => ({
+      vi.fn().mockImplementation(function () {
+        return {
         formatToParts: () => [
           { type: 'integer', value: '1' },
           { type: 'group', value: '\u202F' }, // narrow no-break space
@@ -111,7 +114,8 @@ describe('detectNumberFormat', () => {
           { type: 'decimal', value: ',' },
           { type: 'fraction', value: '89' },
         ],
-      })),
+        };
+      }),
       { supportedLocalesOf: vi.fn() },
     );
 
@@ -122,7 +126,8 @@ describe('detectNumberFormat', () => {
   it('should detect APOSTROPHE_AND_DOT format for locales using regular apostrophe separator', () => {
     const originalNumberFormat = Intl.NumberFormat;
     // @ts-expect-error - Mocking for test
-    global.Intl.NumberFormat = vi.fn().mockImplementation(() => ({
+    global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
+      return {
       formatToParts: () => [
         { type: 'integer', value: '1' },
         { type: 'group', value: "'" }, // apostrophe
@@ -132,7 +137,8 @@ describe('detectNumberFormat', () => {
         { type: 'decimal', value: '.' },
         { type: 'fraction', value: '89' },
       ],
-    }));
+      };
+    });
 
     expect(detectNumberFormat()).toBe('APOSTROPHE_AND_DOT');
     global.Intl.NumberFormat = originalNumberFormat;
@@ -141,7 +147,8 @@ describe('detectNumberFormat', () => {
   it('should detect APOSTROPHE_AND_DOT format for locales using right single quotation mark separator', () => {
     const originalNumberFormat = Intl.NumberFormat;
     // @ts-expect-error - Mocking for test
-    global.Intl.NumberFormat = vi.fn().mockImplementation(() => ({
+    global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
+      return {
       formatToParts: () => [
         { type: 'integer', value: '1' },
         { type: 'group', value: '\u2019' }, // right single quotation mark
@@ -151,7 +158,8 @@ describe('detectNumberFormat', () => {
         { type: 'decimal', value: '.' },
         { type: 'fraction', value: '89' },
       ],
-    }));
+      };
+    });
 
     expect(detectNumberFormat()).toBe('APOSTROPHE_AND_DOT');
     global.Intl.NumberFormat = originalNumberFormat;
@@ -160,11 +168,13 @@ describe('detectNumberFormat', () => {
   it('should handle formatToParts throwing an error', () => {
     const originalNumberFormat = Intl.NumberFormat;
     // @ts-expect-error - Mocking for test
-    global.Intl.NumberFormat = vi.fn().mockImplementation(() => ({
+    global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
+      return {
       formatToParts: () => {
         throw new Error('formatToParts failed');
       },
-    }));
+      };
+    });
 
     expect(detectNumberFormat()).toBe('COMMAS_AND_DOT');
     global.Intl.NumberFormat = originalNumberFormat;
@@ -184,12 +194,14 @@ describe('detectNumberFormat', () => {
   it('should handle formatToParts returning parts without group or decimal types', () => {
     const originalNumberFormat = Intl.NumberFormat;
     // @ts-expect-error - Mocking for test
-    global.Intl.NumberFormat = vi.fn().mockImplementation(() => ({
+    global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
+      return {
       formatToParts: () => [
         { type: 'integer', value: '1234567' },
         { type: 'fraction', value: '89' },
       ],
-    }));
+      };
+    });
 
     expect(detectNumberFormat()).toBe('COMMAS_AND_DOT');
     global.Intl.NumberFormat = originalNumberFormat;
@@ -198,7 +210,8 @@ describe('detectNumberFormat', () => {
   it('should handle unknown pattern combinations', () => {
     const originalNumberFormat = Intl.NumberFormat;
     // @ts-expect-error - Mocking for test
-    global.Intl.NumberFormat = vi.fn().mockImplementation(() => ({
+    global.Intl.NumberFormat = vi.fn().mockImplementation(function () {
+      return {
       formatToParts: () => [
         { type: 'integer', value: '1' },
         { type: 'group', value: '|' }, // unknown separator
@@ -206,7 +219,8 @@ describe('detectNumberFormat', () => {
         { type: 'decimal', value: ':' }, // unknown decimal
         { type: 'fraction', value: '89' },
       ],
-    }));
+      };
+    });
 
     expect(detectNumberFormat()).toBe('COMMAS_AND_DOT');
     global.Intl.NumberFormat = originalNumberFormat;
