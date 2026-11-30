@@ -1,23 +1,22 @@
 import { useLingui } from '@lingui/react/macro';
 import { useContext } from 'react';
+import { PermissionFlagType } from 'twenty-shared/constants';
 import {
   ContextStorePageType,
   CoreObjectNameSingular,
 } from 'twenty-shared/types';
 import { isNonEmptyArray } from 'twenty-shared/utils';
-
+import { normalizeSearchText } from 'twenty-ui/utilities';
 import { CommandMenuContext } from '@/command-menu-item/contexts/CommandMenuContext';
 import { getSelectedRecordsCountLabel } from '@/command-menu-item/utils/getSelectedRecordsCountLabel';
-import { CORE_WORKFLOWS_DELETE_COMMAND_ID } from '@/object-core/commands/constants/CoreWorkflowsDeleteCommandId';
 import { CORE_WORKFLOW_FILTERS_COMMAND_ID } from '@/object-core/commands/constants/CoreWorkflowFiltersCommandId';
+import { CORE_WORKFLOWS_DELETE_COMMAND_ID } from '@/object-core/commands/constants/CoreWorkflowsDeleteCommandId';
 import { coreWorkflowsFilterSettingsState } from '@/object-core/workflows/states/coreWorkflowsFilterSettingsState';
 import { coreWorkflowsSelectionState } from '@/object-core/workflows/states/coreWorkflowsSelectionState';
 import { getSelectedCoreWorkflowRowIds } from '@/object-core/workflows/utils/getSelectedCoreWorkflowRowIds';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
-import { PermissionFlagType } from 'twenty-shared/constants';
 import { sidePanelSearchState } from '@/side-panel/states/sidePanelSearchState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { normalizeSearchText } from 'twenty-ui/utilities';
 
 export const useCoreObjectsCommands = () => {
   const { t } = useLingui();

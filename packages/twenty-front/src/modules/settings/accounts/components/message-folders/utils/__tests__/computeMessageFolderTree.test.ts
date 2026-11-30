@@ -1,6 +1,6 @@
-import { type MessageFolder } from '@/accounts/types/MessageFolder';
-import { computeMessageFolderTree } from '@/settings/accounts/components/message-folders/utils/computeMessageFolderTree';
 import { MessageFolderPendingSyncAction } from 'twenty-shared/types';
+import type { MessageFolder } from '@/accounts/types/MessageFolder';
+import { computeMessageFolderTree } from '@/settings/accounts/components/message-folders/utils/computeMessageFolderTree';
 
 describe('computeMessageFolderTree', () => {
   const createFolder = (

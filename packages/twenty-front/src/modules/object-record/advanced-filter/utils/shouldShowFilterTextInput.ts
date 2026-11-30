@@ -1,10 +1,9 @@
-import { NUMBER_FILTER_TYPES } from '@/object-record/object-filter-dropdown/constants/NumberFilterTypes';
-import { TEXT_FILTER_TYPES } from '@/object-record/object-filter-dropdown/constants/TextFilterTypes';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-
-import { type CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
 import { FieldMetadataType } from 'twenty-shared/types';
 import { isExpectedSubFieldName } from 'twenty-shared/utils';
+import { NUMBER_FILTER_TYPES } from '@/object-record/object-filter-dropdown/constants/NumberFilterTypes';
+import { TEXT_FILTER_TYPES } from '@/object-record/object-filter-dropdown/constants/TextFilterTypes';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
 
 export const shouldShowFilterTextInput = ({
   recordFilter,

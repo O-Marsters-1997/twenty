@@ -1,4 +1,4 @@
-import { type RulesLogic } from 'json-logic-js';
+import type { RulesLogic } from 'json-logic-js';
 
 // Legacy types - kept for temporary configuration fallback
 export type FieldsConfigurationFieldItem = {

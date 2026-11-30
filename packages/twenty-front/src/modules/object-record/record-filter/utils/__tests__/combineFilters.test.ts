@@ -1,4 +1,4 @@
-import { type RecordGqlOperationFilter } from 'twenty-shared/types';
+import type { RecordGqlOperationFilter } from 'twenty-shared/types';
 import { combineFilters } from 'twenty-shared/utils';
 
 describe('combineFilters', () => {

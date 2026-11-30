@@ -1,3 +1,8 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { Dropdown } from 'twenty-ui/components/navigation';
 import { objectColorsDraftState } from '@/layout-customization/states/objectColorsDraftState';
 import { ObjectMetadataIcon } from '@/object-metadata/components/ObjectMetadataIcon';
 import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
@@ -5,20 +10,15 @@ import { objectMetadataItemsWithFieldsSelector } from '@/object-metadata/states/
 import { getObjectColorWithFallback } from '@/object-metadata/utils/getObjectColorWithFallback';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
 import { ThemeColorPickerMenu } from '@/ui/input/components/ThemeColorPickerMenu';
-import { Dropdown } from 'twenty-ui/components/navigation';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { NavigationDrawerItemEditingContext } from '@/ui/navigation/navigation-drawer/contexts/NavigationDrawerItemEditingContext';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { useLingui } from '@lingui/react/macro';
-import { type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import {
-  PermissionFlagType,
   type NavigationMenuItem,
+  PermissionFlagType,
 } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   iconButton: {

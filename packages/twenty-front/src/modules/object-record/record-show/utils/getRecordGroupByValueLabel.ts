@@ -1,10 +1,10 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRelationField';
-import { type RecordChipData } from '@/object-record/record-field/ui/types/RecordChipData';
-import { getRecordGroupByValueLabelFromFieldValue } from '@/object-record/record-show/utils/getRecordGroupByValueLabelFromFieldValue';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRelationField';
+import type { RecordChipData } from '@/object-record/record-field/ui/types/RecordChipData';
+import { getRecordGroupByValueLabelFromFieldValue } from '@/object-record/record-show/utils/getRecordGroupByValueLabelFromFieldValue';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const getRecordGroupByValueLabel = ({
   groupByFieldMetadataItem,

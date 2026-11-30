@@ -1,4 +1,4 @@
-import { type TextProps } from '../src/primitives/typography/Text/types/TextProps';
+import type { TextProps } from '../src/primitives/typography/Text/types/TextProps';
 
 export const TEXT_PROP_DESCRIPTIONS = {
   truncate:

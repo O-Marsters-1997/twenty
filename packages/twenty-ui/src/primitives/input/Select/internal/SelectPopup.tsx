@@ -2,7 +2,7 @@ import { Select as SelectPrimitive } from '@base-ui/react/select';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import {
   backgroundTransparent,
@@ -13,7 +13,7 @@ import {
   fontColor,
   spacing,
 } from '../../../../theme/tokens.stylex';
-import { type SelectPopupProps } from '../types/SelectPopupProps';
+import type { SelectPopupProps } from '../types/SelectPopupProps';
 
 export const SelectPopup = ({
   className,

@@ -4,10 +4,10 @@ import { Provider as JotaiProvider } from 'jotai';
 import { useCoreWorkflowsSelection } from '@/object-core/workflows/hooks/useCoreWorkflowsSelection';
 import { coreWorkflowsFilterSettingsState } from '@/object-core/workflows/states/coreWorkflowsFilterSettingsState';
 import {
-  EMPTY_CORE_WORKFLOWS_SELECTION,
   coreWorkflowsSelectionState,
+  EMPTY_CORE_WORKFLOWS_SELECTION,
 } from '@/object-core/workflows/states/coreWorkflowsSelectionState';
-import { type CoreWorkflow } from '@/object-core/workflows/types/CoreWorkflow';
+import type { CoreWorkflow } from '@/object-core/workflows/types/CoreWorkflow';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
 type CoreWorkflowRow = Pick<CoreWorkflow, 'id' | 'workspaceWorkflowId'>;

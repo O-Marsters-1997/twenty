@@ -1,5 +1,6 @@
 import { useLingui } from '@lingui/react/macro';
-
+import { AppPath } from 'twenty-shared/types';
+import { useToast } from 'twenty-ui/components/feedback';
 import { useMergeManyRecords } from '@/object-record/hooks/useMergeManyRecords';
 import { useMergeRecordsSelectedRecords } from '@/object-record/record-merge/hooks/useMergeRecordsSelectedRecords';
 import { isMergeInProgressState } from '@/object-record/record-merge/states/mergeInProgressState';
@@ -7,8 +8,6 @@ import { mergeSettingsState } from '@/object-record/record-merge/states/mergeSet
 import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { AppPath } from 'twenty-shared/types';
-import { useToast } from 'twenty-ui/components/feedback';
 import { useNavigateApp } from '~/hooks/useNavigateApp';
 
 type UseMergeRecordsActionsProps = {

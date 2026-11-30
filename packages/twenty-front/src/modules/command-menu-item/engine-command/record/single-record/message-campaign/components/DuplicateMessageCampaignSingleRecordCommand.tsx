@@ -2,7 +2,7 @@ import { AppPath, CoreObjectNameSingular } from 'twenty-shared/types';
 import { appendCopySuffix, isDefined } from 'twenty-shared/utils';
 import { v4 } from 'uuid';
 
-import { type MessageCampaign } from '@/activities/emails/types/MessageCampaign';
+import type { MessageCampaign } from '@/activities/emails/types/MessageCampaign';
 import { HeadlessEngineCommandWrapperEffect } from '@/command-menu-item/engine-command/components/HeadlessEngineCommandWrapperEffect';
 import { useHeadlessCommandContextApi } from '@/command-menu-item/engine-command/hooks/useHeadlessCommandContextApi';
 import { useCreateOneRecord } from '@/object-record/hooks/useCreateOneRecord';

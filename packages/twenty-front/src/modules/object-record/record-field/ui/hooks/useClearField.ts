@@ -1,13 +1,11 @@
-import { useCallback, useContext } from 'react';
 import { useStore } from 'jotai';
-
+import { useCallback, useContext } from 'react';
+import { FieldMetadataType, RelationType } from 'twenty-shared/types';
 import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
+import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { recordStoreFamilySelector } from '@/object-record/record-store/states/selectors/recordStoreFamilySelector';
 import { generateEmptyFieldValue } from '@/object-record/utils/generateEmptyFieldValue';
-
-import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { getForeignKeyNameFromRelationFieldName } from '@/object-record/utils/getForeignKeyNameFromRelationFieldName';
-import { FieldMetadataType, RelationType } from 'twenty-shared/types';
 
 export const useClearField = () => {
   const store = useStore();

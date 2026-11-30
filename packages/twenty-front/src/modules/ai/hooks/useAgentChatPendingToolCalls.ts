@@ -4,10 +4,10 @@ import { isDefined } from 'twenty-shared/utils';
 import { agentChatDisplayedThreadState } from '@/ai/states/agentChatDisplayedThreadState';
 import { agentChatIsStreamingFamilyState } from '@/ai/states/agentChatIsStreamingFamilyState';
 import { agentChatDisplayedThreadMessagesSelector } from '@/ai/states/selectors/agentChatDisplayedThreadMessagesSelector';
-import { type AgentChatPendingToolCall } from '@/ai/types/AgentChatPendingToolCall';
+import type { AgentChatPendingToolCall } from '@/ai/types/AgentChatPendingToolCall';
 import { parsePendingToolCall } from '@/ai/utils/parsePendingToolCall';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 export const useAgentChatPendingToolCalls = (): AgentChatPendingToolCall[] => {
   const agentChatDisplayedThread = useAtomStateValue(

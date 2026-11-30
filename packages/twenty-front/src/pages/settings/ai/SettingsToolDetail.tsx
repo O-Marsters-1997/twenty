@@ -1,20 +1,19 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
-import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
-import { TextArea } from '@/ui/input/components/TextArea';
 import { useQuery } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
-
 import { useParams } from 'react-router-dom';
 import { SettingsPath } from 'twenty-shared/types';
 import { getSettingsPath, isDefined } from 'twenty-shared/utils';
 import { Section } from 'twenty-ui/components/layout';
+import { SettingsToolParameterTable } from '@/settings/ai/components/SettingsToolParameterTable';
+import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
+import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
+import { TextArea } from '@/ui/input/components/TextArea';
 import {
   GetToolIndexDocument,
   GetToolInputSchemaDocument,
 } from '~/generated-metadata/graphql';
 import { SettingsToolIcon } from '~/pages/settings/ai/components/SettingsToolIcon';
-import { SettingsToolParameterTable } from '@/settings/ai/components/SettingsToolParameterTable';
 
 export const SettingsToolDetail = () => {
   const { toolIdentifier } = useParams();

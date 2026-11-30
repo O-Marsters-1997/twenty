@@ -2,11 +2,11 @@ import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
 import { useState } from 'react';
 import {
-  Dropdown,
   DEFAULT_COLOR_LABELS,
+  Dropdown,
 } from 'twenty-ui/components/navigation';
 import { ColorSample } from 'twenty-ui/primitives/data-display';
-import { type ThemeColor, MAIN_COLOR_NAMES } from 'twenty-ui/theme';
+import { MAIN_COLOR_NAMES, type ThemeColor } from 'twenty-ui/theme';
 
 type ThemeColorPickerMenuProps = {
   selectedColor: ThemeColor;

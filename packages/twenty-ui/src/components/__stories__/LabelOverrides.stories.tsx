@@ -1,7 +1,4 @@
-import { useState } from 'react';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import {
   Callout,
   Dropdown,
@@ -17,6 +14,8 @@ import { ResizeHandle } from '@ui/primitives/layout/ResizeHandle/ResizeHandle';
 import { ListItem } from '@ui/primitives/navigation/ListItem/ListItem';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 const meta: Meta = {
   title: 'UI/Accessibility/Label overrides',

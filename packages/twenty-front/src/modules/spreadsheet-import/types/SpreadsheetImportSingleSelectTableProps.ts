@@ -1,5 +1,5 @@
-import { type SpreadsheetImportTableProps } from '@/spreadsheet-import/types/SpreadsheetImportTableProps';
-import { type Key } from 'react';
+import type { Key } from 'react';
+import type { SpreadsheetImportTableProps } from '@/spreadsheet-import/types/SpreadsheetImportTableProps';
 
 export type SpreadsheetImportSingleSelectTableProps<
   TData,

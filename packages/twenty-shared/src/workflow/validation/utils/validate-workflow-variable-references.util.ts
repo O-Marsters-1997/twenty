@@ -3,12 +3,12 @@ import { isNonEmptyArray, isObject } from '@sniptt/guards';
 import { isDefined } from '@/utils';
 import { TRIGGER_STEP_ID } from '@/workflow/constants/TriggerStepId';
 import { parseVariablePath } from '@/workflow/utils/variable-path.util';
-import {
-  type ValidatableWorkflow,
-  type ValidatableWorkflowStep,
-  type WorkflowValidationIssue,
+import type {
+  ValidatableWorkflow,
+  ValidatableWorkflowStep,
+  WorkflowValidationIssue,
 } from '@/workflow/validation/types/WorkflowValidation';
-import { type WorkflowGraph } from '@/workflow/validation/utils/build-workflow-graph.util';
+import type { WorkflowGraph } from '@/workflow/validation/utils/build-workflow-graph.util';
 import { extractVariablesFromInput } from '@/workflow/validation/utils/extract-variables-from-input.util';
 import { getVariablePathSuggestions } from '@/workflow/validation/utils/get-variable-path-suggestions.util';
 import {

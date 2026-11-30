@@ -1,7 +1,7 @@
-import { type TipTapDocument } from './tiptap-document';
+import type { TipTapDocument } from './tiptap-document';
 import { TIPTAP_DOCUMENT_SCHEMA_VERSION } from './tiptap-document-schema-version';
-import { type TipTapMark } from './tiptap-mark-types';
-import { type TipTapNode } from './tiptap-node';
+import type { TipTapMark } from './tiptap-mark-types';
+import type { TipTapNode } from './tiptap-node';
 import { TIPTAP_NODE_TYPES } from './tiptap-node-types';
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>

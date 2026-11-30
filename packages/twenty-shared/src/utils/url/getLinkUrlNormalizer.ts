@@ -1,4 +1,4 @@
-import { type FieldLinksVariant } from '@/types/FieldMetadataSettings';
+import type { FieldLinksVariant } from '@/types/FieldMetadataSettings';
 import { normalizeDomain } from '@/utils/url/normalizeDomain';
 import { normalizeUrlOrigin } from '@/utils/url/normalizeUrlOrigin';
 

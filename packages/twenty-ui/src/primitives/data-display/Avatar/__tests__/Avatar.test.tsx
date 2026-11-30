@@ -1,14 +1,13 @@
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { ThemeProvider } from '@ui/theme';
 import { createRef, type ReactNode } from 'react';
 import { afterEach, describe, expect, expectTypeOf, it, vi } from 'vitest';
 
-import { ThemeProvider } from '@ui/theme';
-
 import { Avatar } from '../Avatar';
-import { type AvatarProps } from '../types/AvatarProps';
-import { type AvatarRootProps } from '../types/AvatarRootProps';
+import type { AvatarProps } from '../types/AvatarProps';
+import type { AvatarRootProps } from '../types/AvatarRootProps';
 
 const AvatarRootWrapper = ({ children }: { children: ReactNode }) => (
   <Avatar.Root>{children}</Avatar.Root>

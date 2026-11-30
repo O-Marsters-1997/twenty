@@ -1,7 +1,7 @@
 import { Avatar } from 'twenty-ui/primitives/data-display';
 import { Autocomplete } from 'twenty-ui/primitives/input';
 
-import { type EmailRecipientSuggestion } from '@/activities/emails/recipients/types/EmailRecipientSuggestion';
+import type { EmailRecipientSuggestion } from '@/activities/emails/recipients/types/EmailRecipientSuggestion';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 type EmailRecipientSuggestionMenuItemProps = {

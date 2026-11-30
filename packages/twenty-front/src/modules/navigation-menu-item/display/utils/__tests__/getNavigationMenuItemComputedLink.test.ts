@@ -1,13 +1,12 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type View } from '@/views/types/View';
+import { getNavigationMenuItemComputedLink } from '@/navigation-menu-item/display/utils/getNavigationMenuItemComputedLink';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { View } from '@/views/types/View';
 import {
+  type NavigationMenuItem,
   NavigationMenuItemType,
   ViewKey,
   ViewType,
-  type NavigationMenuItem,
 } from '~/generated-metadata/graphql';
-
-import { getNavigationMenuItemComputedLink } from '@/navigation-menu-item/display/utils/getNavigationMenuItemComputedLink';
 
 const objectMetadataItems = [
   { id: 'obj-1', namePlural: 'people' },

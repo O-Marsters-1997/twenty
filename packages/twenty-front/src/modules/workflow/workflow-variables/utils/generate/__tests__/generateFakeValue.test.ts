@@ -1,5 +1,5 @@
-import { generateFakeValue } from '@/workflow/workflow-variables/utils/generate/generateFakeValue';
 import { FieldMetadataType } from 'twenty-shared/types';
+import { generateFakeValue } from '@/workflow/workflow-variables/utils/generate/generateFakeValue';
 
 describe('generateFakeValue', () => {
   describe('Primitive classification', () => {

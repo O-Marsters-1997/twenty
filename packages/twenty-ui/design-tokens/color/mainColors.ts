@@ -1,3 +1,4 @@
+import { token } from '../token';
 import { AMBER_COLOR_TOKENS } from './amber';
 import { BLUE_COLOR_TOKENS } from './blue';
 import { BRONZE_COLOR_TOKENS } from './bronze';
@@ -23,7 +24,6 @@ import { TOMATO_COLOR_TOKENS } from './tomato';
 import { TURQUOISE_COLOR_TOKENS } from './turquoise';
 import { VIOLET_COLOR_TOKENS } from './violet';
 import { YELLOW_COLOR_TOKENS } from './yellow';
-import { token } from '../token';
 
 export const MAIN_COLOR_TOKENS = {
   red: RED_COLOR_TOKENS.scale.red9,

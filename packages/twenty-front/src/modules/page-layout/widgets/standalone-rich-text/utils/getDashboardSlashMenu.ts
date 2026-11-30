@@ -1,7 +1,4 @@
 import { getDefaultReactSlashMenuItems } from '@blocknote/react';
-
-import { type SuggestionItem } from '@/blocknote-editor/types/SuggestionMenuItems';
-import { type DASHBOARD_BLOCK_SCHEMA } from '@/page-layout/widgets/standalone-rich-text/constants/DashboardBlockSchema';
 import {
   IconBlockquote,
   IconCode,
@@ -19,6 +16,8 @@ import {
   IconPilcrow,
   IconTable,
 } from 'twenty-ui/icon';
+import type { SuggestionItem } from '@/blocknote-editor/types/SuggestionMenuItems';
+import type { DASHBOARD_BLOCK_SCHEMA } from '@/page-layout/widgets/standalone-rich-text/constants/DashboardBlockSchema';
 
 const Icons: Record<string, IconComponent> = {
   'Heading 1': IconH1,

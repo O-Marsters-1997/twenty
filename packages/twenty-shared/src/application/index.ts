@@ -9,31 +9,31 @@
 
 export type { AgentManifest } from './agentManifestType';
 export type {
-  AgentTriggerType,
-  AgentDatabaseEventTrigger,
   AgentCronTrigger,
+  AgentDatabaseEventTrigger,
   AgentTrigger,
   AgentTriggerManifest,
+  AgentTriggerType,
 } from './agentTriggerType';
 export type { AppConnection } from './appConnectionType';
 export type { AppKeyValueScope } from './appKeyValueScopeType';
 export type { AppKeyValue } from './appKeyValueType';
 export type {
-  RecurringChargePeriod,
-  RecurringChargeUnit,
-  RecurringCharge,
-  RecurringCharges,
   ApplicationBilling,
+  RecurringCharge,
+  RecurringChargePeriod,
+  RecurringCharges,
+  RecurringChargeUnit,
 } from './applicationBillingType';
 export {
-  RECURRING_CHARGE_PERIODS,
-  isRecurringChargePeriod,
-  RECURRING_CHARGE_UNITS,
-  isRecurringChargeUnit,
-  MAX_RECURRING_CHARGE_MICRO_CREDITS_PER_UNIT,
-  MAX_RECURRING_CHARGE_MICRO_CREDITS_PER_PERIOD,
-  isRecurringChargeAmount,
   isRecurringCharge,
+  isRecurringChargeAmount,
+  isRecurringChargePeriod,
+  isRecurringChargeUnit,
+  MAX_RECURRING_CHARGE_MICRO_CREDITS_PER_PERIOD,
+  MAX_RECURRING_CHARGE_MICRO_CREDITS_PER_UNIT,
+  RECURRING_CHARGE_PERIODS,
+  RECURRING_CHARGE_UNITS,
 } from './applicationBillingType';
 export type { ApplicationCapability } from './applicationCapabilityType';
 export {
@@ -41,8 +41,8 @@ export {
   isApplicationCapability,
 } from './applicationCapabilityType';
 export type {
-  KnownApplicationCategory,
   ApplicationCategory,
+  KnownApplicationCategory,
 } from './applicationCategoryType';
 export {
   APPLICATION_CATEGORIES,
@@ -50,26 +50,26 @@ export {
 } from './applicationCategoryType';
 export { ApplicationHealthStatus } from './applicationHealthStatus';
 export type {
-  ApplicationHealthCheckReportedStatus,
-  ApplicationHealthCheckReportedBannerStatus,
   ApplicationHealthCheckAction,
+  ApplicationHealthCheckReportedBannerStatus,
+  ApplicationHealthCheckReportedStatus,
   ApplicationHealthCheckResult,
 } from './applicationHealthType';
 export { isApplicationHealthCheckResult } from './applicationHealthType';
 export type { ApplicationManifest } from './applicationType';
 export type {
-  ApplicationVariableType,
+  ApplicationVariable,
   ApplicationVariableOption,
   ApplicationVariableScope,
-  ApplicationVariableValue,
-  ApplicationVariable,
   ApplicationVariables,
+  ApplicationVariableType,
+  ApplicationVariableValue,
 } from './applicationVariablesType';
 export {
   APPLICATION_VARIABLE_FIELD_METADATA_TYPES,
   APPLICATION_VARIABLE_SCOPES,
-  isApplicationVariableScope,
   DEFAULT_APPLICATION_VARIABLE_SCOPE,
+  isApplicationVariableScope,
 } from './applicationVariablesType';
 export type { AppMessageChannel } from './appMessageChannelType';
 export type { AssetManifest } from './assetManifestType';
@@ -100,8 +100,8 @@ export { OUTPUT_DIR } from './constants/OutputDirectory';
 export { TWENTY_STANDARD_APPLICATION_NAME } from './constants/TwentyStandardApplicationName';
 export { TWENTY_STANDARD_APPLICATION_UNIVERSAL_IDENTIFIER } from './constants/TwentyStandardApplicationUniversalIdentifier';
 export type {
-  CreditUnavailableReason,
   CreditAvailability,
+  CreditUnavailableReason,
 } from './creditAvailabilityType';
 export { CREDIT_UNAVAILABLE_REASONS } from './creditAvailabilityType';
 export { computeDeterministicUuid } from './deterministic-identifier/compute-deterministic-uuid.util';
@@ -114,9 +114,9 @@ export { getIndexUniversalIdentifier } from './deterministic-identifier/get-inde
 export { getLegacySettingsMenuItemUniversalIdentifier } from './deterministic-identifier/get-legacy-settings-menu-item-universal-identifier.util';
 export {
   getFolderNavigationMenuItemUniversalIdentifier,
+  getLinkNavigationMenuItemUniversalIdentifier,
   getObjectNavigationMenuItemUniversalIdentifier,
   getViewNavigationMenuItemUniversalIdentifier,
-  getLinkNavigationMenuItemUniversalIdentifier,
 } from './deterministic-identifier/get-navigation-menu-item-universal-identifier.util';
 export { getObjectPermissionUniversalIdentifier } from './deterministic-identifier/get-object-permission-universal-identifier.util';
 export { getObjectUniversalIdentifier } from './deterministic-identifier/get-object-universal-identifier.util';
@@ -139,8 +139,8 @@ export { getSystemViewFieldGroupUniversalIdentifier } from './deterministic-iden
 export { getSystemViewFieldUniversalIdentifier } from './deterministic-identifier/get-system-view-field-universal-identifier.util';
 export type { SystemViewKey } from './deterministic-identifier/get-system-view-universal-identifier.util';
 export {
-  SYSTEM_VIEW_KEYS,
   getSystemViewUniversalIdentifier,
+  SYSTEM_VIEW_KEYS,
 } from './deterministic-identifier/get-system-view-universal-identifier.util';
 export { getViewFieldUniversalIdentifier } from './deterministic-identifier/get-view-field-universal-identifier.util';
 export { getViewFilterUniversalIdentifier } from './deterministic-identifier/get-view-filter-universal-identifier.util';
@@ -150,43 +150,43 @@ export { getViewUniversalIdentifier } from './deterministic-identifier/get-view-
 export { getWorkflowCommandMenuItemUniversalIdentifier } from './deterministic-identifier/get-workflow-command-menu-item-universal-identifier.util';
 export { getWorkflowVersionUniversalIdentifier } from './deterministic-identifier/get-workflow-version-universal-identifier.util';
 export type {
-  EnqueueJobOptions,
   EnqueueJobInput,
-  EnqueueJobResult,
   EnqueueJobItem,
+  EnqueueJobOptions,
+  EnqueueJobResult,
   EnqueueJobsInput,
   EnqueueJobsResult,
-  JobStatusState,
   JobStatusResult,
+  JobStatusState,
 } from './enqueueJobType';
 export { SyncableEntity } from './enums/syncable-entities.enum';
 export type { FieldManifestOptions } from './fieldManifestOptionsType';
 export type {
+  FieldManifest,
   RegularFieldManifest,
   RelationFieldManifest,
-  FieldManifest,
 } from './fieldManifestType';
 export type {
   CommandMenuItemManifest,
-  FrontComponentWidgetPageLayoutType,
-  FrontComponentWidgetAvailabilityManifest,
   FrontComponentManifest,
+  FrontComponentWidgetAvailabilityManifest,
+  FrontComponentWidgetPageLayoutType,
 } from './frontComponentManifestType';
 export type { FrontComponentSharedDependenciesManifest } from './frontComponentSharedDependenciesManifestType';
 export type { HealthCheckLogicFunctionApplicationManifest } from './healthCheckLogicFunctionApplicationType';
 export type { IndexFieldManifest } from './indexFieldManifestType';
 export type { IndexManifest } from './indexManifestType';
 export type {
-  LogicFunctionManifest,
   CronTriggerSettings,
   DatabaseEventTriggerSettings,
   HttpRouteTriggerSettings,
+  LogicFunctionManifest,
 } from './logicFunctionManifestType';
-export type { TranslationsManifest, Manifest } from './manifestType';
+export type { Manifest, TranslationsManifest } from './manifestType';
 export type { NavigationMenuItemManifest } from './navigationMenuItemManifestType';
 export type {
-  NormalizedPageLayoutWidgetManifest,
   NormalizedPageLayoutTabManifest,
+  NormalizedPageLayoutWidgetManifest,
 } from './normalizedPageLayoutManifestType';
 export { normalizePageLayoutTabManifest } from './normalizePageLayoutTabManifest';
 export type { OAuthConnectionProviderConfig } from './oauthConnectionProviderConfigType';
@@ -196,32 +196,32 @@ export type { ObjectManifest } from './objectManifestType';
 export type { ObjectPermissionAction } from './objectPermissionActionType';
 export { OBJECT_PERMISSION_ACTIONS } from './objectPermissionActionType';
 export type {
+  PageLayoutManifest,
+  PageLayoutTabManifest,
   PageLayoutWidgetManifest,
   StandalonePageLayoutWidgetManifest,
-  PageLayoutTabManifest,
-  PageLayoutManifest,
 } from './pageLayoutManifestType';
 export type {
-  PermissionFlagPermissionType,
   PermissionFlagManifest,
+  PermissionFlagPermissionType,
 } from './permissionFlagManifestType';
 export type { PostInstallLogicFunctionApplicationManifest } from './postInstallLogicFunctionApplicationType';
 export type { PreInstallLogicFunctionApplicationManifest } from './preInstallLogicFunctionApplicationType';
 export type { RoleManifestGrant } from './roleManifestGrantType';
 export type {
-  ObjectPermissionManifest,
   FieldPermissionManifest,
+  ObjectPermissionManifest,
+  RoleManifest,
   RowLevelPermissionPredicateGroupManifest,
   RowLevelPermissionPredicateManifest,
-  RoleManifest,
 } from './roleManifestType';
 export type { RunAgentMessageAttachment } from './runAgentMessageAttachmentType';
 export type {
-  RunAgentMessageRole,
-  RunAgentMessage,
-  RunAgentThread,
   RunAgentInput,
+  RunAgentMessage,
+  RunAgentMessageRole,
   RunAgentResult,
+  RunAgentThread,
 } from './runAgentType';
 export type { SendInboxMessageInput } from './sendInboxMessageInputType';
 export type { SendInboxMessageResult } from './sendInboxMessageResultType';
@@ -231,56 +231,56 @@ export type { ServerRouteDispatchResult } from './serverRouteDispatchResultType'
 export type { ServerRouteTriggerSettings } from './serverRouteTriggerSettingsType';
 export type { SettingsFrontComponentApplicationManifest } from './settingsFrontComponentApplicationType';
 export type {
-  SettingsMenuItemScope,
   SettingsMenuItemManifest,
+  SettingsMenuItemScope,
 } from './settingsMenuItemManifestType';
 export {
-  SETTINGS_MENU_ITEM_SCOPES,
-  isSettingsMenuItemScope,
   DEFAULT_SETTINGS_MENU_ITEM_SCOPE,
+  isSettingsMenuItemScope,
+  SETTINGS_MENU_ITEM_SCOPES,
 } from './settingsMenuItemManifestType';
 export type { SkillManifest } from './skillManifestType';
 export type { StoredOAuthConnectionProviderConfig } from './storedOAuthConnectionProviderConfigType';
 export type { SyncableEntityOptions } from './syncableEntityOptionsType';
 export type {
-  TimelineActivityTypeEmitThroughManifest,
   TimelineActivityTypeEmitManifest,
+  TimelineActivityTypeEmitThroughManifest,
   TimelineActivityTypeManifest,
 } from './timelineActivityTypeManifestType';
 export type { ToolTriggerSettings } from './toolTriggerSettingsType';
 export type { UninstallLogicFunctionApplicationManifest } from './uninstallLogicFunctionApplicationType';
 export type { UsageOperationTypeValue } from './usageOperationTypesType';
 export {
-  USAGE_OPERATION_TYPES,
   isUsageOperationTypeValue,
+  USAGE_OPERATION_TYPES,
 } from './usageOperationTypesType';
 export {
-  serializeApplicationVariableValue,
   deserializeApplicationVariableValue,
+  serializeApplicationVariableValue,
 } from './utils/applicationVariableValueSerialization';
 export type { EffectiveObjectPermissions } from './utils/getEffectiveObjectPermissionsFromRoleManifest';
 export {
-  ROLE_LEVEL_FLAG_BY_OBJECT_PERMISSION_ACTION,
   getEffectiveObjectPermissionsFromRoleManifest,
+  ROLE_LEVEL_FLAG_BY_OBJECT_PERMISSION_ACTION,
 } from './utils/getEffectiveObjectPermissionsFromRoleManifest';
 export { getRoleManifestGrantsNotCoveredBy } from './utils/getRoleManifestGrantsNotCoveredBy';
 export { getRowLevelRestrictionSignature } from './utils/getRowLevelRestrictionSignature';
 export { isFrontComponentWidgetPageLayoutType } from './utils/isFrontComponentWidgetPageLayoutType';
 export {
-  RESERVED_SETTINGS_MENU_ITEM_TITLES,
   isReservedSettingsMenuItemTitle,
+  RESERVED_SETTINGS_MENU_ITEM_TITLES,
 } from './utils/isReservedSettingsMenuItemTitle';
 export { isValidUniversalIdentifier } from './utils/isValidUniversalIdentifier';
 export type {
-  ViewManifestFilterValue,
-  ViewFieldManifest,
   StandaloneViewFieldManifest,
-  ViewFilterManifest,
-  ViewFilterGroupManifest,
-  ViewGroupManifest,
   ViewFieldGroupManifest,
-  ViewSortManifest,
+  ViewFieldManifest,
+  ViewFilterGroupManifest,
+  ViewFilterManifest,
+  ViewGroupManifest,
   ViewManifest,
+  ViewManifestFilterValue,
+  ViewSortManifest,
 } from './viewManifestType';
 export type { WorkflowActionTriggerSettings } from './workflowActionTriggerSettingsType';
 export type { WorkflowManifest } from './workflowManifestType';

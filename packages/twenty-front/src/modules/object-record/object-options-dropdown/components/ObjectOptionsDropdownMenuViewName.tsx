@@ -1,3 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
+import { useEffect, useRef, useState } from 'react';
+import { useIcons } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { useTheme } from 'twenty-ui/theme';
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useDebouncedSetAndPersistViewName } from '@/object-record/object-options-dropdown/hooks/useDebouncedSetAndPersistViewName';
 import { useObjectOptionsDropdown } from '@/object-record/object-options-dropdown/hooks/useObjectOptionsDropdown';
 import { useUpdateObjectViewOptions } from '@/object-record/object-options-dropdown/hooks/useUpdateObjectViewOptions';
@@ -6,15 +12,9 @@ import { TextInput } from '@/ui/input/components/TextInput';
 import { DropdownMenuItemsContainer } from '@/ui/layout/dropdown/components/DropdownMenuItemsContainer';
 import { useAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentState';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { type View } from '@/views/types/View';
+import type { View } from '@/views/types/View';
 import { viewPickerIsDirtyComponentState } from '@/views/view-picker/states/viewPickerIsDirtyComponentState';
 import { viewPickerSelectedIconComponentState } from '@/views/view-picker/states/viewPickerSelectedIconComponentState';
-import { useEffect, useRef, useState } from 'react';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { useIcons } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   dropdownMenuIconAndNameContainer: {

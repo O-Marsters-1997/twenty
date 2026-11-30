@@ -1,5 +1,5 @@
 import { useLingui } from '@lingui/react/macro';
-import { type Editor } from '@tiptap/react';
+import type { Editor } from '@tiptap/react';
 import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { Dropdown } from 'twenty-ui/components/navigation';
@@ -10,7 +10,7 @@ import { useMentionSearch } from '@/mention/hooks/useMentionSearch';
 import { getMentionTagContent } from '@/mention/utils/getMentionTagContent';
 import { getAvatarShape } from '@/object-metadata/utils/getAvatarShape';
 import { useObjectRecordSearchRecords } from '@/object-record/hooks/useObjectRecordSearchRecords';
-import { type SearchRecord } from '~/generated/graphql';
+import type { SearchRecord } from '~/generated/graphql';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 type AiChatAddMenuRecordsPageProps = {

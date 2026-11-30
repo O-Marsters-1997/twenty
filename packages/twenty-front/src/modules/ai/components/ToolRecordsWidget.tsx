@@ -1,20 +1,19 @@
-import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
 import { useLingui } from '@lingui/react/macro';
-
-import { LinkChip } from '@/ui/navigation/link/components/LinkChip/LinkChip';
-import { type ToolRecordReference } from 'twenty-shared/ai';
+import * as stylex from '@stylexjs/stylex';
+import type { ToolRecordReference } from 'twenty-shared/ai';
 import { AppPath } from 'twenty-shared/types';
 import { getAppPath, isDefined } from 'twenty-shared/utils';
 import { useIcons } from 'twenty-ui/icon';
-
-import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import * as stylex from '@stylexjs/stylex';
 import {
   font,
   fontColor,
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+
+import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
+import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
+import { LinkChip } from '@/ui/navigation/link/components/LinkChip/LinkChip';
 
 const MAX_VISIBLE_RECORDS = 12;
 

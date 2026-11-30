@@ -1,5 +1,5 @@
+import type { Nullable } from 'twenty-shared/types';
 import { getCommandMenuItemProgressLabel } from '@/command-menu-item/utils/getCommandMenuItemProgressLabel';
-import { type Nullable } from 'twenty-shared/types';
 
 export const getCommandMenuButtonLabel = ({
   shortLabel,

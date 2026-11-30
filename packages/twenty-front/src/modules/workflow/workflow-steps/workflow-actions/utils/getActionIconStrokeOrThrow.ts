@@ -1,5 +1,5 @@
-import { type WorkflowActionType } from '@/workflow/types/Workflow';
 import { assertUnreachable } from 'twenty-shared/utils';
+import type { WorkflowActionType } from '@/workflow/types/Workflow';
 
 export const getActionIconStrokeOrThrow = (
   actionType: WorkflowActionType,

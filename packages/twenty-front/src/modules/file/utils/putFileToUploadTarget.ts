@@ -1,5 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { type FileUploadTarget } from '~/generated-metadata/graphql';
+import type { FileUploadTarget } from '~/generated-metadata/graphql';
 
 type PutFileToUploadTargetArgs = {
   file: File;

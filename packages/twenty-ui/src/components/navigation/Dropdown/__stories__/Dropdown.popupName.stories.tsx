@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { LightIconButton } from '@ui/components/input/LightIconButton/LightIconButton';
 import { IconDotsVertical } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ComponentDecorator } from '@ui/testing';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 import { Dropdown } from '../Dropdown';
-import { type DropdownType } from '../types/DropdownType';
+import type { DropdownType } from '../types/DropdownType';
 import { createStoryState } from './createStoryState';
 import { DROPDOWN_STORY_A11Y_PARAMETERS } from './dropdownStoryA11yParameters';
 

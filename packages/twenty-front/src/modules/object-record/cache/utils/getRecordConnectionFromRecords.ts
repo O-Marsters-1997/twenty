@@ -1,10 +1,10 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordGqlFields } from 'twenty-shared/types';
+import { getConnectionTypename } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getEmptyPageInfo } from '@/object-record/cache/utils/getEmptyPageInfo';
 import { getRecordEdgeFromRecord } from '@/object-record/cache/utils/getRecordEdgeFromRecord';
-import { type RecordGqlConnectionEdgesRequired } from '@/object-record/graphql/types/RecordGqlConnectionEdgesRequired';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type RecordGqlFields } from 'twenty-shared/types';
-import { getConnectionTypename } from 'twenty-shared/utils';
+import type { RecordGqlConnectionEdgesRequired } from '@/object-record/graphql/types/RecordGqlConnectionEdgesRequired';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const getRecordConnectionFromRecords = <T extends ObjectRecord>({
   objectMetadataItems,

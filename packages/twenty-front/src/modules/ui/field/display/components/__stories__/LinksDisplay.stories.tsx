@@ -1,8 +1,7 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, waitFor, within } from 'storybook/test';
-
-import { LinksDisplay } from '@/ui/field/display/components/LinksDisplay';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { LinksDisplay } from '@/ui/field/display/components/LinksDisplay';
 
 const meta: Meta<typeof LinksDisplay> = {
   title: 'UI/Display/LinksDisplay',

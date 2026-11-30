@@ -1,4 +1,4 @@
-import { type JSX } from 'react';
+import type { JSX } from 'react';
 import { Link as EmailLink } from 'react-email';
 
 const LINK_COLOR_CLASS_NAMES = {

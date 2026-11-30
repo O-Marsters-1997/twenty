@@ -1,4 +1,4 @@
-import { type TimelineActivityAction } from './TimelineActivityAction';
+import type { TimelineActivityAction } from './TimelineActivityAction';
 
 export type TimelineActivityTypeSnapshot = {
   id: string;

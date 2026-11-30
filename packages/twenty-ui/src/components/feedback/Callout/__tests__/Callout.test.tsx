@@ -1,7 +1,6 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 
 import { Callout } from '../Callout';
 

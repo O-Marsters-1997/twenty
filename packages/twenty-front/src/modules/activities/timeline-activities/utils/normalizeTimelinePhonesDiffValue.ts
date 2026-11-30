@@ -1,6 +1,6 @@
-import { type FieldPhonesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isNonEmptyString } from '@sniptt/guards';
 import { parseJson } from 'twenty-shared/utils';
+import type { FieldPhonesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export type TimelinePhonesDiffValue = Omit<
   FieldPhonesValue,

@@ -1,6 +1,6 @@
-import { type TimelineActivityAction } from '@/timeline';
+import type { TimelineActivityAction } from '@/timeline';
 
-import { type SyncableEntityOptions } from './syncableEntityOptionsType';
+import type { SyncableEntityOptions } from './syncableEntityOptionsType';
 
 export type TimelineActivityTypeEmitThroughManifest = {
   relationFieldUniversalIdentifier: string;

@@ -1,3 +1,6 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { pageLayoutDraftComponentState } from '@/page-layout/states/pageLayoutDraftComponentState';
 import { pageLayoutPersistedComponentState } from '@/page-layout/states/pageLayoutPersistedComponentState';
 import { recordTableWidgetViewDraftComponentState } from '@/page-layout/states/recordTableWidgetViewDraftComponentState';
@@ -5,9 +8,6 @@ import { getWidgetConfigurationViewId } from '@/page-layout/utils/getWidgetConfi
 import { widgetUsesRecordTableView } from '@/page-layout/utils/widgetUsesRecordTableView';
 import { usePerformViewApiPersist } from '@/views/hooks/internal/usePerformViewApiPersist';
 import { viewsSelector } from '@/views/states/selectors/viewsSelector';
-import { useStore } from 'jotai';
-import { useCallback } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useCreatePendingRecordTableWidgetViews = () => {
   const { performViewApiCreate, performViewApiDestroy } =

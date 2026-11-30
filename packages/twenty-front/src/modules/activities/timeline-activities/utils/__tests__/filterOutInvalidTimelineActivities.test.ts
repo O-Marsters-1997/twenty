@@ -1,8 +1,8 @@
-import { type FilterableTimelineActivity } from '@/activities/timeline-activities/types/FilterableTimelineActivity';
-import { type TimelineActivityType } from '@/activities/timeline-activities/types/TimelineActivityType';
-import { type TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
+import type { FilterableTimelineActivity } from '@/activities/timeline-activities/types/FilterableTimelineActivity';
+import type { TimelineActivityType } from '@/activities/timeline-activities/types/TimelineActivityType';
+import type { TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
 import { filterOutInvalidTimelineActivities } from '@/activities/timeline-activities/utils/filterOutInvalidTimelineActivities';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 type TestTimelineActivity = FilterableTimelineActivity & { id: string };
 

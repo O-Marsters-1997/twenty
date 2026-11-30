@@ -4,8 +4,8 @@ import { createClient } from 'graphql-sse';
 import { isDefined } from 'twenty-shared/utils';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
 import {
-  ExportRecordsDocument,
   type CreateRecordExportInput,
+  ExportRecordsDocument,
   type ExportRecordsSubscription,
 } from '~/generated-metadata/graphql';
 

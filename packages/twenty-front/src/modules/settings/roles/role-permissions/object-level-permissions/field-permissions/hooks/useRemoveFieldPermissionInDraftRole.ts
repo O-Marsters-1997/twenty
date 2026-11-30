@@ -1,8 +1,8 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { getRoleWithRemovedFieldPermission } from '@/settings/roles/role-permissions/object-level-permissions/field-permissions/utils/getRoleWithRemovedFieldPermission';
 import { settingsDraftRoleFamilyState } from '@/settings/roles/states/settingsDraftRoleFamilyState';
 import { useRoutedFlowStateScopeId } from '@/ui/utilities/state/contexts/RoutedFlowStateScopeContext';
-import { useStore } from 'jotai';
-import { useCallback } from 'react';
 
 export const useRemoveFieldPermissionInDraftRole = () => {
   const store = useStore();

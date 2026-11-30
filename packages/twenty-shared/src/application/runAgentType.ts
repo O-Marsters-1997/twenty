@@ -1,4 +1,4 @@
-import { type RunAgentMessageAttachment } from './runAgentMessageAttachmentType';
+import type { RunAgentMessageAttachment } from './runAgentMessageAttachmentType';
 
 export type RunAgentMessageRole = 'user' | 'assistant';
 

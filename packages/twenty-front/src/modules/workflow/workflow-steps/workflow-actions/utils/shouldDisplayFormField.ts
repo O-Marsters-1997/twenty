@@ -1,10 +1,10 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { isHiddenSystemField } from '@/object-metadata/utils/isHiddenSystemField';
-import {
-  type WorkflowActionType,
-  type WorkflowTriggerType,
-} from '@/workflow/types/Workflow';
 import { CustomError } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { isHiddenSystemField } from '@/object-metadata/utils/isHiddenSystemField';
+import type {
+  WorkflowActionType,
+  WorkflowTriggerType,
+} from '@/workflow/types/Workflow';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 const SUPPORTED_FORM_FIELD_TYPES = [

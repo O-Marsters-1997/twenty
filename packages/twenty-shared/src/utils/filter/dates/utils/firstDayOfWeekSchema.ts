@@ -1,5 +1,5 @@
-import { FirstDayOfTheWeek } from '@/types';
 import z from 'zod';
+import { FirstDayOfTheWeek } from '@/types';
 
 export const firstDayOfWeekSchema = z.enum([
   FirstDayOfTheWeek.MONDAY,

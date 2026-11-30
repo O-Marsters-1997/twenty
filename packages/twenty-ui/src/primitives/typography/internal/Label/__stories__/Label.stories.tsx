@@ -1,14 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { A11Y_DEFER_COLOR_CONTRAST } from '@ui/testing/a11yParameters';
-import { CatalogDecorator } from '@ui/testing/decorators/CatalogDecorator';
-import { ComponentDecorator } from '@ui/testing/decorators/ComponentDecorator';
-import { type CatalogStory } from '@ui/testing/types/CatalogStory';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import {
   Label,
   type LabelVariant,
 } from '@ui/primitives/typography/internal/Label/Label';
+import { A11Y_DEFER_COLOR_CONTRAST } from '@ui/testing/a11yParameters';
+import { CatalogDecorator } from '@ui/testing/decorators/CatalogDecorator';
+import { ComponentDecorator } from '@ui/testing/decorators/ComponentDecorator';
+import type { CatalogStory } from '@ui/testing/types/CatalogStory';
 
 const meta: Meta<typeof Label> = {
   title: 'UI/Typography/Label',

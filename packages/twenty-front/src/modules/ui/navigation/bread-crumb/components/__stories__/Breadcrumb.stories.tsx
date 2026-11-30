@@ -1,7 +1,6 @@
-import { Breadcrumb } from '@/ui/navigation/bread-crumb/components/Breadcrumb';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { Breadcrumb } from '@/ui/navigation/bread-crumb/components/Breadcrumb';
 import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
 
 const meta: Meta<typeof Breadcrumb> = {

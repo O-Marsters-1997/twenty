@@ -1,8 +1,8 @@
-import { WORKFLOW_DIAGRAM_NODE_DEFAULT_TARGET_HANDLE_ID } from '@/workflow/workflow-diagram/workflow-nodes/constants/WorkflowDiagramNodeDefaultTargetHandleId';
-import { WorkflowDiagramHandleTargetEffect } from '@/workflow/workflow-diagram/workflow-nodes/components/WorkflowDiagramHandleTargetEffect';
 import * as stylex from '@stylexjs/stylex';
 import { Handle, Position, useNodeId } from '@xyflow/react';
 import { isDefined } from 'twenty-shared/utils';
+import { WorkflowDiagramHandleTargetEffect } from '@/workflow/workflow-diagram/workflow-nodes/components/WorkflowDiagramHandleTargetEffect';
+import { WORKFLOW_DIAGRAM_NODE_DEFAULT_TARGET_HANDLE_ID } from '@/workflow/workflow-diagram/workflow-nodes/constants/WorkflowDiagramNodeDefaultTargetHandleId';
 
 type WorkflowDiagramHandleTargetProps = {
   isConnectable?: boolean;

@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type MenuPicker } from '../src/components/navigation/MenuPicker/MenuPicker';
+import type { MenuPicker } from '../src/components/navigation/MenuPicker/MenuPicker';
 
 export const MENU_PICKER_PROP_DESCRIPTIONS = {
   id: 'Button ID.',

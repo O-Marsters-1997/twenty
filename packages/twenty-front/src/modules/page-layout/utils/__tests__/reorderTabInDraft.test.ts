@@ -2,7 +2,7 @@ import {
   makeDraft,
   makeTab,
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
 import { reorderTabInDraft } from '@/page-layout/utils/reorderTabInDraft';
 
 const orderOf = (draft: DraftPageLayout) =>

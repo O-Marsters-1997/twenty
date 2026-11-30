@@ -1,10 +1,9 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type ReactNode } from 'react';
+import type { useRender } from '@base-ui/react/use-render';
+import type { OverflowingTextWithTooltipProps } from '@ui/primitives/typography/OverflowingTextWithTooltip/types/OverflowingTextWithTooltipProps';
+import type { ReactNode } from 'react';
 
-import { type OverflowingTextWithTooltipProps } from '@ui/primitives/typography/OverflowingTextWithTooltip/types/OverflowingTextWithTooltipProps';
-
-import { type ChipSize } from './ChipSize';
-import { type ChipVariant } from './ChipVariant';
+import type { ChipSize } from './ChipSize';
+import type { ChipVariant } from './ChipVariant';
 
 export type ChipProps = Omit<useRender.ComponentProps<'div'>, 'color'> &
   Pick<

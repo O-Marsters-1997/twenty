@@ -2,7 +2,7 @@ import { Button } from '@ui/primitives/input/Button/Button';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import { AlertDialog } from '../AlertDialog';
-import { type AlertDialogExampleProps } from './AlertDialogExampleProps';
+import type { AlertDialogExampleProps } from './AlertDialogExampleProps';
 
 export const AlertDialogExample = ({
   size,

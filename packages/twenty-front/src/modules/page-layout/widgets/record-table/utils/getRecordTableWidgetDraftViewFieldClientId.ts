@@ -1,5 +1,5 @@
-import { type RecordTableWidgetDraftViewField } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
 import { isDefined } from 'twenty-shared/utils';
+import type { RecordTableWidgetDraftViewField } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
 
 type RecordTableWidgetDraftViewFieldIdentity = Pick<
   RecordTableWidgetDraftViewField,

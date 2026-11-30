@@ -1,6 +1,6 @@
-import { type ToolUIPart } from 'ai';
+import type { ToolUIPart } from 'ai';
 
-import { type ExtendedUIMessagePart } from '../types/ExtendedUIMessagePart';
+import type { ExtendedUIMessagePart } from '../types/ExtendedUIMessagePart';
 import { isCompleteWorkspaceSetupToolPart } from './is-complete-workspace-setup-tool-part.util';
 
 export const isSucceededCompleteWorkspaceSetupToolPart = (

@@ -1,5 +1,5 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 export const hasObjectMetadataItemFieldCreatedBy = (
   objectMetadataItem: EnrichedObjectMetadataItem,

@@ -1,5 +1,5 @@
-import { type Country } from '@/ui/input/components/internal/types/Country';
 import * as stylex from '@stylexjs/stylex';
+import type { Country } from '@/ui/input/components/internal/types/Country';
 
 const styles = stylex.create({
   flagPlaceholder: {

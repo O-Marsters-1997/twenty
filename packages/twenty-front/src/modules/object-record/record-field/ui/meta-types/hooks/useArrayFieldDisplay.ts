@@ -1,12 +1,11 @@
+import { useContext } from 'react';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldArrayMetadata,
-  type FieldArrayValue,
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldArrayMetadata,
+  FieldArrayValue,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { useRecordFieldValue } from '@/object-record/record-store/hooks/useRecordFieldValue';
-
-import { useContext } from 'react';
 
 export const useArrayFieldDisplay = () => {
   const { recordId, fieldDefinition } = useContext(FieldContext);

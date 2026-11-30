@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
 import { expect, fn, userEvent, within } from 'storybook/test';
 
-import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
-
 import { NumberStepper } from '../NumberStepper';
-import { type NumberStepperProps } from '../types/NumberStepperProps';
+import type { NumberStepperProps } from '../types/NumberStepperProps';
 import { ControlledNumberStepperExample } from './ControlledNumberStepperExample';
 
 const meta: Meta<typeof NumberStepper> = {

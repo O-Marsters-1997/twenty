@@ -1,5 +1,6 @@
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { type ReactElement, useMemo, useRef, useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { getIconTileColorShades } from 'twenty-ui/components/data-display';
@@ -7,16 +8,12 @@ import { IconButton, LightIconButton } from 'twenty-ui/components/input';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { IconApps, type IconComponent, useIcons } from 'twenty-ui/icon';
 import { ColorSample } from 'twenty-ui/primitives/data-display';
-import {
-  type ButtonSize,
-  type ButtonVariant,
-} from 'twenty-ui/primitives/input';
-import { type ThemeColor } from 'twenty-ui/theme';
+import type { ButtonSize, ButtonVariant } from 'twenty-ui/primitives/input';
+import type { ThemeColor } from 'twenty-ui/theme';
 import { backgroundTransparent, spacing } from 'twenty-ui/theme/tokens.stylex';
-
-import { ThemeColorPickerMenu } from '@/ui/input/components/ThemeColorPickerMenu';
-import { ICON_PICKER_DROPDOWN_CONTENT_WIDTH } from '@/ui/input/components/constants/IconPickerDropdownContentWidth';
 import { ICON_PICKER_DEFAULT_VISIBLE_COUNT } from '@/ui/input/components/constants/IconPickerDefaultVisibleCount';
+import { ICON_PICKER_DROPDOWN_CONTENT_WIDTH } from '@/ui/input/components/constants/IconPickerDropdownContentWidth';
+import { ThemeColorPickerMenu } from '@/ui/input/components/ThemeColorPickerMenu';
 import { IconPickerScrollEffect } from '@/ui/input/effect-components/IconPickerScrollEffect';
 import { iconPickerVisibleCountState } from '@/ui/input/states/iconPickerVisibleCountState';
 import { getIconPickerLabel } from '@/ui/input/utils/getIconPickerLabel';
@@ -24,7 +21,6 @@ import { getIconPickerSearchScore } from '@/ui/input/utils/getIconPickerSearchSc
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { useAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyState';
-import * as stylex from '@stylexjs/stylex';
 
 type IconPickerProps = {
   disabled?: boolean;

@@ -1,14 +1,14 @@
+import * as stylex from '@stylexjs/stylex';
 import { motion } from 'framer-motion';
-import { isDefined } from 'twenty-shared/utils';
-import { IconGripVertical } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 import {
   type MouseEvent as ReactMouseEvent,
   type PointerEvent as ReactPointerEvent,
   useState,
 } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { IconGripVertical } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
 import { background, borderRadius } from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
 import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 
 const DRAG_CLICK_SUPPRESSION_DISTANCE = 5;

@@ -1,25 +1,25 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
-import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
-import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
-import { type FieldRichTextMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { useOpenRichTextInSidePanel } from '@/side-panel/hooks/useOpenRichTextInSidePanel';
-import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { t } from '@lingui/core/macro';
-import { Suspense, lazy, useContext, useRef } from 'react';
-import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
+import * as stylex from '@stylexjs/stylex';
+import { lazy, Suspense, useContext, useRef } from 'react';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { IconButton } from 'twenty-ui/components/input';
 import { IconLayoutSidebarLeftCollapse } from 'twenty-ui/icon';
+import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
 import { themeCssVariables } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderRadius,
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
+import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
+import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
+import type { FieldRichTextMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { useOpenRichTextInSidePanel } from '@/side-panel/hooks/useOpenRichTextInSidePanel';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
+import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 
 const ActivityRichTextEditor = lazy(() =>
   import('@/activities/components/ActivityRichTextEditor').then((module) => ({
@@ -28,11 +28,11 @@ const ActivityRichTextEditor = lazy(() =>
 );
 
 const RichTextFieldEditor = lazy(() =>
-  import('@/object-record/record-field/ui/meta-types/input/components/RichTextFieldEditor').then(
-    (module) => ({
-      default: module.RichTextFieldEditor,
-    }),
-  ),
+  import(
+    '@/object-record/record-field/ui/meta-types/input/components/RichTextFieldEditor'
+  ).then((module) => ({
+    default: module.RichTextFieldEditor,
+  })),
 );
 
 const styles = stylex.create({

@@ -1,19 +1,18 @@
+import * as stylex from '@stylexjs/stylex';
+import { CURRENCY_CODE_LABELS } from 'twenty-shared/constants';
 import { formatToShortNumber, isDefined } from 'twenty-shared/utils';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { useTheme } from 'twenty-ui/theme';
-
 import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldCurrencyMetadata,
-  type FieldCurrencyValue,
-} from '@/object-record/record-field/ui/types/FieldMetadata';
-import { CURRENCY_CODE_LABELS } from 'twenty-shared/constants';
-import { CURRENCY_CODE_ICONS } from '@/ui/input/components/internal/currency/constants/CurrencyCodeIcons';
-import { EllipsisDisplay } from '@/ui/field/display/components/internal/EllipsisDisplay/EllipsisDisplay';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { DEFAULT_DECIMAL_VALUE } from '@/localization/utils/formatNumber';
-import * as stylex from '@stylexjs/stylex';
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldCurrencyMetadata,
+  FieldCurrencyValue,
+} from '@/object-record/record-field/ui/types/FieldMetadata';
+import { EllipsisDisplay } from '@/ui/field/display/components/internal/EllipsisDisplay/EllipsisDisplay';
+import { CURRENCY_CODE_ICONS } from '@/ui/input/components/internal/currency/constants/CurrencyCodeIcons';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 
 const styles = stylex.create({
   currencyIconContainer: {

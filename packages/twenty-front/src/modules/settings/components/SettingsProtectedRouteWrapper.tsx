@@ -1,16 +1,16 @@
-import { WorkspaceRouteUnavailable } from '@/ui/layout/page/components/WorkspaceRouteUnavailable';
-import { useIsLogged } from '@/auth/hooks/useIsLogged';
-import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
-import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
-import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
 import { Trans } from '@lingui/react/macro';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { Navigate, Outlet } from 'react-router-dom';
 import { SettingsPath } from 'twenty-shared/types';
 import { getSettingsPath } from 'twenty-shared/utils';
-import {
-  type FeatureFlagKey,
-  type PermissionFlagType,
+import { useIsLogged } from '@/auth/hooks/useIsLogged';
+import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
+import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
+import { WorkspaceRouteUnavailable } from '@/ui/layout/page/components/WorkspaceRouteUnavailable';
+import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
+import type {
+  FeatureFlagKey,
+  PermissionFlagType,
 } from '~/generated-metadata/graphql';
 
 type SettingsProtectedRouteWrapperProps = {

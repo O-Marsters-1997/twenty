@@ -1,3 +1,5 @@
+import { useStore } from 'jotai';
+import { useEffect } from 'react';
 import { useIsPageLayoutInEditMode } from '@/page-layout/hooks/useIsPageLayoutInEditMode';
 import { pageLayoutDraftComponentState } from '@/page-layout/states/pageLayoutDraftComponentState';
 import { recordTableWidgetViewDraftComponentState } from '@/page-layout/states/recordTableWidgetViewDraftComponentState';
@@ -7,8 +9,6 @@ import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/h
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { viewsSelector } from '@/views/states/selectors/viewsSelector';
-import { useStore } from 'jotai';
-import { useEffect } from 'react';
 
 // The draft is every widget view setting's write target, so it must exist before any runs, including in the side
 // panel, which mounts outside this layout tree and can't seed it.

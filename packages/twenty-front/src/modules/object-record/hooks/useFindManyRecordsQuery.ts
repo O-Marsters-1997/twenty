@@ -1,14 +1,13 @@
 import { useMemo } from 'react';
-
+import type {
+  QueryCursorDirection,
+  RecordGqlFields,
+} from 'twenty-shared/types';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
 import { generateFindManyRecordsQuery } from '@/object-record/utils/generateFindManyRecordsQuery';
-import {
-  type QueryCursorDirection,
-  type RecordGqlFields,
-} from 'twenty-shared/types';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 export const useFindManyRecordsQuery = ({
   objectNameSingular,

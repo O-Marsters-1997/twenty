@@ -1,6 +1,6 @@
-import { useLayoutRenderingContext } from '@/ui/layout/contexts/LayoutRenderingContext';
 import * as stylex from '@stylexjs/stylex';
 import { borderRadius, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useLayoutRenderingContext } from '@/ui/layout/contexts/LayoutRenderingContext';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 type PropertyBoxProps = {

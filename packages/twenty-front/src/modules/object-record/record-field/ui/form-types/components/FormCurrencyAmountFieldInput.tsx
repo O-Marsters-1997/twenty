@@ -1,11 +1,11 @@
+import { isNonEmptyString, isNumber } from '@sniptt/guards';
+import type { ComponentProps } from 'react';
 import {
   convertCurrencyAmountToCurrencyMicros,
   convertCurrencyMicrosToCurrencyAmount,
 } from 'twenty-shared/utils';
-import { FormNumberFieldInput } from '@/object-record/record-field/ui/form-types/components/FormNumberFieldInput';
-import { isNonEmptyString, isNumber } from '@sniptt/guards';
-import { type ComponentProps } from 'react';
 import { isStandaloneVariableString } from 'twenty-shared/workflow';
+import { FormNumberFieldInput } from '@/object-record/record-field/ui/form-types/components/FormNumberFieldInput';
 
 type FormCurrencyAmountFieldInputProps = Pick<
   ComponentProps<typeof FormNumberFieldInput>,

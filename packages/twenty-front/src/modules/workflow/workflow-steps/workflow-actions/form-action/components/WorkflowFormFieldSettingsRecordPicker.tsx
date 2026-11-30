@@ -1,17 +1,17 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import camelCase from 'lodash.camelcase';
+import type { SelectOption } from 'twenty-ui/primitives/input';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useFilteredObjectMetadataItems } from '@/object-metadata/hooks/useFilteredObjectMetadataItems';
 import { useObjectMetadataSelectHelpers } from '@/object-metadata/hooks/useObjectMetadataSelectHelpers';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
 import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
-import { Select } from '@/ui/input/components/Select';
 import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
+import { Select } from '@/ui/input/components/Select';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { type WorkflowFormActionField } from '@/workflow/workflow-steps/workflow-actions/form-action/types/WorkflowFormActionField';
+import type { WorkflowFormActionField } from '@/workflow/workflow-steps/workflow-actions/form-action/types/WorkflowFormActionField';
 import { getDefaultFormFieldSettings } from '@/workflow/workflow-steps/workflow-actions/form-action/utils/getDefaultFormFieldSettings';
-import { t } from '@lingui/core/macro';
-import camelCase from 'lodash.camelcase';
-import { type SelectOption } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type WorkflowFormFieldSettingsRecordPickerProps = {
   field: WorkflowFormActionField;

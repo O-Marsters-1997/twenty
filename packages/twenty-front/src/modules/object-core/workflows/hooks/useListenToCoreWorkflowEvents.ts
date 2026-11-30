@@ -2,8 +2,8 @@ import { useCallback } from 'react';
 
 import { useListenToBrowserEvent } from '@/browser-event/hooks/useListenToBrowserEvent';
 import { useListenToMetadataOperationBrowserEvent } from '@/browser-event/hooks/useListenToMetadataOperationBrowserEvent';
-import { type MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
-import { type CoreWorkflowBroadcastRecord } from '@/object-core/workflows/types/CoreWorkflowBroadcastRecord';
+import type { MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
+import type { CoreWorkflowBroadcastRecord } from '@/object-core/workflows/types/CoreWorkflowBroadcastRecord';
 import { isCoreWorkflowEventRelevant } from '@/object-core/workflows/utils/isCoreWorkflowEventRelevant';
 import { SSE_CLIENT_RECONNECTED_EVENT_NAME } from '@/sse-db-event/constants/SseClientReconnectedEventName';
 

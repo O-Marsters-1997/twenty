@@ -1,4 +1,4 @@
-import { type PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
+import type { PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
 import { getAssignAiChatMemberOptions } from '@/side-panel/pages/assign-ai-chat/utils/getAssignAiChatMemberOptions';
 
 const buildMember = (

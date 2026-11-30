@@ -1,21 +1,18 @@
 import { renderHook } from '@testing-library/react';
-import React, { type ReactNode } from 'react';
 import { createStore, Provider } from 'jotai';
-
+import React, { type ReactNode } from 'react';
+import type { ArraySortDirection } from 'twenty-shared/types';
+import { useSortedArray } from '@/ui/layout/table/hooks/useSortedArray';
+import { sortedFieldByTableFamilyState } from '@/ui/layout/table/states/sortedFieldByTableFamilyState';
 import {
-  mockedTableMetadata,
   type MockedTableType,
+  mockedTableMetadata,
   mockedTableData as tableData,
   tableDataSortedByFieldsCountInAscendingOrder,
   tableDataSortedByFieldsCountInDescendingOrder,
   tableDataSortedBylabelInAscendingOrder,
   tableDataSortedBylabelInDescendingOrder,
 } from '~/testing/mock-data/tableData';
-
-import { sortedFieldByTableFamilyState } from '@/ui/layout/table/states/sortedFieldByTableFamilyState';
-import { type ArraySortDirection } from 'twenty-shared/types';
-
-import { useSortedArray } from '@/ui/layout/table/hooks/useSortedArray';
 
 const createSortedWrapper = (
   fieldName: keyof MockedTableType,

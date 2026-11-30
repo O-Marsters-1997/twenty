@@ -1,5 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { type AiModelTier } from 'twenty-shared/ai';
+import type { AiModelTier } from 'twenty-shared/ai';
 
 export const getAiModelTierLabel = (tier: AiModelTier): string => {
   switch (tier) {

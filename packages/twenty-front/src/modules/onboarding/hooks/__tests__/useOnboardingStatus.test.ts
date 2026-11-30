@@ -1,14 +1,14 @@
 import { renderHook } from '@testing-library/react';
-import { createElement, act } from 'react';
 import { Provider as JotaiProvider } from 'jotai';
+import { act, createElement } from 'react';
 import {
   type CurrentUser,
   currentUserState,
 } from '@/auth/states/currentUserState';
 import { isCookieAuthActiveState } from '@/auth/states/isCookieAuthActiveState';
+import { useOnboardingStatus } from '@/onboarding/hooks/useOnboardingStatus';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { useOnboardingStatus } from '@/onboarding/hooks/useOnboardingStatus';
 import { OnboardingStatus } from '~/generated-metadata/graphql';
 
 const currentUser = {

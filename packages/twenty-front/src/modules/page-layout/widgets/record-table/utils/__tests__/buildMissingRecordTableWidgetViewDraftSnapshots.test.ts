@@ -1,8 +1,8 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { makeWidget } from '@/page-layout/testing/pageLayoutDraftFixtures';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { buildMissingRecordTableWidgetViewDraftSnapshots } from '@/page-layout/widgets/record-table/utils/buildMissingRecordTableWidgetViewDraftSnapshots';
 import { buildRecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/utils/buildRecordTableWidgetViewSnapshot';
 import { constructViewFromRecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/utils/constructViewFromRecordTableWidgetViewSnapshot';
-import { makeWidget } from '@/page-layout/testing/pageLayoutDraftFixtures';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
 const view = constructViewFromRecordTableWidgetViewSnapshot(

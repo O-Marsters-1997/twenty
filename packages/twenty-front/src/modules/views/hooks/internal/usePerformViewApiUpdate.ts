@@ -1,23 +1,22 @@
-import { useCallback } from 'react';
-
-import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
-import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
-import { type FlatView } from '@/metadata-store/types/FlatView';
-import { type FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
-import { computeViewGroupsReplacementForView } from '@/views/utils/computeViewGroupsReplacementForView';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { CrudOperationType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components/feedback';
+import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
+import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
+import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
+import type { FlatView } from '@/metadata-store/types/FlatView';
+import type { FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import { computeViewGroupsReplacementForView } from '@/views/utils/computeViewGroupsReplacementForView';
 import {
+  UpdateViewDocument,
   type UpdateViewMutation,
   type UpdateViewMutationVariables,
-  UpdateViewDocument,
 } from '~/generated-metadata/graphql';
 
 export const usePerformViewApiUpdate = () => {

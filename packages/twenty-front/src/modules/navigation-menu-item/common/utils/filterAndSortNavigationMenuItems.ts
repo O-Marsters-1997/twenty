@@ -1,11 +1,11 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type View } from '@/views/types/View';
 import {
   CoreObjectNameSingular,
   NavigationMenuItemType,
 } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { View } from '@/views/types/View';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 export const filterAndSortNavigationMenuItems = (
   navigationMenuItems: NavigationMenuItem[],

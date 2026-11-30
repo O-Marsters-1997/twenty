@@ -1,8 +1,8 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { hasObjectMetadataItemFieldCreatedBy } from '@/object-metadata/utils/hasObjectMetadataItemFieldCreatedBy';
 import { hasObjectMetadataItemPositionField } from '@/object-metadata/utils/hasObjectMetadataItemPositionField';
-import { type FieldActorForInputValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { FieldActorForInputValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const computeOptimisticCreateRecordBaseRecordInput = (
   objectMetadataItem: EnrichedObjectMetadataItem,

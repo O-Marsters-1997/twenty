@@ -1,5 +1,5 @@
 import { render, screen } from '@testing-library/react';
-import { Suspense, type ComponentType } from 'react';
+import { type ComponentType, Suspense } from 'react';
 import { ErrorBoundary, type FallbackProps } from 'react-error-boundary';
 
 import { lazyWithPreload } from '~/utils/lazyWithPreload';

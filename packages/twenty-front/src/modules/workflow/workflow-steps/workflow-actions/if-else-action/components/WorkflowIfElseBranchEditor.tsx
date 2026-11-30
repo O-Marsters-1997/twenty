@@ -1,17 +1,17 @@
-import { type WorkflowIfElseAction } from '@/workflow/types/Workflow';
+import { i18n, type MessageDescriptor } from '@lingui/core';
+import * as stylex from '@stylexjs/stylex';
+import type { StepFilter, StepFilterGroup } from 'twenty-shared/types';
+import { capitalize, isDefined } from 'twenty-shared/utils';
+import type { StepIfElseBranch } from 'twenty-shared/workflow';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { WorkflowIfElseAction } from '@/workflow/types/Workflow';
 import { WorkflowStepFilterAddFilterRuleSelect } from '@/workflow/workflow-steps/filters/components/WorkflowStepFilterAddFilterRuleSelect';
 import { WorkflowStepFilterColumn } from '@/workflow/workflow-steps/filters/components/WorkflowStepFilterColumn';
 import { WorkflowStepFilterGroupColumn } from '@/workflow/workflow-steps/filters/components/WorkflowStepFilterGroupColumn';
 import { useChildStepFiltersAndChildStepFilterGroups } from '@/workflow/workflow-steps/filters/hooks/useChildStepFiltersAndChildStepFilterGroups';
 import { WorkflowStepFilterContext } from '@/workflow/workflow-steps/filters/states/context/WorkflowStepFilterContext';
-import { type FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
+import type { FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
 import { isStepFilterGroupChildAStepFilterGroup } from '@/workflow/workflow-steps/filters/utils/isStepFilterGroupChildAStepFilterGroup';
-import { i18n, type MessageDescriptor } from '@lingui/core';
-import { type StepFilter, type StepFilterGroup } from 'twenty-shared/types';
-import { capitalize, isDefined } from 'twenty-shared/utils';
-import { type StepIfElseBranch } from 'twenty-shared/workflow';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   branchContainer: {

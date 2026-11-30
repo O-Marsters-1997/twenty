@@ -1,8 +1,7 @@
 import { i18n } from '@lingui/core';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type DatabaseCrudOperation } from 'twenty-shared/ai';
+import type { DatabaseCrudOperation } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 export const getObjectLabelForCrudOperation = ({
   operation,

@@ -1,5 +1,5 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type ReactNode } from 'react';
+import type { useRender } from '@base-ui/react/use-render';
+import type { ReactNode } from 'react';
 
 export type TintedIconTileProps = Omit<
   useRender.ComponentProps<'div'>,

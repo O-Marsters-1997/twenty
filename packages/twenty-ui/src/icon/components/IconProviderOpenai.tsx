@@ -1,5 +1,5 @@
 import IconOpenaiRaw from '@assets/icons/openai.svg?react';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IconProviderOpenaiProps = Pick<IconComponentProps, 'size' | 'color'>;

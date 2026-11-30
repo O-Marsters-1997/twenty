@@ -1,4 +1,4 @@
-import { type SelectOption } from 'twenty-ui/primitives/input';
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import { normalizeSearchText } from 'twenty-ui/utilities';
 
 export const filterSelectOptionsBySearch = ({

@@ -1,6 +1,6 @@
 import IllustrationIconOneToManyRaw from '@assets/icons/illustration-one-to-many.svg?react';
 import { IllustrationIconWrapper } from '@ui/icon/components/IllustrationIconWrapper';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IllustrationIconOneToManyProps = Pick<IconComponentProps, 'size'>;

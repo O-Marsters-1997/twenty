@@ -1,7 +1,7 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type ComponentPropsWithRef, type ReactNode } from 'react';
+import type { useRender } from '@base-ui/react/use-render';
+import type { ComponentPropsWithRef, ReactNode } from 'react';
 
-import { type ToastStatus } from './ToastStatus';
+import type { ToastStatus } from './ToastStatus';
 
 export type ToastProps = Omit<ComponentPropsWithRef<'div'>, 'color'> & {
   /**

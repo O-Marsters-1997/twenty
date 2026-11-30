@@ -1,6 +1,5 @@
-import { useLayoutEffect } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useLayoutEffect } from 'react';
 
 import { getDropdownSearchTarget } from './getDropdownSearchTarget';
 import { useDropdownContext } from './useDropdownContext';

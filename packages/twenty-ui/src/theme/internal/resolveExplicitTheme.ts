@@ -1,8 +1,8 @@
 import { isFunction } from '@sniptt/guards';
 
-import { type THEME_LIGHT } from '../constants/ThemeLight';
+import type { THEME_LIGHT } from '../constants/ThemeLight';
 import { themeCssVariables } from '../themeCssVariables';
-import { type ThemeType } from '../themeTypes';
+import type { ThemeType } from '../themeTypes';
 
 type StaticTheme = typeof THEME_LIGHT;
 

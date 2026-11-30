@@ -1,14 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { ComponentDecorator } from '@ui/testing';
 import { StrictMode } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
-import { ComponentDecorator } from '@ui/testing';
-
+import { DEFAULT_TIMING_DURATION } from './DefaultTimingDuration';
 import { ToasterRootReplacementExample } from './ToasterRootReplacementExample';
 import { ToasterSelfRemovingActionExample } from './ToasterSelfRemovingActionExample';
 import { ToasterTimingExample } from './ToasterTimingExample';
-import { DEFAULT_TIMING_DURATION } from './DefaultTimingDuration';
-import { type ToasterTimingExampleProps } from './ToasterTimingExampleProps';
+import type { ToasterTimingExampleProps } from './ToasterTimingExampleProps';
 
 const meta: Meta<typeof ToasterTimingExample> = {
   id: 'ui-feedback-toaster-timing',

@@ -1,7 +1,6 @@
 import { CoreObjectNameSingular } from 'twenty-shared/types';
-
-import { getParticipantMentionsFromSerializedDocument } from '@/ai/utils/getParticipantMentionsFromSerializedDocument';
 import { serializeJsonContentAsAdvancedTextEditorDocument } from '@/advanced-text-editor/utils/serializeJsonContentAsAdvancedTextEditorDocument';
+import { getParticipantMentionsFromSerializedDocument } from '@/ai/utils/getParticipantMentionsFromSerializedDocument';
 import { getMentionTagContent } from '@/mention/utils/getMentionTagContent';
 
 const JANE_ID = '20202020-463f-435b-828c-107e007a2711';

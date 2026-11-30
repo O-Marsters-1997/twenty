@@ -2,7 +2,7 @@ import { Switch as SwitchPrimitive } from '@base-ui/react/switch';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { focusStyles } from '../../../../styles/focus.stylex';
 import {
@@ -10,7 +10,7 @@ import {
   borderRadius,
   color,
 } from '../../../../theme/tokens.stylex';
-import { type SwitchRootProps } from '../types/SwitchRootProps';
+import type { SwitchRootProps } from '../types/SwitchRootProps';
 
 export const SwitchRoot = ({
   size = 'md',

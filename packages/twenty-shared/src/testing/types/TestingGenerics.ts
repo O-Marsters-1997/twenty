@@ -21,20 +21,16 @@ class TestClass {
   name!: string;
 }
 
-// oxlint-disable-next-line unused-imports/no-unused-vars
 type BasicTests = [
   Expect<Equal<string, string>>,
   Expect<Equal<number, number>>,
   Expect<Equal<{ a: string }, { a: string }>>,
-
   Expect<HasAllProperties<{ a: string; b: number }, { a: string }>>,
   Expect<HasAllProperties<{ a: string; b: number }, { a: string; b: number }>>,
   Expect<
     HasAllProperties<{ a?: string; b: number }, { a?: string; b: number }>
   >,
-
   Expect<HasAllProperties<{ a: never; b: never }, { a: never }>>,
-
   Expect<HasAllProperties<TestClass, { id: string }>>,
   Expect<HasAllProperties<{ id: string; name: string }, { id: string }>>,
 ];

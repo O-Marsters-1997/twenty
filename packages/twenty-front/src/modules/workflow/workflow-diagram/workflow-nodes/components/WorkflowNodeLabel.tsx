@@ -1,7 +1,7 @@
-import type { WorkflowRunStepStatus } from '@/workflow/types/Workflow';
-import { getWorkflowDiagramColors } from '@/workflow/workflow-diagram/utils/getWorkflowDiagramColors';
 import * as stylex from '@stylexjs/stylex';
 import { fontWeight } from 'twenty-ui/theme/tokens.stylex';
+import type { WorkflowRunStepStatus } from '@/workflow/types/Workflow';
+import { getWorkflowDiagramColors } from '@/workflow/workflow-diagram/utils/getWorkflowDiagramColors';
 
 type WorkflowNodeLabelProps = {
   runStatus?: WorkflowRunStepStatus;

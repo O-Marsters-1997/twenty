@@ -1,4 +1,4 @@
-import { type CardFooterProps } from '../src/primitives/surfaces/Card/types/CardFooterProps';
+import type { CardFooterProps } from '../src/primitives/surfaces/Card/types/CardFooterProps';
 
 export const CARD_FOOTER_PROP_DESCRIPTIONS = {
   children: 'Footer content, such as actions or supporting text.',

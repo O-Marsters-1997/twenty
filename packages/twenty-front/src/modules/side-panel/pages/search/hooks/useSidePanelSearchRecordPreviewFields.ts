@@ -1,9 +1,9 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { isActiveFieldMetadataItem } from '@/object-metadata/utils/isActiveFieldMetadataItem';
-import { useViewOrDefaultView } from '@/views/hooks/useViewOrDefaultView';
 import { useMemo } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { isActiveFieldMetadataItem } from '@/object-metadata/utils/isActiveFieldMetadataItem';
+import { useViewOrDefaultView } from '@/views/hooks/useViewOrDefaultView';
 
 // Mirrors the index view's columns so the preview matches the list view you came from
 export const useSidePanelSearchRecordPreviewFields = (

@@ -1,7 +1,7 @@
-import { type Avatar as AvatarPrimitive } from '@base-ui/react/avatar';
+import type { Avatar as AvatarPrimitive } from '@base-ui/react/avatar';
 
-import { type AvatarShape } from './AvatarShape';
-import { type AvatarSize } from './AvatarSize';
+import type { AvatarShape } from './AvatarShape';
+import type { AvatarSize } from './AvatarSize';
 
 export type AvatarRootProps = AvatarPrimitive.Root.Props & {
   name?: string;

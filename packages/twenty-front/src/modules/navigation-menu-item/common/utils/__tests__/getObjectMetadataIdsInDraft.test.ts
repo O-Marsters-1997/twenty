@@ -1,5 +1,5 @@
-import { getObjectMetadataIdsInDraft } from '@/navigation-menu-item/common/utils/getObjectMetadataIdsInDraft';
 import { NavigationMenuItemType } from 'twenty-shared/types';
+import { getObjectMetadataIdsInDraft } from '@/navigation-menu-item/common/utils/getObjectMetadataIdsInDraft';
 
 describe('getObjectMetadataIdsInDraft', () => {
   it('should collect objectMetadataId from OBJECT-type items', () => {

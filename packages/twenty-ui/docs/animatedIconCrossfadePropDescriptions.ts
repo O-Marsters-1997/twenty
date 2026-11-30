@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type AnimatedIconCrossfade } from '../src/components/layout/AnimatedIconCrossfade/AnimatedIconCrossfade';
+import type { AnimatedIconCrossfade } from '../src/components/layout/AnimatedIconCrossfade/AnimatedIconCrossfade';
 
 export const ANIMATED_ICON_CROSSFADE_PROP_DESCRIPTIONS = {
   isActive: 'Shows activeIcon when true and inactiveIcon otherwise.',

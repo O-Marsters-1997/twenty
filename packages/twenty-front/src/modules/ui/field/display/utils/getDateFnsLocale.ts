@@ -1,6 +1,6 @@
 import { isObject } from '@sniptt/guards';
-import { type Locale } from 'date-fns';
-import { type APP_LOCALES } from 'twenty-shared/translations';
+import type { Locale } from 'date-fns';
+import type { APP_LOCALES } from 'twenty-shared/translations';
 
 type AppLocale = keyof typeof APP_LOCALES;
 export const getDateFnsLocaleImport = (locale: AppLocale) => {

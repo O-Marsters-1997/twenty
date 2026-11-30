@@ -1,18 +1,17 @@
-import { useCallback } from 'react';
+import { t } from '@lingui/core/macro';
 
 import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { SidePanelPages } from 'twenty-shared/types';
-import { type IconComponent, IconArrowBackUp, IconMail } from 'twenty-ui/icon';
+import { IconArrowBackUp, type IconComponent, IconMail } from 'twenty-ui/icon';
 import { v4 } from 'uuid';
-
-import { type EmailComposerContextRecord } from '@/activities/emails/recipients/types/EmailComposerContextRecord';
+import type { EmailComposerContextRecord } from '@/activities/emails/recipients/types/EmailComposerContextRecord';
 import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 import { composeEmailConnectedAccountIdComponentState } from '@/side-panel/pages/compose-email/states/composeEmailConnectedAccountIdComponentState';
 import { composeEmailContextRecordComponentState } from '@/side-panel/pages/compose-email/states/composeEmailContextRecordComponentState';
 import { composeEmailDefaultInReplyToComponentState } from '@/side-panel/pages/compose-email/states/composeEmailDefaultInReplyToComponentState';
 import { composeEmailDefaultSubjectComponentState } from '@/side-panel/pages/compose-email/states/composeEmailDefaultSubjectComponentState';
 import { composeEmailDefaultToComponentState } from '@/side-panel/pages/compose-email/states/composeEmailDefaultToComponentState';
-import { t } from '@lingui/core/macro';
 
 type OpenComposeEmailParams = {
   threadId?: string;

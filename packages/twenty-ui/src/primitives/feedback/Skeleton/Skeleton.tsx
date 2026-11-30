@@ -1,12 +1,11 @@
 import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
-import { type CSSProperties } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { CSSProperties } from 'react';
 
 import { skeletonStyles } from './Skeleton.stylex';
-import { type SkeletonProps } from './types/SkeletonProps';
+import type { SkeletonProps } from './types/SkeletonProps';
 
 export const Skeleton = ({
   width,

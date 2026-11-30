@@ -1,5 +1,5 @@
-import { type WorkflowTriggerType } from '@/workflow/types/Workflow';
 import { themeCssVariables } from 'twenty-ui/theme';
+import type { WorkflowTriggerType } from '@/workflow/types/Workflow';
 
 export const getTriggerIconColor = (
   triggerType: WorkflowTriggerType,

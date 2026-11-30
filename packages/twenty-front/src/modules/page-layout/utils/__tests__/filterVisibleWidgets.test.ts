@@ -1,4 +1,4 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import { filterVisibleWidgets } from '@/page-layout/utils/filterVisibleWidgets';
 import {
   FieldDisplayMode,

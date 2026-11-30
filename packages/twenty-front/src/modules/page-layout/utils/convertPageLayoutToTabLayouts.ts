@@ -1,5 +1,5 @@
-import { type PageLayout } from '@/page-layout/types/PageLayout';
-import { type TabLayouts } from '@/page-layout/types/TabLayouts';
+import type { PageLayout } from '@/page-layout/types/PageLayout';
+import type { TabLayouts } from '@/page-layout/types/TabLayouts';
 import { buildTabWidgetLayouts } from '@/page-layout/utils/buildTabWidgetLayouts';
 
 export const convertPageLayoutToTabLayouts = (

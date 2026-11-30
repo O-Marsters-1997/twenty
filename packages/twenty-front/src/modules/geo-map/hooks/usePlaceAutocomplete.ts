@@ -1,13 +1,13 @@
-import { useGetPlaceApiData } from '@/geo-map/hooks/useGetPlaceApiData';
-import { type PlaceAutocompleteResult } from '@/geo-map/types/PlaceApi';
-import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
-import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
 import { isNonEmptyString } from '@sniptt/guards';
 import { atom, useAtomValue, useStore } from 'jotai';
 import { useCallback, useState } from 'react';
 import { isNonEmptyArray } from 'twenty-shared/utils';
 import { useDebouncedCallback } from 'use-debounce';
 import { v4 } from 'uuid';
+import { useGetPlaceApiData } from '@/geo-map/hooks/useGetPlaceApiData';
+import type { PlaceAutocompleteResult } from '@/geo-map/types/PlaceApi';
+import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
+import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
 
 type GetAutocompletePlaceDataParams = {
   address: string;

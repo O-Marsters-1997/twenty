@@ -1,26 +1,26 @@
-import { isAppEffectRedirectEnabledState } from '@/auth/states/isAppEffectRedirectEnabledState';
+import { useMutation } from '@apollo/client/react';
+import { Trans, useLingui } from '@lingui/react/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useCallback, useEffect, useRef } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { useToast } from 'twenty-ui/components/feedback';
+import { MainButton } from 'twenty-ui/components/input';
+import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { Logo } from '@/auth/components/Logo';
 import { SubTitle } from '@/auth/components/SubTitle';
 import { Title } from '@/auth/components/Title';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { isAppEffectRedirectEnabledState } from '@/auth/states/isAppEffectRedirectEnabledState';
 import { isCreatingWorkspaceState } from '@/auth/states/isCreatingWorkspaceState';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { OnboardingStepAnimatedItem } from '@/onboarding/components/OnboardingStepAnimatedItem';
 import { useSetNextOnboardingStatus } from '@/onboarding/hooks/useSetNextOnboardingStatus';
 import { onboardingActivationFailedState } from '@/onboarding/states/onboardingActivationFailedState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { useLoadCurrentUser } from '@/users/hooks/useLoadCurrentUser';
-import { useMutation } from '@apollo/client/react';
-import { Trans, useLingui } from '@lingui/react/macro';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useCallback, useEffect, useRef } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { useToast } from 'twenty-ui/components/feedback';
-import { MainButton } from 'twenty-ui/components/input';
 import { ActivateWorkspaceDocument } from '~/generated-metadata/graphql';
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
-import * as stylex from '@stylexjs/stylex';
-import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {
@@ -98,7 +98,6 @@ export const WorkspaceActivation = () => {
   // synchronous and survives StrictMode's double-invocation of effects, whereas
   // a state flag stays false in the second (same-closure) invocation and fires
   // a second concurrent activation that trips the server's lock.
-  // oxlint-disable-next-line twenty/no-state-useref
   const hasTriggeredRef = useRef(false);
   useEffect(() => {
     if (hasTriggeredRef.current || !isDefined(currentWorkspace)) {

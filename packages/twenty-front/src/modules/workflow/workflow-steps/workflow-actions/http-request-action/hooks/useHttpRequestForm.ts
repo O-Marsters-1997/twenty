@@ -1,11 +1,11 @@
-import { type WorkflowHttpRequestAction } from '@/workflow/types/Workflow';
-import { isMethodWithBody } from '@/workflow/workflow-steps/workflow-actions/http-request-action/utils/isMethodWithBody';
 import { useState } from 'react';
 import { useDebouncedCallback } from 'use-debounce';
-import {
-  type HttpRequestBody,
-  type HttpRequestFormData,
+import type { WorkflowHttpRequestAction } from '@/workflow/types/Workflow';
+import type {
+  HttpRequestBody,
+  HttpRequestFormData,
 } from '@/workflow/workflow-steps/workflow-actions/http-request-action/constants/HttpRequest';
+import { isMethodWithBody } from '@/workflow/workflow-steps/workflow-actions/http-request-action/utils/isMethodWithBody';
 
 export type UseHttpRequestFormParams = {
   action: WorkflowHttpRequestAction;

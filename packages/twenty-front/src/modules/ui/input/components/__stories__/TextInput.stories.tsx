@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
-
-import { TextInput } from '@/ui/input/components/TextInput';
-import { type TextInputComponentProps } from '@/ui/input/types/TextInputComponentProps';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { TextInput } from '@/ui/input/components/TextInput';
+import type { TextInputComponentProps } from '@/ui/input/types/TextInputComponentProps';
 
 type RenderProps = TextInputComponentProps;
 
@@ -15,7 +14,6 @@ const Render = (args: RenderProps) => {
     setValue(text);
   };
 
-  // oxlint-disable-next-line react/jsx-props-no-spreading
   return <TextInput {...args} value={value} onChange={handleChange} />;
 };
 

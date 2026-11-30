@@ -1,9 +1,8 @@
+import type { JSONContent } from '@tiptap/core';
+import type { ReactNode } from 'react';
 import { Column, Link, Row } from 'react-email';
-import { type JSONContent } from '@tiptap/core';
-import { type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-
 import { safeUrl } from 'src/utils/email-renderer/utils/safe-url';
+import { isDefined } from 'twenty-shared/utils';
 
 export const image = (node: JSONContent): ReactNode => {
   const { src: rawSrc, alt, align = 'left', width, href } = node?.attrs || {};

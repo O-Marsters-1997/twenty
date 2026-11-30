@@ -1,6 +1,6 @@
+import { isDefined } from 'twenty-shared/utils';
 import { isTwentyStandardApplication } from '@/applications/utils/isTwentyStandardApplication';
 import { isWorkspaceCustomApplication } from '@/applications/utils/isWorkspaceCustomApplication';
-import { isDefined } from 'twenty-shared/utils';
 
 type ApplicationLike = {
   id?: string | null;

@@ -1,10 +1,9 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
 import { agentChatThreadListState } from '@/ai/states/agentChatThreadListState';
 import { agentChatThreadRecordUpdateCountState } from '@/ai/states/agentChatThreadRecordUpdateCountState';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { useUpsertRecordsInStore } from '@/object-record/record-store/hooks/useUpsertRecordsInStore';
-import { useStore } from 'jotai';
 
 type AgentChatThreadUpdate = Partial<AgentChatThreadRecord> & {
   id: string;

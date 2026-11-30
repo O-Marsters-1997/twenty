@@ -1,7 +1,6 @@
-import { useContext } from 'react';
-
 import { Icon123 } from '@ui/icon/components/TablerIcons';
 import { IconsContext } from '@ui/icon/internal/IconsContext';
+import { useContext } from 'react';
 
 export const useIcons = () => {
   const icons = useContext(IconsContext);

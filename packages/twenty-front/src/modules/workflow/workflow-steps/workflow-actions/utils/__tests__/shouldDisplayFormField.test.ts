@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { shouldDisplayFormField } from '@/workflow/workflow-steps/workflow-actions/utils/shouldDisplayFormField';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { shouldDisplayFormField } from '@/workflow/workflow-steps/workflow-actions/utils/shouldDisplayFormField';
 
 const baseField = {
   name: 'testField',

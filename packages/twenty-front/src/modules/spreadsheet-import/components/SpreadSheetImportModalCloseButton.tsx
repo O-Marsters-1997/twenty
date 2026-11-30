@@ -1,8 +1,7 @@
 import { t } from '@lingui/core/macro';
-
-import { IconX } from 'twenty-ui/icon';
-import { IconButton } from 'twenty-ui/components/input';
 import * as stylex from '@stylexjs/stylex';
+import { IconButton } from 'twenty-ui/components/input';
+import { IconX } from 'twenty-ui/icon';
 
 type SpreadSheetImportModalCloseButtonProps = {
   onClose: () => void;

@@ -1,11 +1,10 @@
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
-import { type FormEvent } from 'react';
-
-import { TextInput } from '@/ui/input/components/TextInput';
-import { Button } from 'twenty-ui/primitives/input';
 import * as stylex from '@stylexjs/stylex';
+import type { FormEvent } from 'react';
+import { Button } from 'twenty-ui/primitives/input';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { TextInput } from '@/ui/input/components/TextInput';
 
 const styles = stylex.create({
   form: {

@@ -1,4 +1,4 @@
-import { type Role } from '~/generated-metadata/graphql';
+import type { Role } from '~/generated-metadata/graphql';
 
 export type FlatRole = Omit<
   Role,

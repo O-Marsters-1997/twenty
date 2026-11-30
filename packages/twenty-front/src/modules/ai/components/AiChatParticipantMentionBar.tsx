@@ -1,13 +1,11 @@
 import { useLingui } from '@lingui/react/macro';
-import { type Editor } from '@tiptap/react';
+import * as stylex from '@stylexjs/stylex';
+import type { Editor } from '@tiptap/react';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined, TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
 import { LightButton } from 'twenty-ui/components/input';
 import { IconUsers } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-
-import { useAiChatPendingParticipantMentions } from '@/ai/hooks/useAiChatPendingParticipantMentions';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderRadius,
@@ -15,6 +13,7 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useAiChatPendingParticipantMentions } from '@/ai/hooks/useAiChatPendingParticipantMentions';
 
 const styles = stylex.create({
   bar: {

@@ -1,15 +1,13 @@
 import { isFunction, isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { type CSSProperties } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { CSSProperties } from 'react';
 
 import { Progress } from '../Progress/Progress';
-
-import { progressRingStyles } from './ProgressRing.stylex';
 import { ProgressRingIndicator } from './internal/ProgressRingIndicator';
-import { type ProgressRingProps } from './types/ProgressRingProps';
+import { progressRingStyles } from './ProgressRing.stylex';
+import type { ProgressRingProps } from './types/ProgressRingProps';
 
 export const ProgressRing = ({
   size = 'md',

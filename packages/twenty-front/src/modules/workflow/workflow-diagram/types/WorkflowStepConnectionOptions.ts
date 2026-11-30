@@ -1,4 +1,4 @@
-import { type WorkflowActionType } from '@/workflow/types/Workflow';
+import type { WorkflowActionType } from '@/workflow/types/Workflow';
 
 type WorkflowIteratorStepConnectionOptions = {
   connectedStepType: Extract<WorkflowActionType, 'ITERATOR'>;

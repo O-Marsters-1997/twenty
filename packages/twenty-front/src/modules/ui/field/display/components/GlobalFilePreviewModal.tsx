@@ -1,16 +1,10 @@
-import { Dialog } from 'twenty-ui/primitives/surfaces';
-import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
-import { downloadFile } from '@/activities/files/utils/downloadFile';
-import { filePreviewState } from '@/ui/field/display/states/filePreviewState';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
-import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { type JSX, lazy, Suspense, useEffect } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-import { IconDownload, IconX } from 'twenty-ui/icon';
 import { IconButton } from 'twenty-ui/components/input';
-import * as stylex from '@stylexjs/stylex';
+import { IconDownload, IconX } from 'twenty-ui/icon';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
 import {
   borderColor,
   fontColor,
@@ -18,6 +12,12 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { downloadFile } from '@/activities/files/utils/downloadFile';
+import { filePreviewState } from '@/ui/field/display/states/filePreviewState';
+import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
+import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 
 const DocumentViewer = lazy(() =>
   import('@/activities/files/components/DocumentViewer').then((module) => ({

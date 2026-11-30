@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { canGroupRecordsByFieldMetadataItem } from '@/object-record/record-group/utils/canGroupRecordsByFieldMetadataItem';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { canGroupRecordsByFieldMetadataItem } from '@/object-record/record-group/utils/canGroupRecordsByFieldMetadataItem';
 
 // Select fields only: the server generates their groups and widgets lack an add-group flow.
 export const isFieldMetadataItemAvailableAsWidgetGroupByField = (

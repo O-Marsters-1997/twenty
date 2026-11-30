@@ -1,6 +1,5 @@
-/* oxlint-disable no-restricted-imports */
+export type { IconProps as TablerIconsProps } from '@tabler/icons-react';
 export {
-  IconNumber123 as Icon123,
   IconAdjustments,
   IconAlertCircle,
   IconAlertTriangle,
@@ -105,8 +104,6 @@ export {
   IconColumns,
   IconCommand,
   IconCompass,
-  IconMessageCircle,
-  IconMessageCircle as IconComment,
   IconCopy,
   IconCopyPlus,
   IconCpu,
@@ -290,6 +287,8 @@ export {
   IconMathXy,
   IconMaximize,
   IconMessage,
+  IconMessageCircle,
+  IconMessageCircle as IconComment,
   IconMessageCirclePlus,
   IconMicrophone,
   IconMinimize,
@@ -303,8 +302,9 @@ export {
   IconNoteOff,
   IconNotes,
   IconNumber,
-  IconNumber123,
   IconNumber9,
+  IconNumber123 as Icon123,
+  IconNumber123,
   IconNumbers,
   IconPaint,
   IconPaperclip,
@@ -432,9 +432,9 @@ export {
   IconUnlink,
   IconUpload,
   IconUser,
-  IconUserOff,
   IconUserCircle,
   IconUserCog,
+  IconUserOff,
   IconUserPin,
   IconUserPlus,
   IconUsers,
@@ -452,5 +452,3 @@ export {
   IconZzz,
   IconZzzOff,
 } from '@tabler/icons-react';
-
-export type { IconProps as TablerIconsProps } from '@tabler/icons-react';

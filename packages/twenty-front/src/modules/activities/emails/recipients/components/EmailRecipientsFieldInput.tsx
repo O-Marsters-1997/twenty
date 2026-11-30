@@ -1,18 +1,7 @@
-import * as stylex from '@stylexjs/stylex';
-import {
-  backgroundTransparent,
-  borderRadius,
-  color,
-  fontColor,
-  fontSize,
-  fontWeight,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
-import { type EmailRecipientSuggestion } from '@/activities/emails/recipients/types/EmailRecipientSuggestion';
-import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
 import { pointerIntersection } from '@dnd-kit/collision';
 import { useDroppable } from '@dnd-kit/react';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { atom, useStore } from 'jotai';
 import {
   type ClipboardEvent,
@@ -27,26 +16,37 @@ import {
 import { flushSync } from 'react-dom';
 import { isDefined } from 'twenty-shared/utils';
 import {
-  type AutocompleteInputProps,
   Autocomplete,
+  type AutocompleteInputProps,
 } from 'twenty-ui/primitives/input';
+import {
+  backgroundTransparent,
+  borderRadius,
+  color,
+  fontColor,
+  fontSize,
+  fontWeight,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { useDebouncedCallback } from 'use-debounce';
+import { EmailRecipientSuggestionsDropdownContent } from '@/activities/emails/recipients/components/EmailRecipientSuggestionsDropdownContent';
+import { EmailRecipientsFieldChipCell } from '@/activities/emails/recipients/components/EmailRecipientsFieldChipCell';
 
 import { EMAIL_RECIPIENT_DND_TYPE } from '@/activities/emails/recipients/constants/EmailRecipientDndType';
-import { EmailRecipientsFieldChipCell } from '@/activities/emails/recipients/components/EmailRecipientsFieldChipCell';
-import { type EmailRecipientChipDropEdge } from '@/activities/emails/recipients/types/EmailRecipientChipDropEdge';
-import { EmailRecipientSuggestionsDropdownContent } from '@/activities/emails/recipients/components/EmailRecipientSuggestionsDropdownContent';
+import { useEmailRecipientSuggestions } from '@/activities/emails/recipients/hooks/useEmailRecipientSuggestions';
 import { useEmailRecipientsField } from '@/activities/emails/recipients/hooks/useEmailRecipientsField';
 import { useEmailRecipientsResolution } from '@/activities/emails/recipients/hooks/useEmailRecipientsResolution';
-import { useEmailRecipientSuggestions } from '@/activities/emails/recipients/hooks/useEmailRecipientSuggestions';
-import { type EmailComposerContextRecord } from '@/activities/emails/recipients/types/EmailComposerContextRecord';
-import { type EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
-import { type EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
+import type { EmailComposerContextRecord } from '@/activities/emails/recipients/types/EmailComposerContextRecord';
+import type { EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
+import type { EmailRecipientChipDropEdge } from '@/activities/emails/recipients/types/EmailRecipientChipDropEdge';
+import type { EmailRecipientSuggestion } from '@/activities/emails/recipients/types/EmailRecipientSuggestion';
+import type { EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
 import { getEmailRecipientKey } from '@/activities/emails/recipients/utils/getEmailRecipientKey';
 import { isValidEmailRecipientAddress } from '@/activities/emails/recipients/utils/isValidEmailRecipientAddress';
 import { parseEmailRecipients } from '@/activities/emails/recipients/utils/parseEmailRecipients';
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
 import { AutocompleteRoot } from '@/ui/input/components/AutocompleteRoot';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
 import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
 import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
@@ -595,7 +595,6 @@ export const EmailRecipientsFieldInput = ({
     <Autocomplete.Input
       key="email-recipients-input"
       render={(inputProps) => (
-        // oxlint-disable-next-line react/jsx-props-no-spreading
         <input {...inputProps} {...stylex.props(styles.input)} />
       )}
       ref={inputRef}

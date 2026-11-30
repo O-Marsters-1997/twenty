@@ -1,5 +1,5 @@
-import { type ViewFilterOperandDeprecated } from '@/types/ViewFilterOperandDeprecated';
-import { type ViewFilterOperand } from './ViewFilterOperand';
+import type { ViewFilterOperandDeprecated } from '@/types/ViewFilterOperandDeprecated';
+import type { ViewFilterOperand } from './ViewFilterOperand';
 
 export enum StepLogicalOperator {
   AND = 'AND',

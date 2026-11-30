@@ -1,7 +1,6 @@
 import { t } from '@lingui/core/macro';
 import * as stylex from '@stylexjs/stylex';
-import { actionMarker } from './SettingsCard.stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { IconChevronRight } from 'twenty-ui/icon';
 import { Badge } from 'twenty-ui/primitives/data-display';
@@ -15,6 +14,7 @@ import {
   spacing,
   textLineHeight,
 } from 'twenty-ui/theme/tokens.stylex';
+import { actionMarker } from './SettingsCard.stylex';
 
 type SettingsCardProps = {
   description?: string;

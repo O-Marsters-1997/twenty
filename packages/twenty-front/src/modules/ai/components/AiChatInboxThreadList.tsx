@@ -1,7 +1,7 @@
-import { type MouseEvent } from 'react';
+import type { MouseEvent } from 'react';
 
 import { AiChatThreadList } from '@/ai/components/AiChatThreadList';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { useOpenRecordContextMenu } from '@/object-record/record-selection/hooks/useOpenRecordContextMenu';
 
 type AiChatInboxThreadListProps = {

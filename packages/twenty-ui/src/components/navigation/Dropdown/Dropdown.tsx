@@ -1,4 +1,4 @@
-import { type ReactElement } from 'react';
+import type { ReactElement } from 'react';
 
 import { DropdownActionItem } from './internal/DropdownActionItem';
 import { DropdownBack } from './internal/DropdownBack';
@@ -17,7 +17,7 @@ import { DropdownSubmenu } from './internal/DropdownSubmenu';
 import { DropdownSubmenuTrigger } from './internal/DropdownSubmenuTrigger';
 import { DropdownTitle } from './internal/DropdownTitle';
 import { DropdownTrigger } from './internal/DropdownTrigger';
-import { type DropdownRootProps } from './types/DropdownRootProps';
+import type { DropdownRootProps } from './types/DropdownRootProps';
 
 const DropdownRoot: (props: DropdownRootProps) => ReactElement =
   InternalDropdownRoot;

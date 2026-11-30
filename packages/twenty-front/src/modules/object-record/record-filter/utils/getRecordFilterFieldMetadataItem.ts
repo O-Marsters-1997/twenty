@@ -1,6 +1,6 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 import { isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 
 export const getRecordFilterFieldMetadataItem = ({
   recordFilter,

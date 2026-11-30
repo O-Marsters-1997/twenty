@@ -1,22 +1,21 @@
 import { useMutation } from '@apollo/client/react';
-
+import { plural, t } from '@lingui/core/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import { MessageCampaignStatus } from 'twenty-shared/types';
+import { useToast } from 'twenty-ui/components/feedback';
 import { SEND_MESSAGE_CAMPAIGN } from '@/activities/emails/graphql/mutations/sendMessageCampaign';
 import { buildExcludedRecipientReasons } from '@/activities/emails/utils/buildExcludedRecipientReasons';
 import { formatCampaignSendTime } from '@/activities/emails/utils/formatCampaignSendTime';
 import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
 import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import { useUpsertRecordsInStore } from '@/object-record/record-store/hooks/useUpsertRecordsInStore';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { plural, t } from '@lingui/core/macro';
-import { isNonEmptyString } from '@sniptt/guards';
-import { MessageCampaignStatus } from 'twenty-shared/types';
-import { useToast } from 'twenty-ui/components/feedback';
-import {
-  type SendMessageCampaignMutation,
-  type SendMessageCampaignMutationVariables,
+import type {
+  SendMessageCampaignMutation,
+  SendMessageCampaignMutationVariables,
 } from '~/generated-metadata/graphql';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
 
 type SendMessageCampaignParams = {
   campaignId: string;

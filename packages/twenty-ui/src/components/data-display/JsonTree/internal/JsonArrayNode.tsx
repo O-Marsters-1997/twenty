@@ -1,8 +1,8 @@
-import { JsonNestedNode } from '@ui/components/data-display/JsonTree/internal/JsonNestedNode';
 import { useJsonTreeContextOrThrow } from '@ui/components/data-display/JsonTree/internal/hooks/useJsonTreeContextOrThrow';
-import { type JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
+import { JsonNestedNode } from '@ui/components/data-display/JsonTree/internal/JsonNestedNode';
+import type { JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
 import { IconBrackets } from '@ui/icon';
-import { type JsonArray } from 'type-fest';
+import type { JsonArray } from 'type-fest';
 
 export const JsonArrayNode = ({
   label,

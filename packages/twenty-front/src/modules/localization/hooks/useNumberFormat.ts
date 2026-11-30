@@ -1,11 +1,11 @@
 import { useMemo } from 'react';
 
 import { workspaceMemberFormatPreferencesState } from '@/localization/states/workspaceMemberFormatPreferencesState';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import {
-  formatNumber as utilFormatNumber,
   type FormatNumberOptions,
+  formatNumber as utilFormatNumber,
 } from '@/localization/utils/formatNumber';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 export const useNumberFormat = () => {
   const workspaceMemberFormatPreferences = useAtomStateValue(

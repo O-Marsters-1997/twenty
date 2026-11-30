@@ -1,15 +1,14 @@
-import { aiChatContentContainerStyles } from '@/ai/components/StyledAiChatContentContainer';
-
+import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { AiChatErrorRenderer } from '@/ai/components/AiChatErrorRenderer';
+import { aiChatContentContainerStyles } from '@/ai/components/StyledAiChatContentContainer';
+import { agentChatDisplayedThreadState } from '@/ai/states/agentChatDisplayedThreadState';
 import { agentChatErrorFamilyState } from '@/ai/states/agentChatErrorFamilyState';
 import { agentChatHasMessageSelector } from '@/ai/states/selectors/agentChatHasMessageSelector';
 import { agentChatIsLoadingSelector } from '@/ai/states/selectors/agentChatIsLoadingSelector';
-import { agentChatDisplayedThreadState } from '@/ai/states/agentChatDisplayedThreadState';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { isDefined } from 'twenty-shared/utils';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({
   root: {

@@ -1,5 +1,5 @@
-import { TEXT_MARGIN_EXTRAS } from '@/page-layout/widgets/graph/constants/TextMarginExtras';
 import { isNonEmptyString } from '@sniptt/guards';
+import { TEXT_MARGIN_EXTRAS } from '@/page-layout/widgets/graph/constants/TextMarginExtras';
 
 export const computeLeftAxisTitleWidth = ({
   yAxisLabel,

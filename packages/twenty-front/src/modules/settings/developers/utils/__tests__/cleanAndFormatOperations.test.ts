@@ -1,4 +1,4 @@
-import { type WebhookOperationType } from '@/settings/developers/types/WebhookOperationsType';
+import type { WebhookOperationType } from '@/settings/developers/types/WebhookOperationsType';
 import { cleanAndFormatOperations } from '@/settings/developers/utils/cleanAndFormatOperations';
 
 describe('cleanAndFormatOperations', () => {

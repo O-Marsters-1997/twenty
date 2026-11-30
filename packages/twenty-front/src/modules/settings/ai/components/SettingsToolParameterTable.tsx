@@ -1,14 +1,7 @@
-import { SettingsEmptyPlaceholder } from '@/settings/components/SettingsEmptyPlaceholder';
 import { t } from '@lingui/core/macro';
-import { type ComponentType } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ComponentType } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-
-import { Table } from '@/ui/layout/table/components/Table';
-import { TableCell } from '@/ui/layout/table/components/TableCell';
-import { TableHeader } from '@/ui/layout/table/components/TableHeader';
-import { TableRow } from '@/ui/layout/table/components/TableRow';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import {
   IconInfoCircle,
   IllustrationIconArray,
@@ -20,9 +13,15 @@ import {
   IllustrationIconToggle,
 } from 'twenty-ui/icon';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
 import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { SettingsEmptyPlaceholder } from '@/settings/components/SettingsEmptyPlaceholder';
+import { Table } from '@/ui/layout/table/components/Table';
+import { TableCell } from '@/ui/layout/table/components/TableCell';
+import { TableHeader } from '@/ui/layout/table/components/TableHeader';
+import { TableRow } from '@/ui/layout/table/components/TableRow';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 
 type SchemaProperty = {
   type?: string;

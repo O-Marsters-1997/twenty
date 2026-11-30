@@ -1,4 +1,4 @@
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 
 // Threads created before last activity was tracked fall back to their last
 // change

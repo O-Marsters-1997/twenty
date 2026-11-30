@@ -1,4 +1,3 @@
-import { type SettingsRolePermissionsSettingPermission } from '@/settings/roles/role-permissions/permission-flags/types/SettingsRolePermissionsSettingPermission';
 import { t } from '@lingui/core/macro';
 import { useMemo } from 'react';
 import {
@@ -15,6 +14,7 @@ import {
   IconTable,
   IconUser,
 } from 'twenty-ui/icon';
+import type { SettingsRolePermissionsSettingPermission } from '@/settings/roles/role-permissions/permission-flags/types/SettingsRolePermissionsSettingPermission';
 import { PermissionFlagType } from '~/generated-metadata/graphql';
 
 type UseActionRolePermissionFlagConfigParams = {

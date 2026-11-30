@@ -1,7 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { focusStyles } from '../../../../styles/focus.stylex';
 import { media } from '../../../../theme/constants.stylex';
@@ -18,7 +18,7 @@ import {
   spacing,
 } from '../../../../theme/tokens.stylex';
 import { radioRootMarker } from '../Radio.stylex';
-import { type RadioProps } from '../types/RadioProps';
+import type { RadioProps } from '../types/RadioProps';
 import { RadioIndicator } from './RadioIndicator';
 import { RadioRoot } from './RadioRoot';
 

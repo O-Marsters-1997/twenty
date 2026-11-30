@@ -1,6 +1,6 @@
-import { type AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
-import { type FileCategory } from 'twenty-shared/types';
+import type { FileCategory } from 'twenty-shared/types';
 import { useTheme } from 'twenty-ui/theme';
+import type { AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
 
 export const useFileIconColors = (): Record<
   AttachmentFileCategory | FileCategory,

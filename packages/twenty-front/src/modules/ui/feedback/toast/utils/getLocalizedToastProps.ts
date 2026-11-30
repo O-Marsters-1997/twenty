@@ -1,10 +1,7 @@
-import { type I18n } from '@lingui/core';
+import type { I18n } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
 import { isString, isUndefined } from '@sniptt/guards';
-import {
-  type ToastProps,
-  type ToastStatus,
-} from 'twenty-ui/components/feedback';
+import type { ToastProps, ToastStatus } from 'twenty-ui/components/feedback';
 
 const DEFAULT_ARIA_LABEL_BY_STATUS: Record<
   ToastStatus,

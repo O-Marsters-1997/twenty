@@ -1,6 +1,9 @@
-import { objectColorsDraftState } from '@/layout-customization/states/objectColorsDraftState';
+import { atom, useAtomValue } from 'jotai';
+import { useMemo } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { useCommandMenuItemsDraftState } from '@/command-menu-item/hooks/useCommandMenuItemsDraftState';
 import { activeCustomizationPageLayoutIdsState } from '@/layout-customization/states/activeCustomizationPageLayoutIdsState';
+import { objectColorsDraftState } from '@/layout-customization/states/objectColorsDraftState';
 import { useNavigationMenuItemsDraftState } from '@/navigation-menu-item/edit/hooks/useNavigationMenuItemsDraftState';
 import { fieldsWidgetGroupsDraftComponentState } from '@/page-layout/states/fieldsWidgetGroupsDraftComponentState';
 import { fieldsWidgetGroupsPersistedComponentState } from '@/page-layout/states/fieldsWidgetGroupsPersistedComponentState';
@@ -11,9 +14,6 @@ import { pageLayoutPersistedComponentState } from '@/page-layout/states/pageLayo
 import { recordTableWidgetViewDraftComponentState } from '@/page-layout/states/recordTableWidgetViewDraftComponentState';
 import { recordTableWidgetViewPersistedComponentState } from '@/page-layout/states/recordTableWidgetViewPersistedComponentState';
 import { toDraftPageLayout } from '@/page-layout/utils/toDraftPageLayout';
-import { atom, useAtomValue } from 'jotai';
-import { useMemo } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
 
 export const useIsLayoutCustomizationDirty = () => {

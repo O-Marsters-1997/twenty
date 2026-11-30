@@ -1,17 +1,16 @@
-import { useCallback } from 'react';
 import { useStore } from 'jotai';
-
-import { useActivityTargetsForTargetableObjects } from '@/activities/hooks/useActivityTargetsForTargetableObjects';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
-import { type ActivityTarget } from '@/activities/types/ActivityTarget';
-import { getRelatedRecordFromJunction } from '@/object-record/record-field/ui/utils/junction/getRelatedRecordFromJunction';
-import {
-  type CoreObjectNameSingular,
-  type RecordGqlOperationOrderBy,
+import { useCallback } from 'react';
+import type {
+  CoreObjectNameSingular,
+  RecordGqlOperationOrderBy,
 } from 'twenty-shared/types';
-import { getRecordsFromRecordConnection } from '@/object-record/cache/utils/getRecordsFromRecordConnection';
-import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
 import { isDefined } from 'twenty-shared/utils';
+import { useActivityTargetsForTargetableObjects } from '@/activities/hooks/useActivityTargetsForTargetableObjects';
+import type { ActivityTarget } from '@/activities/types/ActivityTarget';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import { getRecordsFromRecordConnection } from '@/object-record/cache/utils/getRecordsFromRecordConnection';
+import { getRelatedRecordFromJunction } from '@/object-record/record-field/ui/utils/junction/getRelatedRecordFromJunction';
+import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
 
 export const useActivities = ({
   objectNameSingular,

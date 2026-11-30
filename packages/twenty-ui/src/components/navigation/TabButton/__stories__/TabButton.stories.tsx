@@ -1,4 +1,5 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
 import { TabButton } from '@ui/components/navigation/TabButton/TabButton';
 import {
   IconCheckbox,
@@ -15,12 +16,10 @@ import {
   A11Y_DEFER_COLOR_CONTRAST,
   AVATAR_URL_MOCK,
   CatalogDecorator,
-  ComponentDecorator,
   type CatalogStory,
+  ComponentDecorator,
 } from '@ui/testing';
-import { type ReactNode } from 'react';
-
-import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 
 import { borderColor, spacing } from '../../../../theme/tokens.stylex';
 

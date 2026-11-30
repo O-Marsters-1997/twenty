@@ -1,5 +1,5 @@
-import { type CrowdinContext } from '../types/crowdin-context.type';
-import { type CrowdinTranslation } from '../types/crowdin-translation.type';
+import type { CrowdinContext } from '../types/crowdin-context.type';
+import type { CrowdinTranslation } from '../types/crowdin-translation.type';
 import { fetchAllPages } from './fetch-all-pages.util';
 
 const MAX_STRING_IDS_PER_REQUEST = 50;

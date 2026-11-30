@@ -1,19 +1,7 @@
-import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
-import { SettingsSkeletonLoader } from '@/settings/components/SettingsSkeletonLoader';
-import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
-import { ApiKeyInput } from '@/settings/developers/components/ApiKeyInput';
-import { ApiKeyNameInput } from '@/settings/developers/components/ApiKeyNameInput';
-import { SettingsDevelopersRoleSelector } from '@/settings/developers/components/SettingsDevelopersRoleSelector';
-import { apiKeyTokenFamilyState } from '@/settings/developers/states/apiKeyTokenFamilyState';
-import { computeNewExpirationDate } from '@/settings/developers/utils/computeNewExpirationDate';
-import { formatExpiration } from '@/settings/developers/utils/formatExpiration';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { ConfirmationDialog } from '@/ui/layout/dialog/components/ConfirmationDialog';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
-import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
 import { useMutation, useQuery } from '@apollo/client/react';
 import { Trans, useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useStore } from 'jotai';
 import { useCallback, useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
@@ -24,6 +12,26 @@ import { Section } from 'twenty-ui/components/layout';
 import { IconRepeat, IconTrash } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
 import {
+  fontColor,
+  fontSize,
+  fontWeight,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
+import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
+import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
+import { SettingsSkeletonLoader } from '@/settings/components/SettingsSkeletonLoader';
+import { ApiKeyInput } from '@/settings/developers/components/ApiKeyInput';
+import { ApiKeyNameInput } from '@/settings/developers/components/ApiKeyNameInput';
+import { SettingsDevelopersRoleSelector } from '@/settings/developers/components/SettingsDevelopersRoleSelector';
+import { SETTINGS_API_WEBHOOKS_TABS } from '@/settings/developers/constants/SettingsApiWebhooksTabs';
+import { apiKeyTokenFamilyState } from '@/settings/developers/states/apiKeyTokenFamilyState';
+import { computeNewExpirationDate } from '@/settings/developers/utils/computeNewExpirationDate';
+import { formatExpiration } from '@/settings/developers/utils/formatExpiration';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { ConfirmationDialog } from '@/ui/layout/dialog/components/ConfirmationDialog';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
+import {
   AssignRoleToApiKeyDocument,
   CreateApiKeyDocument,
   GenerateApiKeyTokenDocument,
@@ -32,14 +40,6 @@ import {
   RevokeApiKeyDocument,
 } from '~/generated-metadata/graphql';
 import { useNavigateSettings } from '~/hooks/useNavigateSettings';
-import { SETTINGS_API_WEBHOOKS_TABS } from '@/settings/developers/constants/SettingsApiWebhooksTabs';
-import * as stylex from '@stylexjs/stylex';
-import {
-  fontColor,
-  fontSize,
-  fontWeight,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   info: {

@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type JSX } from 'react';
+import type { JSX } from 'react';
 
 const styles = stylex.create({
   layout: {

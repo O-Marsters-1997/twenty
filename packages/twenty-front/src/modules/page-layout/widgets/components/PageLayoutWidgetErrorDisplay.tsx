@@ -1,8 +1,8 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { PageLayoutWidgetForbiddenDisplay } from '@/page-layout/widgets/components/PageLayoutWidgetForbiddenDisplay';
 import { PageLayoutWidgetStatusDisplay } from '@/page-layout/widgets/components/PageLayoutWidgetStatusDisplay';
-import { t } from '@lingui/core/macro';
 import { isGraphqlErrorOfType } from '~/utils/is-graphql-error-of-type.util';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   forbiddenContainer: {

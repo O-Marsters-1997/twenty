@@ -1,11 +1,10 @@
+import { useLingui } from '@lingui/react/macro';
 import { formatInTimeZone } from 'date-fns-tz';
-
 import { DateFormat } from '@/localization/constants/DateFormat';
 import { DATE_TIME_SETTINGS_PREVIEW_DATE } from '@/localization/constants/DateTimeSettingsPreviewDate';
 import { detectDateFormat } from '@/localization/utils/detection/detectDateFormat';
 import { detectTimeZone } from '@/localization/utils/detection/detectTimeZone';
 import { Select } from '@/ui/input/components/Select';
-import { useLingui } from '@lingui/react/macro';
 
 type DateTimeSettingsDateFormatSelectProps = {
   value: DateFormat;

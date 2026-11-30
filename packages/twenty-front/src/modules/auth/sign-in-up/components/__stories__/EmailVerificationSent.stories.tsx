@@ -1,8 +1,7 @@
-import { StyledAuthContent } from '@/auth/components/StyledAuthContent';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { EmailVerificationSent } from '@/auth/sign-in-up/components/EmailVerificationSent';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { StyledAuthContent } from '@/auth/components/StyledAuthContent';
+import { EmailVerificationSent } from '@/auth/sign-in-up/components/EmailVerificationSent';
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
 
 const RenderWithStyledAuthContent = (

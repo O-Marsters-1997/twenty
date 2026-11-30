@@ -1,7 +1,7 @@
-import { type Editor } from '@tiptap/core';
-import { type Node } from '@tiptap/pm/model';
+import type { Editor } from '@tiptap/core';
+import type { Node } from '@tiptap/pm/model';
 
-import { type UploadedImage } from '@/advanced-text-editor/types/UploadedImage';
+import type { UploadedImage } from '@/advanced-text-editor/types/UploadedImage';
 
 type InsertUploadingImageArgs = {
   editor: Editor;

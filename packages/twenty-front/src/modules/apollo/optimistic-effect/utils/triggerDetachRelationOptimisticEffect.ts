@@ -1,13 +1,12 @@
-import { type ApolloCache, type StoreObject } from '@apollo/client';
-
+import type { ApolloCache, StoreObject } from '@apollo/client';
+import type { ObjectPermissions } from 'twenty-shared/types';
+import { capitalize, isDefined } from 'twenty-shared/utils';
 import { triggerUpdateRootQueriesOptimisticEffect } from '@/apollo/optimistic-effect/utils/triggerUpdateRootQueriesOptimisticEffect';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getRecordFromCache } from '@/object-record/cache/utils/getRecordFromCache';
 import { getRecordNodeFromRecord } from '@/object-record/cache/utils/getRecordNodeFromRecord';
 import { isObjectRecordConnectionWithRefs } from '@/object-record/cache/utils/isObjectRecordConnectionWithRefs';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type ObjectPermissions } from 'twenty-shared/types';
-import { capitalize, isDefined } from 'twenty-shared/utils';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const triggerDetachRelationOptimisticEffect = ({
   cache,

@@ -1,6 +1,7 @@
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import { type FieldInputDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { isDefined } from 'twenty-shared/utils';
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type { FieldInputDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isFieldAddress } from '@/object-record/record-field/ui/types/guards/isFieldAddress';
 import { isFieldCurrency } from '@/object-record/record-field/ui/types/guards/isFieldCurrency';
 import { isFieldCurrencyValue } from '@/object-record/record-field/ui/types/guards/isFieldCurrencyValue';
@@ -12,7 +13,6 @@ import { isFieldRawJsonValue } from '@/object-record/record-field/ui/types/guard
 import { isFieldRelation } from '@/object-record/record-field/ui/types/guards/isFieldRelation';
 import { computeEmptyDraftValue } from '@/object-record/record-field/ui/utils/computeEmptyDraftValue';
 import { isFieldValueEmpty } from '@/object-record/record-field/ui/utils/isFieldValueEmpty';
-import { isDefined } from 'twenty-shared/utils';
 import { stripSimpleQuotesFromString } from '~/utils/string/stripSimpleQuotesFromString';
 
 const PERCENTAGE_DRAFT_VALUE_PRECISION = 15;
@@ -49,7 +49,7 @@ export const computeDraftValueFromFieldValue = <FieldValue>({
   if (isFieldAddress(fieldDefinition)) {
     if (
       isFieldValueEmpty({ fieldValue, fieldDefinition }) &&
-      !!fieldDefinition?.defaultValue?.addressCountry
+      fieldDefinition?.defaultValue?.addressCountry
     ) {
       return {
         ...fieldValue,
@@ -65,7 +65,7 @@ export const computeDraftValueFromFieldValue = <FieldValue>({
   if (isFieldPhones(fieldDefinition)) {
     if (
       isFieldValueEmpty({ fieldValue, fieldDefinition }) &&
-      !!fieldDefinition?.defaultValue?.primaryPhoneCountryCode
+      fieldDefinition?.defaultValue?.primaryPhoneCountryCode
     ) {
       return {
         ...fieldValue,

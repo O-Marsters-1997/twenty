@@ -1,4 +1,4 @@
-import { type WorkflowActionType } from '@/workflow/types/Workflow';
+import type { WorkflowActionType } from '@/workflow/types/Workflow';
 
 export const UPSERT_RECORD_ACTION: {
   defaultLabel: string;

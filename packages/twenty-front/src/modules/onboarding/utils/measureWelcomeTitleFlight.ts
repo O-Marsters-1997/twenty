@@ -2,7 +2,7 @@ import { isDefined } from 'twenty-shared/utils';
 
 import { WELCOME_TITLE_HANDOFF_TARGET_ELEMENT_ID } from '@/onboarding/constants/WelcomeTitleHandoffTargetElementId';
 import { WELCOME_TITLE_SOURCE_ELEMENT_ID } from '@/onboarding/constants/WelcomeTitleSourceElementId';
-import { type WelcomeTitleFlight } from '@/onboarding/types/WelcomeTitleFlight';
+import type { WelcomeTitleFlight } from '@/onboarding/types/WelcomeTitleFlight';
 import { getWelcomeTitleFlight } from '@/onboarding/utils/getWelcomeTitleFlight';
 
 const isElementLaidOutAndVisible = (

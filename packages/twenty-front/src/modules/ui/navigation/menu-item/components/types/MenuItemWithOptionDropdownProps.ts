@@ -1,10 +1,7 @@
 import type * as stylex from '@stylexjs/stylex';
-import { type ComponentProps, type MouseEvent, type ReactNode } from 'react';
-import {
-  type Dropdown,
-  type MenuItemAccent,
-} from 'twenty-ui/components/navigation';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { ComponentProps, MouseEvent, ReactNode } from 'react';
+import type { Dropdown, MenuItemAccent } from 'twenty-ui/components/navigation';
+import type { IconComponent } from 'twenty-ui/icon';
 
 export type MenuItemWithOptionDropdownProps = {
   accent?: MenuItemAccent;

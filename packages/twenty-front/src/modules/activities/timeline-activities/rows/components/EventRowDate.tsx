@@ -1,16 +1,15 @@
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useId } from 'react';
-
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
+import { media } from 'twenty-ui/theme/constants.stylex';
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import { formatDateTimeString } from '@/object-record/record-field/ui/utils/formatDateTimeString';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import { beautifyPastDateRelativeToNow } from '~/utils/date-utils';
-import { formatDateTimeString } from '@/object-record/record-field/ui/utils/formatDateTimeString';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
 
 const styles = stylex.create({
   eventRowDate: {

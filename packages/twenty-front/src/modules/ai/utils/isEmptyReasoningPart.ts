@@ -1,4 +1,4 @@
-import { type ExtendedUIMessagePart } from 'twenty-shared/ai';
+import type { ExtendedUIMessagePart } from 'twenty-shared/ai';
 
 // Providers that keep reasoning hidden still emit a finished reasoning part, with no text to show.
 export const isEmptyReasoningPart = (part: ExtendedUIMessagePart): boolean =>

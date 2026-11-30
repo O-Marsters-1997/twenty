@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import * as React from 'react';
+import type * as React from 'react';
 
 import { getSafeUrl, isDefined } from 'twenty-shared/utils';
 import { borderColor, fontColor } from 'twenty-ui/theme/tokens.stylex';
@@ -46,6 +46,7 @@ export const ContactLink = ({
       dir="ltr"
       onClick={onClick}
       href={getSafeUrl(href)}
+      rel="noopener"
     >
       {children}
     </a>

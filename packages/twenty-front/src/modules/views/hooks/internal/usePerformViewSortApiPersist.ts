@@ -1,18 +1,17 @@
-import { useCallback } from 'react';
-
-import { type FlatViewSort } from '@/metadata-store/types/FlatViewSort';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
-import { usePerformViewEntityApiPersistOperation } from '@/views/hooks/internal/usePerformViewEntityApiPersistOperation';
 import { useMutation } from '@apollo/client/react';
+import { useCallback } from 'react';
 import { CrudOperationType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { FlatViewSort } from '@/metadata-store/types/FlatViewSort';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import { usePerformViewEntityApiPersistOperation } from '@/views/hooks/internal/usePerformViewEntityApiPersistOperation';
 import {
-  type CreateViewSortMutationVariables,
-  type DestroyViewSortMutationVariables,
-  type UpdateViewSortMutationVariables,
   CreateViewSortDocument,
+  type CreateViewSortMutationVariables,
   DestroyViewSortDocument,
+  type DestroyViewSortMutationVariables,
   UpdateViewSortDocument,
+  type UpdateViewSortMutationVariables,
 } from '~/generated-metadata/graphql';
 
 export const usePerformViewSortApiPersist = () => {

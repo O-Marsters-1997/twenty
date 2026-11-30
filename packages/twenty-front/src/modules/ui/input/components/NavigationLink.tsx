@@ -1,4 +1,4 @@
-import { type ReactElement, type ReactNode } from 'react';
+import type { ReactElement, ReactNode } from 'react';
 import { Link, type LinkProps, useHref } from 'react-router-dom';
 
 type NavigationLinkProps = Pick<LinkProps, 'to' | 'state' | 'replace'> & {

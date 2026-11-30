@@ -1,16 +1,16 @@
-import { PageLayoutTabList } from '@/page-layout/components/PageLayoutTabList';
-import { PageLayoutComponentInstanceContext } from '@/page-layout/states/contexts/PageLayoutComponentInstanceContext';
-import { pageLayoutTabSettingsOpenTabIdComponentState } from '@/page-layout/states/pageLayoutTabSettingsOpenTabIdComponentState';
-import { makeTab } from '@/page-layout/testing/pageLayoutDraftFixtures';
-import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
-import { WorkspaceSurfaceContext } from '@/ui/layout/contexts/WorkspaceSurfaceContext';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createStore, Provider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
+import { PageLayoutTabList } from '@/page-layout/components/PageLayoutTabList';
+import { PageLayoutComponentInstanceContext } from '@/page-layout/states/contexts/PageLayoutComponentInstanceContext';
+import { pageLayoutTabSettingsOpenTabIdComponentState } from '@/page-layout/states/pageLayoutTabSettingsOpenTabIdComponentState';
+import { makeTab } from '@/page-layout/testing/pageLayoutDraftFixtures';
+import { WorkspaceSurfaceContext } from '@/ui/layout/contexts/WorkspaceSurfaceContext';
+import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 const PAGE_LAYOUT_ID = 'page-layout';

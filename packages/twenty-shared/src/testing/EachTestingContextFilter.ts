@@ -1,4 +1,4 @@
-import { type EachTestingContext } from '@/testing/types/EachTestingContext';
+import type { EachTestingContext } from '@/testing/types/EachTestingContext';
 
 export const eachTestingContextFilter = <T>(
   testCases: EachTestingContext<T>[],
@@ -6,7 +6,6 @@ export const eachTestingContextFilter = <T>(
   const onlyTestsCases = testCases.filter((testCase) => testCase.only === true);
 
   if (process.env.CI && onlyTestsCases.length > 0) {
-    // oxlint-disable-next-line no-console
     console.warn(
       'Should never push tests cases with an only to true, only to use in dev env\n returning the whole test suite anyway',
     );

@@ -1,15 +1,9 @@
-import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
-import { SPREADSHEET_MAX_RECORD_IMPORT_CAPACITY } from '@/spreadsheet-import/constants/SpreadsheetMaxRecordImportCapacity';
-import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
-import { useDownloadFakeRecords } from '@/spreadsheet-import/steps/components/UploadStep/hooks/useDownloadFakeRecords';
-import { readFileAsync } from '@/spreadsheet-import/utils/readFilesAsync';
 import { Trans, useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { useDropzone } from 'react-dropzone';
 import { useToast } from 'twenty-ui/components/feedback';
 import { MainButton } from 'twenty-ui/components/input';
-import { read, type WorkBook } from 'xlsx-ugnis';
-import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
   borderRadius,
@@ -18,6 +12,12 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { read, type WorkBook } from 'xlsx-ugnis';
+import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
+import { SPREADSHEET_MAX_RECORD_IMPORT_CAPACITY } from '@/spreadsheet-import/constants/SpreadsheetMaxRecordImportCapacity';
+import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
+import { useDownloadFakeRecords } from '@/spreadsheet-import/steps/components/UploadStep/hooks/useDownloadFakeRecords';
+import { readFileAsync } from '@/spreadsheet-import/utils/readFilesAsync';
 
 type DropZoneProps = {
   onContinue: (data: WorkBook, file: File) => void;
@@ -79,16 +79,9 @@ export const DropZone = ({ onContinue, isLoading }: DropZoneProps) => {
   );
 
   return (
-    <div
-      // oxlint-disable-next-line react/jsx-props-no-spreading
-      {...getRootProps()}
-      {...stylex.props(styles.container)}
-    >
+    <div {...getRootProps()} {...stylex.props(styles.container)}>
       {isDragActive && <div {...stylex.props(styles.overlay)} />}
-      <input
-        // oxlint-disable-next-line react/jsx-props-no-spreading
-        {...getInputProps()}
-      />
+      <input {...getInputProps()} />
       {isDragActive ? (
         <span {...stylex.props(styles.text)}>
           <Trans>Drop file here...</Trans>

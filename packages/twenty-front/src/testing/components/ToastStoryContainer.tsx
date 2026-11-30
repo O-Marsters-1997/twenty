@@ -1,5 +1,5 @@
+import { type ReactNode, useState } from 'react';
 import { AppToaster } from '@/ui/feedback/toast/components/AppToaster';
-import { useState, type ReactNode } from 'react';
 import '~/third-party-styles/toast-story-container.css';
 
 type ToastStoryContainerProps = {

@@ -1,26 +1,26 @@
-import { Dropdown, useDropdownPage } from 'twenty-ui/components/navigation';
-import { FOLDER_ICON_DEFAULT } from '@/navigation-menu-item/common/constants/FolderIconDefault';
-import { DEFAULT_NAVIGATION_MENU_ITEM_COLOR_FOLDER } from '@/navigation-menu-item/common/constants/NavigationMenuItemDefaultColorFolder';
 import { useLingui } from '@lingui/react/macro';
 import { NavigationMenuItemType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import { Dropdown, useDropdownPage } from 'twenty-ui/components/navigation';
 import {
-  IconChevronUp,
   IconChevronDown,
-  IconHierarchy2,
-  useIcons,
+  IconChevronUp,
   IconFolderSymlink,
-  IconRowInsertTop,
+  IconHierarchy2,
   IconRowInsertBottom,
+  IconRowInsertTop,
   IconTrash,
+  useIcons,
 } from 'twenty-ui/icon';
-import { ColoredIcon } from '@/ui/icon/components/ColoredIcon';
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
-import { useNavigationMenuItemMoveRemove } from '@/navigation-menu-item/edit/hooks/useNavigationMenuItemMoveRemove';
-import { type NavigationMenuItemSection } from '@/navigation-menu-item/common/types/NavigationMenuItemSection';
-import { type NavigationMenuItemAddTarget } from '@/navigation-menu-item/edit/types/NavigationMenuItemAddTarget';
+import { FOLDER_ICON_DEFAULT } from '@/navigation-menu-item/common/constants/FolderIconDefault';
+import { DEFAULT_NAVIGATION_MENU_ITEM_COLOR_FOLDER } from '@/navigation-menu-item/common/constants/NavigationMenuItemDefaultColorFolder';
+import type { NavigationMenuItemSection } from '@/navigation-menu-item/common/types/NavigationMenuItemSection';
 import { NavigationMenuItemSelectableItem } from '@/navigation-menu-item/edit/components/NavigationMenuItemSelectableItem';
-import { type NavigationMenuItemOption } from '@/navigation-menu-item/edit/types/NavigationMenuItemOption';
+import { useNavigationMenuItemMoveRemove } from '@/navigation-menu-item/edit/hooks/useNavigationMenuItemMoveRemove';
+import type { NavigationMenuItemAddTarget } from '@/navigation-menu-item/edit/types/NavigationMenuItemAddTarget';
+import type { NavigationMenuItemOption } from '@/navigation-menu-item/edit/types/NavigationMenuItemOption';
+import { ColoredIcon } from '@/ui/icon/components/ColoredIcon';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 type NavigationMenuItemActionsProps = {
   item: NavigationMenuItem;

@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useStore } from 'jotai';
 import { Suspense, useEffect, useState } from 'react';
 import { expect, waitFor, within } from 'storybook/test';

@@ -1,5 +1,7 @@
+import { isNonEmptyArray } from '@sniptt/guards';
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 import { releaseRemovedRoutedFlowStateScopes } from '@/side-panel/routing/utils/releaseRemovedRoutedFlowStateScopes';
 import { hasUserSelectedSidePanelListItemState } from '@/side-panel/states/hasUserSelectedSidePanelListItemState';
@@ -8,9 +10,6 @@ import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavi
 import { sidePanelSubPageStackComponentState } from '@/side-panel/states/sidePanelSubPageStackComponentState';
 import { getShowPageTabListComponentId } from '@/ui/layout/show-page/utils/getShowPageTabListComponentId';
 import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
-import { isNonEmptyArray } from '@sniptt/guards';
-import { useStore } from 'jotai';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useSidePanelHistory = () => {
   const store = useStore();

@@ -1,8 +1,8 @@
-import { SettingsDatePickerInput } from '@/settings/components/SettingsDatePickerInput';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import { expect, userEvent, within } from 'storybook/test';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { SettingsDatePickerInput } from '@/settings/components/SettingsDatePickerInput';
 
 // Midday UTC so the rendered date stays on 15 Jan 2023 across timezones
 const INITIAL_DATE = new Date('2023-01-15T12:00:00Z');

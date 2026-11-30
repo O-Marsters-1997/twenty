@@ -1,8 +1,8 @@
-import { type ReactNode } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { type IconComponent, IconX } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
 import {
   accent,
   background,

@@ -1,8 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
-
+import { isDefined } from 'twenty-shared/utils';
 import { IconAlertTriangle, IconInfoCircle } from 'twenty-ui/icon';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { isDefined } from 'twenty-shared/utils';
 import {
   accent,
   borderRadius,
@@ -12,7 +11,7 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { type SidePanelInformationBannerProps } from './types/SidePanelInformationBannerProps';
+import type { SidePanelInformationBannerProps } from './types/SidePanelInformationBannerProps';
 
 const styles = stylex.create({
   banner: {

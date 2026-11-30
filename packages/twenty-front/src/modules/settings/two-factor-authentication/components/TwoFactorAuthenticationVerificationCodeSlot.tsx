@@ -1,5 +1,5 @@
-import { type SlotProps } from 'input-otp';
 import * as stylex from '@stylexjs/stylex';
+import type { SlotProps } from 'input-otp';
 import {
   backgroundTransparent,
   borderColor,

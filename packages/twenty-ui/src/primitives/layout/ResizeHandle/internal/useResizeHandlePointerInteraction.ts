@@ -1,13 +1,12 @@
 import { clamp } from '@base-ui/utils/clamp';
 import { useStableCallback } from '@base-ui/utils/useStableCallback';
 import { isFunction } from '@sniptt/guards';
+import { isDefined } from '@ui/utilities/utils/isDefined';
 import { type MouseEvent, type PointerEvent, useEffect, useRef } from 'react';
 
-import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { ResizeHandleProps } from '../types/ResizeHandleProps';
 
-import { type ResizeHandleProps } from '../types/ResizeHandleProps';
-
-import { type ResizeGesture } from './ResizeGesture';
+import type { ResizeGesture } from './ResizeGesture';
 
 type UseResizeHandlePointerInteractionArgs = Required<
   Pick<ResizeHandleProps, 'axis' | 'value' | 'min' | 'max' | 'disabled'>

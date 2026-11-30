@@ -1,17 +1,7 @@
-import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
+import * as stylex from '@stylexjs/stylex';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
-import { FieldDisplay } from '@/object-record/record-field/ui/components/FieldDisplay';
-import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
-import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
-import { SettingsDataModelSetFieldValueEffect } from '@/settings/data-model/fields/preview/components/SettingsDataModelSetFieldValueEffect';
-import { useFieldPreviewValue } from '@/settings/data-model/fields/preview/hooks/useFieldPreviewValue';
 import { useIcons } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import { v4 } from 'uuid';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -19,6 +9,16 @@ import {
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { v4 } from 'uuid';
+import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
+import { FieldDisplay } from '@/object-record/record-field/ui/components/FieldDisplay';
+import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
+import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
+import { SettingsDataModelSetFieldValueEffect } from '@/settings/data-model/fields/preview/components/SettingsDataModelSetFieldValueEffect';
+import { useFieldPreviewValue } from '@/settings/data-model/fields/preview/hooks/useFieldPreviewValue';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 type SettingsDataModelRelationFieldPreviewProps = {
   fieldMetadataItem: Pick<

@@ -1,8 +1,8 @@
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
-import { NavigationMenuItemType } from 'twenty-shared/types';
-import { useObjectRecordSearchRecords } from '@/object-record/hooks/useObjectRecordSearchRecords';
 import { act, renderHook } from '@testing-library/react';
+import { NavigationMenuItemType } from 'twenty-shared/types';
 import { useNavigationMenuItemSearchRecords } from '@/navigation-menu-item/edit/hooks/useNavigationMenuItemSearchRecords';
+import { useObjectRecordSearchRecords } from '@/object-record/hooks/useObjectRecordSearchRecords';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 jest.mock('@/side-panel/hooks/useSearchableObjectNameSingulars', () => ({
   useSearchableObjectNameSingulars: () => ['person'],

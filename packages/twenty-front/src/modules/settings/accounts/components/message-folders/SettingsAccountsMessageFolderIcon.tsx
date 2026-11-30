@@ -1,4 +1,3 @@
-import { type MessageFolder } from '@/accounts/types/MessageFolder';
 import {
   IconFolder,
   IconFolderRoot,
@@ -6,6 +5,8 @@ import {
   IconSend,
 } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
+import type { MessageFolder } from '@/accounts/types/MessageFolder';
+
 type SettingsAccountsMessageFolderIconProps = {
   folder: MessageFolder;
   isChildFolder?: boolean;

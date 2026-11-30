@@ -1,17 +1,16 @@
 import { isFunction } from '@sniptt/guards';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '@ui/primitives/input/Button/Button';
+import { Field } from '@ui/primitives/input/Field/Field';
+import { RadioGroup } from '@ui/primitives/input/RadioGroup/RadioGroup';
+import type { RadioGroupProps } from '@ui/primitives/input/RadioGroup/types/RadioGroupProps';
+import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
+import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
 import { useRef, useState } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-import { Field } from '@ui/primitives/input/Field/Field';
-import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
-import { RadioGroup } from '@ui/primitives/input/RadioGroup/RadioGroup';
-import { type RadioGroupProps } from '@ui/primitives/input/RadioGroup/types/RadioGroupProps';
-import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
-
 import { Radio } from '../Radio';
-import { type RadioProps } from '../types/RadioProps';
+import type { RadioProps } from '../types/RadioProps';
 
 const RadioExample = ({
   variant,

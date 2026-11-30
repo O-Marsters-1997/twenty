@@ -1,8 +1,8 @@
-import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
-import { type ActiveSidePanelPage } from '@/side-panel/types/SidePanelPage';
-import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
 import { SidePanelPages } from 'twenty-shared/types';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
+import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
+import type { ActiveSidePanelPage } from '@/side-panel/types/SidePanelPage';
+import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
 
 type SidePanelPageInfo = {
   page: ActiveSidePanelPage;

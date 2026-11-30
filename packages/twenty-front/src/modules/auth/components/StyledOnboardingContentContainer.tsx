@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 import { onboardingLayout } from '../../onboarding/constants/onboardingLayout.stylex';

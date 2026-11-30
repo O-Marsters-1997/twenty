@@ -1,7 +1,7 @@
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
-import { type GraphColor } from '@/page-layout/widgets/graph/types/GraphColor';
-import { getSelectOptionColorForValue } from '@/page-layout/widgets/graph/utils/getSelectOptionColorForValue';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
+import type { GraphColor } from '@/page-layout/widgets/graph/types/GraphColor';
+import { getSelectOptionColorForValue } from '@/page-layout/widgets/graph/utils/getSelectOptionColorForValue';
 
 type DetermineChartItemColorParams = {
   configurationColor: GraphColor | null | undefined;

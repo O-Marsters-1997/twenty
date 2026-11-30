@@ -1,5 +1,5 @@
-import { type ObjectRecordOperationUpdateInput } from '@/object-record/types/ObjectRecordOperationUpdateInput';
-import { type ObjectRecord } from 'twenty-shared/types';
+import type { ObjectRecord } from 'twenty-shared/types';
+import type { ObjectRecordOperationUpdateInput } from '@/object-record/types/ObjectRecordOperationUpdateInput';
 
 export type ObjectRecordOperation =
   | {

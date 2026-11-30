@@ -1,7 +1,6 @@
 import { isNumber } from '@sniptt/guards';
-import { type CSSProperties } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { CSSProperties } from 'react';
 
 export const formatInlineBlockSize = (
   blockSize: CSSProperties['blockSize'],

@@ -1,14 +1,13 @@
+import { useMutation } from '@apollo/client/react';
+import { useLingui } from '@lingui/react/macro';
 import { useCallback } from 'react';
-
+import { useToast } from 'twenty-ui/components/feedback';
 import { currentUserState } from '@/auth/states/currentUserState';
 import { workspacePublicDataState } from '@/auth/states/workspacePublicDataState';
 import { useReadCaptchaToken } from '@/captcha/hooks/useReadCaptchaToken';
 import { useCaptcha } from '@/client-config/hooks/useCaptcha';
 import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useMutation } from '@apollo/client/react';
-import { useLingui } from '@lingui/react/macro';
-import { useToast } from 'twenty-ui/components/feedback';
 import { EmailPasswordResetLinkDocument } from '~/generated-metadata/graphql';
 
 export const useHandleResetPassword = () => {

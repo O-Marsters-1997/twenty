@@ -1,3 +1,9 @@
+import { isObject, isString } from '@sniptt/guards';
+import { useContext } from 'react';
+import { CoreObjectNameSingular, FieldMetadataType } from 'twenty-shared/types';
+import { isDefined, type RelativeDateFilter } from 'twenty-shared/utils';
+import { parseBooleanFromStringValue } from 'twenty-shared/workflow';
+import type { JsonValue } from 'type-fest';
 import { fieldMetadataItemByIdSelector } from '@/object-metadata/states/fieldMetadataItemByIdSelector';
 import { formatFieldMetadataItemAsFieldDefinition } from '@/object-metadata/utils/formatFieldMetadataItemAsFieldDefinition';
 import { AdvancedFilterSidePanelValueFormCompositeFieldInput } from '@/object-record/advanced-filter/side-panel/components/AdvancedFilterSidePanelValueFormCompositeFieldInput';
@@ -14,25 +20,19 @@ import { FormMultiSelectFieldInput } from '@/object-record/record-field/ui/form-
 import { FormRelativeDatePicker } from '@/object-record/record-field/ui/form-types/components/FormRelativeDatePicker';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
 import { FormWorkspaceMemberFilterValueInput } from '@/object-record/record-field/ui/form-types/components/FormWorkspaceMemberFilterValueInput';
-import {
-  type FieldMetadata,
-  type FieldMultiSelectMetadata,
-  type FieldSelectMetadata,
+import type {
+  FieldMetadata,
+  FieldMultiSelectMetadata,
+  FieldSelectMetadata,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isFieldRelationManyToOne } from '@/object-record/record-field/ui/types/guards/isFieldRelationManyToOne';
 import { currentRecordFiltersComponentState } from '@/object-record/record-filter/states/currentRecordFiltersComponentState';
 import { RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
 import { useAtomComponentSelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorValue';
-import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
+import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
 import { stringifyRelativeDateFilter } from '@/views/view-filter-value/utils/stringifyRelativeDateFilter';
 import { WORKFLOW_TIMEZONE } from '@/workflow/constants/WorkflowTimeZone';
-import { isObject, isString } from '@sniptt/guards';
-import { useContext } from 'react';
-import { CoreObjectNameSingular, FieldMetadataType } from 'twenty-shared/types';
-import { isDefined, type RelativeDateFilter } from 'twenty-shared/utils';
-import { parseBooleanFromStringValue } from 'twenty-shared/workflow';
-import { type JsonValue } from 'type-fest';
 
 export const AdvancedFilterSidePanelValueFormInput = ({
   recordFilterId,

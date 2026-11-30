@@ -1,5 +1,5 @@
-import { getStepFilterVariableSelectionSettings } from '@/workflow/workflow-steps/filters/utils/getStepFilterVariableSelectionSettings';
 import { FieldMetadataType, ViewFilterOperand } from 'twenty-shared/types';
+import { getStepFilterVariableSelectionSettings } from '@/workflow/workflow-steps/filters/utils/getStepFilterVariableSelectionSettings';
 
 describe('getStepFilterVariableSelectionSettings', () => {
   it('uses the variable type and resets to its default operand', () => {

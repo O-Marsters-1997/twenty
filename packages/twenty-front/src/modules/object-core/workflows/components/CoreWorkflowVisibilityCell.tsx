@@ -1,9 +1,8 @@
 import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
 import { Tag } from 'twenty-ui/primitives/data-display';
-
-import { type WorkflowVisibility } from '~/generated/graphql';
 import { CORE_WORKFLOW_VISIBILITY_OPTIONS } from '@/object-core/workflows/constants/CoreWorkflowVisibilityOptions';
+import type { WorkflowVisibility } from '~/generated/graphql';
 
 type CoreWorkflowVisibilityCellProps = {
   visibility: WorkflowVisibility;

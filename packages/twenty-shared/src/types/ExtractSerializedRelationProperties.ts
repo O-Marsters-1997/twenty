@@ -1,4 +1,4 @@
-import { type IsSerializedRelation } from '@/types/IsSerializedRelation';
+import type { IsSerializedRelation } from '@/types/IsSerializedRelation';
 
 export type ExtractSerializedRelationProperties<T> = T extends unknown
   ? T extends object

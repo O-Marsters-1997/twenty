@@ -1,15 +1,15 @@
-import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
-import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
-import { type RecordTitleCellContainerType } from '@/object-record/record-title-cell/types/RecordTitleCellContainerType';
-import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
+import * as stylex from '@stylexjs/stylex';
 import { useContext } from 'react';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderRadius,
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
+import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
+import type { RecordTitleCellContainerType } from '@/object-record/record-title-cell/types/RecordTitleCellContainerType';
+import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
 
 const styles = stylex.create({
   div: {

@@ -1,10 +1,10 @@
+import * as stylex from '@stylexjs/stylex';
+import { forwardRef } from 'react';
+import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { zIndex } from '@/ui/layout/constants/layout.stylex';
 import { PageHeader } from '@/ui/layout/page/components/PageHeader';
 import { Breadcrumb } from '@/ui/navigation/bread-crumb/components/Breadcrumb';
-import { type BreadcrumbProps } from '@/ui/navigation/bread-crumb/types/BreadcrumbProps';
-import { forwardRef } from 'react';
-import * as stylex from '@stylexjs/stylex';
-import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { BreadcrumbProps } from '@/ui/navigation/bread-crumb/types/BreadcrumbProps';
 
 const styles = stylex.create({
   overlay: {

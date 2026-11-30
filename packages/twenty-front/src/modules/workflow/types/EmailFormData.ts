@@ -1,6 +1,6 @@
-import {
-  type EmailRecipients,
-  type WorkflowEmailFiles,
+import type {
+  EmailRecipients,
+  WorkflowEmailFiles,
 } from 'twenty-shared/workflow';
 
 export type EmailFormData = {

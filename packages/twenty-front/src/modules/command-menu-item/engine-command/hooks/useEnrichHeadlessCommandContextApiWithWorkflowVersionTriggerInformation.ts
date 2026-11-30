@@ -1,16 +1,16 @@
+import { useCallback } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+
+import type {
+  HeadlessCommandContextApi,
+  HeadlessEngineCommandContextApi,
+} from '@/command-menu-item/engine-command/types/HeadlessCommandContextApi';
+import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import {
   GetCoreWorkflowVersionDocument,
   GetCoreWorkflowVersionLegacyMappingDocument,
 } from '~/generated/graphql';
-import { useCallback } from 'react';
-
-import {
-  type HeadlessCommandContextApi,
-  type HeadlessEngineCommandContextApi,
-} from '@/command-menu-item/engine-command/types/HeadlessCommandContextApi';
-import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
-import { isDefined } from 'twenty-shared/utils';
-import { type CommandMenuItemAvailabilityType } from '~/generated-metadata/graphql';
+import type { CommandMenuItemAvailabilityType } from '~/generated-metadata/graphql';
 
 type EnrichParams = {
   headlessEngineCommandContextApi: HeadlessEngineCommandContextApi;

@@ -1,14 +1,13 @@
 import { useMergedRefs } from '@base-ui/utils/useMergedRefs';
 import { isFunction } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { useRef, useState } from 'react';
-
 import { Popover } from '@ui/primitives/surfaces/Popover/Popover';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useRef, useState } from 'react';
 
 import { dropdownStyles } from '../Dropdown.stylex';
-import { type DropdownContentProps } from '../types/DropdownContentProps';
+import type { DropdownContentProps } from '../types/DropdownContentProps';
 import { DropdownPageFocusEffect } from './DropdownPageFocusEffect';
 import { DropdownSearchTargetEffect } from './DropdownSearchTargetEffect';
 import { getDropdownFocusTarget } from './getDropdownFocusTarget';

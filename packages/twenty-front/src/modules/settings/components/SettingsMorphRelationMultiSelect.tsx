@@ -1,24 +1,10 @@
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 import { plural, t } from '@lingui/core/macro';
-import { useRef, useState } from 'react';
-
-import { useFilteredObjectMetadataItems } from '@/object-metadata/hooks/useFilteredObjectMetadataItems';
-import { useObjectMetadataSelectHelpers } from '@/object-metadata/hooks/useObjectMetadataSelectHelpers';
-import { isAdvancedRelationTargetObjectMetadata } from '@/object-metadata/utils/isAdvancedRelationTargetObjectMetadata';
-import { isObjectMetadataEligibleAsRelationTarget } from '@/object-metadata/utils/isObjectMetadataEligibleAsRelationTarget';
-import { MultiSelectControl } from '@/ui/input/components/MultiSelectControl';
-import { getSelectDropdownInitialFocus } from '@/ui/input/components/internal/select/utils/getSelectDropdownInitialFocus';
-import { isFocusMovingWithinSelect } from '@/ui/input/components/internal/select/utils/isFocusMovingWithinSelect';
-import { type SelectCallToActionButton } from '@/ui/input/types/SelectCallToActionButton';
-import { type SelectSizeVariant } from '@/ui/input/types/SelectSizeVariant';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
 import { isNonEmptyArray, isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useRef, useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { IconBox } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
 import {
   color,
   fontColor,
@@ -27,6 +13,19 @@ import {
   spacing,
   textLineHeight,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useFilteredObjectMetadataItems } from '@/object-metadata/hooks/useFilteredObjectMetadataItems';
+import { useObjectMetadataSelectHelpers } from '@/object-metadata/hooks/useObjectMetadataSelectHelpers';
+import { isAdvancedRelationTargetObjectMetadata } from '@/object-metadata/utils/isAdvancedRelationTargetObjectMetadata';
+import { isObjectMetadataEligibleAsRelationTarget } from '@/object-metadata/utils/isObjectMetadataEligibleAsRelationTarget';
+import { getSelectDropdownInitialFocus } from '@/ui/input/components/internal/select/utils/getSelectDropdownInitialFocus';
+import { isFocusMovingWithinSelect } from '@/ui/input/components/internal/select/utils/isFocusMovingWithinSelect';
+import { MultiSelectControl } from '@/ui/input/components/MultiSelectControl';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
+import type { SelectCallToActionButton } from '@/ui/input/types/SelectCallToActionButton';
+import type { SelectSizeVariant } from '@/ui/input/types/SelectSizeVariant';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
 
 type SettingsMorphRelationMultiSelectProps = {
   xstyle?: stylex.StyleXStyles;

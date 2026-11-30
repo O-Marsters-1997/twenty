@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { type FieldSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const selectFieldValueSchema = (
   options?: string[],

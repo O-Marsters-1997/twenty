@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { fontColor } from 'twenty-ui/theme/tokens.stylex';
-import { type ReactNode } from 'react';
 
 const styles = stylex.create({
   subTitle: {

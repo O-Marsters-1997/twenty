@@ -1,12 +1,11 @@
 import { useCallback } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { v4 } from 'uuid';
-
 import { sidePanelSubPageStackComponentState } from '@/side-panel/states/sidePanelSubPageStackComponentState';
-import { type SidePanelSubPageEntry } from '@/side-panel/types/SidePanelSubPageEntry';
-import { type SidePanelSubPages } from '@/side-panel/types/SidePanelSubPages';
+import type { SidePanelSubPageEntry } from '@/side-panel/types/SidePanelSubPageEntry';
+import type { SidePanelSubPages } from '@/side-panel/types/SidePanelSubPages';
 import { getSidePanelSubPageTitle } from '@/side-panel/utils/getSidePanelSubPageTitle';
 import { useAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentState';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useSidePanelSubPageHistory = () => {
   const [sidePanelSubPageStack, setSidePanelSubPageStack] =

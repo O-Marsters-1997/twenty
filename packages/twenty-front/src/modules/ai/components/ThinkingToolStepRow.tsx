@@ -1,6 +1,7 @@
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
-import { getToolName, type DynamicToolUIPart, type ToolUIPart } from 'ai';
+import * as stylex from '@stylexjs/stylex';
+import { type DynamicToolUIPart, getToolName, type ToolUIPart } from 'ai';
 import { useState } from 'react';
 import { isDefined, isNonEmptyArray, isPlainObject } from 'twenty-shared/utils';
 import { JsonTree } from 'twenty-ui/components/data-display';
@@ -8,22 +9,6 @@ import { IconChevronRight } from 'twenty-ui/icon';
 import { Collapsible } from 'twenty-ui/primitives/layout';
 import { Tabs } from 'twenty-ui/primitives/navigation';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { type JsonValue } from 'type-fest';
-
-import { ShimmeringText } from '@/ai/components/ShimmeringText';
-import { ToolRecordsWidget } from '@/ai/components/ToolRecordsWidget';
-import { useToolDisplayContext } from '@/ai/hooks/useToolDisplayContext';
-import { getToolIcon } from '@/ai/utils/getToolIcon';
-import { getToolRecordOutput } from '@/ai/utils/getToolRecordOutput';
-import { getToolDisplayMessage } from '@/ai/utils/tool-display/getToolDisplayMessage';
-import { unwrapToolInput } from '@/ai/utils/tool-display/unwrapToolInput';
-import { TabList } from '@/ui/layout/tab-list/components/TabList';
-import { TabListRoot } from '@/ui/layout/tab-list/components/TabListRoot';
-import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
 import {
   animationDuration,
   background,
@@ -38,6 +23,20 @@ import {
   spacing,
   textLineHeight,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { JsonValue } from 'type-fest';
+import { ShimmeringText } from '@/ai/components/ShimmeringText';
+import { ToolRecordsWidget } from '@/ai/components/ToolRecordsWidget';
+import { useToolDisplayContext } from '@/ai/hooks/useToolDisplayContext';
+import { getToolIcon } from '@/ai/utils/getToolIcon';
+import { getToolRecordOutput } from '@/ai/utils/getToolRecordOutput';
+import { getToolDisplayMessage } from '@/ai/utils/tool-display/getToolDisplayMessage';
+import { unwrapToolInput } from '@/ai/utils/tool-display/unwrapToolInput';
+import { TabList } from '@/ui/layout/tab-list/components/TabList';
+import { TabListRoot } from '@/ui/layout/tab-list/components/TabListRoot';
+import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
+import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
+import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
 import '~/third-party-styles/ai-chat-content.css';
 
 const styles = stylex.create({

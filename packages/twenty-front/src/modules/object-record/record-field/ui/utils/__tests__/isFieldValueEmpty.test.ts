@@ -8,11 +8,10 @@ import {
   richTextFieldDefinition,
   selectFieldDefinition,
 } from '@/object-record/record-field/ui/__mocks__/fieldDefinitions';
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import { type FieldCurrencyMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type { FieldCurrencyMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isFieldValueEmpty } from '@/object-record/record-field/ui/utils/isFieldValueEmpty';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 describe('isFieldValueEmpty', () => {
   it('should return correct value for boolean field', () => {

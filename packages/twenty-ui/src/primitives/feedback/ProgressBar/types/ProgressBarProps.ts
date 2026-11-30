@@ -1,4 +1,4 @@
-import { type ProgressRootProps } from '../../Progress/types/ProgressRootProps';
+import type { ProgressRootProps } from '../../Progress/types/ProgressRootProps';
 
 export type ProgressBarProps = ProgressRootProps & {
   size?: 'sm' | 'md';

@@ -1,8 +1,8 @@
-import { isNonEmptyArray, isString } from '@sniptt/guards';
-import { build, type Plugin } from 'esbuild';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isNonEmptyArray, isString } from '@sniptt/guards';
+import { build, type Plugin } from 'esbuild';
 import ts from 'typescript';
 
 import packageJson from '../package.json';

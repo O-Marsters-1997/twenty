@@ -1,6 +1,6 @@
 import { t } from '@lingui/core/macro';
 
-import { type CampaignDeliveryTiming } from '@/side-panel/pages/send-campaign/types/CampaignDeliveryTiming';
+import type { CampaignDeliveryTiming } from '@/side-panel/pages/send-campaign/types/CampaignDeliveryTiming';
 
 export const buildCampaignSendButtonTitle = ({
   deliveryTiming,

@@ -1,8 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
 import { useEffect, useState } from 'react';
-
-import { BooleanDisplay } from '@/ui/field/display/components/BooleanDisplay';
 import { fontColor } from 'twenty-ui/theme/tokens.stylex';
+import { BooleanDisplay } from '@/ui/field/display/components/BooleanDisplay';
 
 const styles = stylex.create({
   container: {

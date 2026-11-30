@@ -1,15 +1,14 @@
-import { type BackgroundMockCompany } from '@/sign-in-background-mock/constants/BackgroundMockCompanies';
-import { BACKGROUND_MOCK_COLUMN_WIDTHS } from '@/sign-in-background-mock/constants/BackgroundMockColumnWidths';
-import { BACKGROUND_MOCK_TABLE_DIMENSIONS } from '@/sign-in-background-mock/constants/BackgroundMockTableDimensions';
-import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
+import * as stylex from '@stylexjs/stylex';
+import { getLogoUrlFromDomainName } from 'twenty-shared/utils';
+import { IconLink } from 'twenty-ui/icon';
 import { Avatar, Chip } from 'twenty-ui/primitives/data-display';
 import { Checkbox } from 'twenty-ui/primitives/input';
-import { IconLink } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-
-import { getLogoUrlFromDomainName } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
 import { borderColor, fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { BACKGROUND_MOCK_COLUMN_WIDTHS } from '@/sign-in-background-mock/constants/BackgroundMockColumnWidths';
+import type { BackgroundMockCompany } from '@/sign-in-background-mock/constants/BackgroundMockCompanies';
+import { BACKGROUND_MOCK_TABLE_DIMENSIONS } from '@/sign-in-background-mock/constants/BackgroundMockTableDimensions';
+import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 const styles = stylex.create({
   truncated: {

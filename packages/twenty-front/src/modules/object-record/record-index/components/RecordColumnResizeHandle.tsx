@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type PointerEvent as ReactPointerEvent } from 'react';
+import type { PointerEvent as ReactPointerEvent } from 'react';
 import { color } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

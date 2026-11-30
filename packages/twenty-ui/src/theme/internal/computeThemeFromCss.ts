@@ -1,7 +1,7 @@
 import { isNonEmptyString, isObject, isString } from '@sniptt/guards';
 
 import { themeCssVariables } from '../themeCssVariables';
-import { type ThemeType } from '../themeTypes';
+import type { ThemeType } from '../themeTypes';
 
 const resolveTokenValue = ({
   cssVariableReference,

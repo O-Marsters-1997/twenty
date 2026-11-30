@@ -1,6 +1,6 @@
-import { type WritableAtom } from 'jotai';
+import type { WritableAtom } from 'jotai';
 
-import { type ComponentStateKey } from '@/ui/utilities/state/component-state/types/ComponentStateKey';
+import type { ComponentStateKey } from '@/ui/utilities/state/component-state/types/ComponentStateKey';
 
 type JotaiWritableAtom<ValueType> = WritableAtom<
   ValueType,

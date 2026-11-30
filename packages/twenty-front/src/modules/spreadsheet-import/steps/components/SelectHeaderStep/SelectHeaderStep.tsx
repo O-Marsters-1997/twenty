@@ -1,18 +1,16 @@
-import { Dialog } from 'twenty-ui/primitives/surfaces';
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useCallback, useState } from 'react';
-
+import { Dialog } from 'twenty-ui/primitives/surfaces';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { Heading } from '@/spreadsheet-import/components/Heading';
 import { StepNavigationButton } from '@/spreadsheet-import/components/StepNavigationButton';
-import { type ImportedRow } from '@/spreadsheet-import/types';
-
 import { useComputeColumnSuggestionsAndAutoMatch } from '@/spreadsheet-import/hooks/useComputeColumnSuggestionsAndAutoMatch';
 import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
-import { type SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
+import type { SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
 import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
-import { useLingui } from '@lingui/react/macro';
+import type { ImportedRow } from '@/spreadsheet-import/types';
 import { SelectHeaderTable } from './components/SelectHeaderTable';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type SelectHeaderStepProps = {
   importedRows: ImportedRow[];

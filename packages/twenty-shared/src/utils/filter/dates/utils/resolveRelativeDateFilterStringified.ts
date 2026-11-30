@@ -1,8 +1,8 @@
+import { isNonEmptyString } from '@sniptt/guards';
+import { Temporal } from 'temporal-polyfill';
 import { relativeDateFilterStringifiedSchema } from '@/utils/filter/dates/utils/relativeDateFilterStringifiedSchema';
 import { resolveRelativeDateFilter } from '@/utils/filter/dates/utils/resolveRelativeDateFilter';
-import { isNonEmptyString } from '@sniptt/guards';
 import { isDefined } from '@/utils/validation/isDefined';
-import { Temporal } from 'temporal-polyfill';
 
 export const resolveRelativeDateFilterStringified = (
   relativeDateFilterStringified?: string | null,

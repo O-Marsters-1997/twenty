@@ -1,5 +1,5 @@
-import { type GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
-import { type GraphColorScheme } from '@/page-layout/widgets/graph/types/GraphColorScheme';
+import type { GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
+import type { GraphColorScheme } from '@/page-layout/widgets/graph/types/GraphColorScheme';
 import { getColorSchemeByIndex } from '@/page-layout/widgets/graph/utils/getColorSchemeByIndex';
 
 const createMockColorScheme = (name: string): GraphColorScheme => ({

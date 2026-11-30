@@ -1,10 +1,6 @@
+import type { OrderBy, RecordGqlOperationOrderBy } from 'twenty-shared/types';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
-
 import { getOrderByFieldForObjectMetadataItem } from '@/object-metadata/utils/getObjectOrderByField';
-import {
-  type OrderBy,
-  type RecordGqlOperationOrderBy,
-} from 'twenty-shared/types';
 
 export const useGetObjectOrderByField = ({
   objectNameSingular,

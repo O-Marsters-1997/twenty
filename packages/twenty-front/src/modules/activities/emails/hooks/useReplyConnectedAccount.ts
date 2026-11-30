@@ -1,5 +1,5 @@
 import { useQuery } from '@apollo/client/react';
-import { type ConnectedAccountProvider } from 'twenty-shared/types';
+import type { ConnectedAccountProvider } from 'twenty-shared/types';
 
 import {
   MyConnectedAccountsDocument,

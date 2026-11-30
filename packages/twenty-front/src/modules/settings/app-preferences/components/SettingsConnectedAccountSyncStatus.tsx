@@ -1,9 +1,9 @@
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
-import { SyncStatus } from '@/settings/accounts/constants/SyncStatus';
-import { computeSyncStatus } from '@/settings/accounts/utils/computeSyncStatus';
 import { useLingui } from '@lingui/react/macro';
 import { isDefined } from 'twenty-shared/utils';
 import { Status } from 'twenty-ui/primitives/data-display';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
+import { SyncStatus } from '@/settings/accounts/constants/SyncStatus';
+import { computeSyncStatus } from '@/settings/accounts/utils/computeSyncStatus';
 
 type SettingsConnectedAccountSyncStatusProps = {
   account: Pick<

@@ -1,25 +1,24 @@
 import { useLingui } from '@lingui/react/macro';
-
-import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
+import * as stylex from '@stylexjs/stylex';
+import { FeatureFlagKey, SettingsPath } from 'twenty-shared/types';
+import { getSettingsPath } from 'twenty-shared/utils';
+import { Section } from 'twenty-ui/components/layout';
+import { IconMailX } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
+import { SettingsCard } from '@/settings/components/SettingsCard';
 import { SettingsDiscoveryHeroCard } from '@/settings/components/SettingsDiscoveryHeroCard';
+import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
 import { ClickTrackingSwitch } from '@/settings/workspace/components/ClickTrackingSwitch';
 import { OpenTrackingSwitch } from '@/settings/workspace/components/OpenTrackingSwitch';
 import { SettingsWorkspaceBlocklistSection } from '@/settings/workspace/components/SettingsWorkspaceBlocklistSection';
 import { SettingsWorkspaceEmailGroupSection } from '@/settings/workspace/components/SettingsWorkspaceEmailGroupSection';
 import { SettingsWorkspaceEmailSyncSection } from '@/settings/workspace/components/SettingsWorkspaceEmailSyncSection';
-import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
 import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
-import { FeatureFlagKey, SettingsPath } from 'twenty-shared/types';
-import { getSettingsPath } from 'twenty-shared/utils';
-import { Section } from 'twenty-ui/components/layout';
-import { IconMailX } from 'twenty-ui/icon';
+import { useNavigateSettings } from '~/hooks/useNavigateSettings';
 import coverDark from '~/pages/settings/communications/assets/cover-dark.png';
 import coverLight from '~/pages/settings/communications/assets/cover-light.png';
-import { SettingsCard } from '@/settings/components/SettingsCard';
-import { useTheme } from 'twenty-ui/theme';
-import { useNavigateSettings } from '~/hooks/useNavigateSettings';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   cardsColumn: {

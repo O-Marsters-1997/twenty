@@ -1,6 +1,6 @@
-import { type WorkflowStep } from '@/workflow/types/Workflow';
-import { isLastStepOfLoop } from '@/workflow/workflow-diagram/utils/isLastStepOfLoop';
 import { isDefined } from 'twenty-shared/utils';
+import type { WorkflowStep } from '@/workflow/types/Workflow';
+import { isLastStepOfLoop } from '@/workflow/workflow-diagram/utils/isLastStepOfLoop';
 
 export const getEdgePathStrategy = ({
   step,

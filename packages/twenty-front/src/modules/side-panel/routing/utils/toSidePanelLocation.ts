@@ -1,7 +1,7 @@
 import { parsePath } from 'react-router-dom';
 import { v4 } from 'uuid';
 
-import { type SidePanelRoutedLocation } from '@/side-panel/states/sidePanelNavigationStackState';
+import type { SidePanelRoutedLocation } from '@/side-panel/states/sidePanelNavigationStackState';
 
 export const toSidePanelLocation = (
   path: string,

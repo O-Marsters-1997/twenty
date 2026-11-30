@@ -1,12 +1,12 @@
-import { EditLinkDropdownForm } from '@/advanced-text-editor/components/EditLinkDropdownForm';
-import { type EditLinkEditor } from '@/advanced-text-editor/types/EditLinkEditor';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { IconLink, IconPencil } from 'twenty-ui/icon';
+import { EditLinkDropdownForm } from '@/advanced-text-editor/components/EditLinkDropdownForm';
+import type { EditLinkEditor } from '@/advanced-text-editor/types/EditLinkEditor';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 
 type EditLinkDropdownProps = {
   dropdownId: string;

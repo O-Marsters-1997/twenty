@@ -1,7 +1,7 @@
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { findTargetFieldInfo } from '@/object-record/record-field/ui/utils/junction/findTargetFieldInfo';
 import { isDefined } from 'twenty-shared/utils';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { findTargetFieldInfo } from '@/object-record/record-field/ui/utils/junction/findTargetFieldInfo';
 
 export const getActivityTargetsFilter = ({
   targetableObjects,

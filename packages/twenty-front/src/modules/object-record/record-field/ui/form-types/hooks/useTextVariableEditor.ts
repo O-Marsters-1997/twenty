@@ -1,5 +1,3 @@
-import { getInitialEditorContent } from '@/advanced-text-editor/utils/getInitialEditorContent';
-import { WorkflowVariableTag } from '@/workflow/workflow-variables/extensions/WorkflowVariableTag';
 import Document from '@tiptap/extension-document';
 import HardBreak from '@tiptap/extension-hard-break';
 import Paragraph from '@tiptap/extension-paragraph';
@@ -7,11 +5,12 @@ import Text from '@tiptap/extension-text';
 import { Placeholder } from '@tiptap/extensions/placeholder';
 import { UndoRedo } from '@tiptap/extensions/undo-redo';
 import { Slice } from '@tiptap/pm/model';
-
 import { type Editor, useEditor } from '@tiptap/react';
 import { useEffect } from 'react';
 import { isDefined, parseJson } from 'twenty-shared/utils';
-import { type JsonValue } from 'type-fest';
+import type { JsonValue } from 'type-fest';
+import { getInitialEditorContent } from '@/advanced-text-editor/utils/getInitialEditorContent';
+import { WorkflowVariableTag } from '@/workflow/workflow-variables/extensions/WorkflowVariableTag';
 
 type UseTextVariableEditorProps = {
   placeholder: string | undefined;

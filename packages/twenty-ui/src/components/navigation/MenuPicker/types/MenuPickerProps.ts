@@ -1,6 +1,6 @@
-import { type StyleXStyles } from '@stylexjs/stylex';
+import type { StyleXStyles } from '@stylexjs/stylex';
 
-import { type IconComponent } from '@ui/icon';
+import type { IconComponent } from '@ui/icon';
 
 export type MenuPickerProps = {
   id: string;

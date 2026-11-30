@@ -1,5 +1,5 @@
-import { IconArrowsDiagonal, IconUserCircle } from 'twenty-ui/icon';
 import * as stylex from '@stylexjs/stylex';
+import { IconArrowsDiagonal, IconUserCircle } from 'twenty-ui/icon';
 import {
   accent,
   background,

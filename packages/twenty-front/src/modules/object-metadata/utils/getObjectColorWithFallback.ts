@@ -1,9 +1,8 @@
 import { isNonEmptyString } from '@sniptt/guards';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-import { type ThemeColor, MAIN_COLOR_NAMES } from 'twenty-ui/theme';
+import { MAIN_COLOR_NAMES, type ThemeColor } from 'twenty-ui/theme';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 const SYSTEM_OBJECT_COLOR: ThemeColor = 'gray';
 

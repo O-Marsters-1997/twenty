@@ -1,9 +1,8 @@
 import { isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { useState } from 'react';
-
 import { IconPhotoUp } from '@ui/icon';
 import { useTheme } from '@ui/theme';
+import { useState } from 'react';
 
 import { media } from '../../../../theme/constants.stylex';
 import { fontColor } from '../../../../theme/tokens.stylex';

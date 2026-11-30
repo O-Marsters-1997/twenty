@@ -1,23 +1,22 @@
-import { type ReactNode } from 'react';
-
-import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { getObjectColorWithFallback } from '@/object-metadata/utils/getObjectColorWithFallback';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { getIconTileColorShades } from 'twenty-ui/components/data-display';
 import {
+  type IconComponent,
   IconEdit,
   IconPlus,
   IconSearch,
   IconTool,
   IconTrash,
   useIcons,
-  type IconComponent,
 } from 'twenty-ui/icon';
 import { Avatar } from 'twenty-ui/primitives/data-display';
 import { useTheme } from 'twenty-ui/theme';
-import { type SettingsAgentToolApplication } from '~/pages/settings/ai/types/SettingsAgentToolApplication';
-import * as stylex from '@stylexjs/stylex';
 import { borderRadius, grayScale } from 'twenty-ui/theme/tokens.stylex';
+import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
+import { getObjectColorWithFallback } from '@/object-metadata/utils/getObjectColorWithFallback';
+import type { SettingsAgentToolApplication } from '~/pages/settings/ai/types/SettingsAgentToolApplication';
 
 type SettingsToolIconProps = {
   icon?: string | null;

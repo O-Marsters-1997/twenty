@@ -1,24 +1,23 @@
 import { z } from 'zod';
 
 import { isDefined } from '@/utils/validation/isDefined';
-
-import { workflowHttpRequestActionSettingsSchema } from '@/workflow/schemas/http-request-action-settings-schema';
-import { workflowClassifyActionSettingsSchema } from '@/workflow/schemas/classify-action-settings-schema';
-import { workflowIteratorActionSettingsSchema } from '@/workflow/schemas/iterator-action-settings-schema';
-import { workflowDelayActionSettingsSchema } from '@/workflow/schemas/workflow-delay-action-settings-schema';
-import { workflowWaitForEventActionSettingsSchema } from '@/workflow/schemas/wait-for-event-action-settings-schema';
-import { workflowEmptyActionSettingsSchema } from '@/workflow/schemas/empty-action-settings-schema';
 import { baseWorkflowActionSettingsSchema } from '@/workflow/schemas/base-workflow-action-settings-schema';
+import { workflowClassifyActionSettingsSchema } from '@/workflow/schemas/classify-action-settings-schema';
 import { workflowCreateRecordActionSettingsSchema } from '@/workflow/schemas/create-record-action-settings-schema';
-import { workflowUpdateRecordActionSettingsSchema } from '@/workflow/schemas/update-record-action-settings-schema';
-import { workflowUpsertRecordActionSettingsSchema } from '@/workflow/schemas/upsert-record-action-settings-schema';
 import { workflowDeleteRecordActionSettingsSchema } from '@/workflow/schemas/delete-record-action-settings-schema';
+import { workflowEmptyActionSettingsSchema } from '@/workflow/schemas/empty-action-settings-schema';
+import { workflowFilterActionSettingsSchema } from '@/workflow/schemas/filter-action-settings-schema';
 import { workflowFindRecordsActionSettingsSchema } from '@/workflow/schemas/find-records-action-settings-schema';
 import { workflowFormActionSettingsSchema } from '@/workflow/schemas/form-action-settings-schema';
-import { workflowFilterActionSettingsSchema } from '@/workflow/schemas/filter-action-settings-schema';
+import { workflowHttpRequestActionSettingsSchema } from '@/workflow/schemas/http-request-action-settings-schema';
 import { workflowIfElseActionSettingsSchema } from '@/workflow/schemas/if-else-action-settings-schema';
-import { stepFilterSchema } from '@/workflow/schemas/step-filter-schema';
+import { workflowIteratorActionSettingsSchema } from '@/workflow/schemas/iterator-action-settings-schema';
 import { workflowPickRecordStrategySchema } from '@/workflow/schemas/pick-record-action-settings-schema';
+import { stepFilterSchema } from '@/workflow/schemas/step-filter-schema';
+import { workflowUpdateRecordActionSettingsSchema } from '@/workflow/schemas/update-record-action-settings-schema';
+import { workflowUpsertRecordActionSettingsSchema } from '@/workflow/schemas/upsert-record-action-settings-schema';
+import { workflowWaitForEventActionSettingsSchema } from '@/workflow/schemas/wait-for-event-action-settings-schema';
+import { workflowDelayActionSettingsSchema } from '@/workflow/schemas/workflow-delay-action-settings-schema';
 
 const baseStepShape = {
   universalIdentifier: z.uuid(),

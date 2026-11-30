@@ -6,12 +6,12 @@
     min-height: 400px;
   }
 
-  [data-block-editor][data-compact='true'] .editor {
+  [data-block-editor][data-compact="true"] .editor {
     min-height: 120px;
     padding: var(--t-spacing-1) var(--t-spacing-2);
   }
 
-  [data-block-editor] .editor [class^='_inlineContent']:before {
+  [data-block-editor] .editor [class^="_inlineContent"]:before {
     color: var(--t-font-color-tertiary);
     font-style: normal !important;
   }
@@ -34,7 +34,7 @@
   }
 
   [data-block-editor]
-    .bn-block-content[data-content-type='checkListItem']
+    .bn-block-content[data-content-type="checkListItem"]
     > div
     > div {
     align-items: center;
@@ -112,7 +112,7 @@
     width: 16px;
   }
 
-  [data-block-editor] .bn-mantine .bn-side-menu > [draggable='true'] {
+  [data-block-editor] .bn-mantine .bn-side-menu > [draggable="true"] {
     margin-bottom: 5px;
   }
 

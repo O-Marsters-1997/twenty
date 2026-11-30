@@ -1,5 +1,5 @@
-import { type GraphWidgetFieldSelection } from '@/page-layout/types/GraphWidgetFieldSelection';
-import { type GraphColor } from '@/page-layout/widgets/graph/types/GraphColor';
+import type { GraphWidgetFieldSelection } from '@/page-layout/types/GraphWidgetFieldSelection';
+import type { GraphColor } from '@/page-layout/widgets/graph/types/GraphColor';
 import {
   AggregateOperations,
   AxisNameDisplay,

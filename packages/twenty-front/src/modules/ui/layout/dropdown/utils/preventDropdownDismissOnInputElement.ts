@@ -1,4 +1,4 @@
-import { type DropdownDismissEvent } from 'twenty-ui/components/navigation';
+import type { DropdownDismissEvent } from 'twenty-ui/components/navigation';
 
 export const preventDropdownDismissOnInputElement = (
   event: DropdownDismissEvent,

@@ -1,23 +1,21 @@
-import { useCallback } from 'react';
-import { useStore } from 'jotai';
 import { isNonEmptyArray } from '@sniptt/guards';
-
-import { type ActivityForEditor } from '@/activities/types/ActivityForEditor';
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
+import type { CoreObjectNameSingular } from 'twenty-shared/types';
+import { capitalize } from 'twenty-shared/utils';
+import { createOneActivityOperationSignatureFactory } from '@/activities/graphql/operation-signatures/factories/createOneActivityOperationSignatureFactory';
+import type { ActivityForEditor } from '@/activities/types/ActivityForEditor';
+import type { ActivityTarget } from '@/activities/types/ActivityTarget';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { type CoreObjectNameSingular } from 'twenty-shared/types';
 import { getRecordConnectionFromRecords } from '@/object-record/cache/utils/getRecordConnectionFromRecords';
 import { modifyRecordFromCache } from '@/object-record/cache/utils/modifyRecordFromCache';
 import { useCreateManyRecords } from '@/object-record/hooks/useCreateManyRecords';
 import { useCreateOneRecord } from '@/object-record/hooks/useCreateOneRecord';
-import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
-
-import { createOneActivityOperationSignatureFactory } from '@/activities/graphql/operation-signatures/factories/createOneActivityOperationSignatureFactory';
 import { useObjectMorphJunctionConfigOrThrow } from '@/object-record/record-field/ui/hooks/useObjectMorphJunctionConfigOrThrow';
 import { getJunctionRecordsFromRecord } from '@/object-record/record-field/ui/utils/junction/getJunctionRecordsFromRecord';
-import { type ActivityTarget } from '@/activities/types/ActivityTarget';
-import { capitalize } from 'twenty-shared/utils';
+import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
 
 export const useCreateActivityInDB = ({
   activityObjectNameSingular,

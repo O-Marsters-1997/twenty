@@ -3,8 +3,8 @@ import { isNonEmptyString } from '@sniptt/guards';
 import { isDefined } from 'twenty-shared/utils';
 
 import { currentWorkspaceMembersState } from '@/auth/states/currentWorkspaceMembersState';
-import { type LogConsoleMember } from '@/log-console/types/LogConsoleMember';
-import { type FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { LogConsoleMember } from '@/log-console/types/LogConsoleMember';
+import type { FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 type UseLogConsoleMemberArgs = {

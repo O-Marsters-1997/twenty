@@ -1,3 +1,8 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import { useToast } from 'twenty-ui/components/feedback';
+import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { contextStoreNumberOfSelectedRecordsComponentState } from '@/context-store/states/contextStoreNumberOfSelectedRecordsComponentState';
 import { UpdateMultipleRecordsFooter } from '@/object-record/record-update-multiple/components/UpdateMultipleRecordsFooter';
 import { UpdateMultipleRecordsForm } from '@/object-record/record-update-multiple/components/UpdateMultipleRecordsForm';
@@ -8,11 +13,6 @@ import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { ShowPageContainer } from '@/ui/layout/page/components/ShowPageContainer';
 import { SidePanelProvider } from '@/ui/layout/side-panel/contexts/SidePanelContext';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { useLingui } from '@lingui/react/macro';
-import { useState } from 'react';
-import { useToast } from 'twenty-ui/components/feedback';
-import * as stylex from '@stylexjs/stylex';
-import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const UPDATE_MULTIPLE_RECORDS_CONFIRMATION_MODAL_ID =
   'update-multiple-records-confirmation';

@@ -1,4 +1,4 @@
-import { type Collapsible as CollapsiblePrimitive } from '@base-ui/react/collapsible';
+import type { Collapsible as CollapsiblePrimitive } from '@base-ui/react/collapsible';
 
 export type CollapsibleRootChangeEventReason =
   CollapsiblePrimitive.Root.ChangeEventReason;

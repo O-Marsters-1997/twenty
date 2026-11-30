@@ -1,7 +1,6 @@
-import { area, curveMonotoneX, type CurveFactory } from 'd3-shape';
+import type { ComputedSeries, LineSeries } from '@nivo/line';
+import { area, type CurveFactory, curveMonotoneX } from 'd3-shape';
 import { isDefined } from 'twenty-shared/utils';
-
-import { type ComputedSeries, type LineSeries } from '@nivo/line';
 
 type ComputeLineAreaPathParams = {
   currentSeries: ComputedSeries<LineSeries>;

@@ -1,17 +1,16 @@
 /* @license Enterprise */
 
 import { useLingui } from '@lingui/react/macro';
+import { useContext } from 'react';
+import { CoreObjectNameSingular, FieldMetadataType } from 'twenty-shared/types';
 import {
   getFilterTypeFromFieldType,
   isNonEmptyArray,
 } from 'twenty-shared/utils';
 import { Dropdown, useDropdownPage } from 'twenty-ui/components/navigation';
 import { useIcons } from 'twenty-ui/icon';
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
-
-import { CoreObjectNameSingular, FieldMetadataType } from 'twenty-shared/types';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { useAdvancedFilterFieldSelectDropdown } from '@/object-record/advanced-filter/hooks/useAdvancedFilterFieldSelectDropdown';
 import { useApplyAdvancedFilterSourceField } from '@/object-record/advanced-filter/hooks/useApplyAdvancedFilterSourceField';
 import { usePushFocusForLeafFieldValuePicker } from '@/object-record/advanced-filter/hooks/usePushFocusForLeafFieldValuePicker';
@@ -20,7 +19,7 @@ import { isCompositeFilterableFieldType } from '@/object-record/object-filter-dr
 import { useFilterableFieldMetadataItems } from '@/object-record/record-filter/hooks/useFilterableFieldMetadataItems';
 import { RECORD_LEVEL_PERMISSION_PREDICATE_FIELD_TYPES } from '@/settings/roles/role-permissions/object-level-permissions/record-level-permissions/constants/RecordLevelPermissionPredicateFieldTypes';
 import { getComparableWorkspaceMemberRelationFields } from '@/settings/roles/role-permissions/object-level-permissions/record-level-permissions/utils/getComparableWorkspaceMemberRelationFields';
-import { useContext } from 'react';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 
 type SettingsRolePermissionsObjectLevelRecordLevelPermissionFieldSelectFieldMenuProps =
   {

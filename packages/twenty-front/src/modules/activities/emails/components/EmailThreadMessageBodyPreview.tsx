@@ -1,5 +1,5 @@
-import React from 'react';
 import * as stylex from '@stylexjs/stylex';
+import React from 'react';
 import { fontColor, fontSize } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

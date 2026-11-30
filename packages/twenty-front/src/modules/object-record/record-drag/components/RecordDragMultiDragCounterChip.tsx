@@ -1,7 +1,7 @@
+import * as stylex from '@stylexjs/stylex';
+import { Badge } from 'twenty-ui/primitives/data-display';
 import { draggedRecordIdsComponentState } from '@/object-record/record-drag/states/draggedRecordIdsComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { Badge } from 'twenty-ui/primitives/data-display';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   badgeContainer: {

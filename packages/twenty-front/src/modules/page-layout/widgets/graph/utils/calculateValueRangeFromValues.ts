@@ -1,4 +1,4 @@
-import { type ChartValueRange } from '@/page-layout/widgets/graph/types/ChartValueRange';
+import type { ChartValueRange } from '@/page-layout/widgets/graph/types/ChartValueRange';
 
 export const calculateValueRangeFromValues = (
   values: number[],

@@ -1,5 +1,5 @@
-import { type WorkflowActionType } from '@/workflow/types/Workflow';
-import { type WorkflowDiagramStepNodeData } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
+import type { WorkflowActionType } from '@/workflow/types/Workflow';
+import type { WorkflowDiagramStepNodeData } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 
 export const isNodeTitleHighlighted = ({
   nodeType,

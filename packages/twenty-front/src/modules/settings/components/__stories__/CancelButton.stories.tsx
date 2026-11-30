@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import { CancelButton } from '@/settings/components/SaveAndCancelButtons/CancelButton';
 

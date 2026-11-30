@@ -1,7 +1,7 @@
 import { Button } from '@ui/primitives/input/Button/Button';
 
 import { bannerActionStyles } from '../Banner.stylex';
-import { type BannerActionProps } from '../types/BannerActionProps';
+import type { BannerActionProps } from '../types/BannerActionProps';
 
 export const BannerAction = ({ xstyle, ...props }: BannerActionProps) => {
   return (

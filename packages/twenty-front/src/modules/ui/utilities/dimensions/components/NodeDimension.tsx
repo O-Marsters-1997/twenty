@@ -1,5 +1,5 @@
-import { NodeDimensionEffect } from '@/ui/utilities/dimensions/components/NodeDimensionEffect';
 import { type ReactNode, useRef } from 'react';
+import { NodeDimensionEffect } from '@/ui/utilities/dimensions/components/NodeDimensionEffect';
 
 type NodeDimensionProps = {
   children: ReactNode;

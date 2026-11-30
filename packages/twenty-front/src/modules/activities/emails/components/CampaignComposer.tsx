@@ -1,11 +1,10 @@
-import { type Editor } from '@tiptap/core';
+import * as stylex from '@stylexjs/stylex';
+import type { Editor } from '@tiptap/core';
 import { useState } from 'react';
-
 import { CampaignBodyField } from '@/activities/emails/components/CampaignBodyField';
 import { CampaignDetailsFields } from '@/activities/emails/components/CampaignDetailsFields';
 import { useCampaignCanvasWidth } from '@/activities/emails/hooks/useCampaignCanvasWidth';
-import { type MessageCampaign } from '@/activities/emails/types/MessageCampaign';
-import * as stylex from '@stylexjs/stylex';
+import type { MessageCampaign } from '@/activities/emails/types/MessageCampaign';
 
 const styles = stylex.create({
   container: {

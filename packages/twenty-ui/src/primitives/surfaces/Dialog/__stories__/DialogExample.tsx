@@ -2,7 +2,7 @@ import { Button } from '@ui/primitives/input/Button/Button';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import { Dialog } from '../Dialog';
-import { type DialogExampleProps } from './DialogExampleProps';
+import type { DialogExampleProps } from './DialogExampleProps';
 
 export const DialogExample = ({
   size,

@@ -1,6 +1,6 @@
-import { normalizeGroupByDimensionValue } from '@/apollo/optimistic-effect/group-by/utils/normalizeGroupByDimensionValue';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
 import { isDefined } from 'twenty-shared/utils';
+import { normalizeGroupByDimensionValue } from '@/apollo/optimistic-effect/group-by/utils/normalizeGroupByDimensionValue';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
 
 export const doesRecordBelongToGroup = (
   record: RecordGqlNode,
@@ -26,7 +26,7 @@ export const doesRecordBelongToGroup = (
         continue;
       }
 
-      let recordValue = record[fieldName];
+      const recordValue = record[fieldName];
 
       if (!isDefined(recordValue)) {
         return false;

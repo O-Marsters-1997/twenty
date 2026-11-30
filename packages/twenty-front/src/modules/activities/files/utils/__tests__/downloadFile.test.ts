@@ -1,5 +1,5 @@
-import { downloadFile } from '@/activities/files/utils/downloadFile';
 import { saveAs } from 'file-saver';
+import { downloadFile } from '@/activities/files/utils/downloadFile';
 
 jest.mock('file-saver', () => ({
   saveAs: jest.fn(),

@@ -1,15 +1,15 @@
+import * as stylex from '@stylexjs/stylex';
+import type { JSX } from 'react';
+import { AppPath } from 'twenty-shared/types';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { AnimatedEaseIn } from '@/auth/components/internal/AnimatedEaseIn/AnimatedEaseIn';
 import { Logo } from '@/auth/components/Logo';
 import { StyledAuthContent } from '@/auth/components/StyledAuthContent';
 import { Title } from '@/auth/components/Title';
-import { AnimatedEaseIn } from '@/auth/components/internal/AnimatedEaseIn/AnimatedEaseIn';
 import { FooterNote } from '@/auth/sign-in-up/components/FooterNote';
 import { WorkspaceSelectionFooter } from '@/auth/sign-in-up/components/WorkspaceSelectionFooter';
 import { SignInUpStep } from '@/auth/states/signInUpStepState';
-import { type JSX } from 'react';
-import { AppPath } from 'twenty-shared/types';
-import { type PublicWorkspaceData } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { PublicWorkspaceData } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   titleContainer: {

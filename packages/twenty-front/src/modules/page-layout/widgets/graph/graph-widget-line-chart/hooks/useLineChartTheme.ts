@@ -1,5 +1,5 @@
-import { parseFontSizeToPx } from '@/page-layout/widgets/graph/utils/parseFontSizeToPx';
 import { useTheme } from 'twenty-ui/theme';
+import { parseFontSizeToPx } from '@/page-layout/widgets/graph/utils/parseFontSizeToPx';
 
 export const useLineChartTheme = () => {
   const theme = useTheme();

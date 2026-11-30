@@ -1,4 +1,5 @@
-import { type Attachment } from '@/activities/files/types/Attachment';
+import { isDefined } from 'twenty-shared/utils';
+import type { Attachment } from '@/activities/files/types/Attachment';
 import { filterAttachmentsWithFile } from '@/activities/files/utils/filterAttachmentsWithFile';
 import { compareUrls } from '@/activities/utils/compareUrls';
 import {
@@ -6,7 +7,6 @@ import {
   getActivityAttachmentPathsAndName,
 } from '@/activities/utils/getActivityAttachmentPathsAndName';
 import { getAttachmentUrl } from '@/activities/utils/getAttachmentUrl';
-import { isDefined } from 'twenty-shared/utils';
 
 export const getActivityAttachmentIdsAndNameToUpdate = (
   newActivityBody: string,

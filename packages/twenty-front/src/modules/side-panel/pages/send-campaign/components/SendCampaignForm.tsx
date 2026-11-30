@@ -1,5 +1,6 @@
 import { plural, t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import {
   CoreObjectNameSingular,
@@ -9,33 +10,31 @@ import { isDefined } from 'twenty-shared/utils';
 import { IconClock, IconSend } from 'twenty-ui/icon';
 import { Button, type SelectOption } from 'twenty-ui/primitives/input';
 import { Text } from 'twenty-ui/primitives/typography';
-
-import { useCampaignAudiencePreview } from '@/activities/emails/hooks/useCampaignAudiencePreview';
-import { useSendMessageCampaign } from '@/activities/emails/hooks/useSendMessageCampaign';
-import { type MessageCampaign } from '@/activities/emails/types/MessageCampaign';
-import { buildDefaultCampaignScheduledAt } from '@/activities/emails/utils/buildDefaultCampaignScheduledAt';
-import { buildExcludedRecipientReasons } from '@/activities/emails/utils/buildExcludedRecipientReasons';
-import { formatCampaignSendTime } from '@/activities/emails/utils/formatCampaignSendTime';
-import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
-import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
-import { RecordChip } from '@/object-record/components/RecordChip';
-import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
-import { FormDateTimeFieldInput } from '@/object-record/record-field/ui/form-types/components/FormDateTimeFieldInput';
-import { useSidePanelHistory } from '@/side-panel/hooks/useSidePanelHistory';
-import { type CampaignDeliveryTiming } from '@/side-panel/pages/send-campaign/types/CampaignDeliveryTiming';
-import { buildCampaignDeliveryHint } from '@/side-panel/pages/send-campaign/utils/buildCampaignDeliveryHint';
-import { buildCampaignSendButtonTitle } from '@/side-panel/pages/send-campaign/utils/buildCampaignSendButtonTitle';
-import { Select } from '@/ui/input/components/Select';
-import { SidePanelFooter } from '@/ui/layout/side-panel/components/SidePanelFooter';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
-import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useCampaignAudiencePreview } from '@/activities/emails/hooks/useCampaignAudiencePreview';
+import { useSendMessageCampaign } from '@/activities/emails/hooks/useSendMessageCampaign';
+import type { MessageCampaign } from '@/activities/emails/types/MessageCampaign';
+import { buildDefaultCampaignScheduledAt } from '@/activities/emails/utils/buildDefaultCampaignScheduledAt';
+import { buildExcludedRecipientReasons } from '@/activities/emails/utils/buildExcludedRecipientReasons';
+import { formatCampaignSendTime } from '@/activities/emails/utils/formatCampaignSendTime';
+import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
+import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import { RecordChip } from '@/object-record/components/RecordChip';
+import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
+import { FormDateTimeFieldInput } from '@/object-record/record-field/ui/form-types/components/FormDateTimeFieldInput';
+import { useSidePanelHistory } from '@/side-panel/hooks/useSidePanelHistory';
+import type { CampaignDeliveryTiming } from '@/side-panel/pages/send-campaign/types/CampaignDeliveryTiming';
+import { buildCampaignDeliveryHint } from '@/side-panel/pages/send-campaign/utils/buildCampaignDeliveryHint';
+import { buildCampaignSendButtonTitle } from '@/side-panel/pages/send-campaign/utils/buildCampaignSendButtonTitle';
+import { Select } from '@/ui/input/components/Select';
+import { SidePanelFooter } from '@/ui/layout/side-panel/components/SidePanelFooter';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({
   container: {

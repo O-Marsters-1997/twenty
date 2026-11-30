@@ -1,11 +1,11 @@
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { getUrlHostnameOrThrow, isValidUrl } from 'twenty-shared/utils';
-import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
 
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import * as stylex from '@stylexjs/stylex';
+import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 
 const styles = stylex.create({
   linkTrigger: {

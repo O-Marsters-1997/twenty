@@ -1,3 +1,5 @@
+import { useContext } from 'react';
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
 import { useClearField } from '@/object-record/record-field/ui/hooks/useClearField';
 import { useAddSelectOption } from '@/object-record/record-field/ui/meta-types/hooks/useAddSelectOption';
@@ -6,8 +8,6 @@ import { useFilteredSelectOptionsFromRLSPredicates } from '@/object-record/recor
 import { useSelectField } from '@/object-record/record-field/ui/meta-types/hooks/useSelectField';
 import { FieldInputDropdown } from '@/object-record/record-field/ui/meta-types/input/components/FieldInputDropdown';
 import { SelectInput } from '@/ui/input/components/SelectInput';
-import { useContext } from 'react';
-import { type SelectOption } from 'twenty-ui/primitives/input';
 
 export const SelectFieldInput = () => {
   const { fieldDefinition, fieldValue } = useSelectField();

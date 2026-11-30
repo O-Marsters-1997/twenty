@@ -1,11 +1,10 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { InMemoryCache, type NormalizedCacheObject } from '@apollo/client';
+import { isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getRecordFromCache } from '@/object-record/cache/utils/getRecordFromCache';
 import { updateRecordFromCache } from '@/object-record/cache/utils/updateRecordFromCache';
 import { generateDepthRecordGqlFieldsFromRecord } from '@/object-record/graphql/record-gql-fields/utils/generateDepthRecordGqlFieldsFromRecord';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { InMemoryCache, type NormalizedCacheObject } from '@apollo/client';
-
-import { isDefined } from 'twenty-shared/utils';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 type ObjectMetadataItemAndRecordId = {
   recordId: string;

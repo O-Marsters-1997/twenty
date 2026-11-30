@@ -1,4 +1,4 @@
-import { type CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
+import type { CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
 import { quoteSingle } from './quoteSingle';
 
 export const renderStaticTokenValue = ({

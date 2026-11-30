@@ -1,4 +1,4 @@
-import { type WorkflowStep } from '@/workflow/types/Workflow';
+import type { WorkflowStep } from '@/workflow/types/Workflow';
 import { isLastStepOfLoop } from '@/workflow/workflow-diagram/utils/isLastStepOfLoop';
 
 const isParentStep = ({
@@ -57,15 +57,13 @@ export const getPreviousSteps = ({
     )
     .filter((step) => !visitedSteps.has(step.id));
 
-  const grandParentSteps = parentSteps
-    .map((step) => {
-      if (visitedSteps.has(step.id)) {
-        return [];
-      }
-      visitedSteps.add(step.id);
-      return getPreviousSteps({ steps, currentStep: step, visitedSteps });
-    })
-    .flat();
+  const grandParentSteps = parentSteps.flatMap((step) => {
+    if (visitedSteps.has(step.id)) {
+      return [];
+    }
+    visitedSteps.add(step.id);
+    return getPreviousSteps({ steps, currentStep: step, visitedSteps });
+  });
 
   return [...grandParentSteps, ...parentSteps];
 };

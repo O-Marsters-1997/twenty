@@ -1,7 +1,7 @@
+import * as stylex from '@stylexjs/stylex';
 import { RecordBoardContainer } from '@/object-record/record-board/components/RecordBoardContainer';
 import { RecordBoardWidgetStatesEffect } from '@/object-record/record-board-widget/components/RecordBoardWidgetStatesEffect';
 import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   boardContainer: {

@@ -6,7 +6,7 @@ import { themeCssVariables } from 'twenty-ui/theme';
 
 import { LOG_CONSOLE_LEVELS } from '@/log-console/constants/LogConsoleLevels';
 import { LOG_CONSOLE_TIME_COLUMN } from '@/log-console/constants/LogConsoleTimeColumn';
-import { type LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
+import type { LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
 import { SettingsTableTagCell } from '@/settings/components/SettingsTableTagCell';
 import { SettingsTableTextCell } from '@/settings/components/SettingsTableTextCell';
 

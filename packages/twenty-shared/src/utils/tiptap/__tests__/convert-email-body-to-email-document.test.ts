@@ -1,6 +1,6 @@
-import { type EmailDocument } from '../email-document-schema';
-import { EMAIL_DOCUMENT_SCHEMA_VERSION } from '../email-document-schema-version';
 import { convertEmailBodyToEmailDocument } from '../convert-email-body-to-email-document';
+import type { EmailDocument } from '../email-document-schema';
+import { EMAIL_DOCUMENT_SCHEMA_VERSION } from '../email-document-schema-version';
 
 const rawHtmlBlockDocument = (html: string): EmailDocument => ({
   type: 'doc',

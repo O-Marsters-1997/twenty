@@ -1,6 +1,6 @@
-import { useCreateManyRecords } from '@/object-record/hooks/useCreateManyRecords';
-import { type RecordTableWidgetJunctionCreateThrough } from '@/object-record/record-table-widget/contexts/RecordTableWidgetContext';
 import { useCallback } from 'react';
+import { useCreateManyRecords } from '@/object-record/hooks/useCreateManyRecords';
+import type { RecordTableWidgetJunctionCreateThrough } from '@/object-record/record-table-widget/contexts/RecordTableWidgetContext';
 
 export const useCreateJunctionRecordFromTableWidget = ({
   junctionCreateThrough,

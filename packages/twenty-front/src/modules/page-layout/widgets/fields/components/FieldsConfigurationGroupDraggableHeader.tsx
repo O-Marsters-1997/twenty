@@ -1,8 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
 import { IconGripVertical } from 'twenty-ui/icon';
 import { Text } from 'twenty-ui/primitives/typography';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
-import { spacing, fontColor, fontWeight } from 'twenty-ui/theme/tokens.stylex';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
+import { fontColor, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   displayLabel: {

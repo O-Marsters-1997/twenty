@@ -1,4 +1,4 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import { getTabLayoutMode } from '@/page-layout/utils/getTabLayoutMode';
 import {
   PageLayoutTabLayoutMode,

@@ -1,10 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
 import { useInView } from 'react-intersection-observer';
 import { isDefined } from 'twenty-shared/utils';
-
 import { useRefreshAgentChatThreads } from '@/ai/hooks/useRefreshAgentChatThreads';
 import { agentChatThreadListState } from '@/ai/states/agentChatThreadListState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   fetchMoreTrigger: {

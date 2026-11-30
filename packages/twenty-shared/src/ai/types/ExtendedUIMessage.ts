@@ -1,6 +1,6 @@
-import { type DataMessagePart } from '@/ai/types/DataMessagePart';
-import { type Nullable } from '@/types';
-import { type UIMessage } from 'ai';
+import type { UIMessage } from 'ai';
+import type { DataMessagePart } from '@/ai/types/DataMessagePart';
+import type { Nullable } from '@/types';
 
 export type AiChatUsageMetadata = {
   inputTokens: number;

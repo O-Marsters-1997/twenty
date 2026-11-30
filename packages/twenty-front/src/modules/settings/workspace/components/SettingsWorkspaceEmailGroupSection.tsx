@@ -1,11 +1,10 @@
 import { useLingui } from '@lingui/react/macro';
-
-import { type MessageChannel } from '@/accounts/types/MessageChannel';
+import { MessageChannelType, SettingsPath } from 'twenty-shared/types';
+import type { MessageChannel } from '@/accounts/types/MessageChannel';
 import { useMyMessageChannels } from '@/settings/accounts/hooks/useMyMessageChannels';
 import { SettingsTableListSection } from '@/settings/components/SettingsTableListSection';
 import { SettingsWorkspaceEmailChannelDomainStatusCell } from '@/settings/workspace/components/SettingsWorkspaceEmailChannelDomainStatusCell';
 import { SettingsWorkspaceEmailGroupSourceCell } from '@/settings/workspace/components/SettingsWorkspaceEmailGroupSourceCell';
-import { MessageChannelType, SettingsPath } from 'twenty-shared/types';
 import { useNavigateSettings } from '~/hooks/useNavigateSettings';
 
 export const SettingsWorkspaceEmailGroupSection = () => {

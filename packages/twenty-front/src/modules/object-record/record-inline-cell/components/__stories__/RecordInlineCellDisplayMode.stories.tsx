@@ -1,21 +1,16 @@
-import {
-  type Decorator,
-  type Meta,
-  type StoryObj,
-} from '@storybook/react-vite';
+import type { Decorator, Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import { IconPencil } from 'twenty-ui/icon';
+import { ComponentDecorator } from 'twenty-ui/testing';
 import { FieldDisplay } from '@/object-record/record-field/ui/components/FieldDisplay';
 import {
   RecordInlineCellContext,
   type RecordInlineCellContextProps,
 } from '@/object-record/record-inline-cell/components/RecordInlineCellContext';
 import { RecordInlineCellDisplayMode } from '@/object-record/record-inline-cell/components/RecordInlineCellDisplayMode';
-import { IconPencil } from 'twenty-ui/icon';
-import { ComponentDecorator } from 'twenty-ui/testing';
+import { getFieldDecorator } from '~/testing/decorators/getFieldDecorator';
 import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
-import { getFieldDecorator } from '~/testing/decorators/getFieldDecorator';
 
 const getInlineCellContextDecorator =
   (context: Partial<RecordInlineCellContextProps>): Decorator =>

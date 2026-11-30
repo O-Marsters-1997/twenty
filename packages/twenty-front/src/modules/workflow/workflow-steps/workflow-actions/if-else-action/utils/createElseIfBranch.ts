@@ -1,8 +1,8 @@
 import {
-  StepLogicalOperator,
-  ViewFilterOperand,
   type StepFilter,
   type StepFilterGroup,
+  StepLogicalOperator,
+  ViewFilterOperand,
 } from 'twenty-shared/types';
 import { v4 } from 'uuid';
 

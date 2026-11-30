@@ -1,4 +1,4 @@
-import { type DeveloperModeTypingFrame } from '@/navigation/types/DeveloperModeTypingFrame';
+import type { DeveloperModeTypingFrame } from '@/navigation/types/DeveloperModeTypingFrame';
 
 export const getDeveloperModeCodeFontFrame = ({
   text,

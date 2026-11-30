@@ -1,4 +1,4 @@
-import { type AvatarProps } from '../src/primitives/data-display/Avatar/types/AvatarProps';
+import type { AvatarProps } from '../src/primitives/data-display/Avatar/types/AvatarProps';
 
 export const AVATAR_PROP_DESCRIPTIONS = {
   src: 'Image URL. A missing or failed image shows the fallback. `imageProps.src` overrides this value.',

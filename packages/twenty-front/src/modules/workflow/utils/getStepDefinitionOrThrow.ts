@@ -1,10 +1,10 @@
-import {
-  type WorkflowAction,
-  type WorkflowTrigger,
-} from '@/workflow/types/Workflow';
-import { findStepPosition } from '@/workflow/utils/findStepPosition';
 import { isDefined } from 'twenty-shared/utils';
 import { TRIGGER_STEP_ID } from 'twenty-shared/workflow';
+import type {
+  WorkflowAction,
+  WorkflowTrigger,
+} from '@/workflow/types/Workflow';
+import { findStepPosition } from '@/workflow/utils/findStepPosition';
 
 export const getStepDefinitionOrThrow = ({
   stepId,

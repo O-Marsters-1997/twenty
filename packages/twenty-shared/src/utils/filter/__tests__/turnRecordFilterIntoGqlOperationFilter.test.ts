@@ -1,9 +1,9 @@
 import {
   FieldMetadataType,
-  RelationType,
   ViewFilterOperand as RecordFilterOperand,
+  RelationType,
 } from '@/types';
-import { type RecordFilter } from '@/utils';
+import type { RecordFilter } from '@/utils';
 import {
   type FieldShared,
   turnRecordFilterIntoRecordGqlOperationFilter,

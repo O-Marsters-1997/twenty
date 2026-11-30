@@ -1,7 +1,7 @@
+import type { ReactNode } from 'react';
 import { PageLayoutEditModeProviderContext } from '@/page-layout/contexts/PageLayoutEditModeContext';
 import { PageLayoutComponentInstanceContext } from '@/page-layout/states/contexts/PageLayoutComponentInstanceContext';
 import { WidgetComponentInstanceContext } from '@/page-layout/widgets/states/contexts/WidgetComponentInstanceContext';
-import { type ReactNode } from 'react';
 
 export const GRAPH_WIDGET_TEST_INSTANCE_ID =
   '30303030-f244-4ae0-906b-78958aa07642';

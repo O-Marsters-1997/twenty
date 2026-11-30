@@ -1,7 +1,6 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type ReactNode } from 'react';
-
-import { type HeadingProps } from '@ui/primitives/typography/Heading/types/HeadingProps';
+import type { useRender } from '@base-ui/react/use-render';
+import type { HeadingProps } from '@ui/primitives/typography/Heading/types/HeadingProps';
+import type { ReactNode } from 'react';
 
 export type SectionHeaderProps = Omit<
   useRender.ComponentProps<'div'>,

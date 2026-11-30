@@ -1,9 +1,9 @@
-import { type SpreadsheetImportField } from '@/spreadsheet-import/types';
-import { type SpreadsheetColumn } from '@/spreadsheet-import/types/SpreadsheetColumn';
-import { type SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
+import { FieldMetadataType } from 'twenty-shared/types';
+import type { SpreadsheetImportField } from '@/spreadsheet-import/types';
+import type { SpreadsheetColumn } from '@/spreadsheet-import/types/SpreadsheetColumn';
+import type { SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
 import { SpreadsheetColumnType } from '@/spreadsheet-import/types/SpreadsheetColumnType';
 import { normalizeTableData } from '@/spreadsheet-import/utils/normalizeTableData';
-import { FieldMetadataType } from 'twenty-shared/types';
 
 describe('normalizeTableData', () => {
   const columns: SpreadsheetColumn[] = [

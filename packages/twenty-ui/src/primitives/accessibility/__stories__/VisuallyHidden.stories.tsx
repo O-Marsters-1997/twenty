@@ -1,9 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconPlus } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ComponentDecorator } from '@ui/testing';
+import { expect, within } from 'storybook/test';
 
 import { VisuallyHidden } from '../components/VisuallyHidden';
 

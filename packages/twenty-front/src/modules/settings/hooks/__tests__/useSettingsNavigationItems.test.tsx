@@ -1,28 +1,27 @@
-import { useSettingsNavigationItems } from '@/settings/hooks/useSettingsNavigationItems';
 import { MockedProvider } from '@apollo/client/testing/react';
+import { i18n } from '@lingui/core';
+import { I18nProvider } from '@lingui/react';
 import { renderHook } from '@testing-library/react';
-import { type ReactNode } from 'react';
+import { Provider as JotaiProvider } from 'jotai';
+import type { ReactNode } from 'react';
 import { MemoryRouter } from 'react-router-dom';
+import { SOURCE_LOCALE } from 'twenty-shared/translations';
 import { SettingsPath } from 'twenty-shared/types';
+import { ToastProvider } from 'twenty-ui/components/feedback';
+import { IconApps, IconAt } from 'twenty-ui/icon';
+import { currentUserState } from '@/auth/states/currentUserState';
+import { currentUserWorkspaceState } from '@/auth/states/currentUserWorkspaceState';
+import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { useSettingsNavigationItems } from '@/settings/hooks/useSettingsNavigationItems';
+import {
+  jotaiStore,
+  resetJotaiStore,
+} from '@/ui/utilities/state/jotai/jotaiStore';
 import {
   FeatureFlagKey,
   OnboardingStatus,
   PermissionFlagType,
 } from '~/generated-metadata/graphql';
-
-import { currentUserState } from '@/auth/states/currentUserState';
-import { currentUserWorkspaceState } from '@/auth/states/currentUserWorkspaceState';
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import {
-  jotaiStore,
-  resetJotaiStore,
-} from '@/ui/utilities/state/jotai/jotaiStore';
-import { i18n } from '@lingui/core';
-import { I18nProvider } from '@lingui/react';
-import { Provider as JotaiProvider } from 'jotai';
-import { SOURCE_LOCALE } from 'twenty-shared/translations';
-import { ToastProvider } from 'twenty-ui/components/feedback';
-import { IconApps, IconAt } from 'twenty-ui/icon';
 import { messages } from '~/locales/generated/en';
 import { mockCurrentWorkspace } from '~/testing/mock-data/users';
 

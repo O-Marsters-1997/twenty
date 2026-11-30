@@ -1,19 +1,18 @@
-import { useCallback } from 'react';
-
-import { type FlatViewFilter } from '@/metadata-store/types/FlatViewFilter';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
-import { usePerformViewEntityApiPersistOperation } from '@/views/hooks/internal/usePerformViewEntityApiPersistOperation';
 import { useMutation } from '@apollo/client/react';
+import { useCallback } from 'react';
 import { CrudOperationType } from 'twenty-shared/types';
 import { convertViewFilterValueToString, isDefined } from 'twenty-shared/utils';
+import type { FlatViewFilter } from '@/metadata-store/types/FlatViewFilter';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import { usePerformViewEntityApiPersistOperation } from '@/views/hooks/internal/usePerformViewEntityApiPersistOperation';
 import {
+  CreateViewFilterDocument,
   type CreateViewFilterMutationVariables,
+  DestroyViewFilterDocument,
   type DestroyViewFilterMutationVariables,
+  UpdateViewFilterDocument,
   type UpdateViewFilterMutationVariables,
   type ViewFilterFragmentFragment,
-  CreateViewFilterDocument,
-  DestroyViewFilterDocument,
-  UpdateViewFilterDocument,
 } from '~/generated-metadata/graphql';
 
 // Normalized like the fetch path (splitViewWithRelated) so store comparisons stay consistent

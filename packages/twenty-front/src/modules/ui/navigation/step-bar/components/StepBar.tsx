@@ -1,10 +1,8 @@
-import React from 'react';
-
-import { useIsMobile } from 'twenty-ui/utilities';
-
-import { Step, type StepProps } from './Step';
 import * as stylex from '@stylexjs/stylex';
+import React from 'react';
 import { media } from 'twenty-ui/theme/constants.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { Step, type StepProps } from './Step';
 
 const styles = stylex.create({
   container: {
@@ -30,7 +28,6 @@ export const StepBar = ({ activeStep, children }: StepBarProps) => {
           return null;
         }
 
-        // oxlint-disable-next-line typescript/ban-ts-comment
         // @ts-expect-error
         if (child.type?.displayName !== Step.displayName) {
           return child;

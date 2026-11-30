@@ -1,6 +1,6 @@
-import { type ReactNode } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
-import { type Nullable } from 'twenty-shared/types';
+import type { ReactNode } from 'react';
+import type { Nullable } from 'twenty-shared/types';
+import type { IconComponent } from 'twenty-ui/icon';
 
 export type CommandMenuItemProps = {
   label: string;

@@ -1,6 +1,6 @@
-import { type LinkMetadata } from '@/types/composite-types/links.composite-type';
+import type { LinkMetadata } from '@/types/composite-types/links.composite-type';
 import { FieldMetadataType } from '@/types/FieldMetadataType';
-import { type IsExactly } from '@/types/IsExactly';
+import type { IsExactly } from '@/types/IsExactly';
 
 export const fieldMetadataDefaultValueFunctionName = {
   UUID: 'uuid',

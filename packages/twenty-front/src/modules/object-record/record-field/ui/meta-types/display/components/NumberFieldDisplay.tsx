@@ -1,7 +1,7 @@
-import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
-import { useNumberFieldDisplay } from '@/object-record/record-field/ui/meta-types/hooks/useNumberFieldDisplay';
 import { formatToShortNumber, isDefined } from 'twenty-shared/utils';
 import { Text } from 'twenty-ui/primitives/typography';
+import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
+import { useNumberFieldDisplay } from '@/object-record/record-field/ui/meta-types/hooks/useNumberFieldDisplay';
 
 export const NumberFieldDisplay = () => {
   const { fieldValue, fieldDefinition } = useNumberFieldDisplay();

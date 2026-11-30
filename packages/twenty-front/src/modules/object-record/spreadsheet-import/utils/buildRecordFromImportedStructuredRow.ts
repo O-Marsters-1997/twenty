@@ -1,14 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
-import { type FieldActorForInputValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { getCompositeSubFieldKey } from '@/object-record/spreadsheet-import/utils/spreadsheetImportGetCompositeSubFieldKey';
-import {
-  type ImportedStructuredRow,
-  type SpreadsheetImportFields,
-} from '@/spreadsheet-import/types';
 import { isNonEmptyString } from '@sniptt/guards';
-import { parsePhoneNumberWithError, type CountryCode } from 'libphonenumber-js';
-import { type FieldMetadataSettings } from 'twenty-shared/types';
+import { type CountryCode, parsePhoneNumberWithError } from 'libphonenumber-js';
+import type { FieldMetadataSettings } from 'twenty-shared/types';
 import {
   assertUnreachable,
   convertCurrencyAmountToCurrencyMicros,
@@ -20,6 +12,14 @@ import {
   turnJSDateToPlainDate,
 } from 'twenty-shared/utils';
 import { z } from 'zod';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
+import type { FieldActorForInputValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { getCompositeSubFieldKey } from '@/object-record/spreadsheet-import/utils/spreadsheetImportGetCompositeSubFieldKey';
+import type {
+  ImportedStructuredRow,
+  SpreadsheetImportFields,
+} from '@/spreadsheet-import/types';
 import { FieldMetadataType, RelationType } from '~/generated-metadata/graphql';
 import { castToString } from '~/utils/castToString';
 import { stripSimpleQuotesFromString } from '~/utils/string/stripSimpleQuotesFromString';

@@ -1,5 +1,5 @@
 import { JsonTreeContext } from '@ui/components/data-display/JsonTree/internal/contexts/JsonTreeContext';
-import { type JsonTreeContextType } from '@ui/components/data-display/JsonTree/internal/types/JsonTreeContextType';
+import type { JsonTreeContextType } from '@ui/components/data-display/JsonTree/internal/types/JsonTreeContextType';
 
 export const JsonTreeContextProvider = ({
   value,

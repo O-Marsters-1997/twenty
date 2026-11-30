@@ -1,8 +1,8 @@
-import { type FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
+import { isDefined } from 'twenty-shared/utils';
+import type { FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
 import { PAGE_LAYOUT_WIDGET_POSITION_TYPENAME_BY_LAYOUT_MODE } from '@/page-layout/constants/PageLayoutWidgetPositionTypenameByLayoutMode';
 import { WIDGET_CONFIGURATION_TYPENAME_BY_CONFIGURATION_TYPE } from '@/page-layout/constants/WidgetConfigurationTypenameByConfigurationType';
-import { isDefined } from 'twenty-shared/utils';
-import { type PageLayoutWidgetPosition } from '~/generated-metadata/graphql';
+import type { PageLayoutWidgetPosition } from '~/generated-metadata/graphql';
 
 export const addTypenamesToFlatPageLayoutWidget = (
   flatPageLayoutWidget: FlatPageLayoutWidget,

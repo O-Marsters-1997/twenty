@@ -1,8 +1,8 @@
 import { isNonEmptyArray } from 'twenty-shared/utils';
 
-import { type LogConsoleFilter } from '@/log-console/types/LogConsoleFilter';
-import { type LogConsoleSource } from '@/log-console/types/LogConsoleSource';
-import { type EventLogFieldFilterInput } from '~/generated-metadata/graphql';
+import type { LogConsoleFilter } from '@/log-console/types/LogConsoleFilter';
+import type { LogConsoleSource } from '@/log-console/types/LogConsoleSource';
+import type { EventLogFieldFilterInput } from '~/generated-metadata/graphql';
 
 export const getLogConsoleFieldFilters = ({
   source,

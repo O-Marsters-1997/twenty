@@ -1,17 +1,13 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
-import {
-  type RequestFormField,
-  type RequestFormToolResult,
-} from 'twenty-shared/ai';
+import type { RequestFormField, RequestFormToolResult } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { Button } from 'twenty-ui/primitives/input';
-
+import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
 import { useAnswerAgentChatToolCall } from '@/ai/hooks/useAnswerAgentChatToolCall';
 import { WorkflowFormFields } from '@/workflow/workflow-steps/workflow-actions/form-action/components/WorkflowFormFields';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   fields: {

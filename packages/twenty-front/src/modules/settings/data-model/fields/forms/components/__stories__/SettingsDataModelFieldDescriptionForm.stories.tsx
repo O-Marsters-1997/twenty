@@ -1,9 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { FormProviderDecorator } from '~/testing/decorators/FormProviderDecorator';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { ComponentDecorator } from 'twenty-ui/testing';
 
 import { SettingsDataModelFieldDescriptionForm } from '@/settings/data-model/fields/forms/components/SettingsDataModelFieldDescriptionForm';
-import { ComponentDecorator } from 'twenty-ui/testing';
+import { FormProviderDecorator } from '~/testing/decorators/FormProviderDecorator';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
 
 const meta: Meta<typeof SettingsDataModelFieldDescriptionForm> = {

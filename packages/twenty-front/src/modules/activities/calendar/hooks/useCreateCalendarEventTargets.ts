@@ -1,11 +1,11 @@
-import { type CalendarEventComposerTarget } from '@/activities/calendar/types/CalendarEventComposerTarget';
+import { useCallback } from 'react';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import type { CalendarEventComposerTarget } from '@/activities/calendar/types/CalendarEventComposerTarget';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
 import { useCreateManyRecords } from '@/object-record/hooks/useCreateManyRecords';
 import { useObjectMorphJunctionConfig } from '@/object-record/record-field/ui/hooks/useObjectMorphJunctionConfig';
 import { findTargetFieldInfo } from '@/object-record/record-field/ui/utils/junction/findTargetFieldInfo';
-import { useCallback } from 'react';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useCreateCalendarEventTargets = () => {
   const { objectMetadataItems } = useObjectMetadataItems();

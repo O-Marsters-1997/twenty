@@ -1,6 +1,6 @@
-import { type View } from '@/views/types/View';
-import { ViewKey } from '@/views/types/ViewKey';
 import { isWidgetViewType } from 'twenty-shared/utils';
+import type { View } from '@/views/types/View';
+import { ViewKey } from '@/views/types/ViewKey';
 
 export const computeObjectViewTargetIds = <
   TView extends Pick<

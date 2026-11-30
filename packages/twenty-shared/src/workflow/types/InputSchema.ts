@@ -1,5 +1,5 @@
-import { type FieldMetadataType } from '@/types';
-import { type LeafType, type NodeType } from '@/workflow';
+import type { FieldMetadataType } from '@/types';
+import type { LeafType, NodeType } from '@/workflow';
 
 export type RecordSchemaType = 'record' | 'records';
 

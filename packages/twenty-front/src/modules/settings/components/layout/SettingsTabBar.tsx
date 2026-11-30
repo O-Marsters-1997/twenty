@@ -1,5 +1,5 @@
 import { TabList } from '@/ui/layout/tab-list/components/TabList';
-import { type TabListProps } from '@/ui/layout/tab-list/types/TabListProps';
+import type { TabListProps } from '@/ui/layout/tab-list/types/TabListProps';
 
 type SettingsTabBarProps = Pick<
   TabListProps,

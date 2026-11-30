@@ -1,6 +1,6 @@
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { compareStrictlyExceptForNullAndUndefined } from '~/utils/compareStrictlyExceptForNullAndUndefined';
 import { isDefined } from 'twenty-shared/utils';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import { compareStrictlyExceptForNullAndUndefined } from '~/utils/compareStrictlyExceptForNullAndUndefined';
 
 export const findDuplicateRecordFilterInNonAdvancedRecordFilters = ({
   recordFilters,

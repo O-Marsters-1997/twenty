@@ -1,19 +1,10 @@
 import { Temporal } from 'temporal-polyfill';
-
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
-import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
-
-import {
-  type RecordFilter,
-  type RecordFilterToRecordInputOperand,
-} from '@/object-record/record-filter/types/RecordFilter';
-import { getRecordFilterOperands } from '@/object-record/record-filter/utils/getRecordFilterOperands';
 import { COMPOSITE_FIELD_TYPE_SUB_FIELDS_NAMES } from 'twenty-shared/constants';
 import {
   compositeTypeDefinitions,
+  type FieldMetadataOptions,
   FieldMetadataType,
   ViewFilterOperand,
-  type FieldMetadataOptions,
 } from 'twenty-shared/types';
 import {
   assertUnreachable,
@@ -23,6 +14,13 @@ import {
   parseToInstantOrThrow,
   parseToPlainDateOrThrow,
 } from 'twenty-shared/utils';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
+import type {
+  RecordFilter,
+  RecordFilterToRecordInputOperand,
+} from '@/object-record/record-filter/types/RecordFilter';
+import { getRecordFilterOperands } from '@/object-record/record-filter/utils/getRecordFilterOperands';
 import { RelationType } from '~/generated-metadata/graphql';
 
 type FilterOption = {

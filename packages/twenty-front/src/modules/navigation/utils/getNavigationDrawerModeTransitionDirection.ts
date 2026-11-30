@@ -1,8 +1,8 @@
-import { type TextDirection } from 'twenty-shared/translations';
+import type { TextDirection } from 'twenty-shared/translations';
 
 import { NAVIGATION_DRAWER_MODE_ORDER } from '@/navigation/constants/NavigationDrawerModeOrder';
-import { type NavigationDrawerModeTransitionDirection } from '@/navigation/types/NavigationDrawerModeTransitionDirection';
-import { type NavigationDrawerActiveTab } from '@/ui/navigation/states/navigationDrawerTabs';
+import type { NavigationDrawerModeTransitionDirection } from '@/navigation/types/NavigationDrawerModeTransitionDirection';
+import type { NavigationDrawerActiveTab } from '@/ui/navigation/states/navigationDrawerTabs';
 
 type GetNavigationDrawerModeTransitionDirectionParams = {
   previousNavigationDrawerMode: NavigationDrawerActiveTab;

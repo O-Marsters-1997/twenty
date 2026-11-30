@@ -1,4 +1,4 @@
-import { type ToolUIPart } from 'ai';
+import type { ToolUIPart } from 'ai';
 
 import { getEffectiveToolName } from '@/ai/utils/getEffectiveToolName';
 

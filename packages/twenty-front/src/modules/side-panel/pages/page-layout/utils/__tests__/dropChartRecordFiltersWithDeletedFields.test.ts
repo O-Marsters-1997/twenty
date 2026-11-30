@@ -1,6 +1,6 @@
 import { RecordFilterGroupLogicalOperator } from 'twenty-shared/types';
 
-import { type ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
+import type { ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
 import { dropChartRecordFiltersWithDeletedFields } from '@/side-panel/pages/page-layout/utils/dropChartRecordFiltersWithDeletedFields';
 
 describe('dropChartRecordFiltersWithDeletedFields', () => {

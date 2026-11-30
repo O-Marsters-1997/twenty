@@ -1,5 +1,5 @@
+import { isNonEmptyString } from '@sniptt/guards';
 import {
-  ViewFilterOperand,
   type ActorFilter,
   type AddressFilter,
   type ArrayFilter,
@@ -16,14 +16,14 @@ import {
   type SelectFilter,
   type StringFilter,
   type UUIDFilter,
+  ViewFilterOperand,
 } from '@/types';
 import { CustomError } from '@/utils/errors';
 import { computeEmptyGqlOperationFilterForEmails } from '@/utils/filter/computeEmptyGqlOperationFilterForEmails';
 import { computeEmptyGqlOperationFilterForLinks } from '@/utils/filter/computeEmptyGqlOperationFilterForLinks';
-import { type RecordFilter } from '@/utils/filter/turnRecordFilterGroupIntoGqlOperationFilter';
+import type { RecordFilter } from '@/utils/filter/turnRecordFilterGroupIntoGqlOperationFilter';
 import { generateILikeFiltersForCompositeFields } from '@/utils/filter/utils/generateILikeFiltersForCompositeFields';
 import { getFilterTypeFromFieldType } from '@/utils/filter/utils/getFilterTypeFromFieldType';
-import { isNonEmptyString } from '@sniptt/guards';
 
 type GetEmptyRecordGqlOperationFilterParams = {
   operand: ViewFilterOperand;

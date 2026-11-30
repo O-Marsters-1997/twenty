@@ -1,5 +1,5 @@
+import { lazy, Suspense } from 'react';
 import type { WorkflowCronTrigger } from '@/workflow/types/Workflow';
-import { Suspense, lazy } from 'react';
 
 const CronExpressionHelperComponent = lazy(() =>
   import('./CronExpressionHelper').then((module) => ({

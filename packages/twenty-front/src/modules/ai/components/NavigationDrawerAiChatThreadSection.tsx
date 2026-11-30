@@ -1,6 +1,6 @@
 import { NavigationDrawerAiChatThreadItem } from '@/ai/components/NavigationDrawerAiChatThreadItem';
+import type { AgentChatThreadListItem } from '@/ai/types/AgentChatThreadListItem';
 import { CollapsibleNavigationDrawerSection } from '@/ui/navigation/navigation-drawer/components/CollapsibleNavigationDrawerSection';
-import { type AgentChatThreadListItem } from '@/ai/types/AgentChatThreadListItem';
 
 export type NavigationDrawerAiChatThreadSectionProps = {
   sectionId: string;

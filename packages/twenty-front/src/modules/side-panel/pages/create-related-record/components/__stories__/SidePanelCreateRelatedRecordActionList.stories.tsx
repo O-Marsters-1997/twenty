@@ -1,8 +1,8 @@
-import { type RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
-import { SidePanelCreateRelatedRecordActionList } from '@/side-panel/pages/create-related-record/components/SidePanelCreateRelatedRecordPage';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { IconCalendarEvent, IconCheckbox, IconNotes } from 'twenty-ui/icon';
+import type { RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
+import { SidePanelCreateRelatedRecordActionList } from '@/side-panel/pages/create-related-record/components/SidePanelCreateRelatedRecordPage';
 import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
 
 const createTask = fn();

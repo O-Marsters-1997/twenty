@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 export const DATE_PICKER_CONTAINER_WIDTH = 280;
 

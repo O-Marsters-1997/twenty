@@ -1,4 +1,4 @@
-import { type NodeViewProps } from '@tiptap/core';
+import type { NodeViewProps } from '@tiptap/core';
 import { NodeViewWrapper } from '@tiptap/react';
 
 import { MentionRecordChip } from '@/mention/components/MentionRecordChip';

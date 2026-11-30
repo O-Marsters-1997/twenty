@@ -5,7 +5,7 @@ import { FILTER_SETTING } from '@/side-panel/pages/page-layout/constants/setting
 import { FORMAT_SETTING } from '@/side-panel/pages/page-layout/constants/settings/FormatSetting';
 import { PREFIX_SETTING } from '@/side-panel/pages/page-layout/constants/settings/PrefixSetting';
 import { SUFFIX_SETTING } from '@/side-panel/pages/page-layout/constants/settings/SuffixSetting';
-import { type ChartSettingsGroup } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
+import type { ChartSettingsGroup } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
 
 export const AGGREGATE_CHART_SETTINGS: ChartSettingsGroup[] = [
   {

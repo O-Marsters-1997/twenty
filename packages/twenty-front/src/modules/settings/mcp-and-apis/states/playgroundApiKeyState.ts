@@ -1,6 +1,6 @@
-import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 import { isDefined } from 'twenty-shared/utils';
-import { type AuthToken } from '~/generated-metadata/graphql';
+import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
+import type { AuthToken } from '~/generated-metadata/graphql';
 
 // In-memory only — never persist this bearer token to localStorage.
 export const playgroundApiKeyState = createAtomState<AuthToken | null>({

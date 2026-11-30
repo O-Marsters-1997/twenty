@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import { IconsProvider } from '@ui/icon/providers/IconsProvider';
 import { ComponentDecorator } from '@ui/testing/decorators/ComponentDecorator';

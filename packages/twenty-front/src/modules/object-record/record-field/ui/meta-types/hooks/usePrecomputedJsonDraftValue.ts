@@ -1,9 +1,9 @@
+import { useContext } from 'react';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { isDefined, parseJson } from 'twenty-shared/utils';
+import type { JsonObject, JsonValue } from 'type-fest';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { orderWorkflowRunState } from '@/object-record/record-field/ui/meta-types/utils/orderWorkflowRunState';
-import { useContext } from 'react';
-import { isDefined, parseJson } from 'twenty-shared/utils';
-import { type JsonObject, type JsonValue } from 'type-fest';
 
 export const usePrecomputedJsonDraftValue = ({
   draftValue,

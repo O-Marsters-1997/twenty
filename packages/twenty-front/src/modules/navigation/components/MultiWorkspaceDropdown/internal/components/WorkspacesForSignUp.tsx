@@ -1,9 +1,9 @@
-import { Dropdown } from 'twenty-ui/components/navigation';
 import { useLingui } from '@lingui/react/macro';
-import { useFilteredAvailableWorkspaces } from '@/navigation/hooks/useFilteredAvailableWorkspaces';
-import { AvailableWorkspaceItem } from '@/navigation/components/MultiWorkspaceDropdown/internal/components/AvailableWorkspaceItem';
+import { Dropdown } from 'twenty-ui/components/navigation';
 import { availableWorkspacesState } from '@/auth/states/availableWorkspacesState';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { AvailableWorkspaceItem } from '@/navigation/components/MultiWorkspaceDropdown/internal/components/AvailableWorkspaceItem';
+import { useFilteredAvailableWorkspaces } from '@/navigation/hooks/useFilteredAvailableWorkspaces';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 export const WorkspacesForSignUp = ({

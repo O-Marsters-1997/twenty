@@ -1,5 +1,5 @@
-import { type CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
 import { isDefined } from 'twenty-shared/utils';
+import type { CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
 import { EngineComponentKey } from '~/generated-metadata/graphql';
 
 export const mergeGlobalRecordCreationCommandMenuItems = ({

@@ -1,7 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
-import { type JSX } from 'react';
+import type { JSX } from 'react';
 
-import { type AnimationDuration } from 'twenty-ui/theme';
+import type { AnimationDuration } from 'twenty-ui/theme';
 import { animationDuration } from 'twenty-ui/theme/tokens.stylex';
 
 const rotateIn = stylex.keyframes({

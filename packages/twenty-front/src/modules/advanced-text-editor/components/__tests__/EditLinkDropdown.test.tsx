@@ -3,10 +3,10 @@ import { I18nProvider } from '@lingui/react';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createStore, Provider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { EditLinkDropdown } from '@/advanced-text-editor/components/EditLinkDropdown';
-import { type EditLinkEditor } from '@/advanced-text-editor/types/EditLinkEditor';
+import type { EditLinkEditor } from '@/advanced-text-editor/types/EditLinkEditor';
 import { focusStackState } from '@/ui/utilities/focus/states/focusStackState';
 
 const renderWithStore = (children: ReactNode) => {

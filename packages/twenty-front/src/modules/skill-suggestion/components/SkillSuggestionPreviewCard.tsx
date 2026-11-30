@@ -1,11 +1,7 @@
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useIcons } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-
-import { DEFAULT_SKILL_ICON } from '@/skill-suggestion/constants/DefaultSkillIcon';
-import { SKILL_SUGGESTION_PREVIEW_WIDTH } from '@/skill-suggestion/constants/SkillSuggestionPreviewWidth';
-import type { SkillSuggestionItem } from '@/skill-suggestion/types/SkillSuggestionItem';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -15,6 +11,9 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { DEFAULT_SKILL_ICON } from '@/skill-suggestion/constants/DefaultSkillIcon';
+import { SKILL_SUGGESTION_PREVIEW_WIDTH } from '@/skill-suggestion/constants/SkillSuggestionPreviewWidth';
+import type { SkillSuggestionItem } from '@/skill-suggestion/types/SkillSuggestionItem';
 
 const styles = stylex.create({
   card: (width: number) => ({

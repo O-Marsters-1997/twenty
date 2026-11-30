@@ -1,5 +1,5 @@
-import { type MarkdownBlockSplitCache } from '@/ai/types/MarkdownBlockSplitCache';
 import { Lexer } from 'marked';
+import type { MarkdownBlockSplitCache } from '@/ai/types/MarkdownBlockSplitCache';
 
 // Appended text can reopen the last block or merge a list across a blank line, so the last two re-tokenize.
 const UNSTABLE_TRAILING_BLOCK_COUNT = 2;

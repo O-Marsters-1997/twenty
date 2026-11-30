@@ -1,8 +1,8 @@
+import { ErrorBoundary } from 'react-error-boundary';
+import { isDefined } from 'twenty-shared/utils';
 import { EventFieldDiff } from '@/activities/timeline-activities/rows/main-object/components/EventFieldDiff';
 import { findFieldMetadataItemByDiffKey } from '@/activities/timeline-activities/utils/findFieldMetadataItemByDiffKey';
-import { isDefined } from 'twenty-shared/utils';
-import { ErrorBoundary } from 'react-error-boundary';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 type EventFieldDiffContainerProps = {
   mainObjectMetadataItem: EnrichedObjectMetadataItem;

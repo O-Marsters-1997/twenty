@@ -1,6 +1,6 @@
 import { renderHook } from '@testing-library/react';
-import { act } from 'react';
 import { Provider } from 'jotai';
+import { act } from 'react';
 
 import { useSelectableList } from '@/ui/layout/selectable-list/hooks/useSelectableList';
 import { selectableItemIdsComponentState } from '@/ui/layout/selectable-list/states/selectableItemIdsComponentState';

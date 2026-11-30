@@ -1,14 +1,14 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { IconChevronRight } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
 import {
   formatExpiration,
   isExpired,
 } from '@/settings/developers/utils/formatExpiration';
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TableRow } from '@/ui/layout/table/components/TableRow';
-import { useLingui } from '@lingui/react/macro';
-import { IconChevronRight } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
-import { type ApiKey } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
+import type { ApiKey } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   ellipsisLabel: {

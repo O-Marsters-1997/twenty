@@ -1,6 +1,6 @@
 import { FieldMetadataType } from '@/types/FieldMetadataType';
 import { RelationType } from '@/types/RelationType';
-import { type ValidationRuleFieldDescriptor } from '@/types/ValidationRuleFieldDescriptor';
+import type { ValidationRuleFieldDescriptor } from '@/types/ValidationRuleFieldDescriptor';
 import { compileValidationRuleExpression } from '@/utils/validation-rule/compileValidationRuleExpression';
 
 const COMPANY_FIELDS: ValidationRuleFieldDescriptor[] = [

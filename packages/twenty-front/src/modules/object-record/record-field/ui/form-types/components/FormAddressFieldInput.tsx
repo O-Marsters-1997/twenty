@@ -1,13 +1,13 @@
+import { t } from '@lingui/core/macro';
+import { Field } from 'twenty-ui/primitives/input';
 import { FormCountrySelectInput } from '@/object-record/record-field/ui/form-types/components/FormCountrySelectInput';
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
 import { FormNestedFieldInputContainer } from '@/object-record/record-field/ui/form-types/components/FormNestedFieldInputContainer';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import { type FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
-import { type FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { Field } from 'twenty-ui/primitives/input';
-import { t } from '@lingui/core/macro';
+import type { FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
+import type { FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { normalizeAddressFieldValueForPersist } from '@/object-record/record-field/ui/utils/normalizeAddressFieldValueForPersist';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 
 type FormAddressFieldInputProps = {
   label?: string;

@@ -1,4 +1,4 @@
-import { type RecordGqlOperationFilter } from 'twenty-shared/types';
+import type { RecordGqlOperationFilter } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 
 export const makeOrFilterVariables = (

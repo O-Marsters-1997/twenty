@@ -1,13 +1,13 @@
 import { AppPath } from 'twenty-shared/types';
 import {
-  type AvailableWorkspace,
-  type AvailableWorkspaces,
-} from '~/generated-metadata/graphql';
-import {
   countAvailableWorkspaces,
   getAvailableWorkspacePathAndSearchParams,
   getFirstAvailableWorkspaces,
 } from '@/auth/utils/availableWorkspacesUtils';
+import type {
+  AvailableWorkspace,
+  AvailableWorkspaces,
+} from '~/generated-metadata/graphql';
 
 const createMockAvailableWorkspace = (
   overrides: Partial<AvailableWorkspace> = {},

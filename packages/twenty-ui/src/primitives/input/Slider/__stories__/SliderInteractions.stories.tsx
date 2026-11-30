@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '@ui/primitives/input/Button/Button';
+import { Field } from '@ui/primitives/input/Field/Field';
+import { ComponentDecorator } from '@ui/testing';
 import { useState } from 'react';
 import { clearAllMocks, expect, fn, userEvent, within } from 'storybook/test';
 
-import { Field } from '@ui/primitives/input/Field/Field';
-import { Button } from '@ui/primitives/input/Button/Button';
-import { ComponentDecorator } from '@ui/testing';
-
 import { Slider } from '../Slider';
-import { type SliderRootProps } from '../types/SliderRootProps';
+import type { SliderRootProps } from '../types/SliderRootProps';
 
 const SliderExample = (props: SliderRootProps<number>) => (
   <Slider.Root {...props}>

@@ -1,6 +1,6 @@
 import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
 import { computeRecordTableWidgetViewLoadContentSignature } from '@/object-record/record-table-widget/utils/computeRecordTableWidgetViewLoadContentSignature';
-import { type View } from '@/views/types/View';
+import type { View } from '@/views/types/View';
 
 const makeView = (aggregateOperation: AggregateOperations | null): View =>
   ({

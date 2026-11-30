@@ -1,6 +1,6 @@
-import { EDGE_BRANCH_ARROW_MARKER } from '@/workflow/workflow-diagram/workflow-edges/constants/EdgeBranchArrowMarker';
 import * as stylex from '@stylexjs/stylex';
 import { useTheme } from 'twenty-ui/theme';
+import { EDGE_BRANCH_ARROW_MARKER } from '@/workflow/workflow-diagram/workflow-edges/constants/EdgeBranchArrowMarker';
 
 const styles = stylex.create({
   root: {

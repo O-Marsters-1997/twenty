@@ -1,16 +1,16 @@
-import { SIDE_PANEL_FOCUS_ID } from '@/side-panel/constants/SidePanelFocusId';
-import { useMergeRecordsActions } from '@/object-record/record-merge/hooks/useMergeRecordsActions';
-import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
-import { Key } from 'ts-key-enum';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { Key } from 'ts-key-enum';
 import { IconArrowMerge } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useMergeRecordsActions } from '@/object-record/record-merge/hooks/useMergeRecordsActions';
+import { SIDE_PANEL_FOCUS_ID } from '@/side-panel/constants/SidePanelFocusId';
+import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 
 const styles = stylex.create({
   footerContainer: {

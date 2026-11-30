@@ -1,4 +1,4 @@
-import { type FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
+import type { FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
 
 export const removeCoreWorkflowFilterRule = ({
   filterSettings,

@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
 import {
   animationDuration,

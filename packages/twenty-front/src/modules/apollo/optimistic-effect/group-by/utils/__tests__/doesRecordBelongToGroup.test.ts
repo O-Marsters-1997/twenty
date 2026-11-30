@@ -1,6 +1,5 @@
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
-
 import { doesRecordBelongToGroup } from '@/apollo/optimistic-effect/group-by/utils/doesRecordBelongToGroup';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
 
 describe('doesRecordBelongToGroup', () => {
   it('should return true when groupByConfig is undefined', () => {

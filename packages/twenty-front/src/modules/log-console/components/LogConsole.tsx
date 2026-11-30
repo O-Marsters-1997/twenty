@@ -1,19 +1,27 @@
-import { formatShortcut } from 'twenty-ui/primitives/typography';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useReducedMotion } from 'framer-motion';
 import { useStore } from 'jotai';
-import { type TransitionEvent, useSyncExternalStore, useState } from 'react';
+import { type TransitionEvent, useState, useSyncExternalStore } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { IconButton, LightIconButton } from 'twenty-ui/components/input';
-import { ResizeHandle } from 'twenty-ui/primitives/layout';
 import {
   IconChevronDown,
   IconChevronUp,
   IconMaximize,
   IconMinimize,
 } from 'twenty-ui/icon';
+import { ResizeHandle } from 'twenty-ui/primitives/layout';
+import { formatShortcut } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
-
+import { media } from 'twenty-ui/theme/constants.stylex';
+import {
+  animationDuration,
+  background,
+  borderColor,
+  boxShadow,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { LogConsoleDetailPanel } from '@/log-console/components/LogConsoleDetailPanel';
 import { LogConsoleToggleHotkeyEffect } from '@/log-console/components/LogConsoleToggleHotkeyEffect';
 import { LOG_CONSOLE_HEIGHT_CONSTRAINTS } from '@/log-console/constants/LogConsoleHeightConstraints';
@@ -26,7 +34,7 @@ import { logConsoleDisplayModeState } from '@/log-console/states/logConsoleDispl
 import { logConsoleFiltersState } from '@/log-console/states/logConsoleFiltersState';
 import { logConsoleHeightState } from '@/log-console/states/logConsoleHeightState';
 import { logConsoleSelectedLogState } from '@/log-console/states/logConsoleSelectedLogState';
-import { type LogConsoleSource } from '@/log-console/types/LogConsoleSource';
+import type { LogConsoleSource } from '@/log-console/types/LogConsoleSource';
 import { SettingsEmptyPlaceholder } from '@/settings/components/SettingsEmptyPlaceholder';
 import { SETTINGS_CONTENT_MAX_WIDTH } from '@/settings/constants/SettingsContentMaxWidth';
 import { APP_HEADER_HEIGHT } from '@/ui/layout/constants/AppHeaderHeight';
@@ -41,15 +49,6 @@ import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/use
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import * as stylex from '@stylexjs/stylex';
-import {
-  animationDuration,
-  background,
-  borderColor,
-  boxShadow,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
 import { logConsoleEasing, logConsoleQueries } from './LogConsole.stylex';
 
 const LOG_CONSOLE_HEIGHT_CSS_VARIABLE = '--log-console-height';

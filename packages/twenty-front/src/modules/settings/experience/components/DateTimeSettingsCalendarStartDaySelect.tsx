@@ -1,10 +1,9 @@
+import { t } from '@lingui/core/macro';
 import { useMemo } from 'react';
-
+import { CalendarStartDay } from 'twenty-shared/constants';
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
 import { Select } from '@/ui/input/components/Select';
-import { t } from '@lingui/core/macro';
-import { CalendarStartDay } from 'twenty-shared/constants';
-import { type SelectOption } from 'twenty-ui/primitives/input';
 
 type DateTimeSettingsCalendarStartDaySelectProps = {
   value: CalendarStartDay;

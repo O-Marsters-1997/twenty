@@ -1,14 +1,13 @@
 import { useRender } from '@base-ui/react/use-render';
 import { isNonEmptyString, isString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { useId } from 'react';
-
-import { Text } from '@ui/primitives/typography/Text/Text';
 import { Heading } from '@ui/primitives/typography/Heading/Heading';
 import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
+import { Text } from '@ui/primitives/typography/Text/Text';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useId } from 'react';
 
 import {
   fontColor,
@@ -17,7 +16,7 @@ import {
   spacing,
   textLineHeight,
 } from '../../../../theme/tokens.stylex';
-import { type SectionHeaderProps } from '../types/SectionHeaderProps';
+import type { SectionHeaderProps } from '../types/SectionHeaderProps';
 
 export const SectionHeader = ({
   title,

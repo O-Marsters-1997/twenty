@@ -1,5 +1,5 @@
-import { isGraphqlErrorOfType } from '~/utils/is-graphql-error-of-type.util';
 import { isDefined } from 'twenty-shared/utils';
+import { isGraphqlErrorOfType } from '~/utils/is-graphql-error-of-type.util';
 
 export const isChatAccessDenied = (
   errors:

@@ -1,5 +1,5 @@
 import { isDefined } from '../../src/utilities/utils/isDefined';
-import { type CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
+import type { CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
 
 const capitalize = (segment: string) =>
   segment.charAt(0).toUpperCase() + segment.slice(1);

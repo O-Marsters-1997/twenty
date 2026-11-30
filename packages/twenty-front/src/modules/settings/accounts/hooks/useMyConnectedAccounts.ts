@@ -1,10 +1,10 @@
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
-import { GET_MY_CONNECTED_ACCOUNTS } from '@/settings/accounts/graphql/queries/getMyConnectedAccounts';
-import { useMyCalendarChannels } from '@/settings/accounts/hooks/useMyCalendarChannels';
-import { useMyMessageChannels } from '@/settings/accounts/hooks/useMyMessageChannels';
 import { useApolloClient, useQuery } from '@apollo/client/react';
 import { useMemo } from 'react';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
+import { GET_MY_CONNECTED_ACCOUNTS } from '@/settings/accounts/graphql/queries/getMyConnectedAccounts';
+import { useMyCalendarChannels } from '@/settings/accounts/hooks/useMyCalendarChannels';
+import { useMyMessageChannels } from '@/settings/accounts/hooks/useMyMessageChannels';
 
 type CoreConnectedAccount = Omit<
   ConnectedAccount,

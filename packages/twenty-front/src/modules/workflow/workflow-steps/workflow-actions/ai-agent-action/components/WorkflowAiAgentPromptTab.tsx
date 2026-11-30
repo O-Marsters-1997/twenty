@@ -1,6 +1,14 @@
-import { SettingsAgentModelCapabilities } from '@/ai/components/SettingsAgentModelCapabilities';
-import { type OutputSchemaField } from '@/ai/types/OutputSchemaField';
+import { useMutation } from '@apollo/client/react';
+import { t } from '@lingui/core/macro';
+import { useState } from 'react';
+import type { AgentResponseSchema, ModelConfiguration } from 'twenty-shared/ai';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
+import type { WorkflowConversation } from 'twenty-shared/workflow';
+import { useDebouncedCallback } from 'use-debounce';
+import { AgentOutputSchemaBuilder } from '@/ai/components/AgentOutputSchemaBuilder';
 import { AiModelPicker } from '@/ai/components/AiModelPicker';
+import { SettingsAgentModelCapabilities } from '@/ai/components/SettingsAgentModelCapabilities';
+import type { OutputSchemaField } from '@/ai/types/OutputSchemaField';
 import { agentResponseSchemaToOutputSchema } from '@/ai/utils/agentResponseSchemaToOutputSchema';
 import { createDefaultOutputSchemaField } from '@/ai/utils/createDefaultOutputSchemaField';
 import { fieldsToSchema } from '@/ai/utils/fieldsToSchema';
@@ -8,22 +16,11 @@ import { schemaToFields } from '@/ai/utils/schemaToFields';
 import { FormSingleRecordPicker } from '@/object-record/record-field/ui/form-types/components/FormSingleRecordPicker';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
-import { type WorkflowAiAgentAction } from '@/workflow/types/Workflow';
-import { WorkflowConversationFields } from '@/workflow/workflow-steps/workflow-actions/components/WorkflowConversationFields';
-import { AgentOutputSchemaBuilder } from '@/ai/components/AgentOutputSchemaBuilder';
+import type { WorkflowAiAgentAction } from '@/workflow/types/Workflow';
 import { workflowAiAgentActionAgentState } from '@/workflow/workflow-steps/workflow-actions/ai-agent-action/states/workflowAiAgentActionAgentState';
+import { WorkflowConversationFields } from '@/workflow/workflow-steps/workflow-actions/components/WorkflowConversationFields';
 import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
-import { useMutation } from '@apollo/client/react';
-import { t } from '@lingui/core/macro';
-import { useState } from 'react';
-import {
-  type AgentResponseSchema,
-  type ModelConfiguration,
-} from 'twenty-shared/ai';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { type WorkflowConversation } from 'twenty-shared/workflow';
-import { useDebouncedCallback } from 'use-debounce';
+import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
 import {
   FeatureFlagKey,
   UpdateOneAgentDocument,

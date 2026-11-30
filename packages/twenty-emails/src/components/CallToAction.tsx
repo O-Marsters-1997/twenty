@@ -1,4 +1,4 @@
-import { type JSX } from 'react';
+import type { JSX } from 'react';
 import { Button } from 'react-email';
 
 type CallToActionProps = {

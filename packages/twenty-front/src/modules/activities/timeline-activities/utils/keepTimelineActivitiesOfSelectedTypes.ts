@@ -1,7 +1,7 @@
-import { type FilterableTimelineActivity } from '@/activities/timeline-activities/types/FilterableTimelineActivity';
-import { type TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
-import { getTimelineActivityType } from '@/activities/timeline-activities/utils/getTimelineActivityType';
 import { isDefined } from 'twenty-shared/utils';
+import type { FilterableTimelineActivity } from '@/activities/timeline-activities/types/FilterableTimelineActivity';
+import type { TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
+import { getTimelineActivityType } from '@/activities/timeline-activities/utils/getTimelineActivityType';
 
 export const keepTimelineActivitiesOfSelectedTypes = <
   TTimelineActivity extends FilterableTimelineActivity,

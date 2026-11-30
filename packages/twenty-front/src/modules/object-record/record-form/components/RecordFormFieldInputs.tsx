@@ -1,14 +1,14 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import * as stylex from '@stylexjs/stylex';
+import { Field } from 'twenty-ui/primitives/input';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { JsonValue } from 'type-fest';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { formatFieldMetadataItemAsFieldDefinition } from '@/object-metadata/utils/formatFieldMetadataItemAsFieldDefinition';
 import { getFieldMetadataItemGqlFieldName } from '@/object-metadata/utils/getFieldMetadataItemGqlFieldName';
 import { FormFieldInput } from '@/object-record/record-field/ui/components/FormFieldInput';
 import { getRecordFormFieldInputSettings } from '@/object-record/record-form/utils/getRecordFormFieldInputSettings';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type JsonValue } from 'type-fest';
-import { Field } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 const styles = stylex.create({
   fieldList: {

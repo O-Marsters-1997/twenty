@@ -3,10 +3,10 @@ import * as stylex from '@stylexjs/stylex';
 
 import { useProvidedTextDirection } from '@ui/primitives/layout/DirectionProvider/internal/useProvidedTextDirection';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { general } from '../../../../theme/tokens.stylex';
-import { type SelectPositionerProps } from '../types/SelectPositionerProps';
+import type { SelectPositionerProps } from '../types/SelectPositionerProps';
 
 export const SelectPositioner = ({
   className,

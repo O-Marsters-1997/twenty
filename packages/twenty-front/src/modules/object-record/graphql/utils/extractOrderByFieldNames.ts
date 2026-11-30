@@ -1,6 +1,6 @@
-import {
-  type RecordGqlFields,
-  type RecordGqlOperationOrderBy,
+import type {
+  RecordGqlFields,
+  RecordGqlOperationOrderBy,
 } from 'twenty-shared/types';
 import { isPlainObject } from 'twenty-shared/utils';
 

@@ -1,3 +1,5 @@
+import type { ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { getContextStoreViewType } from '@/context-store/utils/getContextStoreViewType';
 import { useObjectMetadataItemById } from '@/object-metadata/hooks/useObjectMetadataItemById';
 import { RecordBoardWidget } from '@/object-record/record-board-widget/components/RecordBoardWidget';
@@ -5,9 +7,9 @@ import { RecordCalendarWidget } from '@/object-record/record-calendar-widget/com
 import { RecordListWidget } from '@/object-record/record-list-widget/components/RecordListWidget';
 import { RecordTableWidget } from '@/object-record/record-table-widget/components/RecordTableWidget';
 import { RecordTableWidgetProvider } from '@/object-record/record-table-widget/components/RecordTableWidgetProvider';
-import {
-  type RecordTableWidgetJunctionCreateThrough,
-  type RecordTableWidgetNestedRelationCreateThrough,
+import type {
+  RecordTableWidgetJunctionCreateThrough,
+  RecordTableWidgetNestedRelationCreateThrough,
 } from '@/object-record/record-table-widget/contexts/RecordTableWidgetContext';
 import { useIsPageLayoutInEditMode } from '@/page-layout/hooks/useIsPageLayoutInEditMode';
 import { recordTableWidgetViewDraftByWidgetIdComponentFamilySelector } from '@/page-layout/states/selectors/recordTableWidgetViewDraftByWidgetIdComponentFamilySelector';
@@ -18,8 +20,6 @@ import {
 import { constructViewFromRecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/utils/constructViewFromRecordTableWidgetViewSnapshot';
 import { useAtomComponentFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilySelectorValue';
 import { useViewById } from '@/views/hooks/useViewById';
-import { type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import { ViewCalendarLayout, ViewType } from '~/generated-metadata/graphql';
 
 type RecordTableWidgetRendererContentProps = {

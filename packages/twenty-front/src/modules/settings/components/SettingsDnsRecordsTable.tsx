@@ -1,22 +1,21 @@
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { Table } from '@/ui/layout/table/components/Table';
-import { TableCell } from '@/ui/layout/table/components/TableCell';
-import { TableHeader } from '@/ui/layout/table/components/TableHeader';
-import { TableRow } from '@/ui/layout/table/components/TableRow';
-import * as stylex from '@stylexjs/stylex';
-import { copyableCellMarker } from './SettingsDnsRecordsTable.stylex';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { capitalize, isDefined } from 'twenty-shared/utils';
 import { Status } from 'twenty-ui/primitives/data-display';
-import { type ThemeColor } from 'twenty-ui/theme';
+import type { ThemeColor } from 'twenty-ui/theme';
 import {
   animationDuration,
   backgroundTransparent,
   borderColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { Table } from '@/ui/layout/table/components/Table';
+import { TableCell } from '@/ui/layout/table/components/TableCell';
+import { TableHeader } from '@/ui/layout/table/components/TableHeader';
+import { TableRow } from '@/ui/layout/table/components/TableRow';
 import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
+import { copyableCellMarker } from './SettingsDnsRecordsTable.stylex';
 
 type DnsRecord = {
   type: string;

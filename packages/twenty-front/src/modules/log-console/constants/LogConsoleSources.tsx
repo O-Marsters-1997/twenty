@@ -40,8 +40,8 @@ import { LOG_CONSOLE_RECORD_CHANGE_FILTER_FIELDS } from '@/log-console/constants
 import { LOG_CONSOLE_SECURITY_COLUMNS } from '@/log-console/constants/LogConsoleSecurityColumns';
 import { LOG_CONSOLE_SECURITY_FILTER_FIELDS } from '@/log-console/constants/LogConsoleSecurityFilterFields';
 import { LOG_CONSOLE_WEBHOOK_COLUMNS } from '@/log-console/constants/LogConsoleWebhookColumns';
-import { type LogConsoleDetailField } from '@/log-console/types/LogConsoleDetailField';
-import { type LogConsoleSource } from '@/log-console/types/LogConsoleSource';
+import type { LogConsoleDetailField } from '@/log-console/types/LogConsoleDetailField';
+import type { LogConsoleSource } from '@/log-console/types/LogConsoleSource';
 import { getLogConsoleRecordLabel } from '@/log-console/utils/getLogConsoleRecordLabel';
 import { getLogConsoleSecurityEvent } from '@/log-console/utils/getLogConsoleSecurityEvent';
 import { NavigationButton } from '@/ui/input/components/NavigationButton';

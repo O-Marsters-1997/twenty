@@ -1,8 +1,8 @@
-import { type GraphLabelData } from '@/page-layout/widgets/graph/types/GraphLabelData';
-import { calculateGraphLabelStyles } from '@/page-layout/widgets/graph/utils/calculateGraphLabelStyles';
 import { animated } from '@react-spring/web';
 import { isDefined } from 'twenty-shared/utils';
 import { useTheme } from 'twenty-ui/theme';
+import type { GraphLabelData } from '@/page-layout/widgets/graph/types/GraphLabelData';
+import { calculateGraphLabelStyles } from '@/page-layout/widgets/graph/utils/calculateGraphLabelStyles';
 
 type GraphDataLabelProps = {
   label: GraphLabelData;

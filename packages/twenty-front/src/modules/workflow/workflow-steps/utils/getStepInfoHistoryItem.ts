@@ -1,5 +1,5 @@
-import { type WorkflowStep } from '@/workflow/types/Workflow';
-import { type WorkflowRunStepInfo } from 'twenty-shared/workflow';
+import type { WorkflowRunStepInfo } from 'twenty-shared/workflow';
+import type { WorkflowStep } from '@/workflow/types/Workflow';
 import { getIsDescendantOfIterator } from './getIsDescendantOfIterator';
 import { getWorkflowRunAllStepInfoHistory } from './getWorkflowRunAllStepInfoHistory';
 

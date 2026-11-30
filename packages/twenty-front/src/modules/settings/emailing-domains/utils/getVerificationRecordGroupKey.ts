@@ -1,4 +1,4 @@
-import { type VerificationRecordGroupKey } from '@/settings/emailing-domains/types/VerificationRecordGroupKey';
+import type { VerificationRecordGroupKey } from '@/settings/emailing-domains/types/VerificationRecordGroupKey';
 
 export const getVerificationRecordGroupKey = ({
   recordName,

@@ -1,9 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { AvatarGroup } from '@ui/components/data-display/AvatarGroup/AvatarGroup';
+import type { AvatarGroupProps } from '@ui/components/data-display/AvatarGroup/types/AvatarGroupProps';
 import { Avatar } from '@ui/primitives/data-display/Avatar/Avatar';
-import { type AvatarProps } from '@ui/primitives/data-display/Avatar/types/AvatarProps';
-import { type AvatarShape } from '@ui/primitives/data-display/Avatar/types/AvatarShape';
-import { type AvatarSize } from '@ui/primitives/data-display/Avatar/types/AvatarSize';
+import type { AvatarProps } from '@ui/primitives/data-display/Avatar/types/AvatarProps';
+import type { AvatarShape } from '@ui/primitives/data-display/Avatar/types/AvatarShape';
+import type { AvatarSize } from '@ui/primitives/data-display/Avatar/types/AvatarSize';
 import { Button } from '@ui/primitives/input/Button/Button';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
@@ -11,9 +12,6 @@ import {
   CatalogDecorator,
   ComponentDecorator,
 } from '@ui/testing';
-
-import { AvatarGroup } from '@ui/components/data-display/AvatarGroup/AvatarGroup';
-import { type AvatarGroupProps } from '@ui/components/data-display/AvatarGroup/types/AvatarGroupProps';
 
 const makeAvatar = ({
   userName,

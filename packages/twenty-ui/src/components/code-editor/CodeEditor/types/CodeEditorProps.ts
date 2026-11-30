@@ -1,6 +1,6 @@
-import { type EditorProps } from '@monaco-editor/react';
-import { type editor } from 'monaco-editor';
-import { type ComponentPropsWithoutRef, type Ref } from 'react';
+import type { EditorProps } from '@monaco-editor/react';
+import type { editor } from 'monaco-editor';
+import type { ComponentPropsWithoutRef, Ref } from 'react';
 
 type CodeEditorVariant = 'default' | 'with-header' | 'borderless';
 type CodeEditorContentPadding = 'default' | 'comfortable';

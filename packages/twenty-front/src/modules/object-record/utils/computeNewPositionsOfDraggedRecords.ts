@@ -1,6 +1,6 @@
-import { computeNewEvenlySpacedPositions } from '@/object-record/utils/computeNewEvenlySpacedPositions';
-import { type RecordWithPosition } from '@/object-record/utils/computeNewPositionOfDraggedRecord';
 import { isDefined } from 'twenty-shared/utils';
+import { computeNewEvenlySpacedPositions } from '@/object-record/utils/computeNewEvenlySpacedPositions';
+import type { RecordWithPosition } from '@/object-record/utils/computeNewPositionOfDraggedRecord';
 
 export const computeNewPositionsOfDraggedRecords = ({
   arrayOfRecordsWithPosition,

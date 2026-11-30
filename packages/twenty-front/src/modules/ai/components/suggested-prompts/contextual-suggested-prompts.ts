@@ -11,7 +11,7 @@ import {
   IconTerminal,
 } from 'twenty-ui/icon';
 
-import { type SuggestedPrompt } from '@/ai/types/SuggestedPrompt';
+import type { SuggestedPrompt } from '@/ai/types/SuggestedPrompt';
 
 export const LIST_VIEW_SUGGESTED_PROMPTS: SuggestedPrompt[] = [
   {

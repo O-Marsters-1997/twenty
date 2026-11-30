@@ -1,7 +1,7 @@
 import type { Store } from 'jotai/vanilla/store';
 
 import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
-import { type RecordWithPosition } from '@/object-record/utils/computeNewPositionOfDraggedRecord';
+import type { RecordWithPosition } from '@/object-record/utils/computeNewPositionOfDraggedRecord';
 
 export const extractRecordPositions = (
   recordIds: string[],

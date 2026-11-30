@@ -2,7 +2,7 @@ import { useContext } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
-import { type CoreRecordReferenceField } from '@/object-record/record-field/ui/types/CoreRecordReferenceField';
+import type { CoreRecordReferenceField } from '@/object-record/record-field/ui/types/CoreRecordReferenceField';
 import { getCoreRecordIdFieldDefinition } from '@/object-record/record-field/ui/utils/getCoreRecordIdFieldDefinition';
 import { useRecordFieldValue } from '@/object-record/record-store/hooks/useRecordFieldValue';
 

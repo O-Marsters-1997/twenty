@@ -1,3 +1,4 @@
+import * as stylex from '@stylexjs/stylex';
 import { forwardRef } from 'react';
 import {
   IconRadiusBottomLeft,
@@ -6,15 +7,15 @@ import {
   IconRadiusTopRight,
 } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
-  iconStroke,
-  spacing,
   borderRadius,
   fontColor,
+  iconStroke,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { resizeHandleMarker } from './PageLayoutGridResizeHandle.stylex';
 import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import { resizeHandleMarker } from './PageLayoutGridResizeHandle.stylex';
+
 type WidgetHandleAxis = 'n' | 's' | 'e' | 'w' | 'ne' | 'nw' | 'se' | 'sw';
 type WidgetHorizontalHandleAxis = 'n' | 's';
 type WidgetVerticalHandleAxis = 'e' | 'w';

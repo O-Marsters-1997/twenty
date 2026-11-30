@@ -1,17 +1,17 @@
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { InMemoryCache } from '@apollo/client';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
 import { updateRecordFromCache } from '@/object-record/cache/utils/updateRecordFromCache';
 import { generateDepthRecordGqlFieldsFromRecord } from '@/object-record/graphql/record-gql-fields/utils/generateDepthRecordGqlFieldsFromRecord';
-import { type FieldActorForInputValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldActorForInputValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { computeOptimisticRecordFromInput } from '@/object-record/utils/computeOptimisticRecordFromInput';
 import { sanitizeRecordInput } from '@/object-record/utils/sanitizeRecordInput';
-import { type WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
-import { InMemoryCache } from '@apollo/client';
+import type { WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
 import { mockedWorkspaceMemberRecords } from '~/testing/mock-data/generated/data/workspaceMembers/mock-workspaceMembers-data';
-import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
 import { getMockFieldMetadataItemOrThrow } from '~/testing/utils/getMockFieldMetadataItemOrThrow';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
+import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
 
 const mockCurrentWorkspaceMembers: CurrentWorkspaceMember[] =
   mockedWorkspaceMemberRecords.map((record) => {

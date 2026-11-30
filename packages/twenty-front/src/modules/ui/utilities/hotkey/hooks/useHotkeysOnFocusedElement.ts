@@ -1,14 +1,14 @@
+import { useHotkeys } from 'react-hotkeys-hook';
+import type {
+  HotkeyCallback,
+  Keys,
+  Options,
+} from 'react-hotkeys-hook/dist/types';
+import { isDefined } from 'twenty-shared/utils';
 import { useHotkeysOnFocusedElementCallback } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElementCallback';
 import { pendingHotkeyState } from '@/ui/utilities/hotkey/states/internal/pendingHotkeysState';
 import { isKeyboardEventComposing } from '@/ui/utilities/hotkey/utils/isKeyboardEventComposing';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { useHotkeys } from 'react-hotkeys-hook';
-import {
-  type HotkeyCallback,
-  type Keys,
-  type Options,
-} from 'react-hotkeys-hook/dist/types';
-import { isDefined } from 'twenty-shared/utils';
 
 type UseHotkeysOptionsWithoutBuggyOptions = Omit<Options, 'enabled'>;
 

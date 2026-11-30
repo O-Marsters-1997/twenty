@@ -1,3 +1,12 @@
+import * as stylex from '@stylexjs/stylex';
+import { useMemo } from 'react';
+import {
+  backgroundTransparent,
+  borderColor,
+  borderRadius,
+  color,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { PAGE_LAYOUT_GRID_OVERLAY_Z_INDEX } from '@/page-layout/constants/PageLayoutGridOverlayZIndex';
 import { useCreateWidgetFromClick } from '@/page-layout/hooks/useCreateWidgetFromClick';
 import { pageLayoutCurrentBreakpointComponentState } from '@/page-layout/states/pageLayoutCurrentBreakpointComponentState';
@@ -8,15 +17,6 @@ import { calculateTotalGridRows } from '@/page-layout/utils/calculateTotalGridRo
 import { generateCellId } from '@/page-layout/utils/generateCellId';
 import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { useMemo } from 'react';
-import {
-  spacing,
-  backgroundTransparent,
-  borderColor,
-  borderRadius,
-  color,
-} from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
 
 export const PageLayoutGridOverlay = () => {
   const pageLayoutCurrentBreakpoint = useAtomComponentStateValue(

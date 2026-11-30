@@ -1,8 +1,7 @@
 import { useContext } from 'react';
-
+import { Card } from 'twenty-ui/primitives/surfaces';
 import { CalendarDayCardContent } from '@/activities/calendar/components/CalendarDayCardContent';
 import { CalendarContext } from '@/activities/calendar/contexts/CalendarContext';
-import { Card } from 'twenty-ui/primitives/surfaces';
 
 type CalendarMonthCardProps = {
   dayTimes: number[];

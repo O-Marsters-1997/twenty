@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

@@ -1,9 +1,9 @@
-import { RECORD_TABLE_CELL_DISPLAY_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableCellDisplayClassName';
 import { t } from '@lingui/core/macro';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import { type Ref } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import type { Ref } from 'react';
 import { fontColor } from 'twenty-ui/theme/tokens.stylex';
+import { RECORD_TABLE_CELL_DISPLAY_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableCellDisplayClassName';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 
 const styles = stylex.create({
   outerContainer: {

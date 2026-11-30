@@ -1,3 +1,22 @@
+import {
+  autoUpdate,
+  flip,
+  offset,
+  type Placement,
+  size,
+  useFloating,
+} from '@floating-ui/react';
+import * as stylex from '@stylexjs/stylex';
+import {
+  type MouseEvent,
+  type ReactNode,
+  useCallback,
+  useLayoutEffect,
+} from 'react';
+import { flushSync } from 'react-dom';
+import type { Keys } from 'react-hotkeys-hook';
+import { isDefined } from 'twenty-shared/utils';
+import { useIsMobile } from 'twenty-ui/utilities';
 import { DropdownOnToggleEffect } from '@/ui/layout/dropdown/components/DropdownOnToggleEffect';
 import { DropdownInternalContainer } from '@/ui/layout/dropdown/components/internal/DropdownInternalContainer';
 import { DROPDOWN_BOUNDARY_BOTTOM_PADDING_DESKTOP } from '@/ui/layout/dropdown/constants/DropdownBoundaryBottomPaddingDesktop';
@@ -11,29 +30,10 @@ import { dropdownMaxHeightComponentState } from '@/ui/layout/dropdown/states/int
 import { dropdownMaxWidthComponentState } from '@/ui/layout/dropdown/states/internal/dropdownMaxWidthComponentState';
 import { dropdownYPositionComponentState } from '@/ui/layout/dropdown/states/internal/dropdownYPositionComponentState';
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
-import { type DropdownOffset } from '@/ui/layout/dropdown/types/DropdownOffset';
-import { type GlobalHotkeysConfig } from '@/ui/utilities/hotkey/types/GlobalHotkeysConfig';
+import type { DropdownOffset } from '@/ui/layout/dropdown/types/DropdownOffset';
+import type { GlobalHotkeysConfig } from '@/ui/utilities/hotkey/types/GlobalHotkeysConfig';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import {
-  type Placement,
-  autoUpdate,
-  flip,
-  offset,
-  size,
-  useFloating,
-} from '@floating-ui/react';
-import {
-  type MouseEvent,
-  type ReactNode,
-  useCallback,
-  useLayoutEffect,
-} from 'react';
-import { flushSync } from 'react-dom';
-import { type Keys } from 'react-hotkeys-hook';
-import { isDefined } from 'twenty-shared/utils';
-import { useIsMobile } from 'twenty-ui/utilities';
-import * as stylex from '@stylexjs/stylex';
 
 type Width = `${string}px` | `${number}%` | 'auto' | number;
 const styles = stylex.create({

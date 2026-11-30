@@ -1,10 +1,9 @@
 import { isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { isDefined } from '@ui/utilities/utils/isDefined';
-
 import { Tooltip } from '@ui/primitives/surfaces/Tooltip/Tooltip';
 import { useTheme } from '@ui/theme';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import {
   animationDuration,
@@ -20,7 +19,7 @@ import {
   iconSize,
   spacing,
 } from '../../../theme/tokens.stylex';
-import { type MenuPickerProps } from './types/MenuPickerProps';
+import type { MenuPickerProps } from './types/MenuPickerProps';
 
 export const MenuPicker = ({
   id,

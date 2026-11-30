@@ -1,6 +1,6 @@
-import { ApolloCoreClientContext } from '@/object-metadata/contexts/ApolloCoreClientContext';
 import { useApolloClient } from '@apollo/client/react';
 import { useContext } from 'react';
+import { ApolloCoreClientContext } from '@/object-metadata/contexts/ApolloCoreClientContext';
 
 export const useApolloCoreClient = () => {
   const apolloCoreClient = useContext(ApolloCoreClientContext);

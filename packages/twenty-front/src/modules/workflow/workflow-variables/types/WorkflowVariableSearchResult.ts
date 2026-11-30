@@ -1,4 +1,4 @@
-import { type ThemeColor } from 'twenty-ui/theme';
+import type { ThemeColor } from 'twenty-ui/theme';
 
 export type WorkflowVariableSearchResult = {
   stepId: string;

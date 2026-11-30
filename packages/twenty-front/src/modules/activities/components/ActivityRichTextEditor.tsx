@@ -1,11 +1,12 @@
 import { useStore } from 'jotai';
 import { useCallback, useRef } from 'react';
-
+import type { CoreObjectNameSingular } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
 import { useUpsertActivity } from '@/activities/hooks/useUpsertActivity';
 import { canCreateActivityState } from '@/activities/states/canCreateActivityState';
-import { type Note } from '@/activities/types/Note';
-import { type Task } from '@/activities/types/Task';
-import { type BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
+import type { Note } from '@/activities/types/Note';
+import type { Task } from '@/activities/types/Task';
+import type { BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
 import { BLOCK_EDITOR_GLOBAL_HOTKEYS_CONFIG } from '@/blocknote-editor/constants/BlockEditorGlobalHotkeysConfig';
 import { useLabelIdentifierFieldMetadataItem } from '@/object-metadata/hooks/useLabelIdentifierFieldMetadataItem';
 import { RichTextFieldEditor } from '@/object-record/record-field/ui/meta-types/input/components/RichTextFieldEditor';
@@ -17,8 +18,6 @@ import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePush
 import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
 import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { type CoreObjectNameSingular } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
 
 type ActivityRichTextEditorProps = {
   activityId: string;
@@ -33,7 +32,6 @@ export const ActivityRichTextEditor = ({
 }: ActivityRichTextEditorProps) => {
   const store = useStore();
 
-  // oxlint-disable-next-line twenty/no-state-useref
   const editorRef = useRef<typeof BLOCK_SCHEMA.BlockNoteEditor | null>(null);
 
   const { upsertActivity } = useUpsertActivity({

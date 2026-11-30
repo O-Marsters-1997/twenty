@@ -1,12 +1,12 @@
 import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
-import { type AiModelTier } from 'twenty-shared/ai';
+import type { AiModelTier } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components/feedback';
 
 import {
-  currentWorkspaceState,
   type CurrentWorkspace,
+  currentWorkspaceState,
 } from '@/auth/states/currentWorkspaceState';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import {

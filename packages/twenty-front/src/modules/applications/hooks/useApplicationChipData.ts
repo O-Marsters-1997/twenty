@@ -1,3 +1,5 @@
+import { isDefined } from 'twenty-shared/utils';
+import StandardLogo from '@/applications/assets/standard-logo.webp';
 import {
   type ApplicationAvatarColors,
   useApplicationAvatarColors,
@@ -8,8 +10,6 @@ import { isTwentyStandardApplication } from '@/applications/utils/isTwentyStanda
 import { isWorkspaceCustomApplication } from '@/applications/utils/isWorkspaceCustomApplication';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { isDefined } from 'twenty-shared/utils';
-import StandardLogo from '@/applications/assets/standard-logo.webp';
 
 type UseApplicationChipDataArgs = {
   applicationId?: string | null;

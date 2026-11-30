@@ -1,12 +1,11 @@
 import { atom } from 'jotai';
-
-import { type ComponentInstanceStateContext } from '@/ui/utilities/state/component-state/types/ComponentInstanceStateContext';
-import { globalComponentInstanceContextMap } from '@/ui/utilities/state/component-state/utils/globalComponentInstanceContextMap';
-import {
-  type ComponentFamilyStateKey,
-  type ComponentFamilyState,
-} from '@/ui/utilities/state/jotai/types/ComponentFamilyState';
 import { isDefined } from 'twenty-shared/utils';
+import type { ComponentInstanceStateContext } from '@/ui/utilities/state/component-state/types/ComponentInstanceStateContext';
+import { globalComponentInstanceContextMap } from '@/ui/utilities/state/component-state/utils/globalComponentInstanceContextMap';
+import type {
+  ComponentFamilyState,
+  ComponentFamilyStateKey,
+} from '@/ui/utilities/state/jotai/types/ComponentFamilyState';
 
 export const createAtomComponentFamilyState = <ValueType, FamilyKey>({
   key,

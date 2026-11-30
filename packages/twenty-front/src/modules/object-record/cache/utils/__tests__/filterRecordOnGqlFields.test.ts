@@ -1,4 +1,4 @@
-import { type RecordGqlFields } from 'twenty-shared/types';
+import type { RecordGqlFields } from 'twenty-shared/types';
 import { filterRecordOnGqlFields } from '@/object-record/cache/utils/filterRecordOnGqlFields';
 
 describe('filterRecordOnGqlFields', () => {

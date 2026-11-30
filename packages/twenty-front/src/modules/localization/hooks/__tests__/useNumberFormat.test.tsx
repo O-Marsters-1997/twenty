@@ -1,10 +1,10 @@
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
 import { workspaceMemberFormatPreferencesState } from '@/localization/states/workspaceMemberFormatPreferencesState';
-import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { formatNumber as utilFormatNumber } from '@/localization/utils/formatNumber';
+import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
 jest.mock('@/localization/utils/formatNumber');
 

@@ -1,4 +1,4 @@
-import { type BaseOutputSchemaV2 } from '../../types/BaseOutputSchema';
+import type { BaseOutputSchemaV2 } from '../../types/BaseOutputSchema';
 import {
   getCurrentItemSchemaFromFlattenedArrayOutputSchema,
   isFlattenedArrayOutputSchema,

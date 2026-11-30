@@ -1,16 +1,17 @@
-import { formatNumberChartTrend } from '@/page-layout/widgets/graph/graph-widget-aggregate-chart/utils/formatNumberChartTrend';
 import { isDefined } from 'twenty-shared/utils';
 import { IconTrendingDown, IconTrendingUp } from 'twenty-ui/icon';
 import { Heading } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
+import { formatNumberChartTrend } from '@/page-layout/widgets/graph/graph-widget-aggregate-chart/utils/formatNumberChartTrend';
 import '~/third-party-styles/page-layout.css';
 import * as stylex from '@stylexjs/stylex';
 import {
-  spacing,
   fontColor,
   fontSize,
   fontWeight,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+
 type GraphWidgetAggregateChartProps = {
   value: string | number;
   trendPercentage?: number;

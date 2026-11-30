@@ -1,6 +1,6 @@
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
-import { type DropdownDismissEvent } from '../types/DropdownDismissEvent';
+import type { DropdownDismissEvent } from '../types/DropdownDismissEvent';
 import { getDropdownDismissTarget } from './getDropdownDismissTarget';
 
 export const isDropdownDismissPrevented = ({

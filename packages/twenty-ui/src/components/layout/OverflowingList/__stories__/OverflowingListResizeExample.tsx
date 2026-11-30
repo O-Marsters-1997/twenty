@@ -1,8 +1,7 @@
-import { useState } from 'react';
-
 import { Section } from '@ui/components/layout/Section/Section';
 import { Tag } from '@ui/primitives/data-display/Tag/Tag';
 import { Button } from '@ui/primitives/input/Button/Button';
+import { useState } from 'react';
 
 import { OverflowingList } from '../OverflowingList';
 

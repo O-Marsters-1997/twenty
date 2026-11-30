@@ -1,9 +1,9 @@
-import { useContext, type ReactNode } from 'react';
 import * as stylex from '@stylexjs/stylex';
-import { background } from 'twenty-ui/theme/tokens.stylex';
 import { useStore } from 'jotai';
+import { type ReactNode, useContext } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { Dialog, type DialogPopupProps } from 'twenty-ui/primitives/surfaces';
+import { background } from 'twenty-ui/theme/tokens.stylex';
 
 import { zIndex } from '@/ui/layout/constants/layout.stylex';
 import { DialogEnterHotkeyEffect } from '@/ui/layout/dialog/components/DialogEnterHotkeyEffect';

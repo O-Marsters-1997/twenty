@@ -1,22 +1,21 @@
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { Section } from 'twenty-ui/components/layout';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { themeCssVariables } from 'twenty-ui/theme';
-
+import { borderColor, fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { AiModelTierIndicator } from '@/ai/components/AiModelTierIndicator';
 import { useAiModelTiers } from '@/ai/hooks/useAiModelTiers';
-import { type ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
+import type { ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
 import { getAiModelModeDescription } from '@/ai/utils/getAiModelModeDescription';
 import { getModelIcon } from '@/ai/utils/getModelIcon';
+import { formatNumber } from '@/localization/utils/formatNumber';
 import { Table } from '@/ui/layout/table/components/Table';
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TableHeader } from '@/ui/layout/table/components/TableHeader';
 import { TableRow } from '@/ui/layout/table/components/TableRow';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import { formatNumber } from '@/localization/utils/formatNumber';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const GRID_TEMPLATE_COLUMNS = '1fr 1fr 1fr';
 const EMPTY_VALUE = '–';

@@ -1,5 +1,5 @@
 import { useCallback, useContext } from 'react';
-import { type AppPath, type NavigateOptions } from 'twenty-shared/types';
+import type { AppPath, NavigateOptions } from 'twenty-shared/types';
 import { assertIsDefinedOrThrow, getAppPath } from 'twenty-shared/utils';
 
 import { AppNavigatorContext } from '@/app/contexts/AppNavigatorContext';

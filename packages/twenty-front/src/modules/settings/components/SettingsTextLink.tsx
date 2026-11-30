@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type MouseEventHandler, type ReactNode } from 'react';
+import type { MouseEventHandler, ReactNode } from 'react';
 import { Link, type LinkProps } from 'react-router-dom';
 import { borderColor, color, fontColor } from 'twenty-ui/theme/tokens.stylex';
 

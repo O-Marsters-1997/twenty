@@ -1,4 +1,4 @@
-import { type WorkflowTrigger } from '@/workflow/types/Workflow';
+import type { WorkflowTrigger } from '@/workflow/types/Workflow';
 
 export const isBulkRecordsManualTrigger = (trigger: WorkflowTrigger) => {
   return (

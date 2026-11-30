@@ -1,25 +1,25 @@
-import {
-  type FieldActorValue,
-  type FieldAddressValue,
-  type FieldBooleanValue,
-  type FieldCurrencyValue,
-  type FieldDateTimeValue,
-  type FieldEmailsValue,
-  type FieldFullNameValue,
-  type FieldJsonValue,
-  type FieldLinksValue,
-  type FieldMultiSelectValue,
-  type FieldNumberValue,
-  type FieldPhonesValue,
-  type FieldRelationFromManyValue,
-  type FieldRelationToOneValue,
-  type FieldSelectValue,
-  type FieldTextValue,
-  type FieldUUidValue,
-  type PhoneRecord,
+import type { CurrencyCode } from 'twenty-shared/constants';
+import type { FieldRatingValue } from 'twenty-shared/types';
+import type {
+  FieldActorValue,
+  FieldAddressValue,
+  FieldBooleanValue,
+  FieldCurrencyValue,
+  FieldDateTimeValue,
+  FieldEmailsValue,
+  FieldFullNameValue,
+  FieldJsonValue,
+  FieldLinksValue,
+  FieldMultiSelectValue,
+  FieldNumberValue,
+  FieldPhonesValue,
+  FieldRelationFromManyValue,
+  FieldRelationToOneValue,
+  FieldSelectValue,
+  FieldTextValue,
+  FieldUUidValue,
+  PhoneRecord,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type CurrencyCode } from 'twenty-shared/constants';
-import { type FieldRatingValue } from 'twenty-shared/types';
 
 export type FieldTextDraftValue = string;
 export type FieldNumberDraftValue = number;

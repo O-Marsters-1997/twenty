@@ -1,13 +1,12 @@
-import { type JSX, createContext } from 'react';
-
+import { createContext, type JSX } from 'react';
+import { ThemeProvider } from 'twenty-ui/theme';
 import { UI_SCALE_MULTIPLIERS } from '@/ui/theme/constants/UiScaleMultipliers';
 import { useSystemColorScheme } from '@/ui/theme/hooks/useSystemColorScheme';
 import { persistedColorSchemeState } from '@/ui/theme/states/persistedColorSchemeState';
 import { persistedUiScaleStepState } from '@/ui/theme/states/persistedUiScaleStepState';
+import type { ColorScheme } from '@/ui/theme/types/ColorScheme';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { ThemeProvider } from 'twenty-ui/theme';
-import { type ColorScheme } from '@/ui/theme/types/ColorScheme';
 
 type BaseThemeProviderProps = {
   children: JSX.Element | JSX.Element[];

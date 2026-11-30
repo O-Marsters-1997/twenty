@@ -78,7 +78,7 @@ conditionalAvailabilityParser.functions.someNonEmptyString =
 
 conditionalAvailabilityParser.functions.none = createArrayPropCheck(
   'every',
-  (value) => !Boolean(value),
+  (value) => !value,
 );
 
 conditionalAvailabilityParser.functions.noneDefined = createArrayPropCheck(

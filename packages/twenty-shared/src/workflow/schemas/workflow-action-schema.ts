@@ -17,8 +17,8 @@ import { workflowSendChatMessageActionSchema } from './send-chat-message-action-
 import { workflowSendEmailActionSchema } from './send-email-action-schema';
 import { workflowUpdateRecordActionSchema } from './update-record-action-schema';
 import { workflowUpsertRecordActionSchema } from './upsert-record-action-schema';
-import { workflowDelayActionSchema } from './workflow-delay-action-schema';
 import { workflowWaitForEventActionSchema } from './wait-for-event-action-schema';
+import { workflowDelayActionSchema } from './workflow-delay-action-schema';
 
 export const workflowActionSchema = z.discriminatedUnion('type', [
   workflowSendEmailActionSchema,

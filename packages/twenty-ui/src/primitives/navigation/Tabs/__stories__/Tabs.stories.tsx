@@ -1,26 +1,23 @@
 import { DirectionProvider } from '@base-ui/react/direction-provider';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import * as stylex from '@stylexjs/stylex';
-import { useState } from 'react';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-
-import { Tag } from '@ui/primitives/data-display/Tag/Tag';
 import { IconInfoCircle } from '@ui/icon';
+import { Tag } from '@ui/primitives/data-display/Tag/Tag';
 import { Input } from '@ui/primitives/input/Input/Input';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
-  ComponentDecorator,
   type CatalogStory,
+  ComponentDecorator,
 } from '@ui/testing';
-
-import { Tabs } from '../Tabs';
-import { type TabsListProps } from '../types/TabsListProps';
-import { type TabsRootProps } from '../types/TabsRootProps';
-import { type TabsSize } from '../types/TabsSize';
-import { type TabsTabProps } from '../types/TabsTabProps';
-
+import { useState } from 'react';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { spacing } from '../../../../theme/tokens.stylex';
+import { Tabs } from '../Tabs';
+import type { TabsListProps } from '../types/TabsListProps';
+import type { TabsRootProps } from '../types/TabsRootProps';
+import type { TabsSize } from '../types/TabsSize';
+import type { TabsTabProps } from '../types/TabsTabProps';
 
 const styles = stylex.create({
   panel: {

@@ -1,15 +1,8 @@
-import { isDefined } from 'twenty-shared/utils';
-import { useEffect, useRef, useState } from 'react';
-
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
-import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
-import { CURRENCIES } from '@/ui/input/components/internal/currency/constants/Currencies';
-import { CurrencyPickerDropdownButton } from '@/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton';
-import { CURRENCY_MICROS_DECIMAL_PLACES } from '@/ui/field/input/constants/CurrencyMicrosDecimalPlaces';
-import { IMaskInput } from 'react-imask';
-import { useTheme } from 'twenty-ui/theme';
-import { getSeparatorsForNumberFormat } from '@/localization/utils/getSeparatorsForNumberFormat';
 import * as stylex from '@stylexjs/stylex';
+import { useEffect, useRef, useState } from 'react';
+import { IMaskInput } from 'react-imask';
+import { isDefined } from 'twenty-shared/utils';
+import { useTheme } from 'twenty-ui/theme';
 import {
   font,
   fontColor,
@@ -17,6 +10,12 @@ import {
   iconSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
+import { getSeparatorsForNumberFormat } from '@/localization/utils/getSeparatorsForNumberFormat';
+import { CURRENCY_MICROS_DECIMAL_PLACES } from '@/ui/field/input/constants/CurrencyMicrosDecimalPlaces';
+import { CurrencyPickerDropdownButton } from '@/ui/input/components/internal/currency/components/CurrencyPickerDropdownButton';
+import { CURRENCIES } from '@/ui/input/components/internal/currency/constants/Currencies';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
 
 const styles = stylex.create({
   container: {

@@ -1,7 +1,7 @@
 import { TRIGGER_STEP_ID } from '@/workflow/constants/TriggerStepId';
-import {
-  type ValidatableWorkflow,
-  type ValidatableWorkflowStep,
+import type {
+  ValidatableWorkflow,
+  ValidatableWorkflowStep,
 } from '@/workflow/validation/types/WorkflowValidation';
 import { buildWorkflowGraph } from '../build-workflow-graph.util';
 

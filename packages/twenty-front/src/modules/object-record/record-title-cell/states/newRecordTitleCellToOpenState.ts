@@ -1,4 +1,4 @@
-import { type NewRecordTitleCellToOpen } from '@/object-record/record-title-cell/types/NewRecordTitleCellToOpen';
+import type { NewRecordTitleCellToOpen } from '@/object-record/record-title-cell/types/NewRecordTitleCellToOpen';
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 
 export const newRecordTitleCellToOpenState =

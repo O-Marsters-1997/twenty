@@ -1,8 +1,7 @@
-import { type Monaco } from '@monaco-editor/react';
-import { useEffect } from 'react';
-
-import { type ThemeType } from '@ui/theme';
+import type { Monaco } from '@monaco-editor/react';
+import type { ThemeType } from '@ui/theme';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useEffect } from 'react';
 
 import { defineCodeEditorDefaultTheme } from './utils/defineCodeEditorDefaultTheme';
 

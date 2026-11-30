@@ -1,5 +1,5 @@
-import { useCurrentPageLayout } from '@/page-layout/hooks/useCurrentPageLayout';
 import { isDefined } from 'twenty-shared/utils';
+import { useCurrentPageLayout } from '@/page-layout/hooks/useCurrentPageLayout';
 
 export const useCurrentPageLayoutOrThrow = () => {
   const { currentPageLayout } = useCurrentPageLayout();

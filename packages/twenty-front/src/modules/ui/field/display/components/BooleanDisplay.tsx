@@ -1,6 +1,7 @@
 import { t } from '@lingui/core/macro';
-import { IconCheck, IconX } from 'twenty-ui/icon';
 import * as stylex from '@stylexjs/stylex';
+import { IconCheck, IconX } from 'twenty-ui/icon';
+
 const iconSizeSm = 14;
 
 const styles = stylex.create({

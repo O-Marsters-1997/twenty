@@ -1,18 +1,13 @@
 import { isNonEmptyString } from '@sniptt/guards';
-
+import type { OrderBy, RecordGqlOperationFilter } from 'twenty-shared/types';
 import { useGetObjectOrderByField } from '@/object-metadata/hooks/useGetObjectOrderByField';
 import { useMapToObjectRecordIdentifier } from '@/object-metadata/hooks/useMapToObjectRecordIdentifier';
-
 import { DEFAULT_SEARCH_REQUEST_LIMIT } from '@/object-record/constants/DefaultSearchRequestLimit';
 import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
-import { type SelectableItem } from '@/object-record/select/types/SelectableItem';
+import type { SelectableItem } from '@/object-record/select/types/SelectableItem';
 import { getObjectFilterFields } from '@/object-record/select/utils/getObjectFilterFields';
 import { makeAndFilterVariables } from '@/object-record/utils/makeAndFilterVariables';
 import { makeOrFilterVariables } from '@/object-record/utils/makeOrFilterVariables';
-import {
-  type OrderBy,
-  type RecordGqlOperationFilter,
-} from 'twenty-shared/types';
 
 export const useRecordsForSelect = ({
   searchFilterText,

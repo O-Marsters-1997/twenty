@@ -1,5 +1,5 @@
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { getShiftedRecordCalendarDateTimeUpdateInput } from '@/object-record/record-drag/utils/getShiftedRecordCalendarDateTimeUpdateInput';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 const timeZone = 'Europe/Paris';
 const fallbackStartDateTime = '2026-07-20T00:00:00Z';

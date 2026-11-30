@@ -1,17 +1,16 @@
+import * as stylex from '@stylexjs/stylex';
+import { IconChevronDown } from 'twenty-ui/icon';
+import { Tag, type TagColor } from 'twenty-ui/primitives/data-display';
+import { useTheme } from 'twenty-ui/theme';
+import { fontColor } from 'twenty-ui/theme/tokens.stylex';
 import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
 import { SubMatchingSelectControlContainer } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/SubMatchingSelectControlContainer';
-import {
-  type SpreadsheetMatchedSelectColumn,
-  type SpreadsheetMatchedSelectOptionsColumn,
+import type {
+  SpreadsheetMatchedSelectColumn,
+  SpreadsheetMatchedSelectOptionsColumn,
 } from '@/spreadsheet-import/types/SpreadsheetColumn';
-
-import { type SpreadsheetMatchedOptions } from '@/spreadsheet-import/types/SpreadsheetMatchedOptions';
+import type { SpreadsheetMatchedOptions } from '@/spreadsheet-import/types/SpreadsheetMatchedOptions';
 import { getFieldOptions } from '@/spreadsheet-import/utils/getFieldOptions';
-import { useTheme } from 'twenty-ui/theme';
-import { Tag, type TagColor } from 'twenty-ui/primitives/data-display';
-import { IconChevronDown } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor } from 'twenty-ui/theme/tokens.stylex';
 
 type SubMatchingSelectDropdownButtonProps = {
   option: SpreadsheetMatchedOptions | Partial<SpreadsheetMatchedOptions>;

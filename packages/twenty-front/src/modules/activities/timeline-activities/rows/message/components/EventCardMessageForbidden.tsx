@@ -1,7 +1,7 @@
-import { EventCardMessageBodyNotShared } from '@/activities/timeline-activities/rows/message/components/EventCardMessageBodyNotShared';
 import { Trans } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
 import { fontColor, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { EventCardMessageBodyNotShared } from '@/activities/timeline-activities/rows/message/components/EventCardMessageBodyNotShared';
 
 const styles = stylex.create({
   eventCardMessageContainer: {

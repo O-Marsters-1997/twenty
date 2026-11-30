@@ -1,8 +1,7 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type ReactNode } from 'react';
-
-import { type TooltipSide } from '@ui/primitives/surfaces/Tooltip/types/TooltipSide';
-import { type TextTruncationProps } from '@ui/primitives/typography/Text/internal/TextTruncationProps';
+import type { useRender } from '@base-ui/react/use-render';
+import type { TooltipSide } from '@ui/primitives/surfaces/Tooltip/types/TooltipSide';
+import type { TextTruncationProps } from '@ui/primitives/typography/Text/internal/TextTruncationProps';
+import type { ReactNode } from 'react';
 
 export type OverflowingTextWithTooltipProps = Omit<
   useRender.ComponentProps<'div'>,

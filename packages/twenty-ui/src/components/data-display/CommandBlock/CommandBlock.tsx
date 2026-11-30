@@ -2,7 +2,7 @@ import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import {
@@ -14,7 +14,7 @@ import {
   fontColor,
   spacing,
 } from '../../../theme/tokens.stylex';
-import { type CommandBlockProps } from './types/CommandBlockProps';
+import type { CommandBlockProps } from './types/CommandBlockProps';
 
 export const CommandBlock = ({
   commands,

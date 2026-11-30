@@ -1,8 +1,7 @@
-import { type ApolloCache, type Modifiers } from '@apollo/client/cache';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { ApolloCache, Modifiers } from '@apollo/client/cache';
 import { capitalize, isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const modifyRecordFromCache = <
   CachedObjectRecord extends ObjectRecord = ObjectRecord,

@@ -1,6 +1,10 @@
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useLingui } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
-import { onboardingLayout } from '../../modules/onboarding/constants/onboardingLayout.stylex';
+import { AnimatePresence, motion } from 'framer-motion';
+import { useRef } from 'react';
+import { Controller } from 'react-hook-form';
+import { IconX } from 'twenty-ui/icon';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { OnboardingInviteTeamSkipDialog } from '@/onboarding/components/OnboardingInviteTeamSkipDialog';
 import { OnboardingMainButton } from '@/onboarding/components/OnboardingMainButton';
 import { OnboardingSkipButton } from '@/onboarding/components/OnboardingSkipButton';
@@ -14,11 +18,7 @@ import { ONBOARDING_MOTION_SLIDE_OFFSET } from '@/onboarding/constants/Onboardin
 import { useInviteTeam } from '@/onboarding/hooks/useInviteTeam';
 import { useOnboardingMotionTransition } from '@/onboarding/hooks/useOnboardingMotionTransition';
 import { TextInput } from '@/ui/input/components/TextInput';
-import { useLingui } from '@lingui/react/macro';
-import { AnimatePresence, motion } from 'framer-motion';
-import { useRef } from 'react';
-import { Controller } from 'react-hook-form';
-import { IconX } from 'twenty-ui/icon';
+import { onboardingLayout } from '../../modules/onboarding/constants/onboardingLayout.stylex';
 
 const styles = stylex.create({
   form: {

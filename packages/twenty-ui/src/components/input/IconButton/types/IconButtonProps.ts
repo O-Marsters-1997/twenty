@@ -1,9 +1,7 @@
-import { type ReactNode } from 'react';
-
-import { type IconButtonSize } from './IconButtonSize';
-
-import { type ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
-import { type TooltipSide } from '@ui/primitives/surfaces/Tooltip/types/TooltipSide';
+import type { ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
+import type { TooltipSide } from '@ui/primitives/surfaces/Tooltip/types/TooltipSide';
+import type { ReactNode } from 'react';
+import type { IconButtonSize } from './IconButtonSize';
 
 export type IconButtonProps = Omit<
   ButtonProps,

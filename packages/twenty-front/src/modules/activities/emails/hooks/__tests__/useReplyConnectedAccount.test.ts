@@ -1,12 +1,11 @@
 import { useQuery } from '@apollo/client/react';
 import { renderHook } from '@testing-library/react';
-
+import { ConnectedAccountProvider } from 'twenty-shared/types';
 import { useReplyConnectedAccount } from '@/activities/emails/hooks/useReplyConnectedAccount';
 import {
   MyConnectedAccountsDocument,
   MyMessageChannelsDocument,
 } from '~/generated-metadata/graphql';
-import { ConnectedAccountProvider } from 'twenty-shared/types';
 
 const mockUseQuery = useQuery as unknown as jest.Mock;
 

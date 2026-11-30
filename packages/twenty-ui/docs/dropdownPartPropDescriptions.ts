@@ -1,14 +1,14 @@
-import { type ComponentPropsWithRef } from 'react';
+import type { ComponentPropsWithRef } from 'react';
 
-import { type DropdownActionItemProps } from '../src/components/navigation/Dropdown/types/DropdownActionItemProps';
-import { type DropdownCloseProps } from '../src/components/navigation/Dropdown/types/DropdownCloseProps';
-import { type DropdownContentProps } from '../src/components/navigation/Dropdown/types/DropdownContentProps';
-import { type DropdownOptionItemProps } from '../src/components/navigation/Dropdown/types/DropdownOptionItemProps';
-import { type DropdownPageProps } from '../src/components/navigation/Dropdown/types/DropdownPageProps';
-import { type DropdownRootProps } from '../src/components/navigation/Dropdown/types/DropdownRootProps';
-import { type DropdownSearchProps } from '../src/components/navigation/Dropdown/types/DropdownSearchProps';
-import { type DropdownSectionProps } from '../src/components/navigation/Dropdown/types/DropdownSectionProps';
-import { type DropdownSubmenuTriggerProps } from '../src/components/navigation/Dropdown/types/DropdownSubmenuTriggerProps';
+import type { DropdownActionItemProps } from '../src/components/navigation/Dropdown/types/DropdownActionItemProps';
+import type { DropdownCloseProps } from '../src/components/navigation/Dropdown/types/DropdownCloseProps';
+import type { DropdownContentProps } from '../src/components/navigation/Dropdown/types/DropdownContentProps';
+import type { DropdownOptionItemProps } from '../src/components/navigation/Dropdown/types/DropdownOptionItemProps';
+import type { DropdownPageProps } from '../src/components/navigation/Dropdown/types/DropdownPageProps';
+import type { DropdownRootProps } from '../src/components/navigation/Dropdown/types/DropdownRootProps';
+import type { DropdownSearchProps } from '../src/components/navigation/Dropdown/types/DropdownSearchProps';
+import type { DropdownSectionProps } from '../src/components/navigation/Dropdown/types/DropdownSectionProps';
+import type { DropdownSubmenuTriggerProps } from '../src/components/navigation/Dropdown/types/DropdownSubmenuTriggerProps';
 
 const DROPDOWN_ROOT_PROP_DESCRIPTIONS = {
   type: 'Interaction model: `menu` for commands and links, `picker` for search and selectable options, or `panel` for forms. It sets the ARIA roles, initial focus, and keyboard navigation.',

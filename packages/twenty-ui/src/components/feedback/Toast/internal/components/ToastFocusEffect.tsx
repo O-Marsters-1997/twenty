@@ -1,6 +1,5 @@
-import { useLayoutEffect } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useLayoutEffect } from 'react';
 
 type ToastFocusEffectProps = {
   element: HTMLDivElement | null;

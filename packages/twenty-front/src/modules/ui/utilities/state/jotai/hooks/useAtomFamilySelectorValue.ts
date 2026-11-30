@@ -1,7 +1,7 @@
 import { useAtomValue } from 'jotai';
 
-import { type FamilySelector } from '@/ui/utilities/state/jotai/types/FamilySelector';
-import { type WritableFamilySelector } from '@/ui/utilities/state/jotai/types/WritableFamilySelector';
+import type { FamilySelector } from '@/ui/utilities/state/jotai/types/FamilySelector';
+import type { WritableFamilySelector } from '@/ui/utilities/state/jotai/types/WritableFamilySelector';
 
 export const useAtomFamilySelectorValue = <ValueType, FamilyKey>(
   familySelector:

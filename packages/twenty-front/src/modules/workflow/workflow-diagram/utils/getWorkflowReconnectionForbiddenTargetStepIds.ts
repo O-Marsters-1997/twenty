@@ -1,6 +1,6 @@
-import { type WorkflowAction } from '@/workflow/types/Workflow';
-import { getPreviousSteps } from '@/workflow/workflow-steps/utils/getWorkflowPreviousSteps';
 import { isDefined } from 'twenty-shared/utils';
+import type { WorkflowAction } from '@/workflow/types/Workflow';
+import { getPreviousSteps } from '@/workflow/workflow-steps/utils/getWorkflowPreviousSteps';
 
 export type WorkflowFlow = {
   steps: WorkflowAction[] | null;

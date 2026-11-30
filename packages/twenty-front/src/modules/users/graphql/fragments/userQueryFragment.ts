@@ -1,3 +1,4 @@
+import { gql } from '@apollo/client';
 import {
   AVAILABLE_WORKSPACE_FOR_AUTH_FRAGMENT,
   AVAILABLE_WORKSPACES_FOR_AUTH_FRAGMENT,
@@ -10,7 +11,6 @@ import { WORKSPACE_URLS_FRAGMENT } from '@/users/graphql/fragments/workspaceUrls
 import { DELETED_WORKSPACE_MEMBER_QUERY_FRAGMENT } from '@/workspace-member/graphql/fragments/deletedWorkspaceMemberQueryFragment';
 import { PARTIAL_WORKSPACE_MEMBER_QUERY_FRAGMENT } from '@/workspace-member/graphql/fragments/partialWorkspaceMemberQueryFragment';
 import { WORKSPACE_MEMBER_QUERY_FRAGMENT } from '@/workspace-member/graphql/fragments/workspaceMemberQueryFragment';
-import { gql } from '@apollo/client';
 
 export const USER_QUERY_FRAGMENT = gql`
   fragment UserQueryFragment on User {

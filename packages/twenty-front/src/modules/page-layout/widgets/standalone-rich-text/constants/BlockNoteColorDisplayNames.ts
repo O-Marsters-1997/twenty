@@ -1,4 +1,4 @@
-import { type BlockNoteColor } from '@/page-layout/widgets/standalone-rich-text/types/BlockNoteColor';
+import type { BlockNoteColor } from '@/page-layout/widgets/standalone-rich-text/types/BlockNoteColor';
 
 export const BLOCKNOTE_COLOR_DISPLAY_NAMES: Record<BlockNoteColor, string> = {
   default: 'Default',

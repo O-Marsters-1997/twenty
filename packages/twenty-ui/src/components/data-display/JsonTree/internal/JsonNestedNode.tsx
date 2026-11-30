@@ -1,17 +1,16 @@
 import { Collapsible } from '@base-ui/react/collapsible';
 import { isNonEmptyString } from '@sniptt/guards';
-import { isDefined } from '@ui/utilities/utils/isDefined';
 import * as stylex from '@stylexjs/stylex';
-import { useState } from 'react';
-import { type JsonValue } from 'type-fest';
-
+import { useJsonTreeContextOrThrow } from '@ui/components/data-display/JsonTree/internal/hooks/useJsonTreeContextOrThrow';
 import { JsonArrow } from '@ui/components/data-display/JsonTree/internal/JsonArrow';
 import { JsonNode } from '@ui/components/data-display/JsonTree/internal/JsonNode';
 import { JsonNodeLabel } from '@ui/components/data-display/JsonTree/internal/JsonNodeLabel';
 import { JsonValueNode } from '@ui/components/data-display/JsonTree/internal/JsonValueNode';
-import { useJsonTreeContextOrThrow } from '@ui/components/data-display/JsonTree/internal/hooks/useJsonTreeContextOrThrow';
-import { type JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
-import { type IconComponent } from '@ui/icon';
+import type { JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
+import type { IconComponent } from '@ui/icon';
+import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useState } from 'react';
+import type { JsonValue } from 'type-fest';
 
 import { fontColor, spacing } from '../../../../theme/tokens.stylex';
 

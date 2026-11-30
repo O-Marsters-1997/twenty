@@ -1,9 +1,8 @@
 import { t } from '@lingui/core/macro';
-
-import { AppChip } from '@/applications/components/AppChip';
-import { Avatar, Chip } from 'twenty-ui/primitives/data-display';
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import { Avatar, Chip } from 'twenty-ui/primitives/data-display';
+import { AppChip } from '@/applications/components/AppChip';
 
 const styles = stylex.create({
   chip: {

@@ -1,4 +1,4 @@
-import { type CollectedTokenLeaf } from '../../types/CollectedTokenLeaf';
+import type { CollectedTokenLeaf } from '../../types/CollectedTokenLeaf';
 import { buildStylexThemes, buildStylexTokens } from '../buildStylexTokens';
 import { pathToVarName } from '../pathToVarName';
 

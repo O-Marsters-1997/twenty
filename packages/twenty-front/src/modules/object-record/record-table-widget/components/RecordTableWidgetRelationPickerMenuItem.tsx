@@ -1,6 +1,6 @@
-import { type SelectableItem } from '@/object-record/select/types/SelectableItem';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { Avatar } from 'twenty-ui/primitives/data-display';
+import type { SelectableItem } from '@/object-record/select/types/SelectableItem';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 type RecordTableWidgetRelationPickerMenuItemProps = {

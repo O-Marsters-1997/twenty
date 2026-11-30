@@ -1,9 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
 import { Outlet } from 'react-router-dom';
-
+import { background } from 'twenty-ui/theme/tokens.stylex';
 import { AppErrorBoundary } from '@/error-handler/components/AppErrorBoundary';
 import { AppFullScreenErrorFallback } from '@/error-handler/components/AppFullScreenErrorFallback';
-import * as stylex from '@stylexjs/stylex';
-import { background } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   layout: {

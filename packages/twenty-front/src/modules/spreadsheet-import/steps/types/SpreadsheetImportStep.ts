@@ -1,7 +1,7 @@
-import { type SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
-import { type ImportedRow } from '@/spreadsheet-import/types';
-import { type SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
-import { type WorkBook } from 'xlsx-ugnis';
+import type { WorkBook } from 'xlsx-ugnis';
+import type { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
+import type { ImportedRow } from '@/spreadsheet-import/types';
+import type { SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
 
 export type SpreadsheetImportStep =
   | {

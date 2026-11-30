@@ -1,19 +1,19 @@
-import {
-  type InputSchemaPropertyType,
-  type BaseOutputSchemaV2,
-  type Node,
+import { isObject } from '@sniptt/guards';
+import { isDefined } from 'twenty-shared/utils';
+import type {
+  BaseOutputSchemaV2,
+  InputSchemaPropertyType,
+  Node,
 } from 'twenty-shared/workflow';
-import {
-  type FieldOutputSchemaV2,
-  type RecordOutputSchemaV2,
-} from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
-import { type OutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
 import { isBaseOutputSchemaV2 } from '@/workflow/workflow-variables/types/guards/isBaseOutputSchemaV2';
 import { isLinkOutputSchema } from '@/workflow/workflow-variables/types/guards/isLinkOutputSchema';
 import { isRecordOutputSchemaV2 } from '@/workflow/workflow-variables/types/guards/isRecordOutputSchemaV2';
+import type {
+  FieldOutputSchemaV2,
+  RecordOutputSchemaV2,
+} from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
+import type { OutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
 import { isFieldTypeCompatibleWithRecordId } from '@/workflow/workflow-variables/utils/isFieldTypeCompatibleWithRecordId';
-import { isObject } from '@sniptt/guards';
-import { isDefined } from 'twenty-shared/utils';
 
 const isValidRecordOutputSchema = ({
   shouldDisplayRecordFields,

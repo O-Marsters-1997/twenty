@@ -1,4 +1,4 @@
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 
 import { sortOptionsForManualOrder } from '@/page-layout/widgets/graph/utils/sortOptionsForManualOrder';
 

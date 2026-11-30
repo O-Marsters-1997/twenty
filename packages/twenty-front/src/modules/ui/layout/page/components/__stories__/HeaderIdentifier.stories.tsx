@@ -1,10 +1,10 @@
-import { TitleInput } from '@/ui/input/components/TitleInput';
-import { HeaderIdentifier } from '@/ui/layout/page/components/HeaderIdentifier';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { IconChartBar } from 'twenty-ui/icon';
 import { ComponentDecorator } from 'twenty-ui/testing';
-import * as stylex from '@stylexjs/stylex';
+import { TitleInput } from '@/ui/input/components/TitleInput';
+import { HeaderIdentifier } from '@/ui/layout/page/components/HeaderIdentifier';
 
 const styles = stylex.create({
   container: {

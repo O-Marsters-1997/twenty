@@ -1,9 +1,9 @@
-import { type CollisionDetector } from '@dnd-kit/abstract';
-import { defaultCollisionDetection } from '@dnd-kit/collision';
+import type { CollisionDetector } from '@dnd-kit/abstract';
 import {
   RestrictToHorizontalAxis,
   RestrictToVerticalAxis,
 } from '@dnd-kit/abstract/modifiers';
+import { defaultCollisionDetection } from '@dnd-kit/collision';
 import { type UseSortableInput, useSortable } from '@dnd-kit/react/sortable';
 import * as stylex from '@stylexjs/stylex';
 import { type ReactNode, useCallback, useState } from 'react';
@@ -15,9 +15,9 @@ import {
 
 import { DND_KIT_PLUGINS_WITHOUT_OPTIMISTIC } from '@/ui/utilities/drag-and-drop/constants/DndKitPluginsWithoutOptimistic';
 import { DragDropItemSortableHandleRefContext } from '@/ui/utilities/drag-and-drop/context/DragDropItemSortableHandleRefContext';
-import { type DragDropItemDropTargetOrientation } from '@/ui/utilities/drag-and-drop/types/DragDropItemDropTargetOrientation';
-import { preventNativeDragStart } from '@/ui/utilities/drag-and-drop/utils/preventNativeDragStart';
+import type { DragDropItemDropTargetOrientation } from '@/ui/utilities/drag-and-drop/types/DragDropItemDropTargetOrientation';
 import { getOwnDndKitAccessibilityAttributes } from '@/ui/utilities/drag-and-drop/utils/getOwnDndKitAccessibilityAttributes';
+import { preventNativeDragStart } from '@/ui/utilities/drag-and-drop/utils/preventNativeDragStart';
 import { removeDndKitAccessibilityAttributes } from '@/ui/utilities/drag-and-drop/utils/removeDndKitAccessibilityAttributes';
 
 const SORTABLE_COLLISION_PRIORITY = 3;

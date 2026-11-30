@@ -1,4 +1,4 @@
-import { type ConnectedAccountProvider } from '@/types';
+import type { ConnectedAccountProvider } from '@/types';
 
 export type ConnectedAccountEmailFields = {
   provider: ConnectedAccountProvider;

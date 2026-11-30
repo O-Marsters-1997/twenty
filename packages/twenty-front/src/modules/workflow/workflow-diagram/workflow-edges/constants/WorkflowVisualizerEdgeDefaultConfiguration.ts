@@ -1,6 +1,6 @@
-import {
-  type WorkflowDiagramEdge,
-  type WorkflowDiagramEdgeType,
+import type {
+  WorkflowDiagramEdge,
+  WorkflowDiagramEdgeType,
 } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 import { EDGE_BRANCH_ARROW_MARKER } from '@/workflow/workflow-diagram/workflow-edges/constants/EdgeBranchArrowMarker';
 

@@ -1,6 +1,6 @@
-import { type WorkflowVersion } from '@/workflow/types/Workflow';
-import { type GetCoreWorkflowVersionQuery } from '~/generated/graphql';
 import { isDefined } from 'twenty-shared/utils';
+import type { WorkflowVersion } from '@/workflow/types/Workflow';
+import type { GetCoreWorkflowVersionQuery } from '~/generated/graphql';
 
 export const buildWorkflowVersionFromCore = (
   version: GetCoreWorkflowVersionQuery['coreWorkflowVersion'],

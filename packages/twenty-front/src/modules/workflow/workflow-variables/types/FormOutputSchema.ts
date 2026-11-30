@@ -1,5 +1,5 @@
-import { type RecordOutputSchemaV2 } from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
-import { type FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataType } from 'twenty-shared/types';
+import type { RecordOutputSchemaV2 } from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
 
 type FormFieldLeaf = {
   isLeaf: true;

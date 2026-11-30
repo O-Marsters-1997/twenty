@@ -1,8 +1,8 @@
 import { isDefined } from 'twenty-shared/utils';
 
-import { type PageLayoutWidgetDndData } from '@/page-layout/types/PageLayoutWidgetDndData';
-import { type DragDropItemData } from '@/ui/utilities/drag-and-drop/types/DragDropItemData';
-import { type DragDropProviderDragEndEvent } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDragEndEvent';
+import type { PageLayoutWidgetDndData } from '@/page-layout/types/PageLayoutWidgetDndData';
+import type { DragDropItemData } from '@/ui/utilities/drag-and-drop/types/DragDropItemData';
+import type { DragDropProviderDragEndEvent } from '@/ui/utilities/drag-and-drop/types/DragDropProviderDragEndEvent';
 import { resolveDropFromPointer } from '@/ui/utilities/drag-and-drop/utils/resolveDropFromPointer';
 
 type DragEndEvent = DragDropProviderDragEndEvent<PageLayoutWidgetDndData>;

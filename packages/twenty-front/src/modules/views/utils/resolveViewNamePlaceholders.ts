@@ -3,7 +3,7 @@ import {
   interpolateMessagePlaceholders,
 } from 'twenty-shared/i18n';
 import { isDefined } from 'twenty-shared/utils';
-import { type FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
+import type { FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
 
 export const resolveViewNamePlaceholders = (
   viewName: string | undefined,

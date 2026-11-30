@@ -5,7 +5,7 @@ import {
 } from 'twenty-shared/logic-function';
 import { FieldMetadataType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-import { type InputSchemaProperty } from 'twenty-shared/workflow';
+import type { InputSchemaProperty } from 'twenty-shared/workflow';
 
 type WorkflowCodeFieldsLeafKind =
   | 'array'

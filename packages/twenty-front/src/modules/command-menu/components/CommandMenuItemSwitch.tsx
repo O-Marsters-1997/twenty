@@ -1,15 +1,15 @@
 import * as stylex from '@stylexjs/stylex';
-import { isSelectedItemIdComponentFamilyState } from '@/ui/layout/selectable-list/states/isSelectedItemIdComponentFamilyState';
-import { useAtomComponentFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateValue';
 import { isDefined } from 'twenty-shared/utils';
 import { SettingsRow } from 'twenty-ui/components/settings';
-import { type IconComponent } from 'twenty-ui/icon';
-import { type SwitchProps } from 'twenty-ui/primitives/input';
+import type { IconComponent } from 'twenty-ui/icon';
+import type { SwitchProps } from 'twenty-ui/primitives/input';
 import {
   backgroundTransparent,
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { isSelectedItemIdComponentFamilyState } from '@/ui/layout/selectable-list/states/isSelectedItemIdComponentFamilyState';
+import { useAtomComponentFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateValue';
 
 type CommandMenuItemSwitchProps = {
   id: string;

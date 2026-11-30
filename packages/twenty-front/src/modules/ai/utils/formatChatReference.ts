@@ -1,6 +1,6 @@
-import { type ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
-import { getChatReferenceIdentitySegment } from '@/ai/utils/getChatReferenceIdentitySegment';
 import { formatRecordReference } from 'twenty-shared/ai';
+import type { ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
+import { getChatReferenceIdentitySegment } from '@/ai/utils/getChatReferenceIdentitySegment';
 
 export const formatChatReference = (
   reference: ChatReferenceIdentity & { displayName: string },

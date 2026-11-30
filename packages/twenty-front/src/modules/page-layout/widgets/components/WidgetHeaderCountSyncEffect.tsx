@@ -1,6 +1,6 @@
+import { useEffect } from 'react';
 import { widgetHeaderCountComponentFamilyState } from '@/page-layout/widgets/states/widgetHeaderCountComponentFamilyState';
 import { useSetAtomComponentFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentFamilyState';
-import { useEffect } from 'react';
 
 type WidgetHeaderCountSyncEffectProps = {
   count?: number;

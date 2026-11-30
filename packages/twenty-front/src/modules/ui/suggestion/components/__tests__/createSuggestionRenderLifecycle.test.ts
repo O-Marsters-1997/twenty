@@ -1,4 +1,4 @@
-import { type Editor, type Range } from '@tiptap/core';
+import type { Editor, Range } from '@tiptap/core';
 
 const mockUpdateProps = jest.fn();
 const mockDestroy = jest.fn();

@@ -1,9 +1,8 @@
 import { cleanup, renderHook } from '@testing-library/react';
-import { afterEach, describe, expect, it, vi } from 'vitest';
-
 import { overrideMediaQueryMatches } from '@ui/testing/utils/overrideMediaQueryMatches';
 import { MOBILE_MEDIA_QUERY } from '@ui/utilities/responsive/constants/MobileMediaQuery';
 import { useIsMobile } from '@ui/utilities/responsive/hooks/useIsMobile';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 const createNativeMatchMedia = () =>
   vi.fn(

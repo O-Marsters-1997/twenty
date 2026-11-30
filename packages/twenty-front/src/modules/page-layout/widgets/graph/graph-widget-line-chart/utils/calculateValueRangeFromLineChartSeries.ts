@@ -1,5 +1,5 @@
-import { type LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
-import { type ChartValueRange } from '@/page-layout/widgets/graph/types/ChartValueRange';
+import type { LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
+import type { ChartValueRange } from '@/page-layout/widgets/graph/types/ChartValueRange';
 import { calculateValueRangeFromValues } from '@/page-layout/widgets/graph/utils/calculateValueRangeFromValues';
 
 export const calculateValueRangeFromLineChartSeries = (

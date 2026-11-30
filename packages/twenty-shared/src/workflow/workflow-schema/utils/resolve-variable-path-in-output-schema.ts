@@ -1,5 +1,5 @@
-import { isDefined, isPlainObject } from '@/utils';
 import { isBoolean, isString } from 'class-validator';
+import { isDefined, isPlainObject } from '@/utils';
 
 export type ResolvedVariable = {
   found: boolean;

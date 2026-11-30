@@ -1,6 +1,6 @@
-import { recordDetailRecordsListItemMarker } from './RecordDetailRecordsListItemContainer.stylex';
 import * as stylex from '@stylexjs/stylex';
 import { animationDuration } from 'twenty-ui/theme/tokens.stylex';
+import { recordDetailRecordsListItemMarker } from './RecordDetailRecordsListItemContainer.stylex';
 
 const isItemHovered = stylex.when.ancestor(
   ':hover',

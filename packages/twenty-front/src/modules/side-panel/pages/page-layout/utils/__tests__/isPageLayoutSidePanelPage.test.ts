@@ -1,5 +1,5 @@
-import { isPageLayoutSidePanelPage } from '@/side-panel/pages/page-layout/utils/isPageLayoutSidePanelPage';
 import { SidePanelPages } from 'twenty-shared/types';
+import { isPageLayoutSidePanelPage } from '@/side-panel/pages/page-layout/utils/isPageLayoutSidePanelPage';
 
 describe('isPageLayoutSidePanelPage', () => {
   const pageLayoutPages: SidePanelPages[] = [

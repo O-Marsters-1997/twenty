@@ -1,14 +1,14 @@
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
-import { type FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
-import { type FlatView } from '@/metadata-store/types/FlatView';
-import { type FlatViewField } from '@/metadata-store/types/FlatViewField';
-import { type FlatViewFieldGroup } from '@/metadata-store/types/FlatViewFieldGroup';
-import { type FlatViewFilter } from '@/metadata-store/types/FlatViewFilter';
-import { type FlatViewFilterGroup } from '@/metadata-store/types/FlatViewFilterGroup';
-import { type FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
-import { type FlatViewSort } from '@/metadata-store/types/FlatViewSort';
+import type { FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
+import type { FlatView } from '@/metadata-store/types/FlatView';
+import type { FlatViewField } from '@/metadata-store/types/FlatViewField';
+import type { FlatViewFieldGroup } from '@/metadata-store/types/FlatViewFieldGroup';
+import type { FlatViewFilter } from '@/metadata-store/types/FlatViewFilter';
+import type { FlatViewFilterGroup } from '@/metadata-store/types/FlatViewFilterGroup';
+import type { FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
+import type { FlatViewSort } from '@/metadata-store/types/FlatViewSort';
 import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
-import { type ViewWithRelations } from '@/views/types/ViewWithRelations';
+import type { ViewWithRelations } from '@/views/types/ViewWithRelations';
 import { resolveViewNamePlaceholders } from '@/views/utils/resolveViewNamePlaceholders';
 
 export const viewsSelector = createAtomSelector<ViewWithRelations[]>({

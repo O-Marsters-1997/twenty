@@ -8,7 +8,7 @@ import { LogConsoleRecordCell } from '@/log-console/components/LogConsoleRecordC
 import { LOG_CONSOLE_RECORD_ACTIONS } from '@/log-console/constants/LogConsoleRecordActions';
 import { LOG_CONSOLE_RECORD_CHANGE_ACTOR_COLUMN } from '@/log-console/constants/LogConsoleRecordChangeActorColumn';
 import { LOG_CONSOLE_TIME_COLUMN } from '@/log-console/constants/LogConsoleTimeColumn';
-import { type LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
+import type { LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
 import { SettingsTableTagCell } from '@/settings/components/SettingsTableTagCell';
 
 export const LOG_CONSOLE_RECORD_CHANGE_COLUMNS: LogConsoleColumn[] = [

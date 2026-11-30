@@ -1,6 +1,6 @@
 import { t } from '@lingui/core/macro';
-import { ThinkingOrbitLoaderIcon } from 'twenty-ui/icon';
 import * as stylex from '@stylexjs/stylex';
+import { ThinkingOrbitLoaderIcon } from 'twenty-ui/icon';
 import {
   fontColor,
   fontSize,

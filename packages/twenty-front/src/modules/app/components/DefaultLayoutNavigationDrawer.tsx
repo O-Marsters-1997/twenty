@@ -1,7 +1,7 @@
-import { AppNavigationDrawer } from '@/navigation/components/AppNavigationDrawer';
-import { useShowFullscreen } from '@/ui/layout/fullscreen/hooks/useShowFullscreen';
 import * as stylex from '@stylexjs/stylex';
 import { media } from 'twenty-ui/theme/constants.stylex';
+import { AppNavigationDrawer } from '@/navigation/components/AppNavigationDrawer';
+import { useShowFullscreen } from '@/ui/layout/fullscreen/hooks/useShowFullscreen';
 
 const styles = stylex.create({
   wrapper: {

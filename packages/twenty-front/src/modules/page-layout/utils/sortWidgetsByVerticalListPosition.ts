@@ -1,6 +1,6 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { isVerticalListPosition } from '@/page-layout/utils/isVerticalListPosition';
 import { isDefined } from 'twenty-shared/utils';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { isVerticalListPosition } from '@/page-layout/utils/isVerticalListPosition';
 
 export const sortWidgetsByVerticalListPosition = (
   widgets: PageLayoutWidget[],

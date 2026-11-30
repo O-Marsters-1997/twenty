@@ -1,8 +1,8 @@
-import { BaseChip } from '@/ui/input/components/BaseChip';
 import { t } from '@lingui/core/macro';
 import * as stylex from '@stylexjs/stylex';
-import { NodeViewWrapper, type NodeViewProps } from '@tiptap/react';
+import { type NodeViewProps, NodeViewWrapper } from '@tiptap/react';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { BaseChip } from '@/ui/input/components/BaseChip';
 
 const styles = stylex.create({
   wrapper: {

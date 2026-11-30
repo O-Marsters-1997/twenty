@@ -1,12 +1,12 @@
+import { useLingui } from '@lingui/react/macro';
+import { useReducedMotion } from 'framer-motion';
+import { useState } from 'react';
 import { DEVELOPER_MODE_PHRASES } from '@/navigation/constants/DeveloperModePhrases';
-import { type DeveloperModeTypingSequence } from '@/navigation/types/DeveloperModeTypingSequence';
+import type { DeveloperModeTypingSequence } from '@/navigation/types/DeveloperModeTypingSequence';
 import { getDeveloperModeDisplayedFrame } from '@/navigation/utils/getDeveloperModeDisplayedFrame';
 import { getDeveloperModeEnterFrames } from '@/navigation/utils/getDeveloperModeEnterFrames';
 import { getDeveloperModeExitFrames } from '@/navigation/utils/getDeveloperModeExitFrames';
 import { getNextDeveloperModePhraseIndex } from '@/navigation/utils/getNextDeveloperModePhraseIndex';
-import { useLingui } from '@lingui/react/macro';
-import { useReducedMotion } from 'framer-motion';
-import { useState } from 'react';
 
 export const useDeveloperModeTypingSequence = (isEnabled: boolean) => {
   const { t } = useLingui();

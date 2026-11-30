@@ -15,7 +15,7 @@ export const stripSimpleQuotesFromStringRecursive = (obj: any): any => {
   } else if (typeof obj === 'object' && obj !== null) {
     const newObj: any = {};
     for (const key in obj) {
-      if (Object.prototype.hasOwnProperty.call(obj, key) === true) {
+      if (Object.hasOwn(obj, key) === true) {
         newObj[key] = stripSimpleQuotesFromStringRecursive(obj[key]);
       }
     }

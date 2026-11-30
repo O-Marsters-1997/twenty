@@ -1,6 +1,5 @@
-import { ListItem } from 'twenty-ui/primitives/navigation';
-
 import { useLingui } from '@lingui/react/macro';
+import { ListItem } from 'twenty-ui/primitives/navigation';
 
 export const RecordPickerNoRecordFoundMenuItem = () => {
   const { t } = useLingui();

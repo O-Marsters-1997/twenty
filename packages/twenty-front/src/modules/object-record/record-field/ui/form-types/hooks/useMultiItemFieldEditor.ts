@@ -1,6 +1,3 @@
-import { getMultiItemFieldEditorContent } from '@/workflow/workflow-variables/utils/getMultiItemFieldEditorContent';
-import { WorkflowVariableTag } from '@/workflow/workflow-variables/extensions/WorkflowVariableTag';
-import { TextTag } from '@/workflow/workflow-variables/utils/textTag';
 import { Extension } from '@tiptap/core';
 import Document from '@tiptap/extension-document';
 import Paragraph from '@tiptap/extension-paragraph';
@@ -11,6 +8,9 @@ import { Plugin, PluginKey } from '@tiptap/pm/state';
 import { type Editor, useEditor } from '@tiptap/react';
 import { isDefined } from 'twenty-shared/utils';
 import { isStandaloneVariableString } from 'twenty-shared/workflow';
+import { WorkflowVariableTag } from '@/workflow/workflow-variables/extensions/WorkflowVariableTag';
+import { getMultiItemFieldEditorContent } from '@/workflow/workflow-variables/utils/getMultiItemFieldEditorContent';
+import { TextTag } from '@/workflow/workflow-variables/utils/textTag';
 
 type UseMultiItemFieldEditorProps = {
   placeholder: string | undefined;

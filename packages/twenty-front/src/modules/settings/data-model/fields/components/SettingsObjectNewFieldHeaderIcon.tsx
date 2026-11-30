@@ -1,8 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
 import {
   ObjectMetadataIcon,
   type ObjectMetadataIconInput,
 } from '@/object-metadata/components/ObjectMetadataIcon';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   objectIconContainer: {

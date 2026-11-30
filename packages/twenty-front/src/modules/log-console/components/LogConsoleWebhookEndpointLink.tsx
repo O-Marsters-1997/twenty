@@ -1,9 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
 import { getUrlHostnameOrThrow, isValidUrl } from 'twenty-shared/utils';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
-
 import { LinkDisplay } from '@/ui/field/display/components/LinkDisplay';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   linkTrigger: {

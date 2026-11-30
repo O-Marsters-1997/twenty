@@ -1,7 +1,7 @@
-import { OnboardingPulsingLogo } from '@/onboarding/components/OnboardingPulsingLogo';
-import { type ReactNode } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { background } from 'twenty-ui/theme/tokens.stylex';
+import { OnboardingPulsingLogo } from '@/onboarding/components/OnboardingPulsingLogo';
 
 const styles = stylex.create({
   container: {

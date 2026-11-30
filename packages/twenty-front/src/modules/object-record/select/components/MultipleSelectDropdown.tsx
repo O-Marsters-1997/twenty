@@ -1,17 +1,16 @@
-import { ListItem } from 'twenty-ui/primitives/navigation';
+import { t } from '@lingui/core/macro';
 import { Key } from 'ts-key-enum';
-
-import { type SelectableItem } from '@/object-record/select/types/SelectableItem';
+import { ListItem } from 'twenty-ui/primitives/navigation';
+import { MultipleSelectDropdownItem } from '@/object-record/select/components/MultipleSelectDropdownItem';
+import type { SelectableItem } from '@/object-record/select/types/SelectableItem';
 import { DropdownMenuSkeletonItem } from '@/ui/input/relation-picker/components/skeletons/DropdownMenuSkeletonItem';
 import { DropdownMenuItemsContainer } from '@/ui/layout/dropdown/components/DropdownMenuItemsContainer';
 import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
 import { SelectableList } from '@/ui/layout/selectable-list/components/SelectableList';
-import { MultipleSelectDropdownItem } from '@/object-record/select/components/MultipleSelectDropdownItem';
 import { useSelectableList } from '@/ui/layout/selectable-list/hooks/useSelectableList';
 import { selectedItemIdComponentState } from '@/ui/layout/selectable-list/states/selectedItemIdComponentState';
 import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { t } from '@lingui/core/macro';
 
 export const MultipleSelectDropdown = ({
   selectableListId,

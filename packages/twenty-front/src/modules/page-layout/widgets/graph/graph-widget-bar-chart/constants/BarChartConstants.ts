@@ -1,5 +1,5 @@
-import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 import { ObjectRecordGroupByDateGranularity } from 'twenty-shared/types';
+import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 
 export const BAR_CHART_CONSTANTS = {
   ...COMMON_CHART_CONSTANTS,

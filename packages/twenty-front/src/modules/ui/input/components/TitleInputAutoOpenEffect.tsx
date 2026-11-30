@@ -1,8 +1,7 @@
 import { useEffect } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
 import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
-import { isDefined } from 'twenty-shared/utils';
 
 type TitleInputAutoOpenEffectProps = {
   shouldFocus?: boolean;

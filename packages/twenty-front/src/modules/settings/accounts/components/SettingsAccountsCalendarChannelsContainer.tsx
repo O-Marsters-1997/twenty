@@ -1,8 +1,8 @@
-import { type CalendarChannel } from '@/accounts/types/CalendarChannel';
+import React from 'react';
+import type { CalendarChannel } from '@/accounts/types/CalendarChannel';
 import { SettingsAccountsCalendarChannelDetails } from '@/settings/accounts/components/SettingsAccountsCalendarChannelDetails';
 import { SETTINGS_ACCOUNT_CALENDAR_CHANNELS_TAB_LIST_COMPONENT_ID } from '@/settings/accounts/constants/SettingsAccountCalendarChannelsTabListComponentId';
 import { useSettingsActiveTabId } from '@/settings/components/layout/useSettingsActiveTabId';
-import React from 'react';
 
 type SettingsAccountsCalendarChannelsContainerProps = {
   calendarChannels: CalendarChannel[];

@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react';
 
 import { EmailThreadMessageSender } from '@/activities/emails/components/EmailThreadMessageSender';
-import { type EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
+import type { EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
 
 const NOW = new Date('2026-08-31T12:00:00.000Z');
 const TWO_HOURS_BEFORE_NOW = '2026-08-31T10:00:00.000Z';

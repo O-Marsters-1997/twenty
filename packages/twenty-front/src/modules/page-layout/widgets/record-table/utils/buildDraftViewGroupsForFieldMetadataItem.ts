@@ -1,8 +1,8 @@
-import { type FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRelationField';
 import { VIEW_GROUP_VISIBLE_OPTIONS_MAX } from 'twenty-shared/constants';
 import { v4 } from 'uuid';
+import type { FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRelationField';
 
 // Mirrors the server's computeFlatViewGroupsOnViewCreate so the draft preview matches what save generates.
 export const buildDraftViewGroupsForFieldMetadataItem = ({

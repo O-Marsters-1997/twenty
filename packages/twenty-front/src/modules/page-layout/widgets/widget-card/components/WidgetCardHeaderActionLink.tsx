@@ -1,15 +1,15 @@
+import * as stylex from '@stylexjs/stylex';
 import { Link } from 'react-router-dom';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
 import {
   animationDuration,
-  spacing,
   backgroundTransparent,
   borderRadius,
-  fontColor,
   color,
+  fontColor,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
 
 type WidgetCardHeaderActionLinkProps = {
   Icon: IconComponent;

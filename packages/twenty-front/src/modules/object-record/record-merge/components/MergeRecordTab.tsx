@@ -1,8 +1,8 @@
+import { isDefined } from 'twenty-shared/utils';
 import { RecordShowResourceLoader } from '@/object-record/record-show/components/RecordShowResourceLoader';
 import { PageLayoutSingleTabRenderer } from '@/page-layout/components/PageLayoutSingleTabRenderer';
 import { usePageLayoutIdForRecord } from '@/page-layout/hooks/usePageLayoutIdForRecord';
 import { LayoutRenderingProvider } from '@/ui/layout/contexts/LayoutRenderingContext';
-import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 type MergeRecordTabProps = {

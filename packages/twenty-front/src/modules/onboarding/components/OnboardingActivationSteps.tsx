@@ -1,8 +1,8 @@
-import { SubTitle } from '@/auth/components/SubTitle';
-import { useOnboardingMotionTransition } from '@/onboarding/hooks/useOnboardingMotionTransition';
-import { type OnboardingActivationMessage } from '@/onboarding/types/OnboardingActivationMessage';
 import * as stylex from '@stylexjs/stylex';
 import { motion } from 'framer-motion';
+import { SubTitle } from '@/auth/components/SubTitle';
+import { useOnboardingMotionTransition } from '@/onboarding/hooks/useOnboardingMotionTransition';
+import type { OnboardingActivationMessage } from '@/onboarding/types/OnboardingActivationMessage';
 
 const STEP_OPACITIES = [1, 0.4, 0.12];
 const VISIBLE_STEP_COUNT = STEP_OPACITIES.length;

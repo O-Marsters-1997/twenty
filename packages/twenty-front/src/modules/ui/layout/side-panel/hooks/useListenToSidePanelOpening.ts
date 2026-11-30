@@ -1,5 +1,5 @@
-import { SIDE_PANEL_OPEN_EVENT_NAME } from '@/ui/layout/side-panel/utils/emitSidePanelOpenEvent';
 import { useEffect } from 'react';
+import { SIDE_PANEL_OPEN_EVENT_NAME } from '@/ui/layout/side-panel/utils/emitSidePanelOpenEvent';
 
 export const useListenToSidePanelOpening = (callback: () => void) => {
   useEffect(() => {

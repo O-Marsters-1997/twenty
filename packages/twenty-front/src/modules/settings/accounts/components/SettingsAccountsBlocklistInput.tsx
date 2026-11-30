@@ -1,16 +1,15 @@
 import { zodResolver } from '@hookform/resolvers/zod';
+import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useEffect } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { Key } from 'ts-key-enum';
-import { z } from 'zod';
-
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyArray, isValidHostname } from 'twenty-shared/utils';
 import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { z } from 'zod';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 
 const styles = stylex.create({
   container: {
@@ -49,41 +48,35 @@ export const SettingsAccountsBlocklistInput = ({
       emailOrDomain: z
         .string()
         .trim()
-        .refine(
-          (value) => {
-            const handles = parseHandles(value);
+        .refine((value) => {
+          const handles = parseHandles(value);
 
-            return (
-              isNonEmptyArray(handles) &&
-              handles.every((handle) => {
-                const isEmail = z.email().safeParse(handle).success;
+          return (
+            isNonEmptyArray(handles) &&
+            handles.every((handle) => {
+              const isEmail = z.email().safeParse(handle).success;
 
-                const isDomain =
-                  handle.startsWith('@') &&
-                  isValidHostname(handle.slice(1), {
-                    allowIp: false,
-                    allowLocalhost: false,
-                  });
+              const isDomain =
+                handle.startsWith('@') &&
+                isValidHostname(handle.slice(1), {
+                  allowIp: false,
+                  allowLocalhost: false,
+                });
 
-                return isEmail || isDomain;
-              })
-            );
-          },
-          t`Invalid email or domain`,
-        )
-        .refine(
-          (value) => {
-            const handles = parseHandles(value);
+              return isEmail || isDomain;
+            })
+          );
+        }, t`Invalid email or domain`)
+        .refine((value) => {
+          const handles = parseHandles(value);
 
-            return (
-              isNonEmptyArray(handles) &&
-              handles.every(
-                (handle) => !blockedEmailOrDomainList.includes(handle),
-              )
-            );
-          },
-          t`Email or domain is already in blocklist`,
-        ),
+          return (
+            isNonEmptyArray(handles) &&
+            handles.every(
+              (handle) => !blockedEmailOrDomainList.includes(handle),
+            )
+          );
+        }, t`Email or domain is already in blocklist`),
     });
 
   const { reset, handleSubmit, control, formState } = useForm<FormInput>({

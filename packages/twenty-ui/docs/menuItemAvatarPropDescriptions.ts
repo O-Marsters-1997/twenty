@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type MenuItemAvatar } from '../src/components/navigation/MenuItemAvatar/MenuItemAvatar';
+import type { MenuItemAvatar } from '../src/components/navigation/MenuItemAvatar/MenuItemAvatar';
 
 export const MENU_ITEM_AVATAR_PROP_DESCRIPTIONS = {
   accent: 'Default, danger, or placeholder row styling.',

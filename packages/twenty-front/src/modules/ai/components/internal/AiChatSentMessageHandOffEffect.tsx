@@ -1,5 +1,5 @@
-import { type Editor } from '@tiptap/react';
 import { isNonEmptyString } from '@sniptt/guards';
+import type { Editor } from '@tiptap/react';
 import { useStore } from 'jotai';
 import { isDefined } from 'twenty-shared/utils';
 

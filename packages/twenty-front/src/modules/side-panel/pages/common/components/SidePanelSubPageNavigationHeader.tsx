@@ -1,6 +1,6 @@
-import { IconChevronLeft } from 'twenty-ui/icon';
-import { IconButton } from 'twenty-ui/components/input';
 import * as stylex from '@stylexjs/stylex';
+import { IconButton } from 'twenty-ui/components/input';
+import { IconChevronLeft } from 'twenty-ui/icon';
 import {
   borderColor,
   fontColor,

@@ -1,15 +1,14 @@
 import { useMutation } from '@apollo/client/react';
+import { t } from '@lingui/core/macro';
 import { useCallback } from 'react';
-import { type EmailAttachment } from 'twenty-shared/types';
-
+import type { EmailAttachment } from 'twenty-shared/types';
+import { useToast } from 'twenty-ui/components/feedback';
 import { SEND_EMAIL } from '@/activities/emails/graphql/mutations/sendEmail';
 import { getTimelineThreadsFromObjectRecord } from '@/activities/emails/graphql/queries/getTimelineThreadsFromObjectRecord';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
-import { t } from '@lingui/core/macro';
-import { useToast } from 'twenty-ui/components/feedback';
-import {
-  type SendEmailMutation,
-  type SendEmailMutationVariables,
+import type {
+  SendEmailMutation,
+  SendEmailMutationVariables,
 } from '~/generated-metadata/graphql';
 
 type SendEmailResult = {

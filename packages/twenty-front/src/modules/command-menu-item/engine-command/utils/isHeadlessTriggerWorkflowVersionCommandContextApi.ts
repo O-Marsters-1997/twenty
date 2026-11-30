@@ -1,6 +1,6 @@
-import {
-  type HeadlessCommandContextApi,
-  type HeadlessTriggerWorkflowVersionCommandContextApi,
+import type {
+  HeadlessCommandContextApi,
+  HeadlessTriggerWorkflowVersionCommandContextApi,
 } from '@/command-menu-item/engine-command/types/HeadlessCommandContextApi';
 
 export const isHeadlessTriggerWorkflowVersionCommandContextApi = (

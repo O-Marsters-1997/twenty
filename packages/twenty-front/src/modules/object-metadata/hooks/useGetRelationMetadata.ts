@@ -1,10 +1,9 @@
-import { useCallback } from 'react';
-
-import { objectMetadataItemFamilySelector } from '@/object-metadata/states/objectMetadataItemFamilySelector';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { useStore } from 'jotai';
+import { useCallback } from 'react';
+import { objectMetadataItemFamilySelector } from '@/object-metadata/states/objectMetadataItemFamilySelector';
+
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 export const useGetRelationMetadata = () => {
   const store = useStore();

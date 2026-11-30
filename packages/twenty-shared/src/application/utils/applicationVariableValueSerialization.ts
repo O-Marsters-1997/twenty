@@ -1,6 +1,6 @@
-import {
-  type ApplicationVariableType,
-  type ApplicationVariableValue,
+import type {
+  ApplicationVariableType,
+  ApplicationVariableValue,
 } from '@/application/applicationVariablesType';
 import { FieldMetadataType } from '@/types/FieldMetadataType';
 

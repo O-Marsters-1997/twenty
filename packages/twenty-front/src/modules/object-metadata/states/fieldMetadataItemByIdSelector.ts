@@ -1,7 +1,7 @@
+import { isDefined } from 'twenty-shared/utils';
 import { fieldMetadataItemByIdMapSelector } from '@/object-metadata/states/fieldMetadataItemByIdMapSelector';
 import { objectMetadataItemsByIdMapSelector } from '@/object-metadata/states/objectMetadataItemsByIdMapSelector';
 import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
-import { isDefined } from 'twenty-shared/utils';
 
 export const fieldMetadataItemByIdSelector = createAtomFamilySelector({
   key: 'fieldMetadataItemByIdSelector',

@@ -1,6 +1,6 @@
-import { type GraphLabelData } from '@/page-layout/widgets/graph/types/GraphLabelData';
-import { type LineSeries, type Point } from '@nivo/line';
+import type { LineSeries, Point } from '@nivo/line';
 import { isDefined } from 'twenty-shared/utils';
+import type { GraphLabelData } from '@/page-layout/widgets/graph/types/GraphLabelData';
 
 export const computeLineChartStackedLabels = (
   points: readonly Point<LineSeries>[],

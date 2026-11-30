@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type FieldRelationMetadataSettings } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldRelationMetadataSettings } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 type FieldMetadataItemSettings = FieldMetadataItem['settings'];
 type SettingsInput =

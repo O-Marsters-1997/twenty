@@ -1,14 +1,13 @@
 import { t } from '@lingui/core/macro';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { isDefined } from 'twenty-shared/utils';
+import type { ThemeColor } from 'twenty-ui/theme';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { isManyToOneRelationField } from '@/object-metadata/utils/isManyToOneRelationField';
 import {
   type RecordGroupDefinition,
   RecordGroupDefinitionType,
 } from '@/object-record/record-group/types/RecordGroupDefinition';
-import { type ViewGroup } from '@/views/types/ViewGroup';
-import { isDefined } from 'twenty-shared/utils';
-import { type ThemeColor } from 'twenty-ui/theme';
+import type { ViewGroup } from '@/views/types/ViewGroup';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 const isNoValueGroup = (viewGroup: ViewGroup): boolean =>

@@ -1,5 +1,5 @@
+import type { LineSeries, Point } from '@nivo/line';
 import { computeLineChartGroupedLabels } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/computeLineChartGroupedLabels';
-import { type LineSeries, type Point } from '@nivo/line';
 
 type MockPointOverrides = Omit<Partial<Point<LineSeries>>, 'data'> & {
   data?: { x?: string | number; y?: string | number };

@@ -1,24 +1,24 @@
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { sanitizeChartFiltersInPageLayoutDraft } from '@/page-layout/utils/sanitizeChartFiltersInPageLayoutDraft';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { type ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
 import {
   RecordFilterGroupLogicalOperator,
   ViewFilterOperand,
 } from 'twenty-shared/types';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { sanitizeChartFiltersInPageLayoutDraft } from '@/page-layout/utils/sanitizeChartFiltersInPageLayoutDraft';
+import type { ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
 import {
   FieldMetadataType,
   PageLayoutType,
 } from '~/generated-metadata/graphql';
 import {
+  createTestWidget,
   TEST_BAR_CHART_CONFIGURATION,
-  TEST_FIELDS_CONFIGURATION,
   TEST_FIELD_METADATA_ID_1,
   TEST_FIELD_METADATA_ID_2,
+  TEST_FIELDS_CONFIGURATION,
   TEST_OBJECT_METADATA_ID,
-  createTestWidget,
 } from '~/testing/mock-data/widget-configurations';
 
 const ACTIVE_FIELD_ID = TEST_FIELD_METADATA_ID_1;

@@ -1,8 +1,8 @@
-import { OBJECT_RECORD_OPERATION_BROWSER_EVENT_NAME } from '@/browser-event/constants/ObjectRecordOperationBrowserEventName';
-import { type ObjectRecordOperationBrowserEventDetail } from '@/browser-event/types/ObjectRecordOperationBrowserEventDetail';
-import { type ObjectRecordOperation } from '@/object-record/types/ObjectRecordOperation';
 import { useEffect } from 'react';
 import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
+import { OBJECT_RECORD_OPERATION_BROWSER_EVENT_NAME } from '@/browser-event/constants/ObjectRecordOperationBrowserEventName';
+import type { ObjectRecordOperationBrowserEventDetail } from '@/browser-event/types/ObjectRecordOperationBrowserEventDetail';
+import type { ObjectRecordOperation } from '@/object-record/types/ObjectRecordOperation';
 
 export const useListenToObjectRecordOperationBrowserEvent = ({
   onObjectRecordOperationBrowserEvent,

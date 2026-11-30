@@ -1,4 +1,4 @@
-import { type CollectedTokenLeaf } from '../../types/CollectedTokenLeaf';
+import type { CollectedTokenLeaf } from '../../types/CollectedTokenLeaf';
 import { buildLeafTree } from '../buildLeafTree';
 
 const leafAt = (path: string[]): CollectedTokenLeaf => ({

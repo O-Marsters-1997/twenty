@@ -2,7 +2,7 @@ import { act, renderHook } from '@testing-library/react';
 
 import { useAiChatThreadRename } from '@/ai/hooks/useAiChatThreadRename';
 import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
-import { type AgentChatThread } from '~/generated-metadata/graphql';
+import type { AgentChatThread } from '~/generated-metadata/graphql';
 
 jest.mock('@/object-record/hooks/useUpdateOneRecord', () => ({
   useUpdateOneRecord: jest.fn(),

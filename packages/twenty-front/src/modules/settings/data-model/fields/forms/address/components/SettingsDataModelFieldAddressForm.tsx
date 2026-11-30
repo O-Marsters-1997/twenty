@@ -1,24 +1,23 @@
-import { Separator } from '@/settings/components/Separator';
+import { useLingui } from '@lingui/react/macro';
 import { Controller, useFormContext } from 'react-hook-form';
-
+import {
+  IconCircleOff,
+  type IconComponentProps,
+  IconList,
+  IconMap,
+  IconRefresh,
+} from 'twenty-ui/icon';
+import type { SelectOption } from 'twenty-ui/primitives/input';
+import { z } from 'zod';
 import { addressFieldSettingsSchema } from '@/object-record/record-field/ui/validation-schemas/addressFieldSettingsSchema';
 import { addressFieldValueSchema } from '@/object-record/record-field/ui/validation-schemas/addressFieldValueSchema';
+import { Separator } from '@/settings/components/Separator';
 import { SettingsOptionCardContentSelect } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSelect';
 import { MultiSelectAddressFields } from '@/settings/data-model/fields/forms/address/components/MultiSelectAddressFields';
 import { DEFAULT_SELECTION_ADDRESS_WITH_MESSAGES } from '@/settings/data-model/fields/forms/address/constants/DefaultSelectionAddressWithMessages';
 import { useAddressSettingsFormInitialValues } from '@/settings/data-model/fields/forms/address/hooks/useAddressSettingsFormInitialValues';
 import { useCountries } from '@/ui/input/components/internal/hooks/useCountries';
 import { Select } from '@/ui/input/components/Select';
-import { useLingui } from '@lingui/react/macro';
-import {
-  IconCircleOff,
-  IconList,
-  IconMap,
-  IconRefresh,
-  type IconComponentProps,
-} from 'twenty-ui/icon';
-import { type SelectOption } from 'twenty-ui/primitives/input';
-import { z } from 'zod';
 import { applySimpleQuotesToString } from '~/utils/string/applySimpleQuotesToString';
 import { stripSimpleQuotesFromString } from '~/utils/string/stripSimpleQuotesFromString';
 

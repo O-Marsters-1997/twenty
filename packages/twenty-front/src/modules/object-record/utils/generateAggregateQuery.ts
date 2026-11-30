@@ -1,9 +1,8 @@
 import gql from 'graphql-tag';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordGqlFields } from 'twenty-shared/types';
-import { getAggregateQueryName } from '@/object-record/utils/getAggregateQueryName';
+import type { RecordGqlFields } from 'twenty-shared/types';
 import { capitalize } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { getAggregateQueryName } from '@/object-record/utils/getAggregateQueryName';
 
 export const generateAggregateQuery = ({
   objectMetadataItem,

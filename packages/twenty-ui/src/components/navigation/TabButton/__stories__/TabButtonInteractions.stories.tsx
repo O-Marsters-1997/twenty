@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { TabButton } from '@ui/components/navigation/TabButton/TabButton';
 import { ComponentDecorator } from '@ui/testing';
 import { useRef } from 'react';

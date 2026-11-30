@@ -1,6 +1,6 @@
-import { type DeveloperModeTypingFrame } from '@/navigation/types/DeveloperModeTypingFrame';
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   accent,
   borderRadius,
@@ -10,7 +10,7 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
+import type { DeveloperModeTypingFrame } from '@/navigation/types/DeveloperModeTypingFrame';
 
 const caretBlink = stylex.keyframes({
   '50%': { opacity: 0 },

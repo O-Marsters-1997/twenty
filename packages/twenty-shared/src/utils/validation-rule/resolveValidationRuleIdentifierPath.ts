@@ -2,8 +2,8 @@ import { VALIDATION_RULE_NOW_VARIABLE_NAME } from '@/constants/ValidationRuleNow
 import { compositeTypeDefinitions } from '@/types/composite-types/composite-type-definitions';
 import { FieldMetadataType } from '@/types/FieldMetadataType';
 import { RelationType } from '@/types/RelationType';
-import { type ValidationRuleBindings } from '@/types/ValidationRuleBindings';
-import { type ValidationRuleFieldDescriptor } from '@/types/ValidationRuleFieldDescriptor';
+import type { ValidationRuleBindings } from '@/types/ValidationRuleBindings';
+import type { ValidationRuleFieldDescriptor } from '@/types/ValidationRuleFieldDescriptor';
 import { isDefined } from '@/utils/validation/isDefined';
 
 type ResolveValidationRuleIdentifierPathResult =

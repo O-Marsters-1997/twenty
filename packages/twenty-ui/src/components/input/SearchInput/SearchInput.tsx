@@ -1,16 +1,14 @@
 import { isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { useId } from 'react';
-import { type SearchInputProps } from './types/SearchInputProps';
-
 import { IconFilter, IconSearch } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Input } from '@ui/primitives/input/Input/Input';
 import { InputGroup } from '@ui/primitives/input/InputGroup/InputGroup';
 import { useTheme } from '@ui/theme';
-
+import { useId } from 'react';
 import { fontColor, spacing } from '../../../theme/tokens.stylex';
 import { searchInputMarker } from './SearchInput.stylex';
+import type { SearchInputProps } from './types/SearchInputProps';
 
 export const SearchInput = ({
   placeholder,

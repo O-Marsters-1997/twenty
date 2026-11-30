@@ -1,4 +1,4 @@
-import { type AgentTrigger } from 'twenty-shared/application';
+import type { AgentTrigger } from 'twenty-shared/application';
 import { v4 } from 'uuid';
 
 export const buildDefaultCoreAgentTrigger = ({

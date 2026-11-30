@@ -1,4 +1,4 @@
-import { type ImageInputProps } from '../src/components/input/ImageInput/types/ImageInputProps';
+import type { ImageInputProps } from '../src/components/input/ImageInput/types/ImageInputProps';
 
 export const IMAGE_INPUT_PROP_DESCRIPTIONS = {
   src: 'Resolved image URL. Empty or failed images show the image placeholder.',

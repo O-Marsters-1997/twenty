@@ -1,9 +1,7 @@
-import { AdvancedTextEditorBlockHandleMenu } from '@/advanced-text-editor/components/AdvancedTextEditorBlockHandleMenu';
-import { AdvancedTextEditorDragPreview } from '@/advanced-text-editor/components/AdvancedTextEditorDragPreview';
-import { getAdvancedTextEditorBlockDisplay } from '@/advanced-text-editor/utils/getAdvancedTextEditorBlockDisplay';
 import { offset } from '@floating-ui/react';
 import { useLingui } from '@lingui/react/macro';
-import { type Editor } from '@tiptap/core';
+import * as stylex from '@stylexjs/stylex';
+import type { Editor } from '@tiptap/core';
 import {
   DragHandle,
   type DragHandleProps,
@@ -11,12 +9,14 @@ import {
 import { type CSSProperties, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { isDefined, TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderColor,
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AdvancedTextEditorBlockHandleMenu } from '@/advanced-text-editor/components/AdvancedTextEditorBlockHandleMenu';
+import { AdvancedTextEditorDragPreview } from '@/advanced-text-editor/components/AdvancedTextEditorDragPreview';
+import { getAdvancedTextEditorBlockDisplay } from '@/advanced-text-editor/utils/getAdvancedTextEditorBlockDisplay';
 
 const DRAG_HANDLE_OPTIONS: Pick<
   DragHandleProps,

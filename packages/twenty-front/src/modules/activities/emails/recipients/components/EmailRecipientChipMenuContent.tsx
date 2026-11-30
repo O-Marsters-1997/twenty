@@ -1,6 +1,3 @@
-import { type EmailRecipientResolution } from '@/activities/emails/recipients/hooks/useEmailRecipientsResolution';
-import { type EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
-import { useCreateOneRecord } from '@/object-record/hooks/useCreateOneRecord';
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
@@ -8,6 +5,9 @@ import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components/feedback';
 import { Dropdown, MenuItemAvatar } from 'twenty-ui/components/navigation';
 import { IconCopy, IconPencil, IconTrash, IconUserPlus } from 'twenty-ui/icon';
+import type { EmailRecipientResolution } from '@/activities/emails/recipients/hooks/useEmailRecipientsResolution';
+import type { EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
+import { useCreateOneRecord } from '@/object-record/hooks/useCreateOneRecord';
 import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 

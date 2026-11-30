@@ -1,9 +1,8 @@
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import { t } from '@lingui/core/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 import { useComputeRecordRelationFilterDisplayValue } from '@/views/hooks/useComputeRecordRelationFilterDisplayValue';
 import { useGetRecordFilterChipLabelValue } from '@/views/hooks/useGetRecordFilterChipLabelValue';
-
-import { isNonEmptyString } from '@sniptt/guards';
-import { t } from '@lingui/core/macro';
 
 type ObjectFilterDropdownRecordSelectProps = {
   recordFilter: RecordFilter;

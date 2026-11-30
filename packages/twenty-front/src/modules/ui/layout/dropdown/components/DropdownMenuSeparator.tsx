@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
-import { borderColor } from 'twenty-ui/theme/tokens.stylex';
 import { forwardRef } from 'react';
+import { borderColor } from 'twenty-ui/theme/tokens.stylex';
 
 import {
   itemsLayout,

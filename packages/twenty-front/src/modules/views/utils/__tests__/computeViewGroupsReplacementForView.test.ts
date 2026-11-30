@@ -1,4 +1,4 @@
-import { type FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
+import type { FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
 import { computeViewGroupsReplacementForView } from '@/views/utils/computeViewGroupsReplacementForView';
 
 const VIEW_ID = '20202020-0000-0000-0000-000000000001';

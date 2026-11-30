@@ -1,4 +1,4 @@
-import { type Temporal } from 'temporal-polyfill';
+import type { Temporal } from 'temporal-polyfill';
 import { ViewCalendarLayout } from '~/generated-metadata/graphql';
 
 export const getRecordCalendarDaysRange = ({

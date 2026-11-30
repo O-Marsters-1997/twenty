@@ -1,9 +1,9 @@
-import { useOpenSettingsMenu } from '@/navigation/hooks/useOpenSettings';
-import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
 import { useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { type SettingsPath } from 'twenty-shared/types';
+import type { SettingsPath } from 'twenty-shared/types';
 import { getSettingsPath } from 'twenty-shared/utils';
+import { useOpenSettingsMenu } from '@/navigation/hooks/useOpenSettings';
+import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
 
 export const useNavigateSettings = () => {
   const navigate = useNavigate();

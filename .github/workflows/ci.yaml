@@ -43,7 +43,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = push ]; then
             everything=true
           else
-            outside_projects='^(\.github|\.moon|scripts)/|^(package\.json|bun\.lock|knip\.json|tsconfig\.base\.json|jest\.preset\.js|\.oxfmtrc\.jsonc|bunfig\.toml)$'
+            outside_projects='^(\.github|\.moon|scripts)/|^(package\.json|bun\.lock|knip\.json|tsconfig\.base\.json|jest\.preset\.js|biome\.json|bunfig\.toml)$'
             everything=$(npx moon query changed-files | jq --arg pattern "$outside_projects" '[.files[] | select(test($pattern))] | length > 0')
             affected=$(npx moon query projects --affected --downstream deep | jq -r '.projects[].id')
           fi
@@ -164,7 +164,6 @@ jobs:
       - name: Shared lint, typecheck and test
         if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.shared == 'true' }}
         run: |
-          npx moon run twenty-oxlint-rules:build
           npx moon run twenty-shared:lint twenty-shared:typecheck twenty-shared:test
       - name: Emails build, lingui and preview
         if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.emails == 'true' }}

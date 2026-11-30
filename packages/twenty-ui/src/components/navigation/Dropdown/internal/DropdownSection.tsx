@@ -4,9 +4,9 @@ import * as stylex from '@stylexjs/stylex';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import { dropdownSectionMarker, dropdownStyles } from '../Dropdown.stylex';
+import type { DropdownSectionProps } from '../types/DropdownSectionProps';
 import { DropdownGroup } from './DropdownGroup';
 import { DropdownGroupLabel } from './DropdownGroupLabel';
-import { type DropdownSectionProps } from '../types/DropdownSectionProps';
 
 export const DropdownSection = ({
   label,

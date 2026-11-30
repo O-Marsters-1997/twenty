@@ -1,5 +1,5 @@
+import { act, renderHook } from '@testing-library/react';
 import { useIsHeadlessEngineCommandEffectInitialized } from '@/command-menu-item/engine-command/hooks/useIsHeadlessEngineCommandEffectInitialized';
-import { renderHook, act } from '@testing-library/react';
 
 describe('useIsHeadlessEngineCommandEffectInitialized', () => {
   it('should return isInitializedRef as false initially', () => {

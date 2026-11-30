@@ -1,3 +1,4 @@
+import { convertLayoutsToWidgets } from '@/page-layout/utils/convertLayoutsToWidgets';
 import {
   AggregateOperations,
   GraphOrderBy,
@@ -6,7 +7,6 @@ import {
   WidgetConfigurationType,
   WidgetType,
 } from '~/generated-metadata/graphql';
-import { convertLayoutsToWidgets } from '@/page-layout/utils/convertLayoutsToWidgets';
 
 describe('convertLayoutsToWidgets', () => {
   const mockWidgets: PageLayoutWidget[] = [

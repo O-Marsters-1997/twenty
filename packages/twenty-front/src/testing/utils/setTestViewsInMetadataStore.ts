@@ -1,7 +1,7 @@
+import type { createStore } from 'jotai';
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { splitViewWithRelated } from '@/metadata-store/utils/splitViewWithRelated';
-import { type ViewWithRelations } from '@/views/types/ViewWithRelations';
-import { type createStore } from 'jotai';
+import type { ViewWithRelations } from '@/views/types/ViewWithRelations';
 
 type JotaiStore = ReturnType<typeof createStore>;
 

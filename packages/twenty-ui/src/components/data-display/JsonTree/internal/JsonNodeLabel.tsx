@@ -1,7 +1,7 @@
-import { type JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
-import { type IconComponent } from '@ui/icon';
-import { useTheme } from '@ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import type { JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
+import type { IconComponent } from '@ui/icon';
+import { useTheme } from '@ui/theme';
 
 import {
   background,

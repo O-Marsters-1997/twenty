@@ -1,8 +1,8 @@
+import type { StepFilter, StepFilterGroup } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { currentStepFilterGroupsComponentState } from '@/workflow/workflow-steps/filters/states/currentStepFilterGroupsComponentState';
 import { currentStepFiltersComponentState } from '@/workflow/workflow-steps/filters/states/currentStepFiltersComponentState';
-import { type StepFilter, type StepFilterGroup } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useChildStepFiltersAndChildStepFilterGroups = ({
   stepFilterGroupId,

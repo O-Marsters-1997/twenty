@@ -1,5 +1,5 @@
-import { getInitialClientConfig } from '@/client-config/utils/getInitialClientConfig';
 import { getClientConfig } from '@/client-config/utils/getClientConfig';
+import { getInitialClientConfig } from '@/client-config/utils/getInitialClientConfig';
 
 jest.mock('@/client-config/utils/getClientConfig', () => ({
   getClientConfig: jest.fn(),

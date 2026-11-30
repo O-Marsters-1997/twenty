@@ -1,6 +1,6 @@
-import {
-  type LineChartConfiguration,
-  type WidgetConfigurationType,
+import type {
+  LineChartConfiguration,
+  WidgetConfigurationType,
 } from '~/generated-metadata/graphql';
 
 export type TypedLineChartConfiguration = LineChartConfiguration & {

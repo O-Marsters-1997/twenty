@@ -4,7 +4,7 @@ import { Dropdown } from 'twenty-ui/components/navigation';
 import { DashboardColorIcon } from '@/page-layout/widgets/standalone-rich-text/components/DashboardColorIcon';
 import { BLOCKNOTE_COLOR_DISPLAY_NAMES } from '@/page-layout/widgets/standalone-rich-text/constants/BlockNoteColorDisplayNames';
 import { BLOCKNOTE_COLORS } from '@/page-layout/widgets/standalone-rich-text/constants/BlockNoteColors';
-import { type BlockNoteColor } from '@/page-layout/widgets/standalone-rich-text/types/BlockNoteColor';
+import type { BlockNoteColor } from '@/page-layout/widgets/standalone-rich-text/types/BlockNoteColor';
 
 type DashboardColorSelectionMenuProps = {
   currentTextColor: string;

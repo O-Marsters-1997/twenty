@@ -1,7 +1,7 @@
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 
 import { MentionSuggestionMenu } from '@/mention/components/MentionSuggestionMenu';

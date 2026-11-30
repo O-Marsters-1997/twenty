@@ -5,7 +5,7 @@ import { ObjectMetadataIcon } from '@/object-metadata/components/ObjectMetadataI
 import { objectMetadataItemsByIdMapSelector } from '@/object-metadata/states/objectMetadataItemsByIdMapSelector';
 import { SettingsTableTextCell } from '@/settings/components/SettingsTableTextCell';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 
 type LogConsoleObjectCellProps = {
   entry: EventLogRecord;

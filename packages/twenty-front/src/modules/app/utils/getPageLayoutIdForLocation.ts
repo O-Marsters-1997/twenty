@@ -1,4 +1,4 @@
-import { type getDefaultStore } from 'jotai';
+import type { getDefaultStore } from 'jotai';
 import { type Location, matchPath } from 'react-router-dom';
 import { AppPath, CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';

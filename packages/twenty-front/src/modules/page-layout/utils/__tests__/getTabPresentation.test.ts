@@ -1,4 +1,4 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { getTabPresentation } from '@/page-layout/utils/getTabPresentation';
 import {
   PageLayoutTabLayoutMode,

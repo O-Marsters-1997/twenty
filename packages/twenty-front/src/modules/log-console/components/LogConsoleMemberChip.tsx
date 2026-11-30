@@ -1,10 +1,9 @@
-import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
 import { isDefined } from 'twenty-shared/utils';
 import { Chip } from 'twenty-ui/primitives/data-display';
-
 import { LogConsoleMemberAvatar } from '@/log-console/components/LogConsoleMemberAvatar';
 import { useLogConsoleMember } from '@/log-console/hooks/useLogConsoleMember';
-import { type FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
 
 type LogConsoleMemberChipProps = {
   userId?: string | null;

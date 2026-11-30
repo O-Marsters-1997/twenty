@@ -1,5 +1,5 @@
-import { getDateGranularityPluralLabel } from '@/side-panel/pages/page-layout/utils/getDateGranularityPluralLabel';
 import { ObjectRecordGroupByDateGranularity } from 'twenty-shared/types';
+import { getDateGranularityPluralLabel } from '@/side-panel/pages/page-layout/utils/getDateGranularityPluralLabel';
 
 describe('getDateGranularityPluralLabel', () => {
   it('returns "days" for DAY granularity', () => {

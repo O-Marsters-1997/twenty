@@ -1,7 +1,7 @@
-import { RecordPageAddWidgetSection } from '@/page-layout/widgets/components/RecordPageAddWidgetSection';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import type * as TwentyIcons from 'twenty-ui/icon';
+import { RecordPageAddWidgetSection } from '@/page-layout/widgets/components/RecordPageAddWidgetSection';
 
 const mockNavigateToMoreWidgets = jest.fn();
 const mockCreateRecordPageNoteWidget = jest.fn(() => ({ id: 'new-note' }));

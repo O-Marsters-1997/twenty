@@ -1,5 +1,5 @@
-import { type FieldPermission, type Role } from '~/generated-metadata/graphql';
 import { getRoleWithUpsertedFieldPermission } from '@/settings/roles/role-permissions/object-level-permissions/field-permissions/utils/getRoleWithUpsertedFieldPermission';
+import type { FieldPermission, Role } from '~/generated-metadata/graphql';
 
 const BASE_ROLE_MOCK: Role = {
   canAccessAllTools: false,

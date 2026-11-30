@@ -1,13 +1,12 @@
 import { useEffect, useMemo } from 'react';
-
+import { toggleRowIdInSelection } from '@/object-core/utils/toggleRowIdInSelection';
 import { coreWorkflowsFilterSettingsState } from '@/object-core/workflows/states/coreWorkflowsFilterSettingsState';
 import {
-  EMPTY_CORE_WORKFLOWS_SELECTION,
   coreWorkflowsSelectionState,
+  EMPTY_CORE_WORKFLOWS_SELECTION,
 } from '@/object-core/workflows/states/coreWorkflowsSelectionState';
-import { type CoreWorkflow } from '@/object-core/workflows/types/CoreWorkflow';
+import type { CoreWorkflow } from '@/object-core/workflows/types/CoreWorkflow';
 import { getSelectedCoreWorkflowRowIds } from '@/object-core/workflows/utils/getSelectedCoreWorkflowRowIds';
-import { toggleRowIdInSelection } from '@/object-core/utils/toggleRowIdInSelection';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 

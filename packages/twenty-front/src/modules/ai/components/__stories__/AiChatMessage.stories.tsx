@@ -1,24 +1,17 @@
-import {
-  type Decorator,
-  type Meta,
-  type StoryObj,
-} from '@storybook/react-vite';
+import type { Decorator, Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
+import { useStore } from 'jotai';
 import { Suspense, useEffect } from 'react';
 import { userEvent, within } from 'storybook/test';
-import { type ExtendedUIMessage } from 'twenty-shared/ai';
+import type { ExtendedUIMessage } from 'twenty-shared/ai';
 import { ComponentDecorator } from 'twenty-ui/testing';
-
 import { AiChatMessage } from '@/ai/components/AiChatMessage';
 import { MarkdownLoadingSkeleton } from '@/ai/components/LazyMarkdownRenderer';
-
 import { agentChatDisplayedThreadState } from '@/ai/states/agentChatDisplayedThreadState';
 import { agentChatMessagesFamilyState } from '@/ai/states/agentChatMessagesFamilyState';
 import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
-
-import { useStore } from 'jotai';
 import { RootDecorator } from '~/testing/decorators/RootDecorator';
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   conversationContainer: {

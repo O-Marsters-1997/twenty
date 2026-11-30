@@ -1,7 +1,6 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from '@ui/testing';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 import { AutocompleteFilteredExample } from './AutocompleteFilteredExample';
 import { AutocompleteGroupedExample } from './AutocompleteGroupedExample';

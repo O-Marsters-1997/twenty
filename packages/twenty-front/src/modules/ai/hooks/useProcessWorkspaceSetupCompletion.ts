@@ -1,15 +1,15 @@
+import { useStore } from 'jotai';
 import { useContext } from 'react';
-import { AiChatSurfaceContext } from '@/ai/contexts/AiChatSurfaceContext';
+import type { ExtendedUIMessage } from 'twenty-shared/ai';
 import { AI_CHAT_SURFACE } from '@/ai/constants/AiChatSurface';
-import { shouldOpenAiChatAfterOnboardingState } from '@/onboarding/states/shouldOpenAiChatAfterOnboardingState';
+import { AiChatSurfaceContext } from '@/ai/contexts/AiChatSurfaceContext';
 import { useIsWorkspaceSetupChat } from '@/ai/hooks/useIsWorkspaceSetupChat';
 import { useReturnFromExpandedAiChat } from '@/ai/hooks/useReturnFromExpandedAiChat';
 import { processedWorkspaceSetupCompletionIdsState } from '@/ai/states/processedWorkspaceSetupCompletionIdsState';
 import { extractCompletedWorkspaceSetupToolParts } from '@/ai/utils/extractCompletedWorkspaceSetupToolParts';
 import { useDefaultHomePagePath } from '@/navigation/hooks/useDefaultHomePagePath';
+import { shouldOpenAiChatAfterOnboardingState } from '@/onboarding/states/shouldOpenAiChatAfterOnboardingState';
 import { isSettingsPath } from '~/utils/isSettingsPath';
-import { useStore } from 'jotai';
-import { type ExtendedUIMessage } from 'twenty-shared/ai';
 
 export const useProcessWorkspaceSetupCompletion = () => {
   const isWorkspaceSetupChat = useIsWorkspaceSetupChat();

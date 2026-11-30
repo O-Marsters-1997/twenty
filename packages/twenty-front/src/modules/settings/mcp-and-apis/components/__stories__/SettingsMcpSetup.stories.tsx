@@ -1,6 +1,6 @@
-import { SettingsMcpSetup } from '@/settings/mcp-and-apis/components/SettingsMcpSetup';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { SettingsMcpSetup } from '@/settings/mcp-and-apis/components/SettingsMcpSetup';
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
 
 const meta: Meta<typeof SettingsMcpSetup> = {

@@ -2,10 +2,10 @@ import { Select as SelectPrimitive } from '@base-ui/react/select';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { borderColor, spacing } from '../../../../theme/tokens.stylex';
-import { type SelectSeparatorProps } from '../types/SelectSeparatorProps';
+import type { SelectSeparatorProps } from '../types/SelectSeparatorProps';
 
 export const SelectSeparator = ({
   className,

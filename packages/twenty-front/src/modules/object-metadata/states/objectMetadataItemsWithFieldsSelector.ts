@@ -1,12 +1,12 @@
+import { isDefined } from 'twenty-shared/utils';
 import { fieldMetadataItemsSelector } from '@/metadata-store/states/fieldMetadataItemsSelector';
 import { indexMetadataItemsSelector } from '@/metadata-store/states/indexMetadataItemsSelector';
 import { flatObjectMetadataItemsSelector } from '@/object-metadata/states/flatObjectMetadataItemsSelector';
 import { objectPermissionsByObjectMetadataIdSelector } from '@/object-metadata/states/objectPermissionsByObjectMetadataIdSelector';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getObjectPermissionsForObject } from '@/object-metadata/utils/getObjectPermissionsForObject';
 import { getPermittedFields } from '@/object-metadata/utils/getPermittedFields';
 import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
-import { isDefined } from 'twenty-shared/utils';
 
 export const objectMetadataItemsWithFieldsSelector = createAtomSelector<
   EnrichedObjectMetadataItem[]

@@ -1,17 +1,17 @@
+import {
+  computeRecordGqlOperationFilter,
+  isDefined,
+} from 'twenty-shared/utils';
 import { useObjectMetadataItemById } from '@/object-metadata/hooks/useObjectMetadataItemById';
 import { flattenedFieldMetadataItemsSelector } from '@/object-metadata/states/flattenedFieldMetadataItemsSelector';
 import { useFilterValueDependencies } from '@/object-record/record-filter/hooks/useFilterValueDependencies';
 import { dropChartRecordFiltersWithDeletedFields } from '@/side-panel/pages/page-layout/utils/dropChartRecordFiltersWithDeletedFields';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import {
-  computeRecordGqlOperationFilter,
-  isDefined,
-} from 'twenty-shared/utils';
-import {
-  type AggregateChartConfiguration,
-  type BarChartConfiguration,
-  type LineChartConfiguration,
-  type PieChartConfiguration,
+import type {
+  AggregateChartConfiguration,
+  BarChartConfiguration,
+  LineChartConfiguration,
+  PieChartConfiguration,
 } from '~/generated-metadata/graphql';
 
 export const useGraphWidgetQueryCommon = ({

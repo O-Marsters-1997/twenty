@@ -1,11 +1,6 @@
-import {
-  type ComponentType,
-  type JSX,
-  type ReactElement,
-  type ReactNode,
-} from 'react';
+import type { ComponentType, JSX, ReactElement, ReactNode } from 'react';
 
-import { type ComponentConformanceCase } from './ComponentConformanceCase';
+import type { ComponentConformanceCase } from './ComponentConformanceCase';
 
 export type ComponentConformanceOptions = {
   name: string;

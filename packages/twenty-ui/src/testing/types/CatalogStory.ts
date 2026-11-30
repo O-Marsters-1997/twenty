@@ -1,9 +1,9 @@
-import { type StoryObj } from '@storybook/react-vite';
-import { type ElementType } from 'react';
+import type { StoryObj } from '@storybook/react-vite';
+import type { ElementType } from 'react';
 
-import {
-  type CatalogDimension,
-  type CatalogOptions,
+import type {
+  CatalogDimension,
+  CatalogOptions,
 } from '../decorators/CatalogDecorator';
 
 export type CatalogStory<

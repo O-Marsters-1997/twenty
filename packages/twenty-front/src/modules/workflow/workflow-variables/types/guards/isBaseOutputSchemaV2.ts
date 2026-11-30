@@ -1,6 +1,6 @@
-import { type OutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
 import { isObject } from '@sniptt/guards';
-import { type BaseOutputSchemaV2 } from 'twenty-shared/workflow';
+import type { BaseOutputSchemaV2 } from 'twenty-shared/workflow';
+import type { OutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
 
 export const isBaseOutputSchemaV2 = (
   outputSchema: OutputSchemaV2,

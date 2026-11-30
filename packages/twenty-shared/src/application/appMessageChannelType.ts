@@ -1,4 +1,4 @@
-import { type MessageChannelVisibility } from '../types/MessageChannelVisibility';
+import type { MessageChannelVisibility } from '../types/MessageChannelVisibility';
 
 export type AppMessageChannel = {
   id: string;

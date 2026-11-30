@@ -1,7 +1,7 @@
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
-import { type DropdownDismissEvent } from './DropdownDismissEvent';
-import { type DropdownType } from './DropdownType';
+import type { DropdownDismissEvent } from './DropdownDismissEvent';
+import type { DropdownType } from './DropdownType';
 
 export type DropdownRootProps = {
   children: ReactNode;

@@ -1,7 +1,7 @@
 import {
   CommandMenuItemAvailabilityType,
-  EngineComponentKey,
   type CommandMenuItemFieldsFragment,
+  EngineComponentKey,
 } from '~/generated-metadata/graphql';
 
 export const createMockCommandMenuItems =

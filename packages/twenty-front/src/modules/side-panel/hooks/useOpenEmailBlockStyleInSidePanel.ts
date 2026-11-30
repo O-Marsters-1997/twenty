@@ -1,5 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
 import { SidePanelPages } from 'twenty-shared/types';

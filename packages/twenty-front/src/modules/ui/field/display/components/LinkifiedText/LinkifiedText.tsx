@@ -1,9 +1,8 @@
 import { isNonEmptyString } from '@sniptt/guards';
-
-import { getSafeUrl } from 'twenty-shared/utils';
-import { linkifyText } from './linkifyText';
 import * as stylex from '@stylexjs/stylex';
+import { getSafeUrl } from 'twenty-shared/utils';
 import { color } from 'twenty-ui/theme/tokens.stylex';
+import { linkifyText } from './linkifyText';
 
 const styles = stylex.create({
   link: {

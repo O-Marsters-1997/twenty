@@ -1,7 +1,7 @@
-import { type PlaceAutocompleteResult } from '@/geo-map/types/PlaceApi';
-import { AutocompleteContent } from '@/ui/input/components/AutocompleteContent';
 import { Tag } from 'twenty-ui/primitives/data-display';
 import { Autocomplete } from 'twenty-ui/primitives/input';
+import type { PlaceAutocompleteResult } from '@/geo-map/types/PlaceApi';
+import { AutocompleteContent } from '@/ui/input/components/AutocompleteContent';
 
 type PlaceAutocompleteSelectProps = {
   list: PlaceAutocompleteResult[];

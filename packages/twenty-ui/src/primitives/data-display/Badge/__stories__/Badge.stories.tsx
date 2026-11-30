@@ -1,12 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useRef, useState } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconCoins, IconInfoCircle } from '@ui/icon';
 import { Badge } from '@ui/primitives/data-display/Badge/Badge';
-import { type BadgeColor } from '@ui/primitives/data-display/Badge/types/BadgeColor';
-import { type BadgeShape } from '@ui/primitives/data-display/Badge/types/BadgeShape';
-import { type BadgeSize } from '@ui/primitives/data-display/Badge/types/BadgeSize';
+import type { BadgeColor } from '@ui/primitives/data-display/Badge/types/BadgeColor';
+import type { BadgeShape } from '@ui/primitives/data-display/Badge/types/BadgeShape';
+import type { BadgeSize } from '@ui/primitives/data-display/Badge/types/BadgeSize';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Tabs } from '@ui/primitives/navigation/Tabs/Tabs';
 import { Text } from '@ui/primitives/typography/Text/Text';
@@ -16,6 +13,8 @@ import {
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import { useRef, useState } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 const meta: Meta<typeof Badge> = {
   title: 'UI/Data Display/Badge',

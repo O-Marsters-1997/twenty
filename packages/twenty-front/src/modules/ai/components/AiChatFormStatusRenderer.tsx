@@ -1,15 +1,14 @@
 import { useLingui } from '@lingui/react/macro';
 import { isString } from '@sniptt/guards';
-import { type DynamicToolUIPart, type ToolUIPart } from 'ai';
-import {
-  type RequestFormToolInput,
-  type RequestFormToolResult,
+import * as stylex from '@stylexjs/stylex';
+import type { DynamicToolUIPart, ToolUIPart } from 'ai';
+import type {
+  RequestFormToolInput,
+  RequestFormToolResult,
 } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { IconListDetails } from 'twenty-ui/icon';
-
 import { AiChatAskStatusRow } from '@/ai/components/AiChatAskStatusRow';
-import * as stylex from '@stylexjs/stylex';
 import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
 
 export const AiChatFormStatusRenderer = ({

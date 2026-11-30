@@ -1,10 +1,10 @@
-import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
-import { getLinkToShowPage } from '@/object-metadata/utils/getLinkToShowPage';
-import { AvatarOrIcon } from '@/ui/field/display/components/internal/AvatarOrIcon/AvatarOrIcon';
-import { LinkChip } from '@/ui/navigation/link/components/LinkChip/LinkChip';
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
 import { Chip } from 'twenty-ui/primitives/data-display';
+import { getLinkToShowPage } from '@/object-metadata/utils/getLinkToShowPage';
+import { AvatarOrIcon } from '@/ui/field/display/components/internal/AvatarOrIcon/AvatarOrIcon';
+import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
+import { LinkChip } from '@/ui/navigation/link/components/LinkChip/LinkChip';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 type MentionRecordChipProps = {

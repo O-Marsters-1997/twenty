@@ -1,8 +1,8 @@
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
-import { RECORD_TABLE_COLUMN_DRAG_AND_DROP_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnDragAndDropWidthClassName';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import * as stylex from '@stylexjs/stylex';
 import { background } from 'twenty-ui/theme/tokens.stylex';
+import { RECORD_TABLE_COLUMN_DRAG_AND_DROP_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnDragAndDropWidthClassName';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 export const RecordTableDragAndDropPlaceholderCell = () => (
   <div

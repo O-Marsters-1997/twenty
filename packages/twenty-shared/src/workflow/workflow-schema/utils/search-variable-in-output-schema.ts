@@ -1,20 +1,20 @@
+import { isObject } from 'class-validator';
 import { FieldMetadataType } from '@/types/FieldMetadataType';
 import { isDefined } from '@/utils';
-import { isObject } from 'class-validator';
 
 import { CAPTURE_ALL_VARIABLE_TAG_INNER_REGEX } from '../../constants/CaptureAllVariableTagInnerRegex';
 import { parseVariablePath } from '../../utils/variable-path.util';
-import { type BaseOutputSchemaV2 } from '../types/BaseOutputSchema';
-import {
-  type FieldOutputSchemaV2,
-  type FindRecordsOutputSchema,
-  type FormOutputSchema,
-  type IteratorOutputSchema,
-  type ManualTriggerOutputSchema,
-  type RecordFieldLeaf,
-  type RecordFieldNodeValue,
-  type RecordOutputSchemaV2,
-  type VariableSearchResult,
+import type { BaseOutputSchemaV2 } from '../types/BaseOutputSchema';
+import type {
+  FieldOutputSchemaV2,
+  FindRecordsOutputSchema,
+  FormOutputSchema,
+  IteratorOutputSchema,
+  ManualTriggerOutputSchema,
+  RecordFieldLeaf,
+  RecordFieldNodeValue,
+  RecordOutputSchemaV2,
+  VariableSearchResult,
 } from '../types/OutputSchema';
 
 const EMPTY_RESULT: VariableSearchResult = {

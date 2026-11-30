@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Skeleton } from '@ui/primitives/feedback';
 import { Text } from '@ui/primitives/typography';
 import { ComponentDecorator } from '@ui/testing';
 import { ThemeProvider } from '@ui/theme';
+import { expect } from 'storybook/test';
 
 const meta: Meta<typeof Skeleton> = {
   title: 'UI/Feedback/Skeleton',

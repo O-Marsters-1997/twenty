@@ -1,4 +1,4 @@
-import { type Application } from '~/generated-metadata/graphql';
+import type { Application } from '~/generated-metadata/graphql';
 
 export type ApplicationWithoutRelation = Pick<
   Application,

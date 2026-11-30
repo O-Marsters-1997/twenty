@@ -1,7 +1,7 @@
-import { type IconComponentProps } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
+import type { IconComponentProps } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
 
 const styles = stylex.create({
   logo: { objectFit: 'contain' },

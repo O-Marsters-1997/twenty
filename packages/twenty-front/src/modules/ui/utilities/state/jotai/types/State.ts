@@ -1,4 +1,4 @@
-import { type WritableAtom } from 'jotai';
+import type { WritableAtom } from 'jotai';
 
 export type State<ValueType> = {
   type: 'State';

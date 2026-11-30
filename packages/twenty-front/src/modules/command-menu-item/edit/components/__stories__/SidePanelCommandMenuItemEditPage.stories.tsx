@@ -1,3 +1,9 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { graphql, HttpResponse } from 'msw';
+import { useRef } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
+import { ContextStorePageType } from 'twenty-shared/types';
+import { ComponentDecorator } from 'twenty-ui/testing';
 import { COMMAND_MENU_DROPDOWN_CLICK_OUTSIDE_ID } from '@/command-menu-item/constants/CommandMenuDropdownClickOutsideId';
 import { SidePanelCommandMenuItemEditPage } from '@/command-menu-item/edit/components/SidePanelCommandMenuItemEditPage';
 import { commandMenuItemsDraftState } from '@/command-menu-item/edit/states/commandMenuItemsDraftState';
@@ -6,16 +12,10 @@ import { contextStoreCurrentPageTypeComponentState } from '@/context-store/state
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { graphql, HttpResponse } from 'msw';
-import { useRef } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-import { ContextStorePageType } from 'twenty-shared/types';
-import { ComponentDecorator } from 'twenty-ui/testing';
 import {
   CommandMenuItemAvailabilityType,
-  EngineComponentKey,
   type CommandMenuItemFieldsFragment,
+  EngineComponentKey,
 } from '~/generated-metadata/graphql';
 import { ContextStoreDecorator } from '~/testing/decorators/ContextStoreDecorator';
 import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';

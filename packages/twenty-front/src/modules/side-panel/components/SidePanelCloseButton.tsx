@@ -1,7 +1,7 @@
-import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 import { useLingui } from '@lingui/react/macro';
-import { IconX } from 'twenty-ui/icon';
 import { IconButton } from 'twenty-ui/components/input';
+import { IconX } from 'twenty-ui/icon';
+import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 
 export const SidePanelCloseButton = () => {
   const { t } = useLingui();

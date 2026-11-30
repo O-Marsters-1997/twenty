@@ -1,4 +1,4 @@
-import { type CSSProperties } from 'react';
+import type { CSSProperties } from 'react';
 
 import { joinClassNames } from './joinClassNames';
 import { mergeClassNames } from './mergeClassNames';

@@ -1,11 +1,11 @@
-import { FormArrayFieldInput } from '@/object-record/record-field/ui/form-types/components/FormArrayFieldInput';
-import { FormLinksFieldInput } from '@/object-record/record-field/ui/form-types/components/FormLinksFieldInput';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createStore, Provider } from 'jotai';
 import { type ReactNode, StrictMode } from 'react';
+import { FormArrayFieldInput } from '@/object-record/record-field/ui/form-types/components/FormArrayFieldInput';
+import { FormLinksFieldInput } from '@/object-record/record-field/ui/form-types/components/FormLinksFieldInput';
 
 const renderWithProviders = (children: ReactNode) => {
   const store = createStore();
@@ -23,7 +23,9 @@ const renderWithProviders = (children: ReactNode) => {
 
 const renderArrayField = ({
   defaultValue = [],
-}: { defaultValue?: string[] } = {}) => {
+}: {
+  defaultValue?: string[];
+} = {}) => {
   const onChange = jest.fn();
   renderWithProviders(
     <>

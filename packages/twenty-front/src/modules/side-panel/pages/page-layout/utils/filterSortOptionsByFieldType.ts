@@ -1,9 +1,9 @@
-import { type FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataType } from 'twenty-shared/types';
 import {
   isFieldMetadataDateKind,
   isFieldMetadataSelectKind,
 } from 'twenty-shared/utils';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 import { GraphOrderBy } from '~/generated-metadata/graphql';
 
 type SortOption = {

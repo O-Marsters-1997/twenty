@@ -1,15 +1,14 @@
 import { Avatar as AvatarPrimitive } from '@base-ui/react/avatar';
 import { isFunction } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { type CSSProperties } from 'react';
-
 import { useTheme } from '@ui/theme';
-import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { stringToThemeColorP3String } from '@ui/utilities';
+import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { CSSProperties } from 'react';
 
 import { avatarSizeStyles, avatarStyles } from '../Avatar.stylex';
-import { type AvatarRootProps } from '../types/AvatarRootProps';
+import type { AvatarRootProps } from '../types/AvatarRootProps';
 
 import { getAvatarInitial } from './getAvatarInitial';
 

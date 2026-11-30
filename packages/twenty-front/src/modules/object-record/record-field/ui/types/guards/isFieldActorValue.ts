@@ -1,6 +1,6 @@
 import {
-  FieldActorValueSchema,
   type FieldActorValue,
+  FieldActorValueSchema,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const isFieldActorValue = (

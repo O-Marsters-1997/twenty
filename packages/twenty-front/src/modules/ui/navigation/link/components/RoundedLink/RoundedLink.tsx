@@ -1,8 +1,7 @@
 import { isNonEmptyString } from '@sniptt/guards';
-import { type MouseEvent } from 'react';
-
-import { getSafeUrl } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import type { MouseEvent } from 'react';
+import { getSafeUrl } from 'twenty-shared/utils';
 import {
   backgroundTransparent,
   borderColor,

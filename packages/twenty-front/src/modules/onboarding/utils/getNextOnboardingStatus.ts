@@ -1,5 +1,5 @@
-import { type CurrentUser } from '@/auth/states/currentUserState';
-import { type CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
+import type { CurrentUser } from '@/auth/states/currentUserState';
+import type { CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
 import { OnboardingStatus } from '~/generated-metadata/graphql';
 
 export type GetNextOnboardingStatusArgs = {

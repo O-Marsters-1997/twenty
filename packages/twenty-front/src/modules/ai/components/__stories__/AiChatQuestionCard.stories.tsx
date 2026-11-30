@@ -1,18 +1,16 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
 import { useStore } from 'jotai';
 import { type ReactNode, useEffect } from 'react';
 import { expect, userEvent, within } from 'storybook/test';
 import { ComponentDecorator } from 'twenty-ui/testing';
-
 import { AiChatQuestionCard } from '@/ai/components/AiChatQuestionCard';
 import { agentChatDisplayedThreadState } from '@/ai/states/agentChatDisplayedThreadState';
 import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
-import { type AgentChatPendingQuestion } from '@/ai/types/AgentChatPendingQuestion';
-
+import type { AgentChatPendingQuestion } from '@/ai/types/AgentChatPendingQuestion';
 import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
 import { RootDecorator } from '~/testing/decorators/RootDecorator';
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   container: {

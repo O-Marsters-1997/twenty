@@ -1,5 +1,5 @@
 import { PRERENDERABLE_PAGE_LAYOUT_WIDGET_TYPES } from '@/page-layout/constants/PrerenderablePageLayoutWidgetTypes';
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import {
   PageLayoutTabLayoutMode,
   PageLayoutType,

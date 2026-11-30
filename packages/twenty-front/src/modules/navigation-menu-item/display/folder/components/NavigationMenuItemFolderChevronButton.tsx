@@ -1,10 +1,10 @@
-import * as stylex from '@stylexjs/stylex';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import type React from 'react';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconChevronRight } from 'twenty-ui/icon';
-import { animationDuration } from 'twenty-ui/theme/tokens.stylex';
 import { media } from 'twenty-ui/theme/constants.stylex';
+import { animationDuration } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

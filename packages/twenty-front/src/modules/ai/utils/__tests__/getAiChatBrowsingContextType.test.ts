@@ -1,7 +1,6 @@
 import { ContextStorePageType } from 'twenty-shared/types';
-
-import { ContextStoreViewType } from '@/context-store/types/ContextStoreViewType';
 import { getAiChatBrowsingContextType } from '@/ai/utils/getAiChatBrowsingContextType';
+import { ContextStoreViewType } from '@/context-store/types/ContextStoreViewType';
 
 describe('getAiChatBrowsingContextType', () => {
   it('should read a record page from the page type', () => {

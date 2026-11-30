@@ -3,17 +3,28 @@ layer: tool
 
 workspace:
   inheritedTasks:
-    exclude: ['typecheck']
+    exclude: ["typecheck"]
 
 tasks:
   test:
     command: vitest run
     inputs:
       [
-        '@group(sources)',
-        '@group(tests)',
-        'crowdin-normalizer/**/*',
-        'vitest.config.ts',
+        "@group(sources)",
+        "@group(tests)",
+        "crowdin-normalizer/**/*",
+        "vitest.config.ts",
       ]
     options:
       cache: true
+
+  lint:
+    command: biome check .
+    inputs: ["**/*.{ts,js,cjs,mjs}", "/biome.json"]
+    options:
+      cache: true
+
+  fmt:
+    command: biome check --write .
+    options:
+      cache: false

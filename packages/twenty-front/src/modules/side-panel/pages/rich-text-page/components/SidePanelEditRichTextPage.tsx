@@ -1,12 +1,12 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-import { viewableRichTextComponentState } from '@/side-panel/pages/rich-text-page/states/viewableRichTextComponentState';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { lazy, Suspense } from 'react';
-import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { themeCssVariables } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import { lazy, Suspense } from 'react';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
+import { themeCssVariables } from 'twenty-ui/theme';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { viewableRichTextComponentState } from '@/side-panel/pages/rich-text-page/states/viewableRichTextComponentState';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const ActivityRichTextEditor = lazy(() =>
   import('@/activities/components/ActivityRichTextEditor').then((module) => ({
@@ -15,11 +15,11 @@ const ActivityRichTextEditor = lazy(() =>
 );
 
 const RichTextFieldEditor = lazy(() =>
-  import('@/object-record/record-field/ui/meta-types/input/components/RichTextFieldEditor').then(
-    (module) => ({
-      default: module.RichTextFieldEditor,
-    }),
-  ),
+  import(
+    '@/object-record/record-field/ui/meta-types/input/components/RichTextFieldEditor'
+  ).then((module) => ({
+    default: module.RichTextFieldEditor,
+  })),
 );
 
 const styles = stylex.create({

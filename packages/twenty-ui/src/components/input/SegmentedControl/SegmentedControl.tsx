@@ -20,7 +20,7 @@ import {
   spacing,
 } from '../../../theme/tokens.stylex';
 import './SegmentedControl.css';
-import { type SegmentedControlProps } from './types/SegmentedControlProps';
+import type { SegmentedControlProps } from './types/SegmentedControlProps';
 
 const interactive =
   ':not(:is([data-checked], [data-disabled], [data-readonly]))';

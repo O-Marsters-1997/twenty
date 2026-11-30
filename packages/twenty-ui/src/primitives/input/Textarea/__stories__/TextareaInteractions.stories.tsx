@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Field } from '@ui/primitives/input/Field/Field';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 import { Textarea } from '../Textarea';
-import { type TextareaProps } from '../types/TextareaProps';
+import type { TextareaProps } from '../types/TextareaProps';
 
 const ControlledTextareaExample = (props: TextareaProps) => {
   const [value, setValue] = useState('a');

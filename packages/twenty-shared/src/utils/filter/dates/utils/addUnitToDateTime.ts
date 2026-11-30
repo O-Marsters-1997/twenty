@@ -1,4 +1,3 @@
-import { type RelativeDateFilterUnit } from '@/utils/filter/dates/utils/relativeDateFilterUnitSchema';
 import {
   addDays,
   addHours,
@@ -8,6 +7,7 @@ import {
   addWeeks,
   addYears,
 } from 'date-fns';
+import type { RelativeDateFilterUnit } from '@/utils/filter/dates/utils/relativeDateFilterUnitSchema';
 
 /** @deprecated Use addUnitToZonedDateTime */
 export const addUnitToDateTime = (

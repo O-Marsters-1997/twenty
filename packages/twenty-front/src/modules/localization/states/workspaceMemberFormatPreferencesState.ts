@@ -1,3 +1,4 @@
+import { CalendarStartDay } from 'twenty-shared/constants';
 import { DateFormat } from '@/localization/constants/DateFormat';
 import { NumberFormat } from '@/localization/constants/NumberFormat';
 import { TimeFormat } from '@/localization/constants/TimeFormat';
@@ -7,7 +8,6 @@ import { detectNumberFormat } from '@/localization/utils/detection/detectNumberF
 import { detectTimeFormat } from '@/localization/utils/detection/detectTimeFormat';
 import { detectTimeZone } from '@/localization/utils/detection/detectTimeZone';
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
-import { CalendarStartDay } from 'twenty-shared/constants';
 
 export type WorkspaceMemberFormatPreferences = {
   timeZone: string;

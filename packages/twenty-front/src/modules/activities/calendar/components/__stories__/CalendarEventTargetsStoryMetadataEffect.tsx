@@ -1,6 +1,6 @@
-import { useLoadMockedMetadata } from '~/testing/hooks/useLoadMockedMetadata';
-import { type PreloadedMockedMetadata } from '~/testing/utils/preloadMockedMetadata';
 import { useEffect } from 'react';
+import { useLoadMockedMetadata } from '~/testing/hooks/useLoadMockedMetadata';
+import type { PreloadedMockedMetadata } from '~/testing/utils/preloadMockedMetadata';
 
 type CalendarEventTargetsStoryMetadataEffectProps = {
   metadata: PreloadedMockedMetadata;

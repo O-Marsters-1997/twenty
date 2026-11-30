@@ -1,6 +1,6 @@
+import { isDefined } from 'twenty-shared/utils';
 import { viewFieldAggregateOperationState } from '@/object-record/record-table/record-table-footer/states/viewFieldAggregateOperationState';
 import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
-import { isDefined } from 'twenty-shared/utils';
 
 export const hasAggregateOperationForViewFieldFamilySelector =
   createAtomFamilySelector<boolean, { viewFieldId: string }>({

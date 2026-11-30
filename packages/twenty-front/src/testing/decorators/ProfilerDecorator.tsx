@@ -1,4 +1,4 @@
-import { type Decorator } from '@storybook/react-vite';
+import type { Decorator } from '@storybook/react-vite';
 
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { ProfilerWrapper } from '~/testing/profiling/components/ProfilerWrapper';

@@ -1,5 +1,5 @@
-import { type AMBIGUOUS_ENGINE_COMPONENT_KEYS } from '@/command-menu-item/constants/AmbiguousEngineComponentKeys';
-import { type CommandMenuItemSection } from '@/command-menu-item/types/CommandMenuItemSection';
+import type { AMBIGUOUS_ENGINE_COMPONENT_KEYS } from '@/command-menu-item/constants/AmbiguousEngineComponentKeys';
+import type { CommandMenuItemSection } from '@/command-menu-item/types/CommandMenuItemSection';
 import { EngineComponentKey } from '~/generated-metadata/graphql';
 
 export const COMMAND_MENU_ITEM_SECTION_BY_ENGINE_COMPONENT_KEY = {

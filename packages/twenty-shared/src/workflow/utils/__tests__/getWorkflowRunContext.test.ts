@@ -1,8 +1,8 @@
-import { getWorkflowRunContext } from '@/workflow/utils/getWorkflowRunContext';
 import {
   StepStatus,
   type WorkflowRunStepInfos,
 } from '@/workflow/types/WorkflowRunStateStepInfos';
+import { getWorkflowRunContext } from '@/workflow/utils/getWorkflowRunContext';
 
 describe('getWorkflowRunContext', () => {
   it('returns a context with only steps that have a defined result', () => {

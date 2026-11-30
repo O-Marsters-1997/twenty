@@ -1,6 +1,6 @@
-import { type PartialFieldMetadataItem } from '@/types';
-import { type RecordFilter } from '@/utils/filter';
 import { v4 } from 'uuid';
+import type { PartialFieldMetadataItem } from '@/types';
+import type { RecordFilter } from '@/utils/filter';
 
 export const createAnyFieldRecordFilterBaseProperties = ({
   filterValue,

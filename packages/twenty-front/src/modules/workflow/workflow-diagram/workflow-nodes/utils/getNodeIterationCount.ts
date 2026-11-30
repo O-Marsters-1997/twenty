@@ -1,5 +1,5 @@
-import { getWorkflowRunAllStepInfoHistory } from '@/workflow/workflow-steps/utils/getWorkflowRunAllStepInfoHistory';
 import { StepStatus, type WorkflowRunStepInfo } from 'twenty-shared/workflow';
+import { getWorkflowRunAllStepInfoHistory } from '@/workflow/workflow-steps/utils/getWorkflowRunAllStepInfoHistory';
 export const getNodeIterationCount = ({
   stepInfo,
 }: {

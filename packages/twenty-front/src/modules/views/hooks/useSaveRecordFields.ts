@@ -1,4 +1,4 @@
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 import { useSaveCurrentViewFields } from '@/views/hooks/useSaveCurrentViewFields';
 import { mapRecordFieldToViewField } from '@/views/utils/mapRecordFieldToViewField';
 

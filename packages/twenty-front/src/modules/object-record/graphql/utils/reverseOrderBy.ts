@@ -1,4 +1,4 @@
-import { type RecordGqlOperationOrderBy } from 'twenty-shared/types';
+import type { RecordGqlOperationOrderBy } from 'twenty-shared/types';
 import { isPlainObject } from 'twenty-shared/utils';
 
 import { isOrderByDirection } from '@/object-record/graphql/utils/isOrderByDirection';

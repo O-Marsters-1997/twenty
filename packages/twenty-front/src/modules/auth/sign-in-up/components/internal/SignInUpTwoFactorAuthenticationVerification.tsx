@@ -1,4 +1,18 @@
-import { onboardingLayout } from '../../../../onboarding/constants/onboardingLayout.stylex';
+import { Trans, useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { OTPInput, type SlotProps } from 'input-otp';
+import { useState } from 'react';
+import { Controller } from 'react-hook-form';
+import { AppPath } from 'twenty-shared/types';
+import { useToast } from 'twenty-ui/components/feedback';
+import { MainButton } from 'twenty-ui/components/input';
+import { Button } from 'twenty-ui/primitives/input';
+import {
+  borderColor,
+  borderRadius,
+  fontColor,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { useAuth } from '@/auth/hooks/useAuth';
 import {
   StyledTwoFactorInstructions,
@@ -19,22 +33,8 @@ import { useCaptcha } from '@/client-config/hooks/useCaptcha';
 import { ONBOARDING_CONTENT_BLOCK_WIDTH } from '@/onboarding/constants/OnboardingContentBlockWidth';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { Trans, useLingui } from '@lingui/react/macro';
-import { OTPInput, type SlotProps } from 'input-otp';
-import { useState } from 'react';
-import { Controller } from 'react-hook-form';
-import { AppPath } from 'twenty-shared/types';
-import { useToast } from 'twenty-ui/components/feedback';
-import { MainButton } from 'twenty-ui/components/input';
-import { Button } from 'twenty-ui/primitives/input';
 import { useNavigateApp } from '~/hooks/useNavigateApp';
-import * as stylex from '@stylexjs/stylex';
-import {
-  borderColor,
-  borderRadius,
-  fontColor,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
+import { onboardingLayout } from '../../../../onboarding/constants/onboardingLayout.stylex';
 
 export const Slot = (props: SlotProps) => {
   return (
@@ -227,7 +227,6 @@ export const SignInUpTOTPVerification = () => {
         <Trans>Paste the code below</Trans>
       </StyledTwoFactorInstructions>
       <StyledTwoFactorMainContent>
-        {/* // oxlint-disable-next-line react/jsx-props-no-spreading */}
         <Controller
           name="otp"
           control={form.control}
@@ -242,11 +241,7 @@ export const SignInUpTOTPVerification = () => {
                 <div {...stylex.props(styles.oTPContainer)}>
                   <div {...stylex.props(styles.slotGroup)}>
                     {slots.slice(0, 3).map((slot, idx) => (
-                      <Slot
-                        key={idx}
-                        // oxlint-disable-next-line react/jsx-props-no-spreading
-                        {...slot}
-                      />
+                      <Slot key={idx} {...slot} />
                     ))}
                   </div>
 
@@ -254,11 +249,7 @@ export const SignInUpTOTPVerification = () => {
 
                   <div {...stylex.props(styles.slotGroup)}>
                     {slots.slice(3).map((slot, idx) => (
-                      <Slot
-                        key={idx}
-                        // oxlint-disable-next-line react/jsx-props-no-spreading
-                        {...slot}
-                      />
+                      <Slot key={idx} {...slot} />
                     ))}
                   </div>
                 </div>

@@ -3,8 +3,8 @@ import { IconCalendarTime, IconCpu, IconTextSize } from 'twenty-ui/icon';
 
 import { CoreAgentModelCell } from '@/object-core/agents/components/CoreAgentModelCell';
 import { CoreAgentNameCell } from '@/object-core/agents/components/CoreAgentNameCell';
-import { type CoreAgent } from '@/object-core/agents/types/CoreAgent';
-import { type CoreObjectTableColumn } from '@/object-core/types/CoreObjectTableColumn';
+import type { CoreAgent } from '@/object-core/agents/types/CoreAgent';
+import type { CoreObjectTableColumn } from '@/object-core/types/CoreObjectTableColumn';
 import { DateTimeDisplay } from '@/ui/field/display/components/DateTimeDisplay';
 
 export const CORE_AGENT_TABLE_COLUMNS: CoreObjectTableColumn<CoreAgent>[] = [

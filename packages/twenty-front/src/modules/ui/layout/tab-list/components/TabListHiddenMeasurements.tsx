@@ -1,14 +1,12 @@
-import type { ReactNode } from 'react';
-
-import { layoutSize } from '@/ui/layout/constants/layout.stylex';
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
-import { NodeDimension } from '@/ui/utilities/dimensions/components/NodeDimension';
 import * as stylex from '@stylexjs/stylex';
-import { IconPlus } from 'twenty-ui/icon';
+import type { ReactNode } from 'react';
 import { TabButton } from 'twenty-ui/components/navigation';
+import { IconPlus } from 'twenty-ui/icon';
+import { layoutSize } from '@/ui/layout/constants/layout.stylex';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
+import type { TabListDimensions } from '@/ui/layout/tab-list/types/TabListDimension';
 import { getTabListItemContent } from '@/ui/layout/tab-list/utils/getTabListItemContent';
-
-import { type TabListDimensions } from '@/ui/layout/tab-list/types/TabListDimension';
+import { NodeDimension } from '@/ui/utilities/dimensions/components/NodeDimension';
 import { TabMoreButton } from './TabMoreButton';
 
 type TabListHiddenMeasurementsProps = {

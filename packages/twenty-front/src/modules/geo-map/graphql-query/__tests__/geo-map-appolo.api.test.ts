@@ -1,8 +1,8 @@
+import { gql } from '@apollo/client';
 import {
   GET_AUTOCOMPLETE_QUERY,
   GET_PLACE_DETAILS_QUERY,
 } from '@/geo-map/graphql-query/geo-map-appolo.api';
-import { gql } from '@apollo/client';
 
 describe('geo-map GraphQL queries', () => {
   describe('GET_AUTOCOMPLETE_QUERY', () => {

@@ -1,4 +1,4 @@
-import { type PageLayout } from '@/page-layout/types/PageLayout';
+import type { PageLayout } from '@/page-layout/types/PageLayout';
 
 export const isPageLayoutEmpty = (pageLayout: PageLayout): boolean => {
   return (

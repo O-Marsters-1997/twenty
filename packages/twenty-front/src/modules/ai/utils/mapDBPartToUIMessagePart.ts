@@ -1,9 +1,9 @@
-import { type ReasoningUIPart } from 'ai';
-import {
-  type ExtendedFileUIPart,
-  type ExtendedUIMessagePart,
+import type { ReasoningUIPart } from 'ai';
+import type {
+  ExtendedFileUIPart,
+  ExtendedUIMessagePart,
 } from 'twenty-shared/ai';
-import { type AgentMessagePart } from '~/generated-metadata/graphql';
+import type { AgentMessagePart } from '~/generated-metadata/graphql';
 
 export const mapDBPartToUIMessagePart = (
   part: AgentMessagePart,

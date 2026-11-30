@@ -1,12 +1,12 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { buildSortsForChartFieldOrderBy } from '@/page-layout/widgets/graph/utils/buildSortsForChartFieldOrderBy';
 import { buildSortsForChartValueOrderBy } from '@/page-layout/widgets/graph/utils/buildSortsForChartValueOrderBy';
 import { normalizeChartConfigurationFields } from '@/page-layout/widgets/graph/utils/normalizeChartConfigurationFields';
-import { isDefined } from 'twenty-shared/utils';
-import {
-  type BarChartConfiguration,
-  type LineChartConfiguration,
-  type PieChartConfiguration,
+import type {
+  BarChartConfiguration,
+  LineChartConfiguration,
+  PieChartConfiguration,
 } from '~/generated-metadata/graphql';
 
 type ChartSort = {

@@ -1,6 +1,6 @@
-import {
-  type GraphOrderBy,
-  type ObjectRecordGroupByDateGranularity,
+import type {
+  GraphOrderBy,
+  ObjectRecordGroupByDateGranularity,
 } from '~/generated-metadata/graphql';
 
 export type PieChartConvertibleFields = {

@@ -1,7 +1,7 @@
 import { msg } from '@lingui/core/macro';
 import { IconPlus, IconSettingsAutomation, IconSparkles } from 'twenty-ui/icon';
 
-import { type SuggestedPrompt } from '@/ai/types/SuggestedPrompt';
+import type { SuggestedPrompt } from '@/ai/types/SuggestedPrompt';
 
 export const DEFAULT_SUGGESTED_PROMPTS: SuggestedPrompt[] = [
   {

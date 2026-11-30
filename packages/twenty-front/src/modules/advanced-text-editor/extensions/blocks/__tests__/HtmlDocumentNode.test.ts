@@ -1,9 +1,9 @@
-import { HtmlDocumentNode } from '@/advanced-text-editor/extensions/blocks/HtmlDocumentNode';
 import { getSchema } from '@tiptap/core';
 import { Document } from '@tiptap/extension-document';
 import { Paragraph } from '@tiptap/extension-paragraph';
 import { Text } from '@tiptap/extension-text';
 import { DOMParser, DOMSerializer } from '@tiptap/pm/model';
+import { HtmlDocumentNode } from '@/advanced-text-editor/extensions/blocks/HtmlDocumentNode';
 
 describe('HtmlDocumentNode', () => {
   it('keeps the block and its HTML through the HTML the clipboard carries', () => {

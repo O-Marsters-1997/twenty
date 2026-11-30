@@ -1,10 +1,9 @@
 import { useLingui } from '@lingui/react/macro';
-import { type EmailAttachment } from 'twenty-shared/types';
-
+import type { EmailAttachment } from 'twenty-shared/types';
+import { useToast } from 'twenty-ui/components/feedback';
 import { MAX_ATTACHMENT_SIZE } from '@/advanced-text-editor/utils/maxAttachmentSize';
 import { useDirectFileUpload } from '@/file/hooks/useDirectFileUpload';
 import { formatFileSize } from '@/file/utils/formatFileSize';
-import { useToast } from 'twenty-ui/components/feedback';
 import { FileFolder } from '~/generated-metadata/graphql';
 import { logError } from '~/utils/logError';
 

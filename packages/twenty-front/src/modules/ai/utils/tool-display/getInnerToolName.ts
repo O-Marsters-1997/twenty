@@ -1,5 +1,5 @@
-import { getToolOutputLabelEntries } from '@/ai/utils/getToolOutputLabelEntries';
 import { isDefined } from 'twenty-shared/utils';
+import { getToolOutputLabelEntries } from '@/ai/utils/getToolOutputLabelEntries';
 
 export const getInnerToolName = ({
   toolName,

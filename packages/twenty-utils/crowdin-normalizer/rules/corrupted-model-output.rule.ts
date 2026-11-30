@@ -1,4 +1,4 @@
-import { type NormalizationRule } from '../types/normalization-rule.type';
+import type { NormalizationRule } from '../types/normalization-rule.type';
 
 // Machine-translator envelope residue; only stripped when the source does not end the same way.
 const DEBRIS_CHARACTERS = new Set([

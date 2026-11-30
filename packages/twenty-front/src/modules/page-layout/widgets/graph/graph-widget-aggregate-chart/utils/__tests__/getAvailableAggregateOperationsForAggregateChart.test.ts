@@ -1,7 +1,6 @@
 import { DASHBOARD_AGGREGATE_OPERATION_RATIO } from '@/page-layout/widgets/graph/constants/DashboardAggregateOperationRatio';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-
 import { getAvailableAggregateOperationsForAggregateChart } from '@/page-layout/widgets/graph/graph-widget-aggregate-chart/utils/getAvailableAggregateOperationsForAggregateChart';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 describe('getAvailableAggregateOperationsForAggregateChart', () => {
   it('should include RATIO for BOOLEAN field', () => {

@@ -1,4 +1,8 @@
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import { IconChevronDown, IconInfoCircle } from 'twenty-ui/icon';
+import { Banner } from 'twenty-ui/primitives/feedback';
+import { useTheme } from 'twenty-ui/theme';
 import {
   accent,
   animationDuration,
@@ -7,10 +11,6 @@ import {
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { isDefined } from 'twenty-shared/utils';
-import { Banner } from 'twenty-ui/primitives/feedback';
-import { IconChevronDown, IconInfoCircle } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 
 export const UnmatchColumnBanner = ({
   message,

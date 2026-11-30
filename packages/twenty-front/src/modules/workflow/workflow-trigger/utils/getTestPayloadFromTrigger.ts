@@ -1,5 +1,5 @@
-import { type WorkflowTrigger } from '@/workflow/types/Workflow';
 import { assertUnreachable } from 'twenty-shared/utils';
+import type { WorkflowTrigger } from '@/workflow/types/Workflow';
 
 export const getTestPayloadFromTrigger = (
   trigger: WorkflowTrigger,

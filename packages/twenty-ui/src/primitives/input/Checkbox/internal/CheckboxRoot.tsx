@@ -2,7 +2,7 @@ import { Checkbox as CheckboxPrimitive } from '@base-ui/react/checkbox';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { focusStyles } from '../../../../styles/focus.stylex';
 import {
@@ -12,7 +12,7 @@ import {
   checkboxStyles,
   checkboxVariantStyles,
 } from '../Checkbox.stylex';
-import { type CheckboxRootProps } from '../types/CheckboxRootProps';
+import type { CheckboxRootProps } from '../types/CheckboxRootProps';
 
 export const CheckboxRoot = ({
   size = 'sm',

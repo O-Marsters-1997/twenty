@@ -1,9 +1,8 @@
-import { type Note } from '@/activities/types/Note';
-import { FieldDescriptionTooltipProvider } from '@/object-record/record-field/ui/components/FieldDescriptionTooltipProvider';
-
-import { NoteTile } from './NoteTile';
 import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { Note } from '@/activities/types/Note';
+import { FieldDescriptionTooltipProvider } from '@/object-record/record-field/ui/components/FieldDescriptionTooltipProvider';
+import { NoteTile } from './NoteTile';
 
 type NoteListProps = {
   notes: Note[];

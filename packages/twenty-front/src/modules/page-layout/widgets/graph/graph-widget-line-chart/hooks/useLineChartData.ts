@@ -1,14 +1,14 @@
-import { type GraphWidgetLegendItem } from '@/page-layout/widgets/graph/components/GraphWidgetLegend';
-import { type LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
-import { type LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
+import type { LineSeries } from '@nivo/line';
+import { useMemo } from 'react';
+import type { GraphWidgetLegendItem } from '@/page-layout/widgets/graph/components/GraphWidgetLegend';
+import type { LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
+import type { LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
 import { graphWidgetHiddenLegendIdsComponentState } from '@/page-layout/widgets/graph/states/graphWidgetHiddenLegendIdsComponentState';
-import { type GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
-import { type GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
+import type { GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
+import type { GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
 import { buildAlphabeticalRankByKey } from '@/page-layout/widgets/graph/utils/buildAlphabeticalRankByKey';
 import { getColorScheme } from '@/page-layout/widgets/graph/utils/getColorScheme';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { type LineSeries } from '@nivo/line';
-import { useMemo } from 'react';
 
 type UseLineChartDataProps = {
   data: LineChartSeriesWithColor[];

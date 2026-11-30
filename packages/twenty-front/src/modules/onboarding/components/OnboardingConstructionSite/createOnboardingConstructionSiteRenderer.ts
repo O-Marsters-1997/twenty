@@ -6,20 +6,20 @@ import {
   type OnboardingConstructionSiteLayout,
 } from '@/onboarding/components/OnboardingConstructionSite/buildOnboardingConstructionSiteScene';
 import { createOnboardingConstructionSiteTimeline } from '@/onboarding/components/OnboardingConstructionSite/createOnboardingConstructionSiteTimeline';
-import {
-  type OnboardingConstructionSiteInstanceBatch,
-  type OnboardingConstructionSiteInstances,
-  type OnboardingConstructionSiteMeshName,
+import type {
+  OnboardingConstructionSiteInstanceBatch,
+  OnboardingConstructionSiteInstances,
+  OnboardingConstructionSiteMeshName,
 } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteInstances';
+import type { OnboardingConstructionSiteSettings } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteSettings';
+import type { OnboardingConstructionSiteStage } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteStage';
 import {
   createLookAtMatrix,
   createPerspectiveMatrix,
   multiplyMatrices,
 } from '@/onboarding/components/OnboardingConstructionSite/onboardingConstructionSiteMatrices';
 import { ONBOARDING_CONSTRUCTION_SITE_MESHES } from '@/onboarding/components/OnboardingConstructionSite/onboardingConstructionSiteMeshes';
-import { type OnboardingConstructionSiteSettings } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteSettings';
 import { ONBOARDING_CONSTRUCTION_SITE_SHADERS } from '@/onboarding/components/OnboardingConstructionSite/onboardingConstructionSiteShaders';
-import { type OnboardingConstructionSiteStage } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteStage';
 
 const MESH_NAMES: readonly OnboardingConstructionSiteMeshName[] = [
   'cube',

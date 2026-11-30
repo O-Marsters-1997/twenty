@@ -1,4 +1,4 @@
-import { type ResponsiveLayouts } from 'react-grid-layout';
+import type { ResponsiveLayouts } from 'react-grid-layout';
 import { updateLayoutItemConstraints } from '@/page-layout/utils/updateLayoutItemConstraints';
 
 describe('updateLayoutItemConstraints', () => {

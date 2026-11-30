@@ -1,7 +1,7 @@
-import { getScrollWrapperInstanceIdFromPageLayoutId } from '@/page-layout/utils/getScrollWrapperInstanceIdFromPageLayoutId';
-import { type LayoutRenderingContextType } from '@/ui/layout/contexts/LayoutRenderingContext';
-import { type TargetRecordIdentifier } from '@/ui/layout/contexts/TargetRecordIdentifier';
 import { isDefined } from 'twenty-shared/utils';
+import { getScrollWrapperInstanceIdFromPageLayoutId } from '@/page-layout/utils/getScrollWrapperInstanceIdFromPageLayoutId';
+import type { LayoutRenderingContextType } from '@/ui/layout/contexts/LayoutRenderingContext';
+import type { TargetRecordIdentifier } from '@/ui/layout/contexts/TargetRecordIdentifier';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 type PageLayoutScrollWrapperArea = 'left-panel' | 'tab-content';

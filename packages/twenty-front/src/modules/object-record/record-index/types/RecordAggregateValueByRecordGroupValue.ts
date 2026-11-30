@@ -1,4 +1,4 @@
-import { type Nullable } from 'twenty-shared/types';
+import type { Nullable } from 'twenty-shared/types';
 
 export type RecordAggregateValueByRecordGroupValue = {
   recordGroupValue: Nullable<string>;

@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode, type Ref } from 'react';
+import type { ReactNode, Ref } from 'react';
 import { Tabs } from 'twenty-ui/primitives/navigation';
 
 import { layoutSize } from '@/ui/layout/constants/layout.stylex';

@@ -1,7 +1,6 @@
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-
 import { Buffer } from 'buffer';
 import { base64UrlEncode, isDefined } from 'twenty-shared/utils';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const encodeCursor = (record: ObjectRecord) => {
   if (!('id' in record) || !isDefined(record.id)) {

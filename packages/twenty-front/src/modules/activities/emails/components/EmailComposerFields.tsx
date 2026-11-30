@@ -1,7 +1,8 @@
-import { EmailOperation } from 'twenty-shared/types';
 import { useQuery } from '@apollo/client/react';
 import { DragDropProvider } from '@dnd-kit/react';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { EmailOperation } from 'twenty-shared/types';
 import {
   canConnectedAccountPerformEmailOperation,
   getSendableEmailHandles,
@@ -9,7 +10,14 @@ import {
 } from 'twenty-shared/utils';
 import { IconPaperclip } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-
+import {
+  color,
+  fontColor,
+  fontSize,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
+import { buildConnectedAccountSenderOptions } from '@/accounts/utils/buildConnectedAccountSenderOptions';
 import { ComposerFieldRow } from '@/activities/components/ComposerFieldRow';
 import { ComposerHeader } from '@/activities/components/ComposerHeader';
 import { StyledComposerTextInput } from '@/activities/components/ComposerTextInput';
@@ -18,27 +26,18 @@ import { INLINE_EMAIL_BODY_EDITOR_PROFILE } from '@/activities/emails/editor/con
 import { useUploadEmailImage } from '@/activities/emails/hooks/useUploadEmailImage';
 import { EmailRecipientsFieldInput } from '@/activities/emails/recipients/components/EmailRecipientsFieldInput';
 import { useEmailRecipientsDragAndDrop } from '@/activities/emails/recipients/hooks/useEmailRecipientsDragAndDrop';
-import { type EmailComposerContextRecord } from '@/activities/emails/recipients/types/EmailComposerContextRecord';
-import { type EmailRecipientDragData } from '@/activities/emails/recipients/types/EmailRecipientDragData';
-import { type EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
+import type { EmailComposerContextRecord } from '@/activities/emails/recipients/types/EmailComposerContextRecord';
+import type { EmailRecipientDragData } from '@/activities/emails/recipients/types/EmailRecipientDragData';
+import type { EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
 import { getEmailRecipientKey } from '@/activities/emails/recipients/utils/getEmailRecipientKey';
-import { type EmailRecipientsByFieldId } from '@/activities/emails/recipients/utils/moveEmailRecipientsBetweenFields';
-import { type EmailComposerState } from '@/activities/emails/types/EmailComposerState';
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
-import { buildConnectedAccountSenderOptions } from '@/accounts/utils/buildConnectedAccountSenderOptions';
+import type { EmailRecipientsByFieldId } from '@/activities/emails/recipients/utils/moveEmailRecipientsBetweenFields';
+import type { EmailComposerState } from '@/activities/emails/types/EmailComposerState';
 import { FormAdvancedTextFieldInput } from '@/advanced-text-editor/components/FormAdvancedTextFieldInput';
+import { GET_MY_CONNECTED_ACCOUNTS } from '@/settings/accounts/graphql/queries/getMyConnectedAccounts';
 import { Select } from '@/ui/input/components/Select';
 import { DND_KIT_PROVIDER_PLUGINS_WITHOUT_DROP_ANIMATION } from '@/ui/utilities/drag-and-drop/constants/DndKitProviderPluginsWithoutDropAnimation';
 import { DND_KIT_SENSORS } from '@/ui/utilities/drag-and-drop/constants/DndKitSensors';
 import { DragDropItemDndContext } from '@/ui/utilities/drag-and-drop/context/DragDropItemDndContext';
-import { GET_MY_CONNECTED_ACCOUNTS } from '@/settings/accounts/graphql/queries/getMyConnectedAccounts';
-import * as stylex from '@stylexjs/stylex';
-import {
-  color,
-  fontColor,
-  fontSize,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   fieldsContainer: {

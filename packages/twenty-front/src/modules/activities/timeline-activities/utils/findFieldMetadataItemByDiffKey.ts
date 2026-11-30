@@ -1,5 +1,5 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { computeRelationGqlFieldJoinColumnName } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 
 export const findFieldMetadataItemByDiffKey = (
   fieldMetadataItems: FieldMetadataItem[],

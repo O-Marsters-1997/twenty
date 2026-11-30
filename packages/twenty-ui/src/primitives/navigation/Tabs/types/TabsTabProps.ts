@@ -1,7 +1,7 @@
-import { type Tabs as TabsPrimitive } from '@base-ui/react/tabs';
-import { type ComponentProps, type ReactNode } from 'react';
+import type { Tabs as TabsPrimitive } from '@base-ui/react/tabs';
+import type { ComponentProps, ReactNode } from 'react';
 
-import { type TabsSize } from './TabsSize';
+import type { TabsSize } from './TabsSize';
 
 export type TabsTabProps = ComponentProps<typeof TabsPrimitive.Tab> & {
   /** Icon rendered before the label. */

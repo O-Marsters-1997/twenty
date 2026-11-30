@@ -1,10 +1,10 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { RecordChip } from '@/object-record/components/RecordChip';
-import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
 import { Tag } from 'twenty-ui/primitives/data-display';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { RecordChip } from '@/object-record/components/RecordChip';
+import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 type RecordGroupRelationChipProps = {
   fieldMetadataItem: FieldMetadataItem;

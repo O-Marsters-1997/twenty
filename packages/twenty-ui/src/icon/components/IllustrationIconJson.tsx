@@ -1,6 +1,6 @@
 import IllustrationIconJsonRaw from '@assets/icons/illustration-json.svg?react';
 import { IllustrationIconWrapper } from '@ui/icon/components/IllustrationIconWrapper';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IllustrationIconJsonProps = Pick<IconComponentProps, 'size'>;

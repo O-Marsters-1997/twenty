@@ -1,5 +1,5 @@
-import { Column, Container, Row } from 'react-email';
 import React, { type JSX } from 'react';
+import { Column, Container, Row } from 'react-email';
 
 type HighlightedContainerProps = {
   children: JSX.Element | JSX.Element[] | string;

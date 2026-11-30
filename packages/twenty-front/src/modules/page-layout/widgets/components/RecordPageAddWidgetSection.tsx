@@ -1,12 +1,5 @@
-import { usePageLayoutContentContext } from '@/page-layout/contexts/PageLayoutContentContext';
-import { useCreateRecordPageFieldWidget } from '@/page-layout/hooks/useCreateRecordPageFieldWidget';
-import { useCreateRecordPageFieldsWidget } from '@/page-layout/hooks/useCreateRecordPageFieldsWidget';
-import { useCreateRecordPageNoteWidget } from '@/page-layout/hooks/useCreateRecordPageNoteWidget';
-import { useInsertCreatedWidgetAtContext } from '@/page-layout/hooks/useInsertCreatedWidgetAtContext';
-import { useNavigateToMoreWidgets } from '@/page-layout/hooks/useNavigateToMoreWidgets';
-import { type WidgetInsertionContext } from '@/page-layout/states/widgetInsertionContextComponentState';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { MenuItem } from 'twenty-ui/components/navigation';
 import {
   IconListDetails,
@@ -14,7 +7,6 @@ import {
   IconNotes,
   IconPlus,
 } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -24,6 +16,14 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { usePageLayoutContentContext } from '@/page-layout/contexts/PageLayoutContentContext';
+import { useCreateRecordPageFieldsWidget } from '@/page-layout/hooks/useCreateRecordPageFieldsWidget';
+import { useCreateRecordPageFieldWidget } from '@/page-layout/hooks/useCreateRecordPageFieldWidget';
+import { useCreateRecordPageNoteWidget } from '@/page-layout/hooks/useCreateRecordPageNoteWidget';
+import { useInsertCreatedWidgetAtContext } from '@/page-layout/hooks/useInsertCreatedWidgetAtContext';
+import { useNavigateToMoreWidgets } from '@/page-layout/hooks/useNavigateToMoreWidgets';
+import type { WidgetInsertionContext } from '@/page-layout/states/widgetInsertionContextComponentState';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 
 const styles = stylex.create({
   container: {

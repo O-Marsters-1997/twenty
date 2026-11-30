@@ -1,8 +1,8 @@
 import {
-  EMPTY_CORE_WORKFLOWS_SELECTION,
   type CoreWorkflowsSelection,
+  EMPTY_CORE_WORKFLOWS_SELECTION,
 } from '@/object-core/workflows/states/coreWorkflowsSelectionState';
-import { type FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
+import type { FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
 
 export const getSelectedCoreWorkflowRowIds = ({
   selection,

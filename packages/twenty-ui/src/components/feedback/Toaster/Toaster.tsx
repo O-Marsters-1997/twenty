@@ -1,18 +1,17 @@
 import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
-import { createPortal } from 'react-dom';
-
 import { useProvidedTextDirection } from '@ui/primitives/layout/DirectionProvider/internal/useProvidedTextDirection';
 import { useThemeContainer } from '@ui/theme';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { createPortal } from 'react-dom';
 
 import { media } from '../../../theme/constants.stylex';
 import { general, spacing } from '../../../theme/tokens.stylex';
 import { ToasterItems } from './internal/ToasterItems';
 import { ToasterLifecycleEffect } from './internal/ToasterLifecycleEffect';
-import { type ToasterProps } from './types/ToasterProps';
+import type { ToasterProps } from './types/ToasterProps';
 
 export const Toaster = ({
   container,

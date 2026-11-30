@@ -1,8 +1,8 @@
-import { getCommandMenuItemProgressLabel } from '@/command-menu-item/utils/getCommandMenuItemProgressLabel';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { Loader } from 'twenty-ui/primitives/feedback';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { getCommandMenuItemProgressLabel } from '@/command-menu-item/utils/getCommandMenuItemProgressLabel';
 
 const styles = stylex.create({
   container: {

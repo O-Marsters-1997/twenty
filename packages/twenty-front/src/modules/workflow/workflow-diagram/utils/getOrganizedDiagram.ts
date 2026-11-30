@@ -1,5 +1,5 @@
-import { type WorkflowDiagram } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 import { computeWorkflowLayout } from 'twenty-shared/workflow';
+import type { WorkflowDiagram } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 
 export const getOrganizedDiagram = (
   diagram: WorkflowDiagram,

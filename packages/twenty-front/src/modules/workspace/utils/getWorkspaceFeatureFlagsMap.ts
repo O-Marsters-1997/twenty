@@ -1,4 +1,4 @@
-import { type FeatureFlag } from '~/generated-metadata/graphql';
+import type { FeatureFlag } from '~/generated-metadata/graphql';
 
 // Keyed the way availability expressions read flags: `featureFlags.<KEY>`.
 export const getWorkspaceFeatureFlagsMap = (

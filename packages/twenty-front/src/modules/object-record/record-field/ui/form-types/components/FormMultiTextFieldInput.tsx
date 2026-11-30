@@ -1,14 +1,14 @@
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import { t } from '@lingui/core/macro';
+import { useId } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { Field } from 'twenty-ui/primitives/input';
 import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
 import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
 import { TextVariableEditor } from '@/object-record/record-field/ui/form-types/components/TextVariableEditor';
 import { useMultiItemFieldEditor } from '@/object-record/record-field/ui/form-types/hooks/useMultiItemFieldEditor';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import { Field } from 'twenty-ui/primitives/input';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 import { parseMultiItemEditorContent } from '@/workflow/workflow-variables/utils/parseMultiItemEditorContent';
-import { t } from '@lingui/core/macro';
-import { useId } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 type FormMultiTextFieldInputProps = {
   label?: string;

@@ -1,21 +1,21 @@
-import { useIsSettingsPage } from '@/navigation/hooks/useIsSettingsPage';
-import { type BreadcrumbProps } from '@/ui/navigation/bread-crumb/types/BreadcrumbProps';
-import { getBreadcrumbItems } from '@/ui/navigation/bread-crumb/utils/getBreadcrumbItems';
 import { t } from '@lingui/core/macro';
 import { Trans } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { Link } from 'react-router-dom';
 import { isDefined } from 'twenty-shared/utils';
 import { IconChevronLeft } from 'twenty-ui/icon';
 import { Breadcrumb as BreadcrumbPrimitive } from 'twenty-ui/primitives/navigation';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   color,
   fontColor,
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useIsSettingsPage } from '@/navigation/hooks/useIsSettingsPage';
+import type { BreadcrumbProps } from '@/ui/navigation/bread-crumb/types/BreadcrumbProps';
+import { getBreadcrumbItems } from '@/ui/navigation/bread-crumb/utils/getBreadcrumbItems';
 
 type MobileBreadcrumbProps = BreadcrumbProps;
 

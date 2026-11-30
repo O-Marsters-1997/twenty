@@ -1,10 +1,9 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { AUTO_SELECT_WORKSPACE_DEFAULT_MODEL_ID } from 'twenty-shared/ai';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-
-import { useResolvedAiModel } from '@/ai/hooks/useResolvedAiModel';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor } from 'twenty-ui/theme/tokens.stylex';
+import { useResolvedAiModel } from '@/ai/hooks/useResolvedAiModel';
 
 const styles = stylex.create({
   container: {

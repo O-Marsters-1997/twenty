@@ -1,5 +1,5 @@
-import { type DeveloperModeTypingSequence } from '@/navigation/types/DeveloperModeTypingSequence';
 import { useEffect } from 'react';
+import type { DeveloperModeTypingSequence } from '@/navigation/types/DeveloperModeTypingSequence';
 
 type DeveloperModeTypingEffectProps = {
   sequence: DeveloperModeTypingSequence;

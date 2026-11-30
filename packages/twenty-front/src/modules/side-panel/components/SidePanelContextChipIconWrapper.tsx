@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { background, borderRadius } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

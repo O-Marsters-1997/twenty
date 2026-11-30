@@ -1,14 +1,13 @@
+import { useStore } from 'jotai';
 import { useCallback, useEffect } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { useColumnDefinitionsFromObjectMetadata } from '@/object-metadata/hooks/useColumnDefinitionsFromObjectMetadata';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
 import { viewFieldAggregateOperationState } from '@/object-record/record-table/record-table-footer/states/viewFieldAggregateOperationState';
 import { convertAggregateOperationToExtendedAggregateOperation } from '@/object-record/utils/convertAggregateOperationToExtendedAggregateOperation';
 import { useGetCurrentViewOnly } from '@/views/hooks/useGetCurrentViewOnly';
-import { type ViewField } from '@/views/types/ViewField';
-import { isDefined } from 'twenty-shared/utils';
-import { useStore } from 'jotai';
+import type { ViewField } from '@/views/types/ViewField';
 
 export const RecordIndexTableContainerEffect = () => {
   const store = useStore();

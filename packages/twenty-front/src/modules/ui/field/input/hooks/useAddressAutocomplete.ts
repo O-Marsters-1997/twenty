@@ -4,7 +4,7 @@ import { useCallback, useState } from 'react';
 import { SELECT_AUTOCOMPLETE_LIST_DROPDOWN_ID } from '@/geo-map/constants/SelectAutocompleteListDropDownId';
 import { useGetPlaceApiData } from '@/geo-map/hooks/useGetPlaceApiData';
 import { usePlaceAutocomplete } from '@/geo-map/hooks/usePlaceAutocomplete';
-import { type FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
+import type { FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
 import { keepAddressFieldsEditedDuringAutofill } from '@/ui/field/input/utils/keepAddressFieldsEditedDuringAutofill';
 
 import { useCountryUtils } from './useCountryUtils';

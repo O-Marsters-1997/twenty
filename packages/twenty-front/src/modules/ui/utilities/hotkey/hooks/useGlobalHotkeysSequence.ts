@@ -1,11 +1,10 @@
 import { type Options, useHotkeys } from 'react-hotkeys-hook';
-import { type Keys } from 'react-hotkeys-hook/dist/types';
-
-import { pendingHotkeyState } from '@/ui/utilities/hotkey/states/internal/pendingHotkeysState';
+import type { Keys } from 'react-hotkeys-hook/dist/types';
+import { isDefined } from 'twenty-shared/utils';
 
 import { useGlobalHotkeysCallback } from '@/ui/utilities/hotkey/hooks/useGlobalHotkeysCallback';
+import { pendingHotkeyState } from '@/ui/utilities/hotkey/states/internal/pendingHotkeysState';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useGlobalHotkeysSequence = (
   firstKey: Keys,

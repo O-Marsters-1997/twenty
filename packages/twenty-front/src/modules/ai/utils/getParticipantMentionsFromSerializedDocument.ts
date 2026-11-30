@@ -7,7 +7,7 @@ import {
   type TipTapNode,
 } from 'twenty-shared/utils';
 
-import { type AgentChatParticipantMention } from '@/ai/types/AgentChatParticipantMention';
+import type { AgentChatParticipantMention } from '@/ai/types/AgentChatParticipantMention';
 
 const getParticipantMentionsFromNode = (
   node: TipTapNode,

@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type NumberField } from '../src/primitives/input/NumberField/NumberField';
+import type { NumberField } from '../src/primitives/input/NumberField/NumberField';
 
 const NUMBER_FIELD_COMMON_PROP_DESCRIPTIONS = {
   className:

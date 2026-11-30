@@ -1,18 +1,17 @@
 import { pointerIntersection } from '@dnd-kit/collision';
 import { useDroppable } from '@dnd-kit/react';
-import { type ReactNode } from 'react';
-
-import { FIELDS_CONFIGURATION_FIELD_DND_TYPE } from '@/page-layout/widgets/fields/constants/FieldsConfigurationFieldDndType';
-import { type FieldsConfigurationFieldListEndDropData } from '@/page-layout/widgets/fields/types/FieldsConfigurationFieldListEndDropData';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import {
-  spacing,
   borderColor,
   borderRadius,
+  color,
   fontColor,
   fontSize,
-  color,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
+import { FIELDS_CONFIGURATION_FIELD_DND_TYPE } from '@/page-layout/widgets/fields/constants/FieldsConfigurationFieldDndType';
+import type { FieldsConfigurationFieldListEndDropData } from '@/page-layout/widgets/fields/types/FieldsConfigurationFieldListEndDropData';
 
 type FieldsConfigurationEmptyGroupDropZoneProps = {
   groupId: string;

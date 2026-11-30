@@ -1,18 +1,18 @@
 import { useLingui } from '@lingui/react/macro';
-import React, { useMemo } from 'react';
-
-import { getFieldLinkDefinedLinks } from '@/object-record/record-field/ui/meta-types/input/utils/getFieldLinkDefinedLinks';
-import { type FieldLinksValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { SocialLink } from '@/ui/field/display/components/SocialLink/SocialLink';
-import { OverflowingList } from 'twenty-ui/components/layout';
+import type React from 'react';
+import { useMemo } from 'react';
 import {
   getAbsoluteUrlOrThrow,
   getUrlHostnameOrThrow,
   isDefined,
 } from 'twenty-shared/utils';
-import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
+import { OverflowingList } from 'twenty-ui/components/layout';
+import { getFieldLinkDefinedLinks } from '@/object-record/record-field/ui/meta-types/input/utils/getFieldLinkDefinedLinks';
+import type { FieldLinksValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { SocialLink } from '@/ui/field/display/components/SocialLink/SocialLink';
 import { checkUrlType } from '@/ui/field/display/utils/checkUrlType';
 import { isSocialLinkType } from '@/ui/field/display/utils/isSocialLinkType';
+import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 
 type LinksDisplayProps = {
   value?: FieldLinksValue;

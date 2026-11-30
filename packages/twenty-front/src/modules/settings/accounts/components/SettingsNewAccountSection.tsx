@@ -1,6 +1,6 @@
-import { SettingsAccountsListEmptyStateCard } from '@/settings/accounts/components/SettingsAccountsListEmptyStateCard';
 import { t } from '@lingui/core/macro';
 import { Section } from 'twenty-ui/components/layout';
+import { SettingsAccountsListEmptyStateCard } from '@/settings/accounts/components/SettingsAccountsListEmptyStateCard';
 
 export const SettingsNewAccountSection = () => {
   return (

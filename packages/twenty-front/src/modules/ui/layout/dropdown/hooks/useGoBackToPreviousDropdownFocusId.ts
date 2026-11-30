@@ -1,8 +1,7 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
 import { activeDropdownFocusIdState } from '@/ui/layout/dropdown/states/activeDropdownFocusIdState';
 import { previousDropdownFocusIdStackState } from '@/ui/layout/dropdown/states/previousDropdownFocusIdStackState';
-import { useStore } from 'jotai';
 
 export const useGoBackToPreviousDropdownFocusId = () => {
   const store = useStore();

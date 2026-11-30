@@ -1,4 +1,4 @@
-import { type Draggable } from '@dnd-kit/dom';
+import type { Draggable } from '@dnd-kit/dom';
 
 import { PAGE_LAYOUT_TAB_LIST_DROPPABLE_IDS } from '@/page-layout/components/PageLayoutTabListDroppableIds';
 

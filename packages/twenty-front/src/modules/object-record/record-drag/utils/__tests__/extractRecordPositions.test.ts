@@ -1,6 +1,6 @@
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { extractRecordPositions } from '@/object-record/record-drag/utils/extractRecordPositions';
 import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
 const setMockRecordData = (

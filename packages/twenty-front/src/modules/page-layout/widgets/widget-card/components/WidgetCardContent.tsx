@@ -1,8 +1,8 @@
-import { type WidgetContentPadding } from '@/page-layout/widgets/utils/getWidgetContentPadding';
-import { isWidgetCardFlushInViewMode } from '@/page-layout/widgets/utils/isWidgetCardFlushInViewMode';
 import * as stylex from '@stylexjs/stylex';
-import { type WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
+import type { WidgetContentPadding } from '@/page-layout/widgets/utils/getWidgetContentPadding';
+import { isWidgetCardFlushInViewMode } from '@/page-layout/widgets/utils/isWidgetCardFlushInViewMode';
 
 type WidgetCardContentProps = {
   variant: WidgetCardVariant;

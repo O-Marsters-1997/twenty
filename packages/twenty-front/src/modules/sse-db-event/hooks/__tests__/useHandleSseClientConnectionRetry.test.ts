@@ -1,13 +1,13 @@
 import { act, renderHook } from '@testing-library/react';
-import { type Client } from 'graphql-sse';
+import type { Client } from 'graphql-sse';
 import { createStore, Provider } from 'jotai';
 import { createElement, type ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { isCookieAuthActiveState } from '@/auth/states/isCookieAuthActiveState';
+import { useHandleSseClientConnectionRetry } from '@/sse-db-event/hooks/useHandleSseClientConnectionRetry';
 import { shouldDestroyEventStreamState } from '@/sse-db-event/states/shouldDestroyEventStreamState';
 import { sseClientState } from '@/sse-db-event/states/sseClientState';
-import { useHandleSseClientConnectionRetry } from '@/sse-db-event/hooks/useHandleSseClientConnectionRetry';
 
 jest.mock('~/utils/sleep', () => ({
   sleep: jest.fn().mockResolvedValue(undefined),

@@ -1,5 +1,5 @@
-import { type WorkflowRunFlow } from '@/workflow/types/Workflow';
 import { StepStatus, TRIGGER_STEP_ID } from 'twenty-shared/workflow';
+import type { WorkflowRunFlow } from '@/workflow/types/Workflow';
 import { getWorkflowRunStepContext } from '@/workflow/workflow-steps/utils/getWorkflowRunStepContext';
 
 const mockFlow = {

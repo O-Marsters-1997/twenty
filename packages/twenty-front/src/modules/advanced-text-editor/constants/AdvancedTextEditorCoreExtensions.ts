@@ -1,4 +1,5 @@
 import { t } from '@lingui/core/macro';
+import type { AnyExtension } from '@tiptap/core';
 import { Document } from '@tiptap/extension-document';
 import { HardBreak } from '@tiptap/extension-hard-break';
 import { Paragraph } from '@tiptap/extension-paragraph';
@@ -6,7 +7,6 @@ import { Text } from '@tiptap/extension-text';
 import { Dropcursor } from '@tiptap/extensions/drop-cursor';
 import { Placeholder } from '@tiptap/extensions/placeholder';
 import { UndoRedo } from '@tiptap/extensions/undo-redo';
-import { type AnyExtension } from '@tiptap/core';
 
 export const buildAdvancedTextEditorCoreExtensions = ({
   placeholder,

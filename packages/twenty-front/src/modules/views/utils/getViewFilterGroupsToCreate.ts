@@ -1,6 +1,6 @@
-import { type ViewFilterGroup } from '@/views/types/ViewFilterGroup';
-import { compareStrictlyExceptForNullAndUndefined } from '~/utils/compareStrictlyExceptForNullAndUndefined';
 import { isDefined } from 'twenty-shared/utils';
+import type { ViewFilterGroup } from '@/views/types/ViewFilterGroup';
+import { compareStrictlyExceptForNullAndUndefined } from '~/utils/compareStrictlyExceptForNullAndUndefined';
 
 export const getViewFilterGroupsToCreate = (
   currentViewFilterGroups: ViewFilterGroup[],

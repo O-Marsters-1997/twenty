@@ -1,5 +1,5 @@
+import { useMutation, useQuery } from '@apollo/client/react';
 import { isDefined } from 'twenty-shared/utils';
-import { useQuery, useMutation } from '@apollo/client/react';
 import {
   FindOneAgentDocument,
   UpdateOneAgentDocument,

@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { type ComponentProps, useState } from 'react';
-import { type ThemeColor } from 'twenty-ui/theme';
-import { isDefined } from 'twenty-shared/utils';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
-import { IconsProviderDecorator } from '~/testing/decorators/IconsProviderDecorator';
+import { isDefined } from 'twenty-shared/utils';
+import { ComponentDecorator } from 'twenty-ui/testing';
+import type { ThemeColor } from 'twenty-ui/theme';
 
 import { IconPicker } from '@/ui/input/components/IconPicker';
-import { ComponentDecorator } from 'twenty-ui/testing';
+import { IconsProviderDecorator } from '~/testing/decorators/IconsProviderDecorator';
 
 type IconPickerStoryProps = ComponentProps<typeof IconPicker>;
 
@@ -19,7 +18,6 @@ const IconPickerStory = (args: IconPickerStoryProps) => {
 
   return (
     <IconPicker
-      // oxlint-disable-next-line react/jsx-props-no-spreading
       {...args}
       onChange={({ iconKey }) => {
         setSelectedIconKey(iconKey);
@@ -45,7 +43,6 @@ const meta: Meta<typeof IconPicker> = {
   component: IconPicker,
   decorators: [IconsProviderDecorator, ComponentDecorator],
   render: (args: IconPickerStoryProps) => (
-    // oxlint-disable-next-line react/jsx-props-no-spreading
     <IconPickerStory key={args.selectedIconKey ?? 'no-selection'} {...args} />
   ),
 };

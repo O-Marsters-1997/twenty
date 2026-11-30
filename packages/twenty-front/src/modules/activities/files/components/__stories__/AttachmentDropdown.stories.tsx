@@ -1,11 +1,11 @@
-import { AttachmentDropdown } from '@/activities/files/components/AttachmentDropdown';
-import { ParentClickOutsideIdContext } from '@/ui/utilities/pointer-event/contexts/ParentClickOutsideIdContext';
-import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type ComponentProps } from 'react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { ComponentProps } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 import { Button } from 'twenty-ui/primitives/input';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { AttachmentDropdown } from '@/activities/files/components/AttachmentDropdown';
+import { ParentClickOutsideIdContext } from '@/ui/utilities/pointer-event/contexts/ParentClickOutsideIdContext';
+import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
 
 const ATTACHMENT_PARENT_CLICK_OUTSIDE_ID = 'attachment-parent';
 

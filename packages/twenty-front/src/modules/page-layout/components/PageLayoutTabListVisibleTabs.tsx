@@ -1,15 +1,13 @@
-import { TabListRow } from '@/ui/layout/tab-list/components/TabListRow';
-import { TabListItem } from '@/ui/layout/tab-list/components/TabListItem';
-
-import { useScrollActiveTabIntoView } from '@/ui/layout/tab-list/hooks/useScrollActiveTabIntoView';
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
-
+import * as stylex from '@stylexjs/stylex';
 import { PAGE_LAYOUT_TAB_LIST_DROPPABLE_IDS } from '@/page-layout/components/PageLayoutTabListDroppableIds';
 import { PageLayoutTabListReorderableTab } from '@/page-layout/components/PageLayoutTabListReorderableTab';
 import { usePrerenderPageLayoutTabOnHover } from '@/page-layout/hooks/usePrerenderPageLayoutTabOnHover';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { TabListItem } from '@/ui/layout/tab-list/components/TabListItem';
+import { TabListRow } from '@/ui/layout/tab-list/components/TabListRow';
+import { useScrollActiveTabIntoView } from '@/ui/layout/tab-list/hooks/useScrollActiveTabIntoView';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 import { DragDropItemDropTarget } from '@/ui/utilities/drag-and-drop/components/DragDropItemDropTarget';
-import * as stylex from '@stylexjs/stylex';
 
 type PageLayoutTabListVisibleTabsProps = {
   'aria-label': string;

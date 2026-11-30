@@ -1,7 +1,6 @@
 import { useParams } from 'react-router-dom';
-
-import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { isDefined } from 'twenty-shared/utils';
+import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 
 export const useRecordShowPage = (
   propsObjectNameSingular: string,

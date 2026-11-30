@@ -1,22 +1,21 @@
-import { formatAiChatTokens } from '@/ai/utils/formatAiChatTokens';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { MetricRow } from 'twenty-ui/components/data-display';
+import { IconArrowDown, IconArrowUp, IconHistory } from 'twenty-ui/icon';
 import { Separator } from 'twenty-ui/primitives/layout';
-import { IconArrowUp, IconArrowDown, IconHistory } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-
-import { agentChatUsageFamilyState } from '@/ai/states/agentChatUsageFamilyState';
-import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
-import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { agentChatUsageFamilyState } from '@/ai/states/agentChatUsageFamilyState';
+import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
+import { formatAiChatTokens } from '@/ai/utils/formatAiChatTokens';
+import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({
   section: {

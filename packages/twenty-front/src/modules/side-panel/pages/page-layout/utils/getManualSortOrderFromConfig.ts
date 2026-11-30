@@ -1,6 +1,6 @@
-import { isWidgetConfigurationOfType } from '@/side-panel/pages/page-layout/utils/isWidgetConfigurationOfType';
 import { isDefined } from 'twenty-shared/utils';
-import { type WidgetConfiguration } from '~/generated-metadata/graphql';
+import { isWidgetConfigurationOfType } from '@/side-panel/pages/page-layout/utils/isWidgetConfigurationOfType';
+import type { WidgetConfiguration } from '~/generated-metadata/graphql';
 
 export const getManualSortOrderFromConfig = (
   configuration: WidgetConfiguration,

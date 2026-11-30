@@ -1,4 +1,4 @@
-import { Locator, Page } from '@playwright/test';
+import type { Locator, Page } from '@playwright/test';
 
 const DELETED_RECORDS_LABEL_PATTERN = /^Deleted /;
 

@@ -1,10 +1,10 @@
 import { isNonEmptyString } from '@sniptt/guards';
 import { useCallback } from 'react';
 import { interpolateMessagePlaceholders } from 'twenty-shared/i18n';
-import { type CommandMenuContextApi } from 'twenty-shared/types';
-import { getCommandMenuItemPlaceholderValues } from '@/command-menu-item/utils/getCommandMenuItemPlaceholderValues';
-import { type CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
+import type { CommandMenuContextApi } from 'twenty-shared/types';
 import { normalizeSearchText } from 'twenty-ui/utilities';
+import { getCommandMenuItemPlaceholderValues } from '@/command-menu-item/utils/getCommandMenuItemPlaceholderValues';
+import type { CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
 
 const checkInShortcuts = (
   commandMenuItem: CommandMenuItemFieldsFragment,

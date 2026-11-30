@@ -1,17 +1,16 @@
-import { ButtonGroup } from '@ui/primitives/input/ButtonGroup/ButtonGroup';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { LightIconButton } from '@ui/components/input/LightIconButton/LightIconButton';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { action } from 'storybook/actions';
-
 import { MenuItem } from '@ui/components/navigation/MenuItem/MenuItem';
-import { type MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
+import type { MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
 import { IconBell } from '@ui/icon';
+import { ButtonGroup } from '@ui/primitives/input/ButtonGroup/ButtonGroup';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
-  ComponentDecorator,
   type CatalogStory,
+  ComponentDecorator,
 } from '@ui/testing';
+import { action } from 'storybook/actions';
 
 const meta: Meta<typeof MenuItem> = {
   id: 'ui-navigation-menu-menuitem-menuitem',

@@ -1,11 +1,11 @@
+import * as stylex from '@stylexjs/stylex';
+import { RATING_VALUES } from 'twenty-shared/constants';
+import type { FieldRatingValue } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useApplyObjectFilterDropdownFilterValue } from '@/object-record/object-filter-dropdown/hooks/useApplyObjectFilterDropdownFilterValue';
 import { useObjectFilterDropdownFilterValue } from '@/object-record/object-filter-dropdown/hooks/useObjectFilterDropdownFilterValue';
 import { RatingInput } from '@/ui/field/input/components/RatingInput';
-import { RATING_VALUES } from 'twenty-shared/constants';
-import { type FieldRatingValue } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   ratingInputContainer: {

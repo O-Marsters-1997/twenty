@@ -1,4 +1,4 @@
-import { type ClientConfig } from '@/client-config/types/ClientConfig';
+import type { ClientConfig } from '@/client-config/types/ClientConfig';
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 
 type ClientConfigApiStatus = {

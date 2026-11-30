@@ -1,3 +1,19 @@
+import { useLingui } from '@lingui/react/macro';
+import { isObject, isString } from '@sniptt/guards';
+import { useContext } from 'react';
+import {
+  FieldMetadataType,
+  type StepFilter,
+  ViewFilterOperand,
+} from 'twenty-shared/types';
+import {
+  isDefined,
+  parseJson,
+  type RelativeDateFilter,
+  safeParseRelativeDateFilterJsonStringified,
+} from 'twenty-shared/utils';
+import { parseBooleanFromStringValue } from 'twenty-shared/workflow';
+import type { JsonValue } from 'type-fest';
 import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
 import { configurableViewFilterOperands } from '@/object-record/object-filter-dropdown/utils/configurableViewFilterOperands';
 import { FormFieldInput } from '@/object-record/record-field/ui/components/FormFieldInput';
@@ -8,30 +24,13 @@ import { FormNumberFieldInput } from '@/object-record/record-field/ui/form-types
 import { FormRelativeDatePicker } from '@/object-record/record-field/ui/form-types/components/FormRelativeDatePicker';
 import { FormSingleRecordPicker } from '@/object-record/record-field/ui/form-types/components/FormSingleRecordPicker';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { stringifyRelativeDateFilter } from '@/views/view-filter-value/utils/stringifyRelativeDateFilter';
 import { WORKFLOW_TIMEZONE } from '@/workflow/constants/WorkflowTimeZone';
-
 import { WorkflowStepFilterValueCompositeInput } from '@/workflow/workflow-steps/filters/components/WorkflowStepFilterValueCompositeInput';
 import { useUpsertStepFilterSettings } from '@/workflow/workflow-steps/filters/hooks/useUpsertStepFilterSettings';
 import { WorkflowStepFilterContext } from '@/workflow/workflow-steps/filters/states/context/WorkflowStepFilterContext';
 import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
-import { useLingui } from '@lingui/react/macro';
-import { isObject, isString } from '@sniptt/guards';
-import { useContext } from 'react';
-import {
-  FieldMetadataType,
-  ViewFilterOperand,
-  type StepFilter,
-} from 'twenty-shared/types';
-import {
-  isDefined,
-  parseJson,
-  safeParseRelativeDateFilterJsonStringified,
-  type RelativeDateFilter,
-} from 'twenty-shared/utils';
-import { parseBooleanFromStringValue } from 'twenty-shared/workflow';
-import { type JsonValue } from 'type-fest';
 
 type WorkflowStepFilterValueInputProps = {
   stepFilter: StepFilter;

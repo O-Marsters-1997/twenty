@@ -1,7 +1,7 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { getTargetObjectMetadataIdsFromField } from './getTargetObjectMetadataIdsFromField';
 import { isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { getTargetObjectMetadataIdsFromField } from './getTargetObjectMetadataIdsFromField';
 
 export const getSearchableObjectMetadataItems = (
   targetFields: FieldMetadataItem[],

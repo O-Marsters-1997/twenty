@@ -1,7 +1,7 @@
 import {
-  metadataStoreState,
   type MetadataEntityKey,
   type MetadataEntityStoreStatus,
+  metadataStoreState,
 } from '@/metadata-store/states/metadataStoreState';
 import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
 

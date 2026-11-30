@@ -1,22 +1,22 @@
-import { useObjectMetadataItemById } from '@/object-metadata/hooks/useObjectMetadataItemById';
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
-import { type BarChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSeries';
-import { getEffectiveGroupMode } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/getEffectiveGroupMode';
-import { type BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
-import { type GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
-import { type RawDimensionValue } from '@/page-layout/widgets/graph/types/RawDimensionValue';
-import { determineChartItemColor } from '@/page-layout/widgets/graph/utils/determineChartItemColor';
-import { determineGraphColorMode } from '@/page-layout/widgets/graph/utils/determineGraphColorMode';
-import { extractBarChartDataConfiguration } from '@/page-layout/widgets/graph/utils/extractBarChartDataConfiguration';
-import { parseGraphColor } from '@/page-layout/widgets/graph/utils/parseGraphColor';
 import { useQuery } from '@apollo/client/react';
 import { isString } from '@sniptt/guards';
 import { useMemo } from 'react';
 import { FieldMetadataType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import { useObjectMetadataItemById } from '@/object-metadata/hooks/useObjectMetadataItemById';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
+import type { BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
+import type { BarChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSeries';
+import { getEffectiveGroupMode } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/getEffectiveGroupMode';
+import type { GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
+import type { RawDimensionValue } from '@/page-layout/widgets/graph/types/RawDimensionValue';
+import { determineChartItemColor } from '@/page-layout/widgets/graph/utils/determineChartItemColor';
+import { determineGraphColorMode } from '@/page-layout/widgets/graph/utils/determineGraphColorMode';
+import { extractBarChartDataConfiguration } from '@/page-layout/widgets/graph/utils/extractBarChartDataConfiguration';
+import { parseGraphColor } from '@/page-layout/widgets/graph/utils/parseGraphColor';
 import {
-  BarChartDataDocument,
   type BarChartConfiguration,
+  BarChartDataDocument,
   type BarChartLayout,
   type BarChartSeries,
 } from '~/generated-metadata/graphql';

@@ -1,18 +1,17 @@
-import { useCallback } from 'react';
-
-import { type FlatViewField } from '@/metadata-store/types/FlatViewField';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
-import { usePerformViewEntityApiPersistOperation } from '@/views/hooks/internal/usePerformViewEntityApiPersistOperation';
 import { useMutation } from '@apollo/client/react';
+import { useCallback } from 'react';
 import { CrudOperationType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { FlatViewField } from '@/metadata-store/types/FlatViewField';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import { usePerformViewEntityApiPersistOperation } from '@/views/hooks/internal/usePerformViewEntityApiPersistOperation';
 import {
-  type CreateManyViewFieldsMutationVariables,
-  type DestroyViewFieldMutationVariables,
-  type UpdateViewFieldMutationVariables,
   CreateManyViewFieldsDocument,
+  type CreateManyViewFieldsMutationVariables,
   DestroyViewFieldDocument,
+  type DestroyViewFieldMutationVariables,
   UpdateViewFieldDocument,
+  type UpdateViewFieldMutationVariables,
 } from '~/generated-metadata/graphql';
 
 export const usePerformViewFieldApiPersist = () => {

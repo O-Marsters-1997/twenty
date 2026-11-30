@@ -1,14 +1,13 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Status } from '@ui/primitives/data-display/Status/Status';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
-import { type ThemeColor, MAIN_COLOR_NAMES } from '@ui/theme';
+import { MAIN_COLOR_NAMES, type ThemeColor } from '@ui/theme';
 import { expect, fn, userEvent, within } from 'storybook/test';
-
-import { Status } from '@ui/primitives/data-display/Status/Status';
 
 const meta: Meta<typeof Status> = {
   title: 'UI/Data Display/Status',

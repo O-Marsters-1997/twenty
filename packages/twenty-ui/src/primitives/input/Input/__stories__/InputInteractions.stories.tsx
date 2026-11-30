@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Field } from '@ui/primitives/input/Field/Field';
 import { ComponentDecorator } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 import { Input } from '../Input';
-import { type InputProps } from '../types/InputProps';
+import type { InputProps } from '../types/InputProps';
 
 const ControlledInputExample = (props: InputProps) => {
   const [value, setValue] = useState('a');

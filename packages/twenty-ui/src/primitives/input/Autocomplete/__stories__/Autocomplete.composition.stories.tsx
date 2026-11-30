@@ -1,4 +1,5 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { ComponentDecorator } from '@ui/testing';
 import {
   expect,
   fireEvent,
@@ -8,9 +9,7 @@ import {
   within,
 } from 'storybook/test';
 
-import { ComponentDecorator } from '@ui/testing';
-
-import { type AutocompleteRootProps } from '../types/AutocompleteRootProps';
+import type { AutocompleteRootProps } from '../types/AutocompleteRootProps';
 import { AutocompleteExample } from './AutocompleteExample';
 
 const meta: Meta<typeof AutocompleteExample> = {

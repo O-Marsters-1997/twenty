@@ -1,4 +1,3 @@
-import { getEnabledAddressSubFields } from '@/utils/sort/getEnabledAddressSubFields';
 import {
   ALLOWED_ADDRESS_SUBFIELDS,
   type AllowedAddressSubField,
@@ -6,6 +5,7 @@ import {
   type FieldMetadataType,
 } from '@/types';
 import { isDefined } from '@/utils';
+import { getEnabledAddressSubFields } from '@/utils/sort/getEnabledAddressSubFields';
 
 const DEFAULT_SUB_FIELD: AllowedAddressSubField = 'addressCity';
 

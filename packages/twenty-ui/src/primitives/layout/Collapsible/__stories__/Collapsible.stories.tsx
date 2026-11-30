@@ -1,14 +1,13 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import * as stylex from '@stylexjs/stylex';
-import { useState } from 'react';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Collapsible } from '@ui/primitives/layout/Collapsible/Collapsible';
-import { type CollapsiblePanelProps } from '@ui/primitives/layout/Collapsible/types/CollapsiblePanelProps';
+import type { CollapsiblePanelProps } from '@ui/primitives/layout/Collapsible/types/CollapsiblePanelProps';
 import { Text } from '@ui/primitives/typography/Text/Text';
+import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useState } from 'react';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 import {
   background,

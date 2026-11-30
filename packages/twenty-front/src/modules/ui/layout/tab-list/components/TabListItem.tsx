@@ -1,14 +1,13 @@
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useLocation } from 'react-router-dom';
 import { TabButton } from 'twenty-ui/components/navigation';
 import { Tabs } from 'twenty-ui/primitives/navigation';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
-
 import { NavigationLink } from '@/ui/input/components/NavigationLink';
 import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
-import { type TabListItemProps } from '@/ui/layout/tab-list/types/TabListItemProps';
+import type { TabListItemProps } from '@/ui/layout/tab-list/types/TabListItemProps';
 import { getTabListItemContent } from '@/ui/layout/tab-list/utils/getTabListItemContent';
-import * as stylex from '@stylexjs/stylex';
 
 const TAB_TEST_ID_PREFIX = 'tab-';
 

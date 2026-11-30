@@ -1,5 +1,5 @@
-import { type TableMetadata } from '@/ui/layout/table/types/TableMetadata';
 import { msg } from '@lingui/core/macro';
+import type { TableMetadata } from '@/ui/layout/table/types/TableMetadata';
 
 export type MockedTableType = {
   labelPlural: string;

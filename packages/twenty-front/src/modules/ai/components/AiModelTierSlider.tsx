@@ -1,11 +1,9 @@
 import { useLingui } from '@lingui/react/macro';
-import { type ChangeEvent } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ChangeEvent } from 'react';
 import { AI_MODEL_TIERS, type AiModelTier } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
-
-import { AiModelTierInformationButton } from '@/ai/components/AiModelTierInformationButton';
-import { useAiModelTiers } from '@/ai/hooks/useAiModelTiers';
-import * as stylex from '@stylexjs/stylex';
+import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   background,
   borderColor,
@@ -17,7 +15,8 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
+import { AiModelTierInformationButton } from '@/ai/components/AiModelTierInformationButton';
+import { useAiModelTiers } from '@/ai/hooks/useAiModelTiers';
 
 const TRACK_HEIGHT_PX = 24;
 const TRACK_INSET_PX = 0;
@@ -83,7 +82,6 @@ const styles = stylex.create({
     width: '4px',
   },
   dotReached: {
-    // oxlint-disable-next-line twenty/no-hardcoded-colors -- Dots must remain translucent white over the blue track in both themes.
     backgroundColor: 'rgba(255, 255, 255, 0.386)',
   },
   handle: {

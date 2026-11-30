@@ -1,9 +1,8 @@
-import { type editor } from 'monaco-editor';
+import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { editor } from 'monaco-editor';
 import { type Dispatch, type SetStateAction, useEffect } from 'react';
 
-import { isDefined } from '@ui/utilities/utils/isDefined';
-
-import { type ResizedCodeEditorHeight } from './types/ResizedCodeEditorHeight';
+import type { ResizedCodeEditorHeight } from './types/ResizedCodeEditorHeight';
 import { getBoundedCodeEditorHeight } from './utils/getBoundedCodeEditorHeight';
 
 type CodeEditorResizableHeightEffectProps = {

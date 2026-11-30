@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { type EmailDocumentNode } from './email-document-node';
+import type { EmailDocumentNode } from './email-document-node';
 import { EMAIL_DOCUMENT_SCHEMA_VERSION } from './email-document-schema-version';
 import { TIPTAP_MARK_TYPES } from './tiptap-mark-types';
 import { TIPTAP_NODE_TYPES } from './tiptap-node-types';

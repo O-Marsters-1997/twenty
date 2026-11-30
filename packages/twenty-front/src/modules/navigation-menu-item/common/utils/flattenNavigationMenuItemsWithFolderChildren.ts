@@ -1,6 +1,5 @@
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
-
 import { isNavigationMenuItemFolder } from '@/navigation-menu-item/common/utils/isNavigationMenuItemFolder';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 type FolderWithChildren = {
   id: string;

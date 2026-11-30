@@ -1,5 +1,5 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type CSSProperties } from 'react';
+import type { useRender } from '@base-ui/react/use-render';
+import type { CSSProperties } from 'react';
 
 export type SkeletonProps = Omit<
   useRender.ComponentProps<'span'>,

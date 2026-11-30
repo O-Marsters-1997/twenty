@@ -5,7 +5,7 @@ import {
 import { isDefined } from 'twenty-shared/utils';
 
 import { agentChatThreadRecordFamilySelector } from '@/ai/states/selectors/agentChatThreadRecordFamilySelector';
-import { type AgentChatThreadListItem } from '@/ai/types/AgentChatThreadListItem';
+import type { AgentChatThreadListItem } from '@/ai/types/AgentChatThreadListItem';
 import { navigationMenuItemsSelector } from '@/navigation-menu-item/common/states/navigationMenuItemsSelector';
 import { objectMetadataItemFamilySelector } from '@/object-metadata/states/objectMetadataItemFamilySelector';
 import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';

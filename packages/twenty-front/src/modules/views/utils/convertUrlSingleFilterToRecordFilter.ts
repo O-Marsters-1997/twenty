@@ -1,10 +1,10 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { type UrlSingleFilter } from '@/views/types/UrlSingleFilter';
 import { isNonEmptyString } from '@sniptt/guards';
 import { isDefined, isExpectedSubFieldName } from 'twenty-shared/utils';
 import { v4 as uuidv4 } from 'uuid';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { UrlSingleFilter } from '@/views/types/UrlSingleFilter';
 
 export const convertUrlSingleFilterToRecordFilter = ({
   urlSingleFilter,

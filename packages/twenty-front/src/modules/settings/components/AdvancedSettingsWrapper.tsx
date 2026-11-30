@@ -1,9 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
+import { Collapsible } from 'twenty-ui/primitives/layout';
 import { AdvancedSettingsContentWrapperWithDot } from '@/settings/components/AdvancedSettingsContentWrapperWithDot';
 import { ADVANCED_SETTINGS_ANIMATION_DURATION } from '@/settings/constants/AdvancedSettingsAnimationDurations';
 import { isAdvancedModeEnabledState } from '@/ui/navigation/navigation-drawer/states/isAdvancedModeEnabledState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import * as stylex from '@stylexjs/stylex';
-import { Collapsible } from 'twenty-ui/primitives/layout';
 
 const styles = stylex.create({
   root: {

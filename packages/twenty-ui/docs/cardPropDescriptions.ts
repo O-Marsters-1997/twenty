@@ -1,4 +1,4 @@
-import { type CardRootProps } from '../src/primitives/surfaces/Card/types/CardRootProps';
+import type { CardRootProps } from '../src/primitives/surfaces/Card/types/CardRootProps';
 
 export const CARD_PROP_DESCRIPTIONS = {
   children: 'Card sections or other content.',

@@ -1,9 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { Section } from 'twenty-ui/components/layout';
 import { IconChevronDown } from 'twenty-ui/icon';
 import { Collapsible } from 'twenty-ui/primitives/layout';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   animationDuration,
   fontColor,

@@ -1,5 +1,5 @@
 import IconBrandGeminiRaw from '@assets/icons/gemini.svg?react';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IconBrandGeminiProps = Pick<IconComponentProps, 'size'>;

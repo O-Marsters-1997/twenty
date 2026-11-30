@@ -1,7 +1,7 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { getChartValueFormatOptions } from '@/page-layout/widgets/graph/utils/getChartValueFormatOptions';
 import { formatGraphValue } from '@/page-layout/widgets/graph/utils/graphFormatters';
-import { FieldMetadataType } from 'twenty-shared/types';
 import {
   AggregateOperations,
   ChartNumberFormat,

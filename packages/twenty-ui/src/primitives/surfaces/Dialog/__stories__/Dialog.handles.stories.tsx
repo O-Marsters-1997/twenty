@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '@ui/primitives/input/Button/Button';
+import { ComponentDecorator } from '@ui/testing';
 import { useRef, useState } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-import { ComponentDecorator } from '@ui/testing';
-
 import { Dialog } from '../Dialog';
-import { type DialogRootActions } from '../types/DialogRootActions';
-import { type DialogRootProps } from '../types/DialogRootProps';
+import type { DialogRootActions } from '../types/DialogRootActions';
+import type { DialogRootProps } from '../types/DialogRootProps';
 import { waitForDialog } from './waitForDialog';
 
 const ExternalTriggerDialog = () => {

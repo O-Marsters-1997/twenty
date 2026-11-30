@@ -1,6 +1,6 @@
-import { type ReasoningUIPart } from 'ai';
+import type { ReasoningUIPart } from 'ai';
 
-import { type ThinkingStepPart } from '@/ai/types/ThinkingStepPart';
+import type { ThinkingStepPart } from '@/ai/types/ThinkingStepPart';
 
 export const getLastReasoningContent = (
   parts: ThinkingStepPart[],

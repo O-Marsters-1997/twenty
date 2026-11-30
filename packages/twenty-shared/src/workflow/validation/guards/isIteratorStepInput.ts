@@ -1,9 +1,9 @@
 import { isNonEmptyArray, isObject } from '@sniptt/guards';
 
 import { WorkflowActionType } from '@/workflow/types/WorkflowActionType';
-import {
-  type IteratorStepInput,
-  type ValidatableWorkflowStep,
+import type {
+  IteratorStepInput,
+  ValidatableWorkflowStep,
 } from '@/workflow/validation/types/WorkflowValidation';
 
 export const isIteratorStepInput = (

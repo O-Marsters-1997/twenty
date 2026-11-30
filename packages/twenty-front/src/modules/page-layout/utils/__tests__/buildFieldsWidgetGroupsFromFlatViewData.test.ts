@@ -1,8 +1,8 @@
-import { type FlatViewField } from '@/metadata-store/types/FlatViewField';
-import { type FlatViewFieldGroup } from '@/metadata-store/types/FlatViewFieldGroup';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { buildFieldsWidgetGroupsFromFlatViewData } from '@/page-layout/utils/buildFieldsWidgetGroupsFromFlatViewData';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { FlatViewField } from '@/metadata-store/types/FlatViewField';
+import type { FlatViewFieldGroup } from '@/metadata-store/types/FlatViewFieldGroup';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { buildFieldsWidgetGroupsFromFlatViewData } from '@/page-layout/utils/buildFieldsWidgetGroupsFromFlatViewData';
 
 const createFieldMetadata = (
   overrides: Partial<FieldMetadataItem> & { id: string },

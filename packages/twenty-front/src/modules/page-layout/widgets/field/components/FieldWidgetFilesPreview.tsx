@@ -1,15 +1,15 @@
-import { PREVIEWABLE_EXTENSIONS } from '@/activities/files/constants/PreviewableExtensions';
-import { downloadFile } from '@/activities/files/utils/downloadFile';
-import { type FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { lazy, Suspense } from 'react';
 import { IconDownload } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import { getFileNameAndExtension } from '~/utils/file/getFileNameAndExtension';
-import { PermissionFlagType } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { PREVIEWABLE_EXTENSIONS } from '@/activities/files/constants/PreviewableExtensions';
+import { downloadFile } from '@/activities/files/utils/downloadFile';
+import type { FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
+import { PermissionFlagType } from '~/generated-metadata/graphql';
+import { getFileNameAndExtension } from '~/utils/file/getFileNameAndExtension';
 
 const DocumentViewer = lazy(() =>
   import('@/activities/files/components/DocumentViewer').then((module) => ({

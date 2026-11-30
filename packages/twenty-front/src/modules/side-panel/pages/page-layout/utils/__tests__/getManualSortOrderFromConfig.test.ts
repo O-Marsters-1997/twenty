@@ -1,9 +1,9 @@
 import { getManualSortOrderFromConfig } from '@/side-panel/pages/page-layout/utils/getManualSortOrderFromConfig';
 import {
-  WidgetConfigurationType,
   type BarChartConfiguration,
   type LineChartConfiguration,
   type PieChartConfiguration,
+  WidgetConfigurationType,
 } from '~/generated-metadata/graphql';
 
 describe('getManualSortOrderFromConfig', () => {

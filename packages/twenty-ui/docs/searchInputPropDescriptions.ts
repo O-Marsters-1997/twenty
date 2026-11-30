@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type SearchInput } from '../src/components/input/SearchInput/SearchInput';
+import type { SearchInput } from '../src/components/input/SearchInput/SearchInput';
 
 export const SEARCH_INPUT_PROP_DESCRIPTIONS = {
   value: 'Current search text.',

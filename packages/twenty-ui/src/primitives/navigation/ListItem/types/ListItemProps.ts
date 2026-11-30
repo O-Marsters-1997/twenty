@@ -1,11 +1,11 @@
-import { type ShortcutDefinition } from '@ui/primitives/typography/Shortcut/types/ShortcutDefinition';
-import { type useRender } from '@base-ui/react/use-render';
-import { type DOMAttributes, type ReactNode, type Ref } from 'react';
+import type { useRender } from '@base-ui/react/use-render';
+import type { ShortcutDefinition } from '@ui/primitives/typography/Shortcut/types/ShortcutDefinition';
+import type { DOMAttributes, ReactNode, Ref } from 'react';
 
-import { type ListItemColor } from './ListItemColor';
-import { type ListItemDescriptionPlacement } from './ListItemDescriptionPlacement';
-import { type ListItemIndicator } from './ListItemIndicator';
-import { type ListItemState } from './ListItemState';
+import type { ListItemColor } from './ListItemColor';
+import type { ListItemDescriptionPlacement } from './ListItemDescriptionPlacement';
+import type { ListItemIndicator } from './ListItemIndicator';
+import type { ListItemState } from './ListItemState';
 
 export type ListItemProps = Omit<
   useRender.ComponentProps<'div', ListItemState>,

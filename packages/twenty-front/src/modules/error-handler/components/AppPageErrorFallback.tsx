@@ -1,7 +1,7 @@
-import { AppErrorDisplay } from '@/error-handler/components/internal/AppErrorDisplay';
-import { type AppErrorDisplayProps } from '@/error-handler/types/AppErrorDisplayProps';
-import { PageCardLayout } from '@/ui/layout/page/components/PageCardLayout';
 import { t } from '@lingui/core/macro';
+import { AppErrorDisplay } from '@/error-handler/components/internal/AppErrorDisplay';
+import type { AppErrorDisplayProps } from '@/error-handler/types/AppErrorDisplayProps';
+import { PageCardLayout } from '@/ui/layout/page/components/PageCardLayout';
 
 type AppPageErrorFallbackProps = AppErrorDisplayProps;
 

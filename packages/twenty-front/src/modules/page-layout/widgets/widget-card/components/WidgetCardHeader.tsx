@@ -1,27 +1,26 @@
-import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
-import { widgetCardHoveredComponentFamilyState } from '@/page-layout/widgets/states/widgetCardHoveredComponentFamilyState';
-import { widgetHeaderCountComponentFamilyState } from '@/page-layout/widgets/states/widgetHeaderCountComponentFamilyState';
-import { WidgetCardHeaderActionsRenderer } from '@/page-layout/widgets/widget-card/components/WidgetCardHeaderActionsRenderer';
-import { useAtomComponentFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateValue';
 import { t } from '@lingui/core/macro';
-import { type ReactNode } from 'react';
-import { IconButton } from 'twenty-ui/components/input';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { IconTrash } from 'twenty-ui/icon';
-
-import { type WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
-import { WidgetGrip } from '@/page-layout/widgets/widget-card/components/WidgetGrip';
-import { AnimatePresence, motion } from 'framer-motion';
-import { isDefined } from 'twenty-shared/utils';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import { AnimatePresence, motion } from 'framer-motion';
+import type { ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { IconButton } from 'twenty-ui/components/input';
+import { IconTrash } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { useTheme } from 'twenty-ui/theme';
 import {
-  spacing,
   fontColor,
   fontSize,
   fontWeight,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
 import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import { widgetCardHoveredComponentFamilyState } from '@/page-layout/widgets/states/widgetCardHoveredComponentFamilyState';
+import { widgetHeaderCountComponentFamilyState } from '@/page-layout/widgets/states/widgetHeaderCountComponentFamilyState';
+import type { WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
+import { WidgetCardHeaderActionsRenderer } from '@/page-layout/widgets/widget-card/components/WidgetCardHeaderActionsRenderer';
+import { WidgetGrip } from '@/page-layout/widgets/widget-card/components/WidgetGrip';
+import { useAtomComponentFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateValue';
 export type WidgetCardHeaderProps = {
   variant: WidgetCardVariant;
   widgetId: string;

@@ -1,18 +1,11 @@
-import { type OutputSchemaField } from '@/ai/types/OutputSchemaField';
-import { createDefaultOutputSchemaField } from '@/ai/utils/createDefaultOutputSchemaField';
-import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
-import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { isValidAgentResponseSchemaPropertyKey } from 'twenty-shared/ai';
+import { ListItemButton } from 'twenty-ui/components/navigation';
 import { IconPlus } from 'twenty-ui/icon';
 import { Collapsible } from 'twenty-ui/primitives/layout';
-import { ListItemButton } from 'twenty-ui/components/navigation';
-import { AgentOutputFieldTypeSelector } from '@/ai/components/AgentOutputFieldTypeSelector';
-import { AgentOutputSchemaFieldHeader } from '@/ai/components/AgentOutputSchemaFieldHeader';
-import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
   borderColor,
@@ -21,6 +14,14 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AgentOutputFieldTypeSelector } from '@/ai/components/AgentOutputFieldTypeSelector';
+import { AgentOutputSchemaFieldHeader } from '@/ai/components/AgentOutputSchemaFieldHeader';
+import type { OutputSchemaField } from '@/ai/types/OutputSchemaField';
+import { createDefaultOutputSchemaField } from '@/ai/utils/createDefaultOutputSchemaField';
+import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
+
 type AgentOutputSchemaBuilderProps = {
   fields: OutputSchemaField[];
   onChange: (fields: OutputSchemaField[]) => void;

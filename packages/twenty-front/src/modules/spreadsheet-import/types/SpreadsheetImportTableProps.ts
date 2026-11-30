@@ -1,5 +1,5 @@
-import { type Key } from 'react';
-import { type DataGridProps } from 'react-data-grid';
+import type { Key } from 'react';
+import type { DataGridProps } from 'react-data-grid';
 
 export type SpreadsheetImportTableProps<
   TData,

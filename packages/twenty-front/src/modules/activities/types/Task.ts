@@ -1,5 +1,5 @@
-import { type Activity } from '@/activities/types/Activity';
-import { type WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
+import type { Activity } from '@/activities/types/Activity';
+import type { WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
 
 type ActivityStatus = 'TODO' | 'IN_PROGRESS' | 'DONE';
 

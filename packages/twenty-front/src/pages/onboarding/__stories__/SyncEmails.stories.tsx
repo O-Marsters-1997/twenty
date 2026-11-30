@@ -1,9 +1,7 @@
-import { getOperationName } from '~/utils/getOperationName';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { HttpResponse, graphql } from 'msw';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { graphql, HttpResponse } from 'msw';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 import { AppPath } from 'twenty-shared/types';
-
 import { currentUserState } from '@/auth/states/currentUserState';
 import { currentUserWorkspaceState } from '@/auth/states/currentUserWorkspaceState';
 import { isCookieAuthActiveState } from '@/auth/states/isCookieAuthActiveState';
@@ -11,19 +9,20 @@ import { isCurrentUserLoadedState } from '@/auth/states/isCurrentUserLoadedState
 import { clientConfigApiStatusState } from '@/client-config/states/clientConfigApiStatusState';
 import { SKIP_SYNC_EMAIL_ONBOARDING_STEP } from '@/onboarding/graphql/mutations/skipSyncEmailOnboardingStep';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
+import { GET_CURRENT_USER } from '@/users/graphql/queries/getCurrentUser';
 import {
   OnboardingStatus,
   PermissionFlagType,
 } from '~/generated-metadata/graphql';
-import { GET_CURRENT_USER } from '@/users/graphql/queries/getCurrentUser';
 import { SyncEmails } from '~/pages/onboarding/SyncEmails';
 import {
   PageDecorator,
   type PageDecoratorArgs,
 } from '~/testing/decorators/PageDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
-import { mockedApolloClient } from '~/testing/mockedApolloClient';
 import { mockedOnboardingUserData } from '~/testing/mock-data/users';
+import { mockedApolloClient } from '~/testing/mockedApolloClient';
+import { getOperationName } from '~/utils/getOperationName';
 
 const skipSyncEmailRequest = fn();
 let finishLoadingPermissions: (() => void) | undefined;

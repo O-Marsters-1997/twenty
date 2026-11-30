@@ -4,7 +4,7 @@ import {
   isDefined,
 } from 'twenty-shared/utils';
 
-import { type WidgetVisibilityContext } from '@/page-layout/types/WidgetVisibilityContext';
+import type { WidgetVisibilityContext } from '@/page-layout/types/WidgetVisibilityContext';
 
 type EvaluateWidgetVisibilityParams = {
   conditionalAvailabilityExpression: string | null | undefined;

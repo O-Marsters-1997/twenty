@@ -1,6 +1,6 @@
-import { AttachmentFileInput } from '@/activities/files/components/AttachmentFileInput';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 import { type ReactNode, useRef } from 'react';
+import { AttachmentFileInput } from '@/activities/files/components/AttachmentFileInput';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 
 type AttachmentUploadTriggerProps = {
   targetableObject: ActivityTargetableObject;

@@ -2,10 +2,10 @@ import { formatRecordReference } from '@/ai/utils/format-record-reference.util';
 import { formatSkillReference } from '@/ai/utils/format-skill-reference.util';
 
 import { parseTipTapJsonDocument } from './parse-tiptap-json-document';
-import { type TipTapDocument } from './tiptap-document';
-import { type TipTapMark, TIPTAP_MARK_TYPES } from './tiptap-mark-types';
+import type { TipTapDocument } from './tiptap-document';
+import { TIPTAP_MARK_TYPES, type TipTapMark } from './tiptap-mark-types';
 import { TIPTAP_MARKS_RENDER_ORDER } from './tiptap-marks-render-order';
-import { type TipTapNode } from './tiptap-node';
+import type { TipTapNode } from './tiptap-node';
 import { TIPTAP_NODE_TYPES } from './tiptap-node-types';
 
 const renderChildren = (node: TipTapNode): string =>

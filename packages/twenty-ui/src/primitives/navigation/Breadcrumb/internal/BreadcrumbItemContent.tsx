@@ -3,12 +3,12 @@ import { isString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import { focusStyles } from '../../../../styles/focus.stylex';
 import { fontColor } from '../../../../theme/tokens.stylex';
-import { type BreadcrumbItem } from '../types/BreadcrumbItem';
+import type { BreadcrumbItem } from '../types/BreadcrumbItem';
 
 type BreadcrumbItemContentProps = WithXstyle<
   BreadcrumbItem & {

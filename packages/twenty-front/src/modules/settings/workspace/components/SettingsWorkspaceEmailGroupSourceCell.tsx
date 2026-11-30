@@ -1,7 +1,7 @@
-import { type MessageChannel } from '@/accounts/types/MessageChannel';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import * as stylex from '@stylexjs/stylex';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { fontColor, fontWeight } from 'twenty-ui/theme/tokens.stylex';
+import type { MessageChannel } from '@/accounts/types/MessageChannel';
 
 const styles = stylex.create({
   nameCell: {

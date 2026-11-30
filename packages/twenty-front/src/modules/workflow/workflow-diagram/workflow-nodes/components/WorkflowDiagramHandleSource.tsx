@@ -1,8 +1,8 @@
+import { Handle, type HandleProps, Position } from '@xyflow/react';
+import { type CSSProperties, useMemo } from 'react';
+import { themeCssVariables } from 'twenty-ui/theme';
 import type { WorkflowRunStepStatus } from '@/workflow/types/Workflow';
 import { getWorkflowDiagramColors } from '@/workflow/workflow-diagram/utils/getWorkflowDiagramColors';
-import { Handle, Position, type HandleProps } from '@xyflow/react';
-import { useMemo, type CSSProperties } from 'react';
-import { themeCssVariables } from 'twenty-ui/theme';
 
 const HANDLE_SCALE_ON_HOVER = 1.5;
 
@@ -28,7 +28,6 @@ export const WorkflowDiagramHandleSource = ({
   const dynamicStyles = useMemo(() => {
     const isRight = position === Position.Right;
     const transform = isRight ? 'translate(50%, -50%)' : 'translate(-50%, 50%)';
-    // oxlint-disable-next-line lingui/no-unlocalized-strings
     const transformOrigin = isRight ? 'top right' : 'bottom left';
 
     let bg: string;

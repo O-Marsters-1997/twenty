@@ -1,10 +1,10 @@
-import { ScrollOverlayButton } from '@/ui/utilities/scroll/components/ScrollOverlayButton';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { IconArrowDown } from 'twenty-ui/icon';
 import { ComponentDecorator } from 'twenty-ui/testing';
-import * as stylex from '@stylexjs/stylex';
 import { background } from 'twenty-ui/theme/tokens.stylex';
+import { ScrollOverlayButton } from '@/ui/utilities/scroll/components/ScrollOverlayButton';
 
 const styles = stylex.create({
   scrollAreaMock: {

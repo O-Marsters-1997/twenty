@@ -1,7 +1,7 @@
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldDateMetadata,
-  type FieldMetadata,
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldDateMetadata,
+  FieldMetadata,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const isFieldDate = (

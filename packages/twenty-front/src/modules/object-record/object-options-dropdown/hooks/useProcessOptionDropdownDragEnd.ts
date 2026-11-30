@@ -1,9 +1,8 @@
+import { useCallback } from 'react';
 import { useReorderVisibleRecordFields } from '@/object-record/record-field/hooks/useReorderVisibleRecordFields';
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
-
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 import { useSaveCurrentViewFields } from '@/views/hooks/useSaveCurrentViewFields';
 import { mapRecordFieldToViewField } from '@/views/utils/mapRecordFieldToViewField';
-import { useCallback } from 'react';
 
 export const useProcessOptionDropdownDragEnd = (recordTableId: string) => {
   const { reorderVisibleRecordFields } =

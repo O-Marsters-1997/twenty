@@ -1,14 +1,14 @@
+import * as stylex from '@stylexjs/stylex';
 import { AxisLayer } from '@/page-layout/widgets/graph/chart-core/layers/AxisLayer';
-import { type AxisLayerConfig } from '@/page-layout/widgets/graph/chart-core/types/AxisLayerConfig';
+import type { AxisLayerConfig } from '@/page-layout/widgets/graph/chart-core/types/AxisLayerConfig';
 import { NoDataLayer } from '@/page-layout/widgets/graph/components/NoDataLayer';
 import { BarChartBaseLayer } from '@/page-layout/widgets/graph/graph-widget-bar-chart/components/BarChartBaseLayer';
 import { BarChartHoverLayer } from '@/page-layout/widgets/graph/graph-widget-bar-chart/components/BarChartHoverLayer';
 import { BarChartTotalsLayer } from '@/page-layout/widgets/graph/graph-widget-bar-chart/components/BarChartTotalsLayer';
-import { type BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
-import { type BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
+import type { BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { BarChartLayout } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   noDataOverlay: {

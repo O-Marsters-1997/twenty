@@ -1,7 +1,6 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen } from '@testing-library/react';
 import { ButtonGroup } from '@ui/primitives/input/ButtonGroup/ButtonGroup';
-
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 
 import { MainButton } from '../MainButton';
 

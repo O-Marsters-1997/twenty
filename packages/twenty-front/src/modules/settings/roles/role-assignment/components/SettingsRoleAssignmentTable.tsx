@@ -1,24 +1,23 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useMemo, useState } from 'react';
+import { Section } from 'twenty-ui/components/layout';
+import { IconSearch } from 'twenty-ui/icon';
+import { themeCssVariables } from 'twenty-ui/theme';
+import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { normalizeSearchText } from 'twenty-ui/utilities';
 import {
-  SettingsRoleAssignmentTableRow,
   type RoleTarget,
+  SettingsRoleAssignmentTableRow,
 } from '@/settings/roles/role-assignment/components/SettingsRoleAssignmentTableRow';
 import { settingsDraftRoleFamilyState } from '@/settings/roles/states/settingsDraftRoleFamilyState';
+import type { PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
 import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TableHeader } from '@/ui/layout/table/components/TableHeader';
 import { TableRow } from '@/ui/layout/table/components/TableRow';
-import { t } from '@lingui/core/macro';
-import { useMemo, useState } from 'react';
-
-import { Section } from 'twenty-ui/components/layout';
-import { IconSearch } from 'twenty-ui/icon';
-import { type Agent, type ApiKeyForRole } from '~/generated-metadata/graphql';
-import { type PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
-import { themeCssVariables } from 'twenty-ui/theme';
-import { normalizeSearchText } from 'twenty-ui/utilities';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
+import type { Agent, ApiKeyForRole } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   table: {

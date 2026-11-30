@@ -1,7 +1,7 @@
-import { getRecordsFromRecordConnection } from '@/object-record/cache/utils/getRecordsFromRecordConnection';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { isDefined } from 'twenty-shared/utils';
+import { getRecordsFromRecordConnection } from '@/object-record/cache/utils/getRecordsFromRecordConnection';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const getRecordFromRecordNode = <T extends ObjectRecord>({
   recordNode,

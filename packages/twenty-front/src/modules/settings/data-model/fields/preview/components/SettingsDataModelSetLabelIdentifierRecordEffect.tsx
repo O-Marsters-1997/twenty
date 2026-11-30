@@ -1,7 +1,7 @@
+import { useEffect } from 'react';
 import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
 import { usePreviewRecord } from '@/settings/data-model/fields/preview/hooks/usePreviewRecord';
 import { useSetAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomFamilyState';
-import { useEffect } from 'react';
 
 type SettingsDataModelSetLabelIdentifierRecordEffectProps = {
   objectNameSingular: string;

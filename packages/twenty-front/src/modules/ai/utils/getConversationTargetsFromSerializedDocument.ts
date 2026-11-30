@@ -6,7 +6,7 @@ import {
   type TipTapNode,
 } from 'twenty-shared/utils';
 
-import { type AgentChatConversationTarget } from '@/ai/types/AgentChatConversationTarget';
+import type { AgentChatConversationTarget } from '@/ai/types/AgentChatConversationTarget';
 
 const getConversationTargetsFromNode = (
   node: TipTapNode,

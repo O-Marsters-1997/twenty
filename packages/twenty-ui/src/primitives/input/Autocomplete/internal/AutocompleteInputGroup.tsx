@@ -2,10 +2,10 @@ import { Autocomplete as AutocompletePrimitive } from '@base-ui/react/autocomple
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { spacing } from '../../../../theme/tokens.stylex';
-import { type AutocompleteInputGroupProps } from '../types/AutocompleteInputGroupProps';
+import type { AutocompleteInputGroupProps } from '../types/AutocompleteInputGroupProps';
 
 export const AutocompleteInputGroup = ({
   className,

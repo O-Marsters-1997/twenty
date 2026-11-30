@@ -1,5 +1,5 @@
-import { type AdvancedTextEditorBlockSetting } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 import { msg } from '@lingui/core/macro';
+import type { AdvancedTextEditorBlockSetting } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 
 export function getAdvancedTextEditorContainerAppearanceSettings() {
   return [

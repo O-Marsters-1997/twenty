@@ -3,13 +3,13 @@ import * as stylex from '@stylexjs/stylex';
 
 import { useProvidedTextDirection } from '@ui/primitives/layout/DirectionProvider/internal/useProvidedTextDirection';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import {
   dialogStyles,
   dialogViewportMarker,
 } from '../../internal/Dialog.stylex';
-import { type DialogViewportProps } from '../types/DialogViewportProps';
+import type { DialogViewportProps } from '../types/DialogViewportProps';
 
 export const DialogViewport = ({
   className,

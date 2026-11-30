@@ -1,5 +1,5 @@
-import { type DASHBOARD_BLOCK_SCHEMA } from '@/page-layout/widgets/standalone-rich-text/constants/DashboardBlockSchema';
 import { useEffect } from 'react';
+import type { DASHBOARD_BLOCK_SCHEMA } from '@/page-layout/widgets/standalone-rich-text/constants/DashboardBlockSchema';
 
 type StandaloneRichTextWidgetAutoFocusEffectProps = {
   shouldFocus: boolean;

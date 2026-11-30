@@ -1,9 +1,3 @@
-import { AiChatThreadActivityTime } from '@/ai/components/AiChatThreadActivityTime';
-import { AiChatThreadAvatar } from '@/ai/components/AiChatThreadAvatar';
-import { AiChatThreadSubtitle } from '@/ai/components/AiChatThreadSubtitle';
-import { AiChatThreadTitle } from '@/ai/components/AiChatThreadTitle';
-import { AI_CHAT_INBOX_SELECTION_PILE_MAX_CARDS } from '@/ai/constants/AiChatInboxSelectionPileMaxCards';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import * as stylex from '@stylexjs/stylex';
 import {
   background,
@@ -12,6 +6,12 @@ import {
   boxShadow,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AiChatThreadActivityTime } from '@/ai/components/AiChatThreadActivityTime';
+import { AiChatThreadAvatar } from '@/ai/components/AiChatThreadAvatar';
+import { AiChatThreadSubtitle } from '@/ai/components/AiChatThreadSubtitle';
+import { AiChatThreadTitle } from '@/ai/components/AiChatThreadTitle';
+import { AI_CHAT_INBOX_SELECTION_PILE_MAX_CARDS } from '@/ai/constants/AiChatInboxSelectionPileMaxCards';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 
 const styles = stylex.create({
   card: (depth: number) => ({

@@ -1,16 +1,16 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Provider as JotaiProvider } from 'jotai';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { CommandMenuItemEditButton } from '@/command-menu-item/edit/components/CommandMenuItemEditButton';
 import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/states/isLayoutCustomizationModeEnabledState';
 import { isSidePanelClosingState } from '@/side-panel/states/isSidePanelClosingState';
 import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
 import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { Provider as JotaiProvider } from 'jotai';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 import { ContextStoreDecorator } from '~/testing/decorators/ContextStoreDecorator';
-import { ObjectMetadataItemsDecorator } from '~/testing/decorators/ObjectMetadataItemsDecorator';
 import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
+import { ObjectMetadataItemsDecorator } from '~/testing/decorators/ObjectMetadataItemsDecorator';
 
 const meta: Meta<typeof CommandMenuItemEditButton> = {
   title: 'Modules/CommandMenu/CommandMenuItemEditButton',

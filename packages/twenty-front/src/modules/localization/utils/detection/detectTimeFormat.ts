@@ -1,6 +1,5 @@
-import { type TimeFormat } from '@/localization/constants/TimeFormat';
-
 import { isDefined } from 'twenty-shared/utils';
+import type { TimeFormat } from '@/localization/constants/TimeFormat';
 
 export const detectTimeFormat = (): keyof typeof TimeFormat => {
   try {

@@ -1,16 +1,15 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, userEvent, within } from 'storybook/test';
-
-import {
-  PageDecorator,
-  type PageDecoratorArgs,
-} from '~/testing/decorators/PageDecorator';
-
-import { SettingsNativeAccountApp } from '~/pages/settings/accounts/SettingsNativeAccountApp';
 import {
   ACCOUNT_GROUPS_GRAPHQL_HANDLERS,
   seedAccountGroupsStory,
 } from '~/pages/settings/accounts/__stories__/mockedAccountGroups';
+
+import { SettingsNativeAccountApp } from '~/pages/settings/accounts/SettingsNativeAccountApp';
+import {
+  PageDecorator,
+  type PageDecoratorArgs,
+} from '~/testing/decorators/PageDecorator';
 
 const meta: Meta<PageDecoratorArgs> = {
   title: 'Pages/Settings/Accounts/SettingsNativeAccountApp',

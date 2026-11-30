@@ -1,4 +1,4 @@
-import { type ViewFilterOperand } from 'twenty-shared/types';
+import type { ViewFilterOperand } from 'twenty-shared/types';
 
 export type ViewFilter = {
   id: string;

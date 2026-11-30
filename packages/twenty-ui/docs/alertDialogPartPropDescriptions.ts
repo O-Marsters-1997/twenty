@@ -1,5 +1,5 @@
-import { type AlertDialogPopupProps } from '../src/primitives/surfaces/AlertDialog/types/AlertDialogPopupProps';
-import { type AlertDialogPortalProps } from '../src/primitives/surfaces/AlertDialog/types/AlertDialogPortalProps';
+import type { AlertDialogPopupProps } from '../src/primitives/surfaces/AlertDialog/types/AlertDialogPopupProps';
+import type { AlertDialogPortalProps } from '../src/primitives/surfaces/AlertDialog/types/AlertDialogPortalProps';
 
 export const ALERT_DIALOG_PART_PROP_DESCRIPTIONS = {
   Popup: {

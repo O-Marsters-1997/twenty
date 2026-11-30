@@ -1,6 +1,6 @@
-import { type CollapsiblePanelProps } from '../src/primitives/layout/Collapsible/types/CollapsiblePanelProps';
-import { type CollapsibleRootProps } from '../src/primitives/layout/Collapsible/types/CollapsibleRootProps';
-import { type CollapsibleTriggerProps } from '../src/primitives/layout/Collapsible/types/CollapsibleTriggerProps';
+import type { CollapsiblePanelProps } from '../src/primitives/layout/Collapsible/types/CollapsiblePanelProps';
+import type { CollapsibleRootProps } from '../src/primitives/layout/Collapsible/types/CollapsibleRootProps';
+import type { CollapsibleTriggerProps } from '../src/primitives/layout/Collapsible/types/CollapsibleTriggerProps';
 
 export const COLLAPSIBLE_PART_PROP_DESCRIPTIONS = {
   Root: {

@@ -1,6 +1,6 @@
+import { ViewFilterOperand } from 'twenty-shared/types';
 import { getDefaultAdvancedFilterOperand } from '@/object-record/advanced-filter/utils/getDefaultAdvancedFilterOperand';
 import { getRecordFilterOperands } from '@/object-record/record-filter/utils/getRecordFilterOperands';
-import { ViewFilterOperand } from 'twenty-shared/types';
 
 describe('getDefaultAdvancedFilterOperand', () => {
   it('should default DATE fields to IS_RELATIVE', () => {

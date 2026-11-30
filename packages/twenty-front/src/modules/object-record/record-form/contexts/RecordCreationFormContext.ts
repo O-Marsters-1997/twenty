@@ -1,5 +1,5 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { createRequiredContext } from '~/utils/createRequiredContext';
 
 export type RecordCreationFormContextValue = {

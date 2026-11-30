@@ -1,10 +1,10 @@
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { persistedColorSchemeState } from '@/ui/theme/states/persistedColorSchemeState';
-import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { graphql, HttpResponse } from 'msw';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 import { Button } from 'twenty-ui/primitives/input';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { persistedColorSchemeState } from '@/ui/theme/states/persistedColorSchemeState';
+import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { SettingsAppearance } from '~/pages/settings/profile/appearance/components/SettingsAppearance';
 import appearanceMeta from './SettingsAppearance.stories';
 

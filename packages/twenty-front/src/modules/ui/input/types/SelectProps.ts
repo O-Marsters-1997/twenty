@@ -1,8 +1,8 @@
-import { type SelectValue } from '@/ui/input/components/internal/select/types';
-import { type FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
-import { type SelectCallToActionButton } from '@/ui/input/types/SelectCallToActionButton';
-import { type SelectSizeVariant } from '@/ui/input/types/SelectSizeVariant';
-import { type SelectOption } from 'twenty-ui/primitives/input';
+import type { SelectOption } from 'twenty-ui/primitives/input';
+import type { SelectValue } from '@/ui/input/components/internal/select/types';
+import type { FormFieldInputVariant } from '@/ui/input/types/FormFieldInputVariant';
+import type { SelectCallToActionButton } from '@/ui/input/types/SelectCallToActionButton';
+import type { SelectSizeVariant } from '@/ui/input/types/SelectSizeVariant';
 export type SelectProps<TValue extends SelectValue> = {
   className?: string;
   renderAsTag?: boolean;

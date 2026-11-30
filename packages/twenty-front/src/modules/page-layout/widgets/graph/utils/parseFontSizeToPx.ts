@@ -1,5 +1,5 @@
-import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 import { isNumber, isString } from '@sniptt/guards';
+import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 
 const getRootFontSize = () => {
   if (typeof document === 'undefined') {

@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import { Radio } from '@ui/primitives/input/Radio/Radio';
 import { ComponentDecorator } from '@ui/testing';

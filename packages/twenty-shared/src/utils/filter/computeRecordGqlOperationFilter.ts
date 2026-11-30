@@ -1,11 +1,11 @@
-import {
-  type RecordFilterValueDependencies,
-  type RecordGqlOperationFilter,
+import type {
+  RecordFilterValueDependencies,
+  RecordGqlOperationFilter,
 } from '@/types';
 import {
-  turnRecordFilterGroupsIntoGqlOperationFilter,
   type RecordFilter,
   type RecordFilterGroup,
+  turnRecordFilterGroupsIntoGqlOperationFilter,
 } from '@/utils/filter/turnRecordFilterGroupIntoGqlOperationFilter';
 import {
   type FieldShared,

@@ -1,12 +1,11 @@
-import {
-  type LinksFilter,
-  type PartialFieldMetadataItem,
-  type RecordGqlOperationFilter,
+import { isNonEmptyString } from '@sniptt/guards';
+import type {
+  LinksFilter,
+  PartialFieldMetadataItem,
+  RecordGqlOperationFilter,
 } from '@/types';
 import { CustomError } from '@/utils/errors';
-
-import { type RecordFilter } from '@/utils/filter/turnRecordFilterGroupIntoGqlOperationFilter';
-import { isNonEmptyString } from '@sniptt/guards';
+import type { RecordFilter } from '@/utils/filter/turnRecordFilterGroupIntoGqlOperationFilter';
 
 export const computeEmptyGqlOperationFilterForLinks = ({
   recordFilter,

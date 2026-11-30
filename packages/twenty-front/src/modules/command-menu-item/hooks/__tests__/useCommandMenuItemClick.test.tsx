@@ -1,12 +1,12 @@
 import { act, renderHook } from '@testing-library/react';
-import { type ReactNode } from 'react';
 import { createStore, Provider as JotaiProvider } from 'jotai';
+import type { ReactNode } from 'react';
 
 import { EMPTY_COMMAND_MENU_CONTEXT_API } from '@/command-menu-item/constants/EmptyCommandMenuContextApi';
 import { CommandMenuContext } from '@/command-menu-item/contexts/CommandMenuContext';
 import { useCommandMenuItemClick } from '@/command-menu-item/hooks/useCommandMenuItemClick';
 import { CommandMenuItemContainerType } from '@/command-menu-item/types/CommandMenuItemContainerType';
-import { type CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
+import type { CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
 import { EngineComponentKey } from '~/generated-metadata/graphql';
 
 const mockMountCommand = jest.fn();

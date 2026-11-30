@@ -1,10 +1,9 @@
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
-
-import { FileIcon } from '@/file/components/FileIcon';
-import { type FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { getFileCategoryFromExtension } from '@/object-record/record-field/ui/utils/getFileCategoryFromExtension';
 import { Chip } from 'twenty-ui/primitives/data-display';
+import { FileIcon } from '@/file/components/FileIcon';
+import type { FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { getFileCategoryFromExtension } from '@/object-record/record-field/ui/utils/getFileCategoryFromExtension';
 
 const MAX_WIDTH = 120;
 

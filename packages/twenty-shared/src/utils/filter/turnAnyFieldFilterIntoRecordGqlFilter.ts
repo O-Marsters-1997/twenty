@@ -1,10 +1,12 @@
+import { isNonEmptyString } from '@sniptt/guards';
+import { z } from 'zod';
 import { CURRENCY_CODE_LABELS } from '@/constants';
-import { type CurrencyCode } from '@/constants/CurrencyCode';
+import type { CurrencyCode } from '@/constants/CurrencyCode';
 import {
   FieldMetadataType,
-  ViewFilterOperand,
   type PartialFieldMetadataItem,
   type RecordGqlOperationFilter,
+  ViewFilterOperand,
 } from '@/types';
 import {
   filterSelectOptionsOfFieldMetadataItem,
@@ -14,9 +16,6 @@ import { isNonEmptyArray } from '@/utils/array/isNonEmptyArray';
 import { turnRecordFilterIntoRecordGqlOperationFilter } from '@/utils/filter/turnRecordFilterIntoGqlOperationFilter';
 import { createAnyFieldRecordFilterBaseProperties } from '@/utils/filter/utils/createAnyFieldRecordFilterBaseProperties';
 import { isDefined } from '@/utils/validation';
-import { isNonEmptyString } from '@sniptt/guards';
-
-import { z } from 'zod';
 
 const currencies: { value: CurrencyCode; label: string }[] = Object.entries(
   CURRENCY_CODE_LABELS,

@@ -1,13 +1,11 @@
-import { TextAreaInput } from '@/ui/field/input/components/TextAreaInput';
-
-import { useTextField } from '@/object-record/record-field/ui/meta-types/hooks/useTextField';
-
+import { useContext } from 'react';
 import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
+import { useTextField } from '@/object-record/record-field/ui/meta-types/hooks/useTextField';
 import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
 
 import { FieldInputContainer } from '@/ui/field/input/components/FieldInputContainer';
+import { TextAreaInput } from '@/ui/field/input/components/TextAreaInput';
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
-import { useContext } from 'react';
 import { turnIntoUndefinedIfWhitespacesOnly } from '~/utils/string/turnIntoUndefinedIfWhitespacesOnly';
 
 export const TextFieldInput = () => {

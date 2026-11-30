@@ -1,6 +1,6 @@
-import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
 import { isNonEmptyString } from '@sniptt/guards';
 import { isDefined, type RelativeDateFilter } from 'twenty-shared/utils';
+import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
 
 export const stringifyRelativeDateFilter = (
   relativeDateFilter: RelativeDateFilter,

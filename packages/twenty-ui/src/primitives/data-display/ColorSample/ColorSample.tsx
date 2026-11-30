@@ -1,13 +1,12 @@
 import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
-import { type CSSProperties } from 'react';
-
 import { themeCssVariables } from '@ui/theme';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { CSSProperties } from 'react';
 
 import { colorSampleStyles } from './ColorSample.stylex';
-import { type ColorSampleProps } from './types/ColorSampleProps';
+import type { ColorSampleProps } from './types/ColorSampleProps';
 
 export const ColorSample = ({
   colorName,

@@ -1,7 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import type { ReactNode } from 'react';
 
 import {
   backgroundTransparent,

@@ -1,6 +1,3 @@
-import { parseCssSizeValue } from '@/advanced-text-editor/utils/parseCssSizeValue';
-import { EmailFieldLabel } from '@/side-panel/pages/email-block-settings/components/EmailFieldLabel';
-import { TextInput } from '@/ui/input/components/TextInput';
 import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
@@ -10,6 +7,9 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { parseCssSizeValue } from '@/advanced-text-editor/utils/parseCssSizeValue';
+import { EmailFieldLabel } from '@/side-panel/pages/email-block-settings/components/EmailFieldLabel';
+import { TextInput } from '@/ui/input/components/TextInput';
 
 const styles = stylex.create({
   row: {

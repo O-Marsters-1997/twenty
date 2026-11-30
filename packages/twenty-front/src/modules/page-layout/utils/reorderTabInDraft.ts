@@ -1,6 +1,6 @@
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
-import { sortTabsByPosition } from '@/page-layout/utils/sortTabsByPosition';
 import { isDefined } from 'twenty-shared/utils';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import { sortTabsByPosition } from '@/page-layout/utils/sortTabsByPosition';
 
 type ReorderTabInDraftParams = {
   tabId: string;

@@ -5,7 +5,7 @@ import { Document } from '@tiptap/extension-document';
 import { Paragraph } from '@tiptap/extension-paragraph';
 import { Text } from '@tiptap/extension-text';
 import { Editor } from '@tiptap/react';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { AiChatEditorSection } from '@/ai/components/AiChatEditorSection';
 import { agentChatDisplayedThreadState } from '@/ai/states/agentChatDisplayedThreadState';

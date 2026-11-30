@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type ComponentStorybookLayout } from '../src/testing/ComponentStorybookLayout';
+import type { ComponentStorybookLayout } from '../src/testing/ComponentStorybookLayout';
 
 export const COMPONENT_STORYBOOK_LAYOUT_PROP_DESCRIPTIONS = {
   children: 'The component preview element.',

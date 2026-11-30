@@ -1,10 +1,10 @@
-import { type CSSProperties, type ReactElement, type ReactNode } from 'react';
+import type { CSSProperties, ReactElement, ReactNode } from 'react';
 
-import { type TooltipPopupProps } from './TooltipPopupProps';
-import { type TooltipPortalProps } from './TooltipPortalProps';
-import { type TooltipPositionerProps } from './TooltipPositionerProps';
-import { type TooltipRootProps } from './TooltipRootProps';
-import { type TooltipTriggerProps } from './TooltipTriggerProps';
+import type { TooltipPopupProps } from './TooltipPopupProps';
+import type { TooltipPortalProps } from './TooltipPortalProps';
+import type { TooltipPositionerProps } from './TooltipPositionerProps';
+import type { TooltipRootProps } from './TooltipRootProps';
+import type { TooltipTriggerProps } from './TooltipTriggerProps';
 
 export type TooltipProps<TPayload = unknown> = Omit<
   TooltipPopupProps,

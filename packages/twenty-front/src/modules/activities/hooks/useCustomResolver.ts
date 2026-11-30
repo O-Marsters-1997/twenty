@@ -1,13 +1,13 @@
-import {
-  type DocumentNode,
-  type ErrorLike,
-  type OperationVariables,
-  type TypedDocumentNode,
+import type {
+  DocumentNode,
+  ErrorLike,
+  OperationVariables,
+  TypedDocumentNode,
 } from '@apollo/client';
 import { useQuery } from '@apollo/client/react';
 import { useState } from 'react';
 
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 
 type CustomResolverQueryResult<

@@ -1,7 +1,7 @@
+import { isDefined } from 'twenty-shared/utils';
 import { isThirdPartyApplication } from '@/applications/utils/isThirdPartyApplication';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useIsThirdPartyApplication = (
   applicationId?: string | null,

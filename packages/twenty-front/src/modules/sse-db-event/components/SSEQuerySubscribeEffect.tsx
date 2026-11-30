@@ -1,13 +1,3 @@
-import { ADD_QUERY_TO_EVENT_STREAM_MUTATION } from '@/sse-db-event/graphql/mutations/AddQueryToEventStreamMutation';
-import { REMOVE_QUERY_FROM_EVENT_STREAM_MUTATION } from '@/sse-db-event/graphql/mutations/RemoveQueryFromEventStreamMutation';
-import { activeQueryListenersState } from '@/sse-db-event/states/activeQueryListenersState';
-import { requiredQueryListenersState } from '@/sse-db-event/states/requiredQueryListenersState';
-import { shouldDestroyEventStreamState } from '@/sse-db-event/states/shouldDestroyEventStreamState';
-import { sseEventStreamIdState } from '@/sse-db-event/states/sseEventStreamIdState';
-import { sseEventStreamReadyState } from '@/sse-db-event/states/sseEventStreamReadyState';
-import { isGracefullyHandledEventStreamError } from '@/sse-db-event/utils/isGracefullyHandledEventStreamError';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { logError } from '~/utils/logError';
 import { useMutation } from '@apollo/client/react';
 import { isNonEmptyString } from '@sniptt/guards';
 import { useStore } from 'jotai';
@@ -17,11 +7,21 @@ import {
   isDefined,
 } from 'twenty-shared/utils';
 import { useDebouncedCallback } from 'use-debounce';
-import {
-  type AddQuerySubscriptionInput,
-  type RemoveQueryFromEventStreamInput,
+import { ADD_QUERY_TO_EVENT_STREAM_MUTATION } from '@/sse-db-event/graphql/mutations/AddQueryToEventStreamMutation';
+import { REMOVE_QUERY_FROM_EVENT_STREAM_MUTATION } from '@/sse-db-event/graphql/mutations/RemoveQueryFromEventStreamMutation';
+import { activeQueryListenersState } from '@/sse-db-event/states/activeQueryListenersState';
+import { requiredQueryListenersState } from '@/sse-db-event/states/requiredQueryListenersState';
+import { shouldDestroyEventStreamState } from '@/sse-db-event/states/shouldDestroyEventStreamState';
+import { sseEventStreamIdState } from '@/sse-db-event/states/sseEventStreamIdState';
+import { sseEventStreamReadyState } from '@/sse-db-event/states/sseEventStreamReadyState';
+import { isGracefullyHandledEventStreamError } from '@/sse-db-event/utils/isGracefullyHandledEventStreamError';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import type {
+  AddQuerySubscriptionInput,
+  RemoveQueryFromEventStreamInput,
 } from '~/generated-metadata/graphql';
 import { getGraphqlErrorExtensionsFromError } from '~/utils/get-graphql-error-extensions-from-error.util';
+import { logError } from '~/utils/logError';
 
 export const SSEQuerySubscribeEffect = () => {
   const store = useStore();

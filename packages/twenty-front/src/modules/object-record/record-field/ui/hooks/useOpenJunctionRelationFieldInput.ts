@@ -1,10 +1,12 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
 import { useOpenJunctionRelationPicker } from '@/object-record/record-field/ui/hooks/useOpenJunctionRelationPicker';
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldRelationFromManyValue,
-  type FieldRelationMetadata,
-  type FieldRelationValue,
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldRelationFromManyValue,
+  FieldRelationMetadata,
+  FieldRelationValue,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isUsableJunctionConfig } from '@/object-record/record-field/ui/utils/junction/isUsableJunctionConfig';
 import { resolveJunctionConfig } from '@/object-record/record-field/ui/utils/junction/resolveJunctionConfig';
@@ -12,8 +14,6 @@ import { recordStoreFamilySelector } from '@/object-record/record-store/states/s
 import { getRecordFieldInputInstanceId } from '@/object-record/utils/getRecordFieldInputId';
 import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
 import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
-import { useStore } from 'jotai';
-import { useCallback } from 'react';
 
 export const useOpenJunctionRelationFieldInput = () => {
   const { openJunctionRelationPicker } = useOpenJunctionRelationPicker();

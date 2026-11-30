@@ -1,7 +1,5 @@
-import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
-import { hasEditorExtension } from '@/advanced-text-editor/utils/hasEditorExtension';
 import { useLingui } from '@lingui/react/macro';
-import { type Editor } from '@tiptap/react';
+import type { Editor } from '@tiptap/react';
 import {
   type IconComponent,
   IconH1,
@@ -9,6 +7,8 @@ import {
   IconH3,
   IconPilcrow,
 } from 'twenty-ui/icon';
+import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
+import { hasEditorExtension } from '@/advanced-text-editor/utils/hasEditorExtension';
 
 export type TurnIntoBlockOptions = {
   title: string;

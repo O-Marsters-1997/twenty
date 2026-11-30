@@ -4,7 +4,7 @@ import { isDefined } from 'twenty-shared/utils';
 
 import { agentChatRecentThreadsSelector } from '@/ai/states/selectors/agentChatRecentThreadsSelector';
 import { agentChatThreadInboxStatusFamilySelector } from '@/ai/states/selectors/agentChatThreadInboxStatusFamilySelector';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useNavigateApp } from '~/hooks/useNavigateApp';
@@ -69,7 +69,6 @@ export const AiChatInboxSelectionEffect = ({
     const nextThread =
       threads[Math.min(lastListedSelection.index, threads.length - 1)];
 
-    // oxlint-disable-next-line twenty/no-navigate-prefer-link
     navigate(
       AppPath.AiChatInbox,
       { threadId: nextThread?.id ?? null },

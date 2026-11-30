@@ -1,6 +1,6 @@
+import { useTheme } from 'twenty-ui/theme';
 import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 import { parseFontSizeToPx } from '@/page-layout/widgets/graph/utils/parseFontSizeToPx';
-import { useTheme } from 'twenty-ui/theme';
 
 export const useBarChartTheme = () => {
   const theme = useTheme();

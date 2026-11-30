@@ -1,17 +1,13 @@
+import { isFunction } from '@sniptt/guards';
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { isFunction } from '@sniptt/guards';
+import { Field } from '@ui/primitives/input/Field/Field';
+import type { InputProps } from '@ui/primitives/input/Input/types/InputProps';
 import { createRef } from 'react';
 import { expectTypeOf, vi } from 'vitest';
-
-import { Field } from '@ui/primitives/input/Field/Field';
-import { type InputProps } from '@ui/primitives/input/Input/types/InputProps';
-
-import { type TextareaProps } from '../types/TextareaProps';
-
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
-
 import { Textarea } from '../Textarea';
+import type { TextareaProps } from '../types/TextareaProps';
 
 runComponentConformance({
   name: 'Textarea',

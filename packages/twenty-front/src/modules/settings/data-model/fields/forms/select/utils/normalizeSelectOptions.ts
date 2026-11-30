@@ -1,6 +1,6 @@
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 import { DEFAULT_SELECT_OPTION_COLOR } from 'twenty-shared/constants';
 import { isTagColor } from 'twenty-shared/utils';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 
 type SelectOptionWithOptionalColor = Omit<FieldMetadataItemOption, 'color'> & {
   color?: string | null;

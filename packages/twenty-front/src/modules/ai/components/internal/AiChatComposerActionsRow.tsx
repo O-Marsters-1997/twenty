@@ -1,11 +1,10 @@
-import { type ReactNode } from 'react';
-
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { AiModelTierDropdown } from '@/ai/components/AiModelTierDropdown';
 import { AiChatContextUsageButton } from '@/ai/components/internal/AiChatContextUsageButton';
 import { aiModelsState } from '@/client-config/states/aiModelsState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   actionsRow: {

@@ -1,4 +1,4 @@
-import { type RecordGqlOperationFilter } from '@/types';
+import type { RecordGqlOperationFilter } from '@/types';
 import { isDefined } from '@/utils/validation';
 
 export const combineFilters = (

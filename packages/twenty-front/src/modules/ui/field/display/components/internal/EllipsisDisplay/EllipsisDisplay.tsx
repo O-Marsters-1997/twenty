@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
-import { Text } from 'twenty-ui/primitives/typography';
 import { isDefined } from 'twenty-shared/utils';
+import { Text } from 'twenty-ui/primitives/typography';
 
 const styles = stylex.create({
   ellipsis: {

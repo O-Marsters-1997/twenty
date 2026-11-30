@@ -1,9 +1,8 @@
 import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { useToast } from 'twenty-ui/components/feedback';
-
-import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { invalidateCoreWorkflowQueries } from '@/object-core/workflows/utils/invalidateCoreWorkflowQueries';
+import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { UpdateCoreWorkflowDocument } from '~/generated/graphql';
 
 export const useRenameCoreWorkflow = ({

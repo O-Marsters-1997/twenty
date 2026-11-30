@@ -1,10 +1,9 @@
-import { type Monaco } from '@monaco-editor/react';
-import { type editor } from 'monaco-editor';
+import type { Monaco } from '@monaco-editor/react';
+import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { editor } from 'monaco-editor';
 import { useEffect } from 'react';
 
-import { isDefined } from '@ui/utilities/utils/isDefined';
-
-import { type CodeEditorProps } from '../types/CodeEditorProps';
+import type { CodeEditorProps } from '../types/CodeEditorProps';
 
 type CodeEditorMarkersEffectProps = {
   editor: editor.IStandaloneCodeEditor | undefined;

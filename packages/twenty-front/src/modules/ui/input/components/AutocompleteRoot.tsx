@@ -1,17 +1,17 @@
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { isNonEmptyArray } from 'twenty-shared/utils';
-import { preventDismissingClickActivation } from 'twenty-ui/utilities';
 import {
-  type AutocompleteRootProps as AutocompletePrimitiveRootProps,
   Autocomplete,
+  type AutocompleteRootProps as AutocompletePrimitiveRootProps,
 } from 'twenty-ui/primitives/input';
+import { preventDismissingClickActivation } from 'twenty-ui/utilities';
 
 import { DropdownCleanupEffect } from '@/ui/layout/dropdown/components/DropdownCleanupEffect';
 import { DropdownComponentInstanceContext } from '@/ui/layout/dropdown/contexts/DropdownComponentInstanceContext';
 import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
 import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
-import { type GlobalHotkeysConfig } from '@/ui/utilities/hotkey/types/GlobalHotkeysConfig';
+import type { GlobalHotkeysConfig } from '@/ui/utilities/hotkey/types/GlobalHotkeysConfig';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 
 type AutocompleteRootProps<TItem> = {

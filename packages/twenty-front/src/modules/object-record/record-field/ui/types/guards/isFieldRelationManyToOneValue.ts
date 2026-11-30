@@ -1,6 +1,6 @@
 import { isNull, isObject, isUndefined } from '@sniptt/guards';
 
-import { type FieldRelationToOneValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldRelationToOneValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 // TODO: add zod
 export const isFieldRelationManyToOneValue = (

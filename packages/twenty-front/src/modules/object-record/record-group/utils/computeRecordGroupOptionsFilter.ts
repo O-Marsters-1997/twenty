@@ -1,10 +1,10 @@
 import { isNull } from '@sniptt/guards';
-import { type RecordGqlOperationFilter } from 'twenty-shared/types';
+import type { RecordGqlOperationFilter } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type RecordGroupDefinition } from '@/object-record/record-group/types/RecordGroupDefinition';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { getFieldMetadataItemGqlFieldName } from '@/object-metadata/utils/getFieldMetadataItemGqlFieldName';
+import type { RecordGroupDefinition } from '@/object-record/record-group/types/RecordGroupDefinition';
 
 export const computeRecordGroupOptionsFilter = ({
   recordGroupFieldMetadata,

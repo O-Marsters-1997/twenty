@@ -1,4 +1,4 @@
-import { type CoreRecordReferenceField } from '@/object-record/record-field/ui/types/CoreRecordReferenceField';
+import type { CoreRecordReferenceField } from '@/object-record/record-field/ui/types/CoreRecordReferenceField';
 
 export const getMatchingCoreRecordReferenceFields = ({
   coreRecordReferenceFields,

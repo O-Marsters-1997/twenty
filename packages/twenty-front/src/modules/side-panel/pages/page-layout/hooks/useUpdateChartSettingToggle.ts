@@ -1,4 +1,4 @@
-import { type ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
+import type { ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
 import { CHART_CONFIGURATION_SETTING_IDS } from '@/side-panel/pages/page-layout/types/ChartConfigurationSettingIds';
 import { getConfigKeyFromSettingId } from '@/side-panel/pages/page-layout/utils/getConfigKeyFromSettingId';
 import { BarChartGroupMode } from '~/generated-metadata/graphql';
@@ -29,7 +29,7 @@ export const useUpdateChartSettingToggle = ({
 
     if (settingId === CHART_CONFIGURATION_SETTING_IDS.STACKED_BARS) {
       const isCurrentlyStacked = getChartSettingsValues(settingId);
-      const newGroupMode = Boolean(isCurrentlyStacked)
+      const newGroupMode = isCurrentlyStacked
         ? BarChartGroupMode.GROUPED
         : BarChartGroupMode.STACKED;
 
@@ -46,13 +46,13 @@ export const useUpdateChartSettingToggle = ({
 
       updateCurrentWidgetConfig({
         configToUpdate: {
-          isStacked: !Boolean(isCurrentlyStacked),
+          isStacked: !isCurrentlyStacked,
         },
       });
       return;
     }
 
-    const newValue = !Boolean(getChartSettingsValues(settingId));
+    const newValue = !getChartSettingsValues(settingId);
 
     updateCurrentWidgetConfig({
       configToUpdate: {

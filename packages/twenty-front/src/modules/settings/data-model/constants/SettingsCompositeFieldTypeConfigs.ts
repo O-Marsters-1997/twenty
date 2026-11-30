@@ -1,17 +1,5 @@
 import { msg } from '@lingui/core/macro';
 import {
-  type FieldActorValue,
-  type FieldAddressValue,
-  type FieldCurrencyValue,
-  type FieldEmailsValue,
-  type FieldFullNameValue,
-  type FieldLinksValue,
-  type FieldPhonesValue,
-  type FieldRichTextValue,
-} from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type SettingsFieldTypeConfig } from '@/settings/data-model/constants/SettingsNonCompositeFieldTypeConfigs';
-import { type CompositeFieldType } from '@/settings/data-model/types/CompositeFieldType';
-import {
   COMPOSITE_FIELD_SUB_FIELD_LABELS,
   COMPOSITE_FIELD_TYPE_SUB_FIELDS_NAMES,
   CurrencyCode,
@@ -27,6 +15,18 @@ import {
   IllustrationIconText,
   IllustrationIconUser,
 } from 'twenty-ui/icon';
+import type {
+  FieldActorValue,
+  FieldAddressValue,
+  FieldCurrencyValue,
+  FieldEmailsValue,
+  FieldFullNameValue,
+  FieldLinksValue,
+  FieldPhonesValue,
+  FieldRichTextValue,
+} from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { SettingsFieldTypeConfig } from '@/settings/data-model/constants/SettingsNonCompositeFieldTypeConfigs';
+import type { CompositeFieldType } from '@/settings/data-model/types/CompositeFieldType';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 //TODO : isIncludedInUniqueConstraint refactor - https://github.com/twentyhq/core-team-issues/issues/1097

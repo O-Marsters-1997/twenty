@@ -1,9 +1,8 @@
+import { IconChevronDown, IconChevronUp } from '@ui/icon';
 import { useState } from 'react';
 
-import { IconChevronDown, IconChevronUp } from '@ui/icon';
-
 import { Select } from '../Select';
-import { type SelectRootProps } from '../types/SelectRootProps';
+import type { SelectRootProps } from '../types/SelectRootProps';
 import { SELECT_ITEMS } from './selectItems';
 
 export const SelectPositioningExample = (props: SelectRootProps<string>) => {

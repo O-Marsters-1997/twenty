@@ -7,12 +7,12 @@ import { useToast } from 'twenty-ui/components/feedback';
 import { useDebouncedCallback } from 'use-debounce';
 
 import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
+import type { CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
 import { useSaveDraftRoleToDB } from '@/settings/roles/role/hooks/useSaveDraftRoleToDB';
 import {
   type FindOneAgentQuery,
   UpdateOneAgentDocument,
 } from '~/generated-metadata/graphql';
-import { type CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
 
 export const useCoreAgentSave = ({

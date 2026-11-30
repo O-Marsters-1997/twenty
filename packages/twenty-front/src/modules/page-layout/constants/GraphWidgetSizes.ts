@@ -1,4 +1,4 @@
-import { type WidgetSizeConfig } from '@/page-layout/types/WidgetSizeConfig';
+import type { WidgetSizeConfig } from '@/page-layout/types/WidgetSizeConfig';
 import { WidgetConfigurationType } from '~/generated-metadata/graphql';
 
 export const GRAPH_WIDGET_SIZES: Partial<

@@ -1,4 +1,4 @@
-import { type MetadataEntityKey } from '@/metadata-store/states/metadataStoreState';
+import type { MetadataEntityKey } from '@/metadata-store/states/metadataStoreState';
 
 const METADATA_NAME_TO_ENTITY_KEY: Record<string, MetadataEntityKey> = {
   objectMetadata: 'objectMetadataItems',

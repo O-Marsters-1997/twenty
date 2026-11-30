@@ -1,16 +1,16 @@
-import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
-import { OnboardingMainButton } from '@/onboarding/components/OnboardingMainButton';
-import { type OnboardingAction } from '@/onboarding/types/OnboardingAction';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { type ReactNode, useRef } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { IconButton } from 'twenty-ui/components/input';
 import { IconX } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
 import { Dialog, type DialogPopupProps } from 'twenty-ui/primitives/surfaces';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { OnboardingMainButton } from '@/onboarding/components/OnboardingMainButton';
+import type { OnboardingAction } from '@/onboarding/types/OnboardingAction';
+import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 
 const styles = stylex.create({
   header: {

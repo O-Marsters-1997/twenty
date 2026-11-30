@@ -1,18 +1,17 @@
 import * as stylex from '@stylexjs/stylex';
 import { useRef } from 'react';
-
-import { currentUserState } from '@/auth/states/currentUserState';
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { isCurrentUserLoadedState } from '@/auth/states/isCurrentUserLoadedState';
-import { clientConfigApiStatusState } from '@/client-config/states/clientConfigApiStatusState';
-import { OnboardingConstructionSiteCanvasEffect } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteCanvasEffect';
-import { getOnboardingConstructionSiteStage } from '@/onboarding/components/OnboardingConstructionSite/getOnboardingConstructionSiteStage';
-import { getIsLastOnboardingStep } from '@/onboarding/utils/getIsLastOnboardingStep';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useThemeColorScheme } from 'twenty-ui/theme';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import { borderColor } from 'twenty-ui/theme/tokens.stylex';
 import { useMediaQuery } from 'twenty-ui/utilities';
+import { currentUserState } from '@/auth/states/currentUserState';
+import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { isCurrentUserLoadedState } from '@/auth/states/isCurrentUserLoadedState';
+import { clientConfigApiStatusState } from '@/client-config/states/clientConfigApiStatusState';
+import { getOnboardingConstructionSiteStage } from '@/onboarding/components/OnboardingConstructionSite/getOnboardingConstructionSiteStage';
+import { OnboardingConstructionSiteCanvasEffect } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteCanvasEffect';
+import { getIsLastOnboardingStep } from '@/onboarding/utils/getIsLastOnboardingStep';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const fadeIn = stylex.keyframes({
   from: { opacity: 0 },

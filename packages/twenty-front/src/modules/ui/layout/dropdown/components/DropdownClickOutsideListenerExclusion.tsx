@@ -1,8 +1,7 @@
+import * as stylex from '@stylexjs/stylex';
 import { type ReactNode, useContext } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-
 import { ClickOutsideListenerContext } from '@/ui/utilities/pointer-event/contexts/ClickOutsideListenerContext';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   clickOutsideListenerExclusion: {

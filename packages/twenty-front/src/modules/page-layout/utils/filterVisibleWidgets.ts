@@ -1,5 +1,5 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
-import { type WidgetVisibilityContext } from '@/page-layout/types/WidgetVisibilityContext';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { WidgetVisibilityContext } from '@/page-layout/types/WidgetVisibilityContext';
 import { evaluateWidgetVisibility } from '@/page-layout/utils/evaluateWidgetVisibility';
 import { isFieldWidget } from '@/page-layout/widgets/field/utils/isFieldWidget';
 

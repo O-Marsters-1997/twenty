@@ -1,6 +1,6 @@
 /* @license Enterprise */
 
-import { type RowLevelPermissionPredicateGroupLogicalOperator } from '@/types/RowLevelPermissionPredicateGroupLogicalOperator';
+import type { RowLevelPermissionPredicateGroupLogicalOperator } from '@/types/RowLevelPermissionPredicateGroupLogicalOperator';
 
 export type RowLevelPermissionPredicateGroup = {
   id: string;

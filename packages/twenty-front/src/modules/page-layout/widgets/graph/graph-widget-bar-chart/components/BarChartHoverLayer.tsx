@@ -1,9 +1,9 @@
-import { BarChartHoverLayerEffect } from '@/page-layout/widgets/graph/graph-widget-bar-chart/components/BarChartHoverLayerEffect';
-import { type BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
-import { useRef } from 'react';
-import { type BarChartLayout } from '~/generated-metadata/graphql';
 import * as stylex from '@stylexjs/stylex';
+import { useRef } from 'react';
+import { BarChartHoverLayerEffect } from '@/page-layout/widgets/graph/graph-widget-bar-chart/components/BarChartHoverLayerEffect';
+import type { BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { BarChartLayout } from '~/generated-metadata/graphql';
 
 type BarChartHoverLayerProps = {
   hoveredSlice: BarChartSlice | null;

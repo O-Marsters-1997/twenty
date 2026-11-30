@@ -1,8 +1,8 @@
+import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutComponentInstanceContext } from '@/page-layout/states/contexts/PageLayoutComponentInstanceContext';
 import { WidgetHeaderCountSyncEffect } from '@/page-layout/widgets/components/WidgetHeaderCountSyncEffect';
 import { WidgetComponentInstanceContext } from '@/page-layout/widgets/states/contexts/WidgetComponentInstanceContext';
 import { useAvailableComponentInstanceId } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceId';
-import { isDefined } from 'twenty-shared/utils';
 
 type WidgetHeaderCountEffectProps = {
   count?: number;

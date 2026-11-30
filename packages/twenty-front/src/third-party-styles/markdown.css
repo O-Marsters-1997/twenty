@@ -114,13 +114,13 @@
     transition: all calc(var(--t-animation-duration-fast) * 1s) ease;
   }
 
-  .markdown-section :not(pre) > code[style*='cursor: pointer'] {
+  .markdown-section :not(pre) > code[style*="cursor: pointer"] {
     background-color: var(--t-background-secondary);
     border: 1px solid var(--t-accent-accent10);
     color: var(--t-accent-accent10);
   }
 
-  .markdown-section :not(pre) > code[style*='cursor: pointer']:hover {
+  .markdown-section :not(pre) > code[style*="cursor: pointer"]:hover {
     background-color: var(--t-background-transparent-blue);
   }
 

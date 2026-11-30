@@ -1,6 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { RadioGroup } from '@ui/primitives/input/RadioGroup/RadioGroup';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
@@ -8,9 +6,10 @@ import {
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import { expect, userEvent, within } from 'storybook/test';
 
 import { Radio } from '../Radio';
-import { type RadioProps } from '../types/RadioProps';
+import type { RadioProps } from '../types/RadioProps';
 
 const RadioExample = ({
   selected = false,

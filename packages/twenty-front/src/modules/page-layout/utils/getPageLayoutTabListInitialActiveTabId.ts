@@ -1,5 +1,5 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import { isDefined } from 'twenty-shared/utils';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 
 type GetPageLayoutTabListInitialActiveTabIdParams = {
   activeTabId: string | null;

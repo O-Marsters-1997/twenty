@@ -1,12 +1,11 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Field } from '@ui/primitives/input/Field/Field';
+import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
 import { useState } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
-import { Field } from '@ui/primitives/input/Field/Field';
-import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
-
 import { Switch } from '../Switch';
-import { type SwitchProps } from '../types/SwitchProps';
+import type { SwitchProps } from '../types/SwitchProps';
 
 const meta: Meta<typeof Switch> = {
   title: 'UI/Input/Switch/Interactions',

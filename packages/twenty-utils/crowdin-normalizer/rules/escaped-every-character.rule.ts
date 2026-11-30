@@ -1,4 +1,4 @@
-import { type NormalizationRule } from '../types/normalization-rule.type';
+import type { NormalizationRule } from '../types/normalization-rule.type';
 
 // \w is ASCII-only even under the u flag, and this rule targets Arabic, Japanese and Hebrew.
 const ESCAPED_CHARACTER_REGEX = /\\([\p{L}\p{N}])/gu;

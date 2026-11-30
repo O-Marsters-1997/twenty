@@ -1,11 +1,11 @@
+import { renderHook } from '@testing-library/react';
+import { CoreObjectNameSingular, FieldMetadataType } from 'twenty-shared/types';
 import { useLabelIdentifierFieldMetadataItem } from '@/object-metadata/hooks/useLabelIdentifierFieldMetadataItem';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
 import { useFieldListFieldMetadataItems } from '@/object-record/record-field-list/hooks/useFieldListFieldMetadataItems';
-import { renderHook } from '@testing-library/react';
-import { CoreObjectNameSingular, FieldMetadataType } from 'twenty-shared/types';
 
 jest.mock('@/object-metadata/hooks/useLabelIdentifierFieldMetadataItem');
 jest.mock('@/object-metadata/hooks/useObjectMetadataItem');

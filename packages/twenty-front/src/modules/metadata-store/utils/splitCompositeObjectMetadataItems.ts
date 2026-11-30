@@ -1,7 +1,7 @@
-import { type FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
-import { type FlatIndexMetadataItem } from '@/metadata-store/types/FlatIndexMetadataItem';
-import { type FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
+import type { FlatIndexMetadataItem } from '@/metadata-store/types/FlatIndexMetadataItem';
+import type { FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 type SplitResult = {
   flatObjects: FlatObjectMetadataItem[];

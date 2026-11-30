@@ -1,4 +1,4 @@
-import { type ObjectPermissions } from 'twenty-shared/types';
+import type { ObjectPermissions } from 'twenty-shared/types';
 
 type GetFieldPermissionsArgs = {
   objectPermissions: Pick<ObjectPermissions, 'restrictedFields'>;

@@ -1,4 +1,4 @@
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 import { determineChartItemColor } from '@/page-layout/widgets/graph/utils/determineChartItemColor';
 
 describe('determineChartItemColor', () => {

@@ -1,5 +1,5 @@
-import { PARTNER_PATTERN } from '@/constants/PartnerPattern';
 import { isString } from '@sniptt/guards';
+import { PARTNER_PATTERN } from '@/constants/PartnerPattern';
 
 export const normalizePartner = (value: unknown): string | undefined => {
   if (!isString(value)) {

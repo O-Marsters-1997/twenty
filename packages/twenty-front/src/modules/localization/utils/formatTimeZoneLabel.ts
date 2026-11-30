@@ -1,5 +1,5 @@
-import { formatInTimeZone } from 'date-fns-tz';
 import { enUS as defaultLocale } from 'date-fns/locale/en-US';
+import { formatInTimeZone } from 'date-fns-tz';
 
 // 'Europe/Paris' => '(GMT+01:00) Central European Time - Paris'
 export const formatTimeZoneLabel = (ianaTimeZone: string) => {

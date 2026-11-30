@@ -1,8 +1,7 @@
 import { fireEvent, renderHook } from '@testing-library/react';
 import React, { act } from 'react';
-
-import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
 import { isDefined } from 'twenty-shared/utils';
+import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
 
 const containerRef = React.createRef<HTMLDivElement>();
 

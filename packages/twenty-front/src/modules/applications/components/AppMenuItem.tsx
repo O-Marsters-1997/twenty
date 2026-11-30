@@ -1,7 +1,7 @@
+import type { ReactNode } from 'react';
 import { ListItemButton } from 'twenty-ui/components/navigation';
 import { AppMenuItemIcon } from '@/applications/components/AppMenuItemIcon';
 import { useApplicationChipData } from '@/applications/hooks/useApplicationChipData';
-import { type ReactNode } from 'react';
 
 type AppMenuItemProps = {
   applicationId?: string | null;

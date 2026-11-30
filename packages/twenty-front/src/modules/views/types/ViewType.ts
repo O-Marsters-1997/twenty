@@ -1,5 +1,6 @@
-import { type MessageDescriptor } from '@lingui/core';
+import type { MessageDescriptor } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
+import { VIEW_TYPE_DEFAULT_ICONS } from 'twenty-shared/constants';
 import {
   IconCalendar,
   type IconComponent,
@@ -8,9 +9,9 @@ import {
   IconListDetails,
   IconTable,
 } from 'twenty-ui/icon';
-import { VIEW_TYPE_DEFAULT_ICONS } from 'twenty-shared/constants';
 
 export { ViewType } from '~/generated-metadata/graphql';
+
 import { ViewType } from '~/generated-metadata/graphql';
 
 type ViewTypeLabelKey = `${ViewType}`;

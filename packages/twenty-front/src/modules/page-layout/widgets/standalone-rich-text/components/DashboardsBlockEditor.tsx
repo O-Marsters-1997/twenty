@@ -1,16 +1,16 @@
 import { filterSuggestionItems } from '@blocknote/core/extensions';
 import { BlockNoteView } from '@blocknote/mantine';
 import { SuggestionMenuController } from '@blocknote/react';
-import { type ClipboardEvent } from 'react';
-
+import * as stylex from '@stylexjs/stylex';
+import type { ClipboardEvent } from 'react';
+import { themeCssVariables, useThemeColorScheme } from 'twenty-ui/theme';
 import { CustomSlashMenu } from '@/blocknote-editor/components/CustomSlashMenu';
-import { type SuggestionItem } from '@/blocknote-editor/types/SuggestionMenuItems';
+import type { SuggestionItem } from '@/blocknote-editor/types/SuggestionMenuItems';
 import { DashboardEditorSideMenu } from '@/page-layout/widgets/standalone-rich-text/components/DashboardEditorSideMenu';
 import { DashboardFormattingToolbar } from '@/page-layout/widgets/standalone-rich-text/components/DashboardFormattingToolbar';
-import { type DASHBOARD_BLOCK_SCHEMA } from '@/page-layout/widgets/standalone-rich-text/constants/DashboardBlockSchema';
+import type { DASHBOARD_BLOCK_SCHEMA } from '@/page-layout/widgets/standalone-rich-text/constants/DashboardBlockSchema';
 import { getDashboardSlashMenu } from '@/page-layout/widgets/standalone-rich-text/utils/getDashboardSlashMenu';
-import { useThemeColorScheme, themeCssVariables } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
+
 type DashboardsBlockEditorProps = {
   editor: typeof DASHBOARD_BLOCK_SCHEMA.BlockNoteEditor;
   onFocus?: () => void;
@@ -32,7 +32,6 @@ const styles = stylex.create({
 // (DashboardEditorSideMenu, DashboardColorSelectionMenu).
 // Test removing each selector and move necessary styles to appropriate components.
 // BlockNote shares this class with its body portal to preserve menu styles outside the widget.
-// oxlint-disable-next-line twenty/no-hardcoded-colors
 
 export const DashboardsBlockEditor = ({
   editor,

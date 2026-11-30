@@ -1,12 +1,8 @@
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
-import { useTurnIntoBlockOptions } from '@/advanced-text-editor/hooks/useTurnIntoBlockOptions';
-import { Dropdown } from 'twenty-ui/components/navigation';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { t } from '@lingui/core/macro';
 import * as stylex from '@stylexjs/stylex';
-import { type Editor } from '@tiptap/react';
+import type { Editor } from '@tiptap/react';
 import { useId } from 'react';
+import { Dropdown } from 'twenty-ui/components/navigation';
 import { IconPilcrow } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
 import {
@@ -16,6 +12,10 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useTurnIntoBlockOptions } from '@/advanced-text-editor/hooks/useTurnIntoBlockOptions';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 
 const styles = stylex.create({
   menuItem: {

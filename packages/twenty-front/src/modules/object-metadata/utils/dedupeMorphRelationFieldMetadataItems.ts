@@ -1,7 +1,7 @@
 import { FieldMetadataType } from 'twenty-shared/types';
 import { isDefined, pickMorphGroupSurvivorOrThrow } from 'twenty-shared/utils';
 
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 
 export const dedupeMorphRelationFieldMetadataItems = (
   fieldMetadataItems: FieldMetadataItem[],

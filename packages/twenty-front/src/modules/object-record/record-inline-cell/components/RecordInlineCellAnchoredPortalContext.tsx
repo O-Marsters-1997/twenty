@@ -1,3 +1,5 @@
+import { type ReactNode, useContext } from 'react';
+import { useIcons } from 'twenty-ui/icon';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { useGetButtonIcon } from '@/object-record/record-field/ui/hooks/useGetButtonIcon';
 import { useIsFieldInputOnly } from '@/object-record/record-field/ui/hooks/useIsFieldInputOnly';
@@ -5,8 +7,6 @@ import {
   RecordInlineCellContext,
   type RecordInlineCellContextProps,
 } from '@/object-record/record-inline-cell/components/RecordInlineCellContext';
-import { useContext, type ReactNode } from 'react';
-import { useIcons } from 'twenty-ui/icon';
 
 type RecordInlineCellAnchoredPortalContextProps = {
   children: ReactNode;

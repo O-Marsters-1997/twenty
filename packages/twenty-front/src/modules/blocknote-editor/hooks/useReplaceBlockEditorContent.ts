@@ -1,7 +1,7 @@
-import { useCallback } from 'react';
 import { useStore } from 'jotai';
+import { useCallback } from 'react';
 
-import { type BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
+import type { BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
 import { parseInitialBlocknote } from '@/blocknote-editor/utils/parseInitialBlocknote';
 import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';

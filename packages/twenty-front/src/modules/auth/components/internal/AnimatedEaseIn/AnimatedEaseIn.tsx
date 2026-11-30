@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type AnimationDuration } from 'twenty-ui/theme';
+import type { AnimationDuration } from 'twenty-ui/theme';
 import { animationDuration } from 'twenty-ui/theme/tokens.stylex';
 
 const fadeIn = stylex.keyframes({

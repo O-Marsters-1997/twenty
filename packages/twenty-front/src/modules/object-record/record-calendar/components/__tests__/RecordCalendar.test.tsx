@@ -1,8 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import { Temporal } from 'temporal-polyfill';
-import { recordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/recordCalendarSelectedDateComponentState';
-
 import { RecordCalendar } from '@/object-record/record-calendar/components/RecordCalendar';
+import { recordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/recordCalendarSelectedDateComponentState';
 import { ViewCalendarLayout } from '~/generated-metadata/graphql';
 
 jest.mock(

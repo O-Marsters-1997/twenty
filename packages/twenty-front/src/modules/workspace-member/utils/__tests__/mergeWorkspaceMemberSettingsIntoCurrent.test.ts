@@ -1,4 +1,4 @@
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
 import { mergeWorkspaceMemberSettingsIntoCurrent } from '@/workspace-member/utils/mergeWorkspaceMemberSettingsIntoCurrent';
 
 const createBaseWorkspaceMember = (): CurrentWorkspaceMember => ({

@@ -1,13 +1,13 @@
+import * as stylex from '@stylexjs/stylex';
+import { getUrlHostnameOrThrow, isValidUrl } from 'twenty-shared/utils';
+import { IconChevronRight } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
+import { fontColor } from 'twenty-ui/theme/tokens.stylex';
 import { WEBHOOK_TABLE_ROW_GRID_TEMPLATE_COLUMNS } from '@/settings/developers/constants/WebhookTableRowGridTemplateColumns';
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TableRow } from '@/ui/layout/table/components/TableRow';
-import { getUrlHostnameOrThrow, isValidUrl } from 'twenty-shared/utils';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { IconChevronRight } from 'twenty-ui/icon';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
-import { type Webhook } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor } from 'twenty-ui/theme/tokens.stylex';
+import type { Webhook } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   iconChevronRightContainer: {

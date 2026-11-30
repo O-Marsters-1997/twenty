@@ -5,8 +5,8 @@ import { ATTACH_CONVERSATION_TO_RECORD_TOOL_NAME } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { z } from 'zod';
 
-import { type ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
-import { type ToolInput } from '@/ai/types/ToolInput';
+import type { ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
+import type { ToolInput } from '@/ai/types/ToolInput';
 import { buildNamedItemsStatusMessage } from '@/ai/utils/tool-display/buildNamedItemsStatusMessage';
 import { buildToolStatusMessageByCategory } from '@/ai/utils/tool-display/buildToolStatusMessageByCategory';
 import { extractSearchQuery } from '@/ai/utils/tool-display/extractSearchQuery';

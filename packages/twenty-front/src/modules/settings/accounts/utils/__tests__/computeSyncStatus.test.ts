@@ -1,5 +1,3 @@
-import { SyncStatus } from '@/settings/accounts/constants/SyncStatus';
-import { computeSyncStatus } from '@/settings/accounts/utils/computeSyncStatus';
 import {
   CalendarChannelSyncStage,
   CalendarChannelSyncStatus,
@@ -7,6 +5,8 @@ import {
   MessageChannelSyncStatus,
   MessageChannelType,
 } from 'twenty-shared/types';
+import { SyncStatus } from '@/settings/accounts/constants/SyncStatus';
+import { computeSyncStatus } from '@/settings/accounts/utils/computeSyncStatus';
 
 describe('computeSyncStatus', () => {
   test('should return PENDING_CONFIGURATION when message channel sync stage is PENDING_CONFIGURATION', () => {

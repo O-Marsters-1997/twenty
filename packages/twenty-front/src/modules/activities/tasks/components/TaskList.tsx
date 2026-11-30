@@ -1,11 +1,10 @@
-import { ActivityList } from '@/activities/components/ActivityList';
-import { type Task } from '@/activities/types/Task';
-import { SelectDisplay } from '@/ui/field/display/components/SelectDisplay/SelectDisplay';
-import { type ThemeColor } from 'twenty-ui/theme';
-
-import { TaskRow } from './TaskRow';
 import * as stylex from '@stylexjs/stylex';
+import type { ThemeColor } from 'twenty-ui/theme';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { ActivityList } from '@/activities/components/ActivityList';
+import type { Task } from '@/activities/types/Task';
+import { SelectDisplay } from '@/ui/field/display/components/SelectDisplay/SelectDisplay';
+import { TaskRow } from './TaskRow';
 
 type TaskListProps = {
   title: string;

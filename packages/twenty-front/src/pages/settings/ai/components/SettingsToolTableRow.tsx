@@ -1,12 +1,11 @@
-import { type ReactNode } from 'react';
-
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { themeCssVariables } from 'twenty-ui/theme';
 import { AppChip } from '@/applications/components/AppChip';
 import { StyledNameTableCell } from '@/settings/data-model/object-details/components/SettingsObjectItemTableRowStyledComponents';
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TableRow } from '@/ui/layout/table/components/TableRow';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { themeCssVariables } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 
 export type SettingsToolTableRowProps = {
   leftIcon: ReactNode;

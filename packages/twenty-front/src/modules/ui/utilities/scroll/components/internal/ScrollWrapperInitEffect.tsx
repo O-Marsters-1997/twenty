@@ -1,5 +1,5 @@
-import { useToggleScrollWrapper } from '@/ui/utilities/scroll/hooks/useToggleScrollWrapper';
 import { useEffect } from 'react';
+import { useToggleScrollWrapper } from '@/ui/utilities/scroll/hooks/useToggleScrollWrapper';
 
 export type ScrollWrapperInitEffectProps = {
   defaultEnableXScroll?: boolean;

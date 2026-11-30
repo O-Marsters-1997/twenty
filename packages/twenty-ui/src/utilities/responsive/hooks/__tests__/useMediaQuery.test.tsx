@@ -1,13 +1,12 @@
 import { act, cleanup, renderHook } from '@testing-library/react';
-import { StrictMode } from 'react';
-import { hydrateRoot } from 'react-dom/client';
-import { renderToString } from 'react-dom/server';
-import { afterEach, describe, expect, it, vi } from 'vitest';
-
 import { MOBILE_MEDIA_QUERY } from '@ui/utilities/responsive/constants/MobileMediaQuery';
 import { TOUCH_DEVICE_MEDIA_QUERY } from '@ui/utilities/responsive/constants/TouchDeviceMediaQuery';
 import { useIsMobile } from '@ui/utilities/responsive/hooks/useIsMobile';
 import { useIsTouchDevice } from '@ui/utilities/responsive/hooks/useIsTouchDevice';
+import { StrictMode } from 'react';
+import { hydrateRoot } from 'react-dom/client';
+import { renderToString } from 'react-dom/server';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { useMediaQuery } from '../useMediaQuery';
 
 const createMediaQueryList = ({

@@ -1,9 +1,9 @@
+import { isDefined } from 'twenty-shared/utils';
 import { recordTableWidgetViewDraftComponentState } from '@/page-layout/states/recordTableWidgetViewDraftComponentState';
 import { constructViewFromRecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/utils/constructViewFromRecordTableWidgetViewSnapshot';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useViewById } from '@/views/hooks/useViewById';
-import { type View } from '@/views/types/View';
-import { isDefined } from 'twenty-shared/utils';
+import type { View } from '@/views/types/View';
 
 type UseRecordTableWidgetViewForDisplayParams = {
   viewId: string;

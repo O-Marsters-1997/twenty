@@ -1,8 +1,8 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import {
   makeTab,
   makeWidget,
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import { addWidgetToTab } from '@/page-layout/utils/addWidgetToTab';
 import {
   AggregateOperations,

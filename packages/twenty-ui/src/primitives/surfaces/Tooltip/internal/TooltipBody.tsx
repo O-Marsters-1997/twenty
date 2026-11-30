@@ -1,8 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
-
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import type { ReactNode } from 'react';
 
 import { tooltipStyles } from '../Tooltip.stylex';
 

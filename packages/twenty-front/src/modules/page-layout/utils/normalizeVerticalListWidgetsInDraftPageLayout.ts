@@ -1,4 +1,4 @@
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
 import { reindexWidgetsToVerticalListPositions } from '@/page-layout/utils/reindexWidgetsToVerticalListPositions';
 import { sortWidgetsByVerticalListPosition } from '@/page-layout/utils/sortWidgetsByVerticalListPosition';
 import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';

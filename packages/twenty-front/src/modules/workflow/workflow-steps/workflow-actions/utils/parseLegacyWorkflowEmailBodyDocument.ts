@@ -1,10 +1,10 @@
-import { type AdvancedTextEditorLegacyDocumentParser } from '@/advanced-text-editor/types/AdvancedTextEditorLegacyDocumentParser';
-import { getInitialEditorContent } from '@/advanced-text-editor/utils/getInitialEditorContent';
-import { type JSONContent } from '@tiptap/core';
+import type { JSONContent } from '@tiptap/core';
 import {
   convertEmailBodyToEmailDocument,
   parseTipTapJsonDocument,
 } from 'twenty-shared/utils';
+import type { AdvancedTextEditorLegacyDocumentParser } from '@/advanced-text-editor/types/AdvancedTextEditorLegacyDocumentParser';
+import { getInitialEditorContent } from '@/advanced-text-editor/utils/getInitialEditorContent';
 
 export const parseLegacyWorkflowEmailBodyDocument: AdvancedTextEditorLegacyDocumentParser =
   (serializedDocument) => {

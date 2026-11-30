@@ -1,7 +1,7 @@
+import { FirstDayOfTheWeek } from 'twenty-shared/types';
+import type { RelativeDateFilter } from 'twenty-shared/utils';
 import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
 import { stringifyRelativeDateFilter } from '@/views/view-filter-value/utils/stringifyRelativeDateFilter';
-import { FirstDayOfTheWeek } from 'twenty-shared/types';
-import { type RelativeDateFilter } from 'twenty-shared/utils';
 
 jest.mock('@/localization/utils/detection/detectCalendarStartDay');
 

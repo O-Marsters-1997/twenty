@@ -6,7 +6,7 @@ import { AvatarFallback } from './internal/AvatarFallback';
 import { AvatarImage } from './internal/AvatarImage';
 import { AvatarRoot } from './internal/AvatarRoot';
 import { getAvatarInitial } from './internal/getAvatarInitial';
-import { type AvatarProps } from './types/AvatarProps';
+import type { AvatarProps } from './types/AvatarProps';
 
 const AvatarAssembly = ({
   src,

@@ -1,4 +1,4 @@
-import { type EmailRecipients } from 'twenty-shared/workflow';
+import type { EmailRecipients } from 'twenty-shared/workflow';
 
 export type EmailDraftPrefill = EmailRecipients & {
   messageId: string;

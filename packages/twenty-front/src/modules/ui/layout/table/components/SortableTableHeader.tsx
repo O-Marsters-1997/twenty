@@ -1,11 +1,11 @@
+import * as stylex from '@stylexjs/stylex';
+import { IconArrowDown, IconArrowUp, type IconComponent } from 'twenty-ui/icon';
 import { TableHeader } from '@/ui/layout/table/components/TableHeader';
 import { TableHeaderText } from '@/ui/layout/table/components/TableHeaderText';
 import { sortedFieldByTableFamilyState } from '@/ui/layout/table/states/sortedFieldByTableFamilyState';
-import { type TableSortValue } from '@/ui/layout/table/types/TableSortValue';
+import type { TableSortValue } from '@/ui/layout/table/types/TableSortValue';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
 import { useSetAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomFamilyState';
-import { IconArrowDown, IconArrowUp, type IconComponent } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   sortIconContainer: {

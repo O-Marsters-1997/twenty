@@ -1,10 +1,8 @@
+import { getNextThemeColor, MAIN_COLOR_NAMES } from 'twenty-ui/theme';
 import { v4 } from 'uuid';
-
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
-import { generateNewSelectOptionLabel } from '@/settings/data-model/fields/forms/select/utils/generateNewSelectOptionLabel';
-import { MAIN_COLOR_NAMES, getNextThemeColor } from 'twenty-ui/theme';
-
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
 import { computeOptionValueFromLabel } from '@/object-metadata/utils/computeOptionValueFromLabel';
+import { generateNewSelectOptionLabel } from '@/settings/data-model/fields/forms/select/utils/generateNewSelectOptionLabel';
 
 export const generateNewSelectOption = (
   options: FieldMetadataItemOption[],

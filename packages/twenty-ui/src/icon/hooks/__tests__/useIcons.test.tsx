@@ -1,13 +1,12 @@
 import { renderHook } from '@testing-library/react';
-import { type ReactNode } from 'react';
-
 import {
   Icon123,
   IconBuildingSkyscraper,
   IconUser,
 } from '@ui/icon/components/TablerIcons';
-import { IconsContext } from '@ui/icon/internal/IconsContext';
 import { useIcons } from '@ui/icon/hooks/useIcons';
+import { IconsContext } from '@ui/icon/internal/IconsContext';
+import type { ReactNode } from 'react';
 
 const mockedStateIcons = {
   IconUser,

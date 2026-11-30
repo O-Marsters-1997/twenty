@@ -1,18 +1,17 @@
 import { useLingui } from '@lingui/react/macro';
-import { isDefined } from 'twenty-shared/utils';
+import * as stylex from '@stylexjs/stylex';
 import { Link } from 'react-router-dom';
-
-import { type SettingsFieldType } from '@/settings/data-model/types/SettingsFieldType';
-import { getSettingsFieldTypeConfig } from '@/settings/data-model/utils/getSettingsFieldTypeConfig';
+import { isDefined } from 'twenty-shared/utils';
 import { type IconComponent, IconTwentyStar } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderRadius,
   fontColor,
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { SettingsFieldType } from '@/settings/data-model/types/SettingsFieldType';
+import { getSettingsFieldTypeConfig } from '@/settings/data-model/utils/getSettingsFieldTypeConfig';
 
 type SettingsObjectFieldDataTypeProps = {
   to?: string;

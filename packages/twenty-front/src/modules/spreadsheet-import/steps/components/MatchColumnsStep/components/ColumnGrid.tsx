@@ -1,7 +1,6 @@
-import { type SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
 import { t } from '@lingui/core/macro';
-import React from 'react';
 import * as stylex from '@stylexjs/stylex';
+import React from 'react';
 import {
   background,
   borderColor,
@@ -10,6 +9,7 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
 
 type ColumnGridProps = {
   columns: SpreadsheetColumns;

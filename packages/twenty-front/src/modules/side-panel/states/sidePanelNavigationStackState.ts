@@ -1,10 +1,10 @@
-import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
-import { type PageLayoutSidePanelPage } from '@/side-panel/pages/page-layout/types/PageLayoutSidePanelPage';
-import { type PageLayoutSidePanelTarget } from '@/side-panel/pages/page-layout/types/PageLayoutSidePanelTarget';
-import { type NonPageLayoutPurposeBuiltSidePanelPage } from '@/side-panel/types/SidePanelPage';
-import { type Location } from 'react-router-dom';
+import type { Location } from 'react-router-dom';
 import type { SidePanelPages } from 'twenty-shared/types';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
+import type { PageLayoutSidePanelPage } from '@/side-panel/pages/page-layout/types/PageLayoutSidePanelPage';
+import type { PageLayoutSidePanelTarget } from '@/side-panel/pages/page-layout/types/PageLayoutSidePanelTarget';
+import type { NonPageLayoutPurposeBuiltSidePanelPage } from '@/side-panel/types/SidePanelPage';
+import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 
 type SidePanelNavigationStackItemBase = {
   pageTitle: string;

@@ -1,8 +1,8 @@
+import { isDefined } from 'twenty-shared/utils';
 import { useReplyContext } from '@/activities/emails/hooks/useReplyContext';
 import { HeadlessEngineCommandWrapperEffect } from '@/command-menu-item/engine-command/components/HeadlessEngineCommandWrapperEffect';
 import { useHeadlessCommandContextApi } from '@/command-menu-item/engine-command/hooks/useHeadlessCommandContextApi';
 import { useOpenComposeEmailInSidePanel } from '@/side-panel/hooks/useOpenComposeEmailInSidePanel';
-import { isDefined } from 'twenty-shared/utils';
 
 export const ReplyToEmailThreadCommand = () => {
   const { selectedRecords } = useHeadlessCommandContextApi();

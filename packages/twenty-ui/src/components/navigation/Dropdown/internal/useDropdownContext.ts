@@ -1,6 +1,5 @@
-import { useContext } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useContext } from 'react';
 
 import { DropdownContext } from './DropdownContext';
 

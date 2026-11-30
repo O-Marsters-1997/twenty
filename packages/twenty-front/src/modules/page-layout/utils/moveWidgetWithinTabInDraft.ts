@@ -1,7 +1,7 @@
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import { isDefined } from 'twenty-shared/utils';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
 import { reindexWidgetsToVerticalListPositions } from '@/page-layout/utils/reindexWidgetsToVerticalListPositions';
 import { sortWidgetsByVerticalListPosition } from '@/page-layout/utils/sortWidgetsByVerticalListPosition';
-import { isDefined } from 'twenty-shared/utils';
 import { moveArrayItem } from '~/utils/array/moveArrayItem';
 
 type MoveWidgetWithinTabInDraftParams = {
