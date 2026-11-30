@@ -11,7 +11,7 @@ import { Title } from 'src/components/Title';
 import { DEFAULT_WORKSPACE_LOGO } from 'src/constants/DefaultWorkspaceLogo';
 import { capitalize } from 'src/utils/capitalize';
 import { createI18nInstance } from 'src/utils/i18n.utils';
-import { type APP_LOCALES } from 'twenty-shared/translations';
+import type { APP_LOCALES } from 'twenty-shared/translations';
 import { getImageAbsoluteURI } from 'twenty-shared/utils';
 
 type SendApprovedAccessDomainValidationProps = {

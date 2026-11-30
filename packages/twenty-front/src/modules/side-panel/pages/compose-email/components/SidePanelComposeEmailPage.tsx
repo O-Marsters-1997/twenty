@@ -1,6 +1,11 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useCallback } from 'react';
-
+import { IconButton } from 'twenty-ui/components/input';
+import { IconPaperclip, IconSend, IconTrash } from 'twenty-ui/icon';
+import { Button } from 'twenty-ui/primitives/input';
 import { EmailComposerFields } from '@/activities/emails/components/EmailComposerFields';
+import { useAttachEmailFiles } from '@/activities/emails/hooks/useAttachEmailFiles';
 import { useEmailComposerState } from '@/activities/emails/hooks/useEmailComposerState';
 import { SIDE_PANEL_FOCUS_ID } from '@/side-panel/constants/SidePanelFocusId';
 import { useSidePanelHistory } from '@/side-panel/hooks/useSidePanelHistory';
@@ -12,13 +17,6 @@ import { composeEmailDefaultToComponentState } from '@/side-panel/pages/compose-
 import { SidePanelFooter } from '@/ui/layout/side-panel/components/SidePanelFooter';
 import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { t } from '@lingui/core/macro';
-import { IconPaperclip, IconSend, IconTrash } from 'twenty-ui/icon';
-import { Button } from 'twenty-ui/primitives/input';
-import { IconButton } from 'twenty-ui/components/input';
-
-import { useAttachEmailFiles } from '@/activities/emails/hooks/useAttachEmailFiles';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   container: {

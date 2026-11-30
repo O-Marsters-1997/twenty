@@ -1,10 +1,10 @@
-import { type CalendarChannel } from '@/accounts/types/CalendarChannel';
-import { type MessageChannel } from '@/accounts/types/MessageChannel';
 import {
   CalendarChannelSyncStage,
   MessageChannelSyncStage,
   MessageChannelType,
 } from 'twenty-shared/types';
+import type { CalendarChannel } from '@/accounts/types/CalendarChannel';
+import type { MessageChannel } from '@/accounts/types/MessageChannel';
 
 export const getConnectedAccountSettingsChannels = <
   TMessageChannel extends Pick<MessageChannel, 'type' | 'syncStage'>,

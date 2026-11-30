@@ -1,7 +1,10 @@
 import { t } from '@lingui/core/macro';
 import { createElement, useContext, useMemo } from 'react';
 import { Key } from 'ts-key-enum';
-
+import {
+  type CountryChoice,
+  CountrySelect as SharedCountrySelect,
+} from 'twenty-ui/components/input';
 import { SELECT_COUNTRY_DROPDOWN_ID } from '@/ui/input/components/internal/country/constants/SelectCountryDropdownId';
 import { useCountries } from '@/ui/input/components/internal/hooks/useCountries';
 import { DropdownCleanupEffect } from '@/ui/layout/dropdown/components/DropdownCleanupEffect';
@@ -10,10 +13,6 @@ import { useHandleDropdownOpenChange } from '@/ui/layout/dropdown/hooks/useHandl
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
 import { ParentClickOutsideIdContext } from '@/ui/utilities/pointer-event/contexts/ParentClickOutsideIdContext';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import {
-  type CountryChoice,
-  CountrySelect as SharedCountrySelect,
-} from 'twenty-ui/components/input';
 
 type CountrySelectProps = {
   label: string;

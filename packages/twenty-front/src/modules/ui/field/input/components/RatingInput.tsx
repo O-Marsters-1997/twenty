@@ -1,13 +1,12 @@
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
-
-import { useClearField } from '@/object-record/record-field/ui/hooks/useClearField';
 import { RATING_VALUES } from 'twenty-shared/constants';
-import { type FieldRatingValue } from 'twenty-shared/types';
+import type { FieldRatingValue } from 'twenty-shared/types';
 import { IconTwentyStarFilled } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { background, fontColor } from 'twenty-ui/theme/tokens.stylex';
+import { useClearField } from '@/object-record/record-field/ui/hooks/useClearField';
 
 const styles = stylex.create({
   container: {

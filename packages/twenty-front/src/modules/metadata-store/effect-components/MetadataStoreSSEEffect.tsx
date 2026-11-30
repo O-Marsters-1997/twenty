@@ -1,12 +1,12 @@
+import { isDefined } from 'twenty-shared/utils';
 import { useListenToMetadataOperationBrowserEvent } from '@/browser-event/hooks/useListenToMetadataOperationBrowserEvent';
 import { useCleanMorphRelationsTargetingObjectMetadataId } from '@/metadata-store/hooks/useCleanMorphRelationsTargetingObjectMetadataId';
 import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { type MetadataEntityKey } from '@/metadata-store/states/metadataStoreState';
-import { type FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
-import { type MetadataEntityTypeMap } from '@/metadata-store/types/MetadataEntityTypeMap';
+import type { MetadataEntityKey } from '@/metadata-store/states/metadataStoreState';
+import type { FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
+import type { MetadataEntityTypeMap } from '@/metadata-store/types/MetadataEntityTypeMap';
 import { addTypenamesToFlatPageLayoutWidget } from '@/metadata-store/utils/addTypenamesToFlatPageLayoutWidget';
 import { mapAllMetadataNameToEntityKey } from '@/metadata-store/utils/mapAllMetadataNameToEntityKey';
-import { isDefined } from 'twenty-shared/utils';
 
 type AnyMetadataEntity = MetadataEntityTypeMap[MetadataEntityKey];
 

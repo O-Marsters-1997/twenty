@@ -1,18 +1,18 @@
-import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
+import { useLingui } from '@lingui/react/macro';
 import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { STEP_RETRY_DELAYS_MS } from 'twenty-shared/workflow';
 
 import { FormBooleanFieldSwitchInput } from '@/object-record/record-field/ui/form-types/components/FormBooleanFieldSwitchInput';
 import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
 import { Select } from '@/ui/input/components/Select';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useFlowOrThrow } from '@/workflow/hooks/useFlowOrThrow';
-import { type WorkflowAction } from '@/workflow/types/Workflow';
+import type { WorkflowAction } from '@/workflow/types/Workflow';
 import { workflowSelectedNodeComponentState } from '@/workflow/workflow-diagram/states/workflowSelectedNodeComponentState';
 import { WorkflowStepBody } from '@/workflow/workflow-steps/components/WorkflowStepBody';
 import { useUpdateStep } from '@/workflow/workflow-steps/hooks/useUpdateStep';
-import { useLingui } from '@lingui/react/macro';
 
 type StepErrorHandlingOptions =
   WorkflowAction['settings']['errorHandlingOptions'];

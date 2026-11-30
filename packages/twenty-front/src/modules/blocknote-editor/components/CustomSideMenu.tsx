@@ -1,6 +1,3 @@
-import { type BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
-import { CustomAddBlockItem } from '@/blocknote-editor/components/CustomAddBlockItem';
-import { CustomSideMenuOptions } from '@/blocknote-editor/components/CustomSideMenuOptions';
 import {
   BlockColorsItem,
   DragHandleButton,
@@ -10,9 +7,12 @@ import {
   SideMenuController,
 } from '@blocknote/react';
 import { useLingui } from '@lingui/react/macro';
-import { IconColorSwatch, IconPlus, IconTrash } from 'twenty-ui/icon';
 import * as stylex from '@stylexjs/stylex';
+import { IconColorSwatch, IconPlus, IconTrash } from 'twenty-ui/icon';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
+import { CustomAddBlockItem } from '@/blocknote-editor/components/CustomAddBlockItem';
+import { CustomSideMenuOptions } from '@/blocknote-editor/components/CustomSideMenuOptions';
 
 type CustomSideMenuProps = {
   editor: typeof BLOCK_SCHEMA.BlockNoteEditor;

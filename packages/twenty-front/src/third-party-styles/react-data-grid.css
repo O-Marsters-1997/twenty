@@ -52,7 +52,7 @@
     border-bottom: none;
   }
 
-  [data-spreadsheet-import-table] .rdg-cell[aria-selected='true'] {
+  [data-spreadsheet-import-table] .rdg-cell[aria-selected="true"] {
     outline: none;
   }
 

@@ -1,12 +1,12 @@
-import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { useObjectRecordSearchRecords } from '@/object-record/hooks/useObjectRecordSearchRecords';
-import { type SearchRecord } from '~/generated/graphql';
-import { SettingsRoleAssignmentWorkspaceMemberPickerDropdownContent } from '@/settings/roles/role-assignment/components/SettingsRoleAssignmentWorkspaceMemberPickerDropdownContent';
-import { type PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
 import { useLingui } from '@lingui/react/macro';
 import { useState } from 'react';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { Dropdown } from 'twenty-ui/components/navigation';
+import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
+import { useObjectRecordSearchRecords } from '@/object-record/hooks/useObjectRecordSearchRecords';
+import { SettingsRoleAssignmentWorkspaceMemberPickerDropdownContent } from '@/settings/roles/role-assignment/components/SettingsRoleAssignmentWorkspaceMemberPickerDropdownContent';
+import type { PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
+import type { SearchRecord } from '~/generated/graphql';
 
 type SettingsRoleAssignmentWorkspaceMemberPickerDropdownProps = {
   excludedWorkspaceMemberIds: string[];

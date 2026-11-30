@@ -1,8 +1,8 @@
 import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
-import { type BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
+import type { BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
 import { computeMinHeightPerTick } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeMinHeightPerTick';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { computeChartCategoryTickValues } from '@/page-layout/widgets/graph/utils/computeChartCategoryTickValues';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { BarChartLayout } from '~/generated-metadata/graphql';
 
 export const computeBarChartCategoryTickValues = ({

@@ -1,7 +1,7 @@
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import * as stylex from '@stylexjs/stylex';
-import { EditorContent, type Editor } from '@tiptap/react';
+import { type Editor, EditorContent } from '@tiptap/react';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import '~/third-party-styles/text-variable-editor.css';
 
 const styles = stylex.create({

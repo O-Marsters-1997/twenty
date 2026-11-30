@@ -1,11 +1,11 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
+import { memo, Suspense, useRef } from 'react';
+import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
+import { themeCssVariables } from 'twenty-ui/theme';
 import { MarkdownRenderer } from '@/ai/components/MarkdownRenderer';
 import { EMPTY_MARKDOWN_BLOCK_SPLIT_CACHE } from '@/ai/constants/EmptyMarkdownBlockSplitCache';
 import { getMarkdownBlocksIncrementally } from '@/ai/utils/getMarkdownBlocksIncrementally';
 import { protectChatReferencesForMarkdown } from '@/ai/utils/protectChatReferencesForMarkdown';
-import { memo, Suspense, useRef } from 'react';
-import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
-import { themeCssVariables } from 'twenty-ui/theme';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import '~/third-party-styles/markdown.css';
 
 export const MarkdownLoadingSkeleton = () => {
@@ -39,7 +39,6 @@ export const LazyMarkdownContent = ({
   noImage,
 }: LazyMarkdownContentProps) => {
   // Not state: only caches the previous split so streaming appends skip settled blocks.
-  // oxlint-disable-next-line twenty/no-state-useref
   const blockSplitCacheRef = useRef(EMPTY_MARKDOWN_BLOCK_SPLIT_CACHE);
 
   const { blocks: markdownBlocks, cache } = getMarkdownBlocksIncrementally({

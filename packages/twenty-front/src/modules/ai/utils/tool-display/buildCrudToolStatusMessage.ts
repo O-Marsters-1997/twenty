@@ -1,11 +1,10 @@
 import { i18n } from '@lingui/core';
-
+import { isDefined } from 'twenty-shared/utils';
 import { CRUD_TOOL_OPERATION_VERBS } from '@/ai/constants/CrudToolOperationVerbs';
-import { type ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
+import type { ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
 import { getObjectLabelForCrudOperation } from '@/ai/utils/tool-display/getObjectLabelForCrudOperation';
 import { parseCrudToolName } from '@/ai/utils/tool-display/parseCrudToolName';
 import { pickStatusLabel } from '@/ai/utils/tool-display/pickStatusLabel';
-import { isDefined } from 'twenty-shared/utils';
 
 export const buildCrudToolStatusMessage = ({
   toolName,

@@ -1,5 +1,5 @@
-import { type ListItemColor } from './ListItemColor';
-import { type ListItemIndicator } from './ListItemIndicator';
+import type { ListItemColor } from './ListItemColor';
+import type { ListItemIndicator } from './ListItemIndicator';
 
 export type ListItemState = {
   color: ListItemColor;

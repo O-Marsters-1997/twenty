@@ -1,13 +1,11 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createRef } from 'react';
-
-import { type TabsTabProps } from '../types/TabsTabProps';
 import { describe, expect, it, vi } from 'vitest';
-
 import { Tabs } from '../Tabs';
-import { type TabsListProps } from '../types/TabsListProps';
-import { type TabsRootProps } from '../types/TabsRootProps';
+import type { TabsListProps } from '../types/TabsListProps';
+import type { TabsRootProps } from '../types/TabsRootProps';
+import type { TabsTabProps } from '../types/TabsTabProps';
 
 const TabsExample = ({
   rootProps,

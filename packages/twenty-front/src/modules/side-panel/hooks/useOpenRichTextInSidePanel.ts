@@ -1,10 +1,10 @@
-import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
-import { viewableRichTextComponentState } from '@/side-panel/pages/rich-text-page/states/viewableRichTextComponentState';
 import { t } from '@lingui/core/macro';
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
 import { SidePanelPages } from 'twenty-shared/types';
 import { IconPencil } from 'twenty-ui/icon';
+import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
+import { viewableRichTextComponentState } from '@/side-panel/pages/rich-text-page/states/viewableRichTextComponentState';
 
 export const useOpenRichTextInSidePanel = () => {
   const { navigateSidePanelMenu, openSidePanelMenu } = useSidePanelMenu();

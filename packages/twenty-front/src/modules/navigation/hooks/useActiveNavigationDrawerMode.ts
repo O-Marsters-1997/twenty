@@ -3,8 +3,8 @@ import { useLocation } from 'react-router-dom';
 import { useIsSettingsDrawer } from '@/navigation/hooks/useIsSettingsDrawer';
 import { navigationDrawerActiveTabState } from '@/ui/navigation/states/navigationDrawerActiveTabState';
 import {
-  type NavigationDrawerActiveTab,
   NAVIGATION_DRAWER_TABS,
+  type NavigationDrawerActiveTab,
 } from '@/ui/navigation/states/navigationDrawerTabs';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { isAiModePath } from '~/utils/isAiModePath';

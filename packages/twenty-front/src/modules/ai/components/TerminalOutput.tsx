@@ -1,10 +1,8 @@
-import { monospaceFont } from '@/ui/theme/constants/MonospaceFontFamily.stylex';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconCopy, IconTerminal } from 'twenty-ui/icon';
-import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -15,6 +13,8 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { monospaceFont } from '@/ui/theme/constants/MonospaceFontFamily.stylex';
+import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
 
 const blink = stylex.keyframes({
   '0%': { opacity: 1 },

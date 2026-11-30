@@ -1,8 +1,8 @@
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
-import {
-  type Application,
-  type Role,
-  type Workspace,
+import type {
+  Application,
+  Role,
+  Workspace,
 } from '~/generated-metadata/graphql';
 
 export type CurrentWorkspace = Pick<

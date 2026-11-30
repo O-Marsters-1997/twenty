@@ -1,8 +1,8 @@
+import { IconCalendar } from 'twenty-ui/icon';
 import { ChartDateGranularityXSelectionDropdownContent } from '@/side-panel/pages/page-layout/components/dropdown-content/ChartDateGranularityXSelectionDropdownContent';
 import { CHART_CONFIGURATION_SETTING_LABELS } from '@/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels';
 import { CHART_CONFIGURATION_SETTING_IDS } from '@/side-panel/pages/page-layout/types/ChartConfigurationSettingIds';
-import { type ChartSettingsItem } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
-import { IconCalendar } from 'twenty-ui/icon';
+import type { ChartSettingsItem } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
 
 export const DATE_GRANULARITY_X_SETTING: ChartSettingsItem = {
   isBoolean: false,

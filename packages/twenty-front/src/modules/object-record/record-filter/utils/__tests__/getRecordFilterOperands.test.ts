@@ -1,5 +1,5 @@
+import type { FilterableAndTSVectorFieldType } from 'twenty-shared/types';
 import { getRecordFilterOperands } from '@/object-record/record-filter/utils/getRecordFilterOperands';
-import { type FilterableAndTSVectorFieldType } from 'twenty-shared/types';
 
 const filterTypesWithoutSubField: FilterableAndTSVectorFieldType[] = [
   'TEXT',

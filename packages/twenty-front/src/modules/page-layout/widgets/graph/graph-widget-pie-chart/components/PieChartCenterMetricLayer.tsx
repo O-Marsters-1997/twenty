@@ -1,10 +1,10 @@
-import { usePieChartCenterMetricData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/hooks/usePieChartCenterMetricData';
 import { useLingui } from '@lingui/react/macro';
-import { AnimatePresence, motion } from 'framer-motion';
-import { type PieChartConfiguration } from '~/generated-metadata/graphql';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import { AnimatePresence, motion } from 'framer-motion';
+import { useTheme } from 'twenty-ui/theme';
 import { fontColor, fontSize, fontWeight } from 'twenty-ui/theme/tokens.stylex';
+import { usePieChartCenterMetricData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/hooks/usePieChartCenterMetricData';
+import type { PieChartConfiguration } from '~/generated-metadata/graphql';
 
 type PieChartCenterMetricProps = {
   objectMetadataItemId: string;

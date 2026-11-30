@@ -1,28 +1,28 @@
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
-import { type SelectProps } from '@/ui/input/types/SelectProps';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
 import { t } from '@lingui/core/macro';
+import { isNonEmptyArray, isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useMemo, useRef, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { Tag } from 'twenty-ui/primitives/data-display';
-
-import { type SelectValue } from '@/ui/input/components/internal/select/types';
-import { getSelectDropdownInitialFocus } from '@/ui/input/components/internal/select/utils/getSelectDropdownInitialFocus';
-import { isFocusMovingWithinSelect } from '@/ui/input/components/internal/select/utils/isFocusMovingWithinSelect';
-import { isSelectOptionMatchingSearch } from '@/ui/input/components/internal/select/utils/isSelectOptionMatchingSearch';
-import { SelectControl } from '@/ui/input/components/SelectControl';
-import { isNonEmptyArray, isNonEmptyString } from '@sniptt/guards';
-import { isDefined } from 'twenty-shared/utils';
-import { normalizeSearchText } from 'twenty-ui/utilities';
-import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { normalizeSearchText } from 'twenty-ui/utilities';
+
+import type { SelectValue } from '@/ui/input/components/internal/select/types';
+import { getSelectDropdownInitialFocus } from '@/ui/input/components/internal/select/utils/getSelectDropdownInitialFocus';
+import { isFocusMovingWithinSelect } from '@/ui/input/components/internal/select/utils/isFocusMovingWithinSelect';
+import { isSelectOptionMatchingSearch } from '@/ui/input/components/internal/select/utils/isSelectOptionMatchingSearch';
+import { SelectControl } from '@/ui/input/components/SelectControl';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
+import type { SelectProps } from '@/ui/input/types/SelectProps';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
 
 const styles = stylex.create({
   container: {

@@ -1,14 +1,13 @@
 import { useMemo } from 'react';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { formatFieldMetadataItemAsColumnDefinition } from '@/object-metadata/utils/formatFieldMetadataItemAsColumnDefinition';
 import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
 import { useExportProcessRecordsForCSV } from '@/object-record/object-options-dropdown/hooks/useExportProcessRecordsForCSV';
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { csvDownloader } from '@/object-record/record-index/export/hooks/useRecordIndexExportRecords';
-import { type ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { isDefined } from 'twenty-shared/utils';
+import type { ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export type UseSingleExportTableDataOptions = {
   filename: string;

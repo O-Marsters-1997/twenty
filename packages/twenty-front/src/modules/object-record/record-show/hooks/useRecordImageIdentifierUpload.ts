@@ -1,9 +1,9 @@
+import { isDefined } from 'twenty-shared/utils';
 import { useDirectFileUpload } from '@/file/hooks/useDirectFileUpload';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { getImageIdentifierFieldMetadataItem } from '@/object-metadata/utils/getImageIdentifierFieldMetadataItem';
 import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
 import { useIsRecordFieldReadOnly } from '@/object-record/read-only/hooks/useIsRecordFieldReadOnly';
-import { isDefined } from 'twenty-shared/utils';
 import { FieldMetadataType, FileFolder } from '~/generated-metadata/graphql';
 
 type UseRecordImageIdentifierUploadParams = {

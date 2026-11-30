@@ -1,14 +1,13 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { useEnrichHeadlessCommandContextApiWithWorkflowVersionTriggerInformation } from '@/command-menu-item/engine-command/hooks/useEnrichHeadlessCommandContextApiWithWorkflowVersionTriggerInformation';
 import { headlessCommandContextApisState } from '@/command-menu-item/engine-command/states/headlessCommandContextApisState';
 import { buildHeadlessCommandContextApi } from '@/command-menu-item/engine-command/utils/buildHeadlessCommandContextApi';
-import { useStore } from 'jotai';
-import { isDefined } from 'twenty-shared/utils';
-import {
-  type CommandMenuItemAvailabilityType,
-  type EngineComponentKey,
-  type CommandMenuItemPayload,
+import type {
+  CommandMenuItemAvailabilityType,
+  CommandMenuItemPayload,
+  EngineComponentKey,
 } from '~/generated-metadata/graphql';
 
 type MountCommandParams = {

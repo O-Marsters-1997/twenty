@@ -1,5 +1,5 @@
 import { TasksCard } from '@/activities/tasks/components/TasksCard';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { WidgetContentShell } from '@/page-layout/widgets/components/WidgetContentShell';
 
 type TaskWidgetProps = {

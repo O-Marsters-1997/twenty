@@ -1,9 +1,9 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconCopy } from 'twenty-ui/icon';
-import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
 
 const styles = stylex.create({
   buttonContainer: {

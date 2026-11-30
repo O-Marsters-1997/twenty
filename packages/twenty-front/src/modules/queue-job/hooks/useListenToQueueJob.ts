@@ -1,8 +1,8 @@
-import { useListenToBrowserEvent } from '@/browser-event/hooks/useListenToBrowserEvent';
-import { QUEUE_JOB_BROWSER_EVENT_NAME } from '@/queue-job/constants/QueueJobBrowserEventName';
 import { useCallback } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-import { type JobStatus } from '~/generated-metadata/graphql';
+import { useListenToBrowserEvent } from '@/browser-event/hooks/useListenToBrowserEvent';
+import { QUEUE_JOB_BROWSER_EVENT_NAME } from '@/queue-job/constants/QueueJobBrowserEventName';
+import type { JobStatus } from '~/generated-metadata/graphql';
 
 type UseListenToQueueJobArgs = {
   jobId?: string;

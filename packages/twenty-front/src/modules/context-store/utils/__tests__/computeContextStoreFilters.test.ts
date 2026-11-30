@@ -1,10 +1,10 @@
-import { type ContextStoreTargetedRecordsRule } from '@/context-store/states/contextStoreTargetedRecordsRuleComponentState';
-import { computeContextStoreFilters } from '@/context-store/utils/computeContextStoreFilters';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 import {
   type RecordFilterValueDependencies,
   ViewFilterOperand,
 } from 'twenty-shared/types';
+import type { ContextStoreTargetedRecordsRule } from '@/context-store/states/contextStoreTargetedRecordsRuleComponentState';
+import { computeContextStoreFilters } from '@/context-store/utils/computeContextStoreFilters';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
 
 describe('computeContextStoreFilters', () => {

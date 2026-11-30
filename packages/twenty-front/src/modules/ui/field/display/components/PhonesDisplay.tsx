@@ -1,12 +1,13 @@
 import { useLingui } from '@lingui/react/macro';
-import { createPhonesFromFieldValue } from '@/object-record/record-field/ui/meta-types/input/utils/phonesUtils';
-import { type FieldPhonesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { OverflowingList } from 'twenty-ui/components/layout';
-import { parsePhoneNumber } from 'libphonenumber-js';
-import React, { useMemo } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 import * as stylex from '@stylexjs/stylex';
+import { parsePhoneNumber } from 'libphonenumber-js';
+import type React from 'react';
+import { useMemo } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { OverflowingList } from 'twenty-ui/components/layout';
+import { createPhonesFromFieldValue } from '@/object-record/record-field/ui/meta-types/input/utils/phonesUtils';
+import type { FieldPhonesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 
 type PhonesDisplayProps = {
   value?: FieldPhonesValue;

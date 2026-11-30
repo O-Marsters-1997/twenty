@@ -1,6 +1,6 @@
-import { useSetNextOnboardingStatus } from '@/onboarding/hooks/useSetNextOnboardingStatus';
 import { useMutation } from '@apollo/client/react';
 import { useCallback } from 'react';
+import { useSetNextOnboardingStatus } from '@/onboarding/hooks/useSetNextOnboardingStatus';
 import { SkipSyncEmailOnboardingStepDocument } from '~/generated-metadata/graphql';
 
 export const useSkipSyncEmailOnboardingStep = () => {

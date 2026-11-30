@@ -1,14 +1,14 @@
-import { useOpenPlayground } from '@/settings/mcp-and-apis/hooks/useOpenPlayground';
-import { SETTINGS_PLAYGROUND_FORM_SCHEMA_SELECT_OPTIONS } from '@/settings/mcp-and-apis/constants/SettingsPlaygroundFormSchemaSelectOptions';
-import { PlaygroundSchemas } from '@/settings/mcp-and-apis/types/PlaygroundSchemas';
-import { Select } from '@/ui/input/components/Select';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { Controller, useForm } from 'react-hook-form';
 import { Button } from 'twenty-ui/primitives/input';
-import { z } from 'zod';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { z } from 'zod';
+import { SETTINGS_PLAYGROUND_FORM_SCHEMA_SELECT_OPTIONS } from '@/settings/mcp-and-apis/constants/SettingsPlaygroundFormSchemaSelectOptions';
+import { useOpenPlayground } from '@/settings/mcp-and-apis/hooks/useOpenPlayground';
+import { PlaygroundSchemas } from '@/settings/mcp-and-apis/types/PlaygroundSchemas';
+import { Select } from '@/ui/input/components/Select';
 
 const playgroundSetupFormSchema = z.object({
   schema: z.enum(PlaygroundSchemas),

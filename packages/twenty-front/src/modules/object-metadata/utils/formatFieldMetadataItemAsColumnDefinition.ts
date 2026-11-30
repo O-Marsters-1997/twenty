@@ -1,10 +1,10 @@
 import {
-  formatFieldMetadataItemAsFieldDefinition,
   type FieldMetadataItemAsFieldDefinitionProps,
+  formatFieldMetadataItemAsFieldDefinition,
 } from '@/object-metadata/utils/formatFieldMetadataItemAsFieldDefinition';
 import { isLabelIdentifierField } from '@/object-metadata/utils/isLabelIdentifierField';
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
 
 type FieldMetadataItemAsColumnDefinitionProps = {
   position: number;

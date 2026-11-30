@@ -1,8 +1,7 @@
 import { useContext } from 'react';
-
-import { useRecordFieldValue } from '@/object-record/record-store/hooks/useRecordFieldValue';
-import { type FieldRatingValue } from 'twenty-shared/types';
+import type { FieldRatingValue } from 'twenty-shared/types';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
+import { useRecordFieldValue } from '@/object-record/record-store/hooks/useRecordFieldValue';
 
 export const useRatingFieldDisplay = () => {
   const { recordId, fieldDefinition } = useContext(FieldContext);

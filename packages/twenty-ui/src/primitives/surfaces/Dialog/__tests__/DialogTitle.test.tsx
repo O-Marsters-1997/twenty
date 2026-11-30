@@ -1,9 +1,8 @@
-import { render, screen } from '@testing-library/react';
-import { type ReactNode } from 'react';
-import { expect, it } from 'vitest';
-
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
+import { render, screen } from '@testing-library/react';
 import { ThemeProvider } from '@ui/theme/ThemeProvider';
+import type { ReactNode } from 'react';
+import { expect, it } from 'vitest';
 
 import { Dialog } from '../Dialog';
 

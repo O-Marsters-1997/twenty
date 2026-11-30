@@ -1,7 +1,7 @@
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
+import * as stylex from '@stylexjs/stylex';
 import { RECORD_TABLE_COLUMN_WITH_GROUP_LAST_EMPTY_COLUMN_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnWithGroupLastEmptyColumnWidthClassName';
 import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import * as stylex from '@stylexjs/stylex';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 export const RecordTableGroupSectionLastDynamicFillingCell = ({
   xstyle,

@@ -2,7 +2,7 @@ import { useQuery } from '@apollo/client/react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
-import { type Workflow, type WorkflowVersion } from '@/workflow/types/Workflow';
+import type { Workflow, WorkflowVersion } from '@/workflow/types/Workflow';
 import {
   GetCoreWorkflowDocument,
   GetCoreWorkflowVersionsDocument,

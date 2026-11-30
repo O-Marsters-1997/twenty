@@ -1,9 +1,6 @@
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
-import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
-import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
-import { Field, Switch } from 'twenty-ui/primitives/input';
-import { useId } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import { useId } from 'react';
+import { Field, Switch } from 'twenty-ui/primitives/input';
 import {
   backgroundTransparent,
   borderColor,
@@ -12,6 +9,9 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
+import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
 
 type FormBooleanFieldSwitchInputProps = {
   label?: string;

@@ -1,8 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
 import { borderColor } from 'twenty-ui/theme/tokens.stylex';
-
-import { itemsLayout } from '@/ui/layout/dropdown/components/DropdownMenuItemsContainer.stylex';
 import { layoutSize } from '@/ui/layout/constants/layout.stylex';
+import { itemsLayout } from '@/ui/layout/dropdown/components/DropdownMenuItemsContainer.stylex';
 
 const styles = stylex.create({
   external: {

@@ -1,4 +1,4 @@
-import { type ButtonProps } from '../src/primitives/input/Button/types/ButtonProps';
+import type { ButtonProps } from '../src/primitives/input/Button/types/ButtonProps';
 
 export const BUTTON_PROP_DESCRIPTIONS = {
   variant:

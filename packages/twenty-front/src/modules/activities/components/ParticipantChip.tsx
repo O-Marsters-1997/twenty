@@ -1,18 +1,17 @@
-import React from 'react';
-
-import { getDisplayNameFromParticipant } from '@/activities/emails/utils/getDisplayNameFromParticipant';
-import { getEmailParticipantAvatarColorSeed } from '@/activities/emails/utils/getEmailParticipantAvatarColorSeed';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { RecordChip } from '@/object-record/components/RecordChip';
-import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
-import { Avatar } from 'twenty-ui/primitives/data-display';
 import * as stylex from '@stylexjs/stylex';
+import React from 'react';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { Avatar } from 'twenty-ui/primitives/data-display';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { getDisplayNameFromParticipant } from '@/activities/emails/utils/getDisplayNameFromParticipant';
+import { getEmailParticipantAvatarColorSeed } from '@/activities/emails/utils/getEmailParticipantAvatarColorSeed';
+import { RecordChip } from '@/object-record/components/RecordChip';
+import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 const styles = stylex.create({
   container: {

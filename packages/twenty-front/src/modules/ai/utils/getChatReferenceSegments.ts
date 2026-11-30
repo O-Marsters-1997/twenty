@@ -1,4 +1,4 @@
-import { type ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
+import type { ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
 import { parseChatReferences } from '@/ai/utils/parseChatReferences';
 import { replaceMalformedChatReferencesWithDisplayName } from '@/ai/utils/replaceMalformedChatReferencesWithDisplayName';
 

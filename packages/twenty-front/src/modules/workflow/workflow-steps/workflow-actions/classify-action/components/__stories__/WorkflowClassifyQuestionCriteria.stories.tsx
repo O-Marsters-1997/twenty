@@ -1,13 +1,13 @@
-import { WorkflowClassifyQuestionCriteria } from '@/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowClassifyQuestionCriteria';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
-import { type WorkflowClassifyCriterion } from 'twenty-shared/workflow';
+import type { WorkflowClassifyCriterion } from 'twenty-shared/workflow';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { WorkflowClassifyQuestionCriteria } from '@/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowClassifyQuestionCriteria';
+import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
 import { WorkflowStepDecorator } from '~/testing/decorators/WorkflowStepDecorator';
 import { WorkspaceDecorator } from '~/testing/decorators/WorkspaceDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
-import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
 
 const INITIAL_CRITERIA: WorkflowClassifyCriterion[] = [
   {

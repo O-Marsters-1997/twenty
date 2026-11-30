@@ -1,8 +1,7 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Text } from '@ui/primitives/typography/Text/Text';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-
 import { ComponentDecorator } from '@ui/testing';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 import { DialogExample } from './DialogExample';
 

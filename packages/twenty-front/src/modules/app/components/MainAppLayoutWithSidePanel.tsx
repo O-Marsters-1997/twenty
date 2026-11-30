@@ -1,14 +1,14 @@
-import { WorkspaceSetupChatSidePanelEffect } from '@/onboarding/effect-components/WorkspaceSetupChatSidePanelEffect';
+import * as stylex from '@stylexjs/stylex';
+import { Outlet } from 'react-router-dom';
+import { media } from 'twenty-ui/theme/constants.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
 import { CommandMenuForMobile } from '@/command-menu/components/CommandMenuForMobile';
 import { useCommandMenuHotKeys } from '@/command-menu/hooks/useCommandMenuHotKeys';
 import { RouteContextStoreProvider } from '@/context-store/components/RouteContextStoreProvider';
 import { LogConsole } from '@/log-console/components/LogConsole';
+import { WorkspaceSetupChatSidePanelEffect } from '@/onboarding/effect-components/WorkspaceSetupChatSidePanelEffect';
 import { SidePanelForDesktop } from '@/side-panel/components/SidePanelForDesktop';
 import { SidePanelPathUrlSyncEffect } from '@/side-panel/routing/components/SidePanelPathUrlSyncEffect';
-import { useIsMobile } from 'twenty-ui/utilities';
-import { Outlet } from 'react-router-dom';
-import * as stylex from '@stylexjs/stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
 
 const styles = stylex.create({
   row: {

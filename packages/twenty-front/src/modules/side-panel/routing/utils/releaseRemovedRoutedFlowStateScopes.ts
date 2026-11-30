@@ -1,6 +1,6 @@
-import { type SidePanelNavigationStackItem } from '@/side-panel/states/sidePanelNavigationStackState';
-import { releaseRoutedFlowStateScope } from '@/ui/utilities/state/jotai/utils/routedFlowStateScopeRegistry';
 import { isDefined } from 'twenty-shared/utils';
+import type { SidePanelNavigationStackItem } from '@/side-panel/states/sidePanelNavigationStackState';
+import { releaseRoutedFlowStateScope } from '@/ui/utilities/state/jotai/utils/routedFlowStateScopeRegistry';
 
 export const releaseRemovedRoutedFlowStateScopes = ({
   removedItems,

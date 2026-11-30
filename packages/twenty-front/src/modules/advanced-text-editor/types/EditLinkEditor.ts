@@ -1,4 +1,4 @@
-import { type ChainedCommands, type Editor } from '@tiptap/core';
+import type { ChainedCommands, Editor } from '@tiptap/core';
 
 type EditLinkCommandChain = {
   [CommandName in 'focus' | 'extendMarkRange' | 'setLink' | 'unsetLink']: (

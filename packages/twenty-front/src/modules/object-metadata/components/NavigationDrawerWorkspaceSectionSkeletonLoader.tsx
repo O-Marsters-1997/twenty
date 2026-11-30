@@ -1,9 +1,9 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-import { NavigationDrawerSection } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerSection';
+import * as stylex from '@stylexjs/stylex';
 import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
 import { themeCssVariables } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
+import { NavigationDrawerSection } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerSection';
 
 const styles = stylex.create({
   fillSkeleton: {

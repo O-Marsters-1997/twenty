@@ -2,7 +2,7 @@ import { useAtomValue } from 'jotai';
 
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { globalComponentInstanceContextMap } from '@/ui/utilities/state/component-state/utils/globalComponentInstanceContextMap';
-import { type ComponentSelector } from '@/ui/utilities/state/jotai/types/ComponentSelector';
+import type { ComponentSelector } from '@/ui/utilities/state/jotai/types/ComponentSelector';
 
 export const useAtomComponentSelectorValue = <StateType>(
   componentSelector: ComponentSelector<StateType>,

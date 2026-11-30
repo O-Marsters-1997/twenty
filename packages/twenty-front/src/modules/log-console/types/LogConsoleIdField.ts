@@ -1,7 +1,7 @@
-import { type MessageDescriptor } from '@lingui/core';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { MessageDescriptor } from '@lingui/core';
+import type { IconComponent } from 'twenty-ui/icon';
 
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 
 export type LogConsoleIdField = {
   label: MessageDescriptor;

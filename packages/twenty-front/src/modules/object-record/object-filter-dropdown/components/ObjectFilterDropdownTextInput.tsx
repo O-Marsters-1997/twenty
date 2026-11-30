@@ -31,7 +31,7 @@ export const ObjectFilterDropdownTextInput = ({
 
   const handleInputRef = useCallback(
     (node: HTMLInputElement | null) => {
-      if (Boolean(node) && !hasFocused) {
+      if (node && !hasFocused) {
         node?.focus();
         node?.select();
         setHasFocused(true);

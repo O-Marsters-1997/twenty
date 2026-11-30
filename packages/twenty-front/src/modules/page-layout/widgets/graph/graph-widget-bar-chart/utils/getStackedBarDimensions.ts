@@ -1,6 +1,6 @@
-import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
 import { computeValueScale } from '@/page-layout/widgets/graph/chart-core/utils/computeValueScale';
-import { type BarPositionContext } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeBarPositionContext';
+import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
+import type { BarPositionContext } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeBarPositionContext';
 
 type GetStackedBarDimensionsParams = {
   ctx: BarPositionContext;

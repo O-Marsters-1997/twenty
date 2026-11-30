@@ -4,10 +4,10 @@ import * as stylex from '@stylexjs/stylex';
 import { FEEDBACK_STATUS_COLORS } from '@ui/primitives/feedback/internal/constants/FeedbackStatusColors';
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { bannerColorStyles, bannerStyles } from '../Banner.stylex';
-import { type BannerProps } from '../types/BannerProps';
+import type { BannerProps } from '../types/BannerProps';
 
 export const BannerComponent = ({
   status = 'info',

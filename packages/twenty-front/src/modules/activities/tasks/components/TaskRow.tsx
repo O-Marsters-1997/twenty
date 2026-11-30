@@ -1,14 +1,17 @@
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
-
-import { LinkifiedText } from '@/ui/field/display/components/LinkifiedText/LinkifiedText';
-import { getActivitySummary } from '@/activities/utils/getActivitySummary';
-import { beautifyExactDate, hasDatePassed } from '~/utils/date-utils';
-
+import * as stylex from '@stylexjs/stylex';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { IconCalendar } from 'twenty-ui/icon';
+import { Checkbox } from 'twenty-ui/primitives/input';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { useTheme } from 'twenty-ui/theme';
+import { fontColor, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { ActivityRow } from '@/activities/components/ActivityRow';
 import { useActivityFieldComponentInstanceId } from '@/activities/hooks/useActivityFieldComponentInstanceId';
 import { useCompleteTask } from '@/activities/tasks/hooks/useCompleteTask';
-import { type Task } from '@/activities/types/Task';
+import type { Task } from '@/activities/types/Task';
+import { getActivitySummary } from '@/activities/utils/getActivitySummary';
 import { StopPropagationContainer } from '@/object-record/record-board/record-board-card/components/StopPropagationContainer';
 import { FieldContextProvider } from '@/object-record/record-field/ui/components/FieldContextProvider';
 import { useObjectMorphJunctionConfigOrThrow } from '@/object-record/record-field/ui/hooks/useObjectMorphJunctionConfigOrThrow';
@@ -16,13 +19,8 @@ import { RecordFieldComponentInstanceContext } from '@/object-record/record-fiel
 import { RecordInlineCell } from '@/object-record/record-inline-cell/components/RecordInlineCell';
 import { getRecordFieldInputInstanceId } from '@/object-record/utils/getRecordFieldInputId';
 import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { IconCalendar } from 'twenty-ui/icon';
-import { Checkbox } from 'twenty-ui/primitives/input';
-import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { LinkifiedText } from '@/ui/field/display/components/LinkifiedText/LinkifiedText';
+import { beautifyExactDate, hasDatePassed } from '~/utils/date-utils';
 
 const styles = stylex.create({
   taskTitle: {

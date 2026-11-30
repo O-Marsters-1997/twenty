@@ -1,4 +1,4 @@
-import { type MessageFolderTreeNode } from '@/settings/accounts/components/message-folders/utils/computeMessageFolderTree';
+import type { MessageFolderTreeNode } from '@/settings/accounts/components/message-folders/utils/computeMessageFolderTree';
 
 export const isFolderTreePartiallySelected = (
   node: MessageFolderTreeNode,

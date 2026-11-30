@@ -1,9 +1,9 @@
-import { SliderRoot } from './internal/SliderRoot';
 import { SliderControl } from './internal/SliderControl';
-import { SliderTrack } from './internal/SliderTrack';
 import { SliderIndicator } from './internal/SliderIndicator';
-import { SliderThumb } from './internal/SliderThumb';
 import { SliderLabel } from './internal/SliderLabel';
+import { SliderRoot } from './internal/SliderRoot';
+import { SliderThumb } from './internal/SliderThumb';
+import { SliderTrack } from './internal/SliderTrack';
 import { SliderValue } from './internal/SliderValue';
 
 export const Slider = {

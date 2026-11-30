@@ -1,9 +1,8 @@
+import { Button } from '@ui/primitives/input/Button/Button';
 import { useId, useState } from 'react';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-
 import { NumberStepper } from '../NumberStepper';
-import { type NumberStepperProps } from '../types/NumberStepperProps';
+import type { NumberStepperProps } from '../types/NumberStepperProps';
 
 export const NumberStepperFormExample = ({
   external = false,

@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type MenuItemSuggestion } from '../src/components/navigation/MenuItemSuggestion/MenuItemSuggestion';
+import type { MenuItemSuggestion } from '../src/components/navigation/MenuItemSuggestion/MenuItemSuggestion';
 
 export const MENU_ITEM_SUGGESTION_PROP_DESCRIPTIONS = {
   LeftIcon: 'Leading icon component.',

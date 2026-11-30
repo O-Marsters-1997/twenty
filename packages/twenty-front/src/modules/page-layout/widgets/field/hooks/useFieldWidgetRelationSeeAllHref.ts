@@ -1,9 +1,9 @@
-import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { type FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
-import { indexViewIdFromObjectMetadataItemFamilySelector } from '@/views/states/selectors/indexViewIdFromObjectMetadataItemFamilySelector';
 import { AppPath, ViewFilterOperand } from 'twenty-shared/types';
 import { getAppPath, isDefined } from 'twenty-shared/utils';
+import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
+import type { FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
+import { indexViewIdFromObjectMetadataItemFamilySelector } from '@/views/states/selectors/indexViewIdFromObjectMetadataItemFamilySelector';
 
 type UseFieldWidgetRelationSeeAllHrefParams = {
   recordId: string;

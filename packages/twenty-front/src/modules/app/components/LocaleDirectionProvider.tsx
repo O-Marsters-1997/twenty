@@ -1,5 +1,5 @@
 import { useLingui } from '@lingui/react';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { getLocaleTextDirection } from 'twenty-shared/translations';
 import { DirectionProvider } from 'twenty-ui/primitives/layout';
 

@@ -1,9 +1,7 @@
-import { render, screen } from '@testing-library/react';
-import { createRef } from 'react';
-
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
-
+import { render, screen } from '@testing-library/react';
 import { Input } from '@ui/primitives/input/Input/Input';
+import { createRef } from 'react';
 
 import { InputGroup } from '../InputGroup';
 

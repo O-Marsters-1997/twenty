@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react';
-
+import type { RecordGqlFields } from 'twenty-shared/types';
 import { dispatchObjectRecordOperationBrowserEvent } from '@/browser-event/utils/dispatchObjectRecordOperationBrowserEvent';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
@@ -8,9 +8,8 @@ import { useFindDuplicateRecordsQuery } from '@/object-record/hooks/useFindDupli
 import { useFindOneRecordQuery } from '@/object-record/hooks/useFindOneRecordQuery';
 import { useMergeManyRecordsMutation } from '@/object-record/hooks/useMergeManyRecordsMutation';
 import { useRefetchAggregateQueries } from '@/object-record/hooks/useRefetchAggregateQueries';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { getMergeManyRecordsMutationResponseField } from '@/object-record/utils/getMergeManyRecordsMutationResponseField';
-import { type RecordGqlFields } from 'twenty-shared/types';
 import { getOperationName } from '~/utils/getOperationName';
 
 export type MergeManySettings = {

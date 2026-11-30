@@ -1,7 +1,7 @@
-import { CHAT_REFERENCE_REGEX } from '@/ai/constants/ChatReferenceRegex';
-import { type ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
-import { parseChatReferenceBody } from '@/ai/utils/parseChatReferenceBody';
 import { isDefined } from 'twenty-shared/utils';
+import { CHAT_REFERENCE_REGEX } from '@/ai/constants/ChatReferenceRegex';
+import type { ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
+import { parseChatReferenceBody } from '@/ai/utils/parseChatReferenceBody';
 
 export const parseChatReferences = (text: string): ChatReferenceMatch[] => {
   if (!text.includes('[[')) {

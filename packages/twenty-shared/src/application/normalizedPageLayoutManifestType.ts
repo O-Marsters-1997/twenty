@@ -1,10 +1,10 @@
-import {
-  type PageLayoutTabManifest,
-  type PageLayoutWidgetManifest,
+import type {
+  PageLayoutTabManifest,
+  PageLayoutWidgetManifest,
 } from '@/application/pageLayoutManifestType';
-import {
-  type PageLayoutTabLayoutMode,
-  type PageLayoutWidgetPosition,
+import type {
+  PageLayoutTabLayoutMode,
+  PageLayoutWidgetPosition,
 } from '@/types';
 
 export type NormalizedPageLayoutWidgetManifest = Omit<

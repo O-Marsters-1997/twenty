@@ -2,7 +2,7 @@ import { useLingui } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
 import { IconLock } from 'twenty-ui/icon';
 import { themeCssVariables } from 'twenty-ui/theme';
-import { spacing, fontColor, fontSize } from 'twenty-ui/theme/tokens.stylex';
+import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const PRIVACY_NOTE_ICON_SIZE = 12;
 

@@ -1,16 +1,7 @@
-import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-import { Button } from 'twenty-ui/primitives/input';
-import { Dialog } from 'twenty-ui/primitives/surfaces';
-import { type ComponentProps } from 'react';
-import { TabListRoot } from '@/ui/layout/tab-list/components/TabListRoot';
-import { Tabs } from 'twenty-ui/primitives/navigation';
-import { Text } from 'twenty-ui/primitives/typography';
-import { TabList } from '@/ui/layout/tab-list/components/TabList';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import * as stylex from '@stylexjs/stylex';
-import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { ComponentProps } from 'react';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 import {
   IconCalendar,
   IconCheckbox,
@@ -20,7 +11,16 @@ import {
   IconPhone,
   IconUser,
 } from 'twenty-ui/icon';
+import { Button } from 'twenty-ui/primitives/input';
+import { Tabs } from 'twenty-ui/primitives/navigation';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
+import { Text } from 'twenty-ui/primitives/typography';
 import { AVATAR_URL_MOCK } from 'twenty-ui/testing';
+import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import { TabList } from '@/ui/layout/tab-list/components/TabList';
+import { TabListRoot } from '@/ui/layout/tab-list/components/TabListRoot';
 
 const tabs = [
   { id: 'general', title: 'General', logo: AVATAR_URL_MOCK },

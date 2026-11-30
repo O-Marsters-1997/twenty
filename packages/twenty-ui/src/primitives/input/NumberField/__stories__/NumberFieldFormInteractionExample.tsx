@@ -1,10 +1,9 @@
-import { useId, useRef, useState } from 'react';
-
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Field } from '@ui/primitives/input/Field/Field';
+import { useId, useRef, useState } from 'react';
 
 import { NumberField } from '../NumberField';
-import { type NumberFieldRootProps } from '../types/NumberFieldRootProps';
+import type { NumberFieldRootProps } from '../types/NumberFieldRootProps';
 
 export const NumberFieldFormInteractionExample = (
   props: NumberFieldRootProps,

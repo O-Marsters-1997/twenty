@@ -10,13 +10,12 @@ import {
   useComponentsContext,
 } from '@blocknote/react';
 import { useLingui } from '@lingui/react/macro';
-import { IconColorSwatch, IconPlus, IconTrash } from 'twenty-ui/icon';
-import { isDefined } from 'twenty-shared/utils';
-
-import { CustomSideMenuOptions } from '@/blocknote-editor/components/CustomSideMenuOptions';
-import { type DASHBOARD_BLOCK_SCHEMA } from '@/page-layout/widgets/standalone-rich-text/constants/DashboardBlockSchema';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import { IconColorSwatch, IconPlus, IconTrash } from 'twenty-ui/icon';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { CustomSideMenuOptions } from '@/blocknote-editor/components/CustomSideMenuOptions';
+import type { DASHBOARD_BLOCK_SCHEMA } from '@/page-layout/widgets/standalone-rich-text/constants/DashboardBlockSchema';
 
 type DashboardEditorSideMenuProps = {
   editor: typeof DASHBOARD_BLOCK_SCHEMA.BlockNoteEditor;

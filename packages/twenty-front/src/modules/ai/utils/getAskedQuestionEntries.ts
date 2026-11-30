@@ -1,8 +1,8 @@
-import {
-  type AskQuestionItem,
-  type AskQuestionResponse,
-  type AskQuestionToolResult,
-  type AskQuestionsToolResult,
+import type {
+  AskQuestionItem,
+  AskQuestionResponse,
+  AskQuestionsToolResult,
+  AskQuestionToolResult,
 } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 

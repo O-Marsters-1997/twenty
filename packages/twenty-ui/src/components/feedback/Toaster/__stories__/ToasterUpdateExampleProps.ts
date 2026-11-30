@@ -1,4 +1,4 @@
-import { type ToasterExampleProps } from './ToasterExampleProps';
+import type { ToasterExampleProps } from './ToasterExampleProps';
 
 export type ToasterUpdateExampleProps = ToasterExampleProps & {
   onAction?: () => void;

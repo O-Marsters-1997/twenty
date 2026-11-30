@@ -1,16 +1,15 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useContext } from 'react';
+import { capitalize } from 'twenty-shared/utils';
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { AdvancedFilterLogicalOperatorDropdown } from '@/object-record/advanced-filter/components/AdvancedFilterLogicalOperatorDropdown';
 import { ADVANCED_FILTER_LOGICAL_OPERATOR_OPTIONS } from '@/object-record/advanced-filter/constants/AdvancedFilterLogicalOperatorOptions';
 import { DEFAULT_ADVANCED_FILTER_DROPDOWN_SIDE_OFFSET } from '@/object-record/advanced-filter/constants/DefaultAdvancedFilterDropdownSideOffset';
 import { AdvancedFilterContext } from '@/object-record/advanced-filter/states/context/AdvancedFilterContext';
-import { type RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
+import type { RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
 import { Select } from '@/ui/input/components/Select';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-
-import { t } from '@lingui/core/macro';
-import { useContext } from 'react';
-import { capitalize } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   text: {

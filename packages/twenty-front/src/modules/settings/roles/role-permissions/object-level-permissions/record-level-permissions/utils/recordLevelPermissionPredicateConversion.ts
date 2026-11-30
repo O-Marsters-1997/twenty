@@ -6,10 +6,10 @@ import {
 } from 'twenty-shared/types';
 import { getFilterTypeFromFieldType, isDefined } from 'twenty-shared/utils';
 
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { type CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
+import type { CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
 import {
   type RowLevelPermissionPredicate,
   type RowLevelPermissionPredicateGroup,

@@ -1,5 +1,5 @@
-import { AI_MODEL_TIERS, type AiModelTier } from 'twenty-shared/ai';
 import * as stylex from '@stylexjs/stylex';
+import { AI_MODEL_TIERS, type AiModelTier } from 'twenty-shared/ai';
 import { fontColor } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

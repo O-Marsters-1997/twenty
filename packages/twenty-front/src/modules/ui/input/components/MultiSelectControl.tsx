@@ -1,14 +1,14 @@
+import React from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { TintedIconTile } from 'twenty-ui/components/data-display';
+import type { IconComponent } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { type ThemeColor, useTheme } from 'twenty-ui/theme';
 import {
   SelectControlChevron,
   SelectControlContainer,
   type SelectControlProps,
 } from '@/ui/input/components/SelectControl';
-import React from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { TintedIconTile } from 'twenty-ui/components/data-display';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { type IconComponent } from 'twenty-ui/icon';
-import { type ThemeColor, useTheme } from 'twenty-ui/theme';
 
 type MultiSelectOptionType = {
   label: string;

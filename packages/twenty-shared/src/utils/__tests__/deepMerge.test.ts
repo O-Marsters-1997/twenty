@@ -1,4 +1,4 @@
-import { type EachTestingContext } from '@/testing/types/EachTestingContext';
+import type { EachTestingContext } from '@/testing/types/EachTestingContext';
 import { deepMerge } from '@/utils';
 
 type DeepMergeTestCase<T extends object> = {

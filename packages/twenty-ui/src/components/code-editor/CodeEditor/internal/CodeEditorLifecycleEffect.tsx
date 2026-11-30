@@ -1,8 +1,7 @@
-import { type Monaco } from '@monaco-editor/react';
-import { type editor } from 'monaco-editor';
-import { type Dispatch, type SetStateAction, useEffect } from 'react';
-
+import type { Monaco } from '@monaco-editor/react';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { editor } from 'monaco-editor';
+import { type Dispatch, type SetStateAction, useEffect } from 'react';
 
 type CodeEditorLifecycleEffectProps = {
   editor: editor.IStandaloneCodeEditor | undefined;

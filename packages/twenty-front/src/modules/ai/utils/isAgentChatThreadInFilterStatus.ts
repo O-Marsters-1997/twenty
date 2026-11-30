@@ -1,8 +1,8 @@
 import { isDefined } from 'twenty-shared/utils';
 
-import { type AgentChatThreadFilterStatus } from '@/ai/types/AgentChatThreadFilterStatus';
-import { type AgentChatThreadInboxStatus } from '@/ai/types/AgentChatThreadInboxStatus';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadFilterStatus } from '@/ai/types/AgentChatThreadFilterStatus';
+import type { AgentChatThreadInboxStatus } from '@/ai/types/AgentChatThreadInboxStatus';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 
 // Needs input, Mentions and Assigned narrow the open chats, so a chat leaves them once
 // it is done or snoozed

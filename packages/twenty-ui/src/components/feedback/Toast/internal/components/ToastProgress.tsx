@@ -1,8 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
-import { type CSSProperties } from 'react';
-
 import { ProgressBar } from '@ui/primitives/feedback/ProgressBar/ProgressBar';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { CSSProperties } from 'react';
 
 import { media } from '../../../../../theme/constants.stylex';
 import { isCountdownDuration } from '../utils/isCountdownDuration';

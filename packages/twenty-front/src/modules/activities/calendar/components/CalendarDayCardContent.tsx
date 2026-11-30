@@ -1,10 +1,6 @@
-import { differenceInSeconds, endOfDay, format } from 'date-fns';
-
-import { CalendarEventRow } from '@/activities/calendar/components/CalendarEventRow';
-import { getCalendarEventStartDate } from '@/activities/calendar/utils/getCalendarEventStartDate';
-import { Card } from 'twenty-ui/primitives/surfaces';
-import { type TimelineCalendarEvent } from '~/generated/graphql';
 import * as stylex from '@stylexjs/stylex';
+import { differenceInSeconds, endOfDay, format } from 'date-fns';
+import { Card } from 'twenty-ui/primitives/surfaces';
 import {
   animationDuration,
   background,
@@ -13,6 +9,9 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { CalendarEventRow } from '@/activities/calendar/components/CalendarEventRow';
+import { getCalendarEventStartDate } from '@/activities/calendar/utils/getCalendarEventStartDate';
+import type { TimelineCalendarEvent } from '~/generated/graphql';
 
 type CalendarDayCardContentProps = {
   calendarEvents: TimelineCalendarEvent[];

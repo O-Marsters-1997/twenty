@@ -1,7 +1,7 @@
+import { useEffect } from 'react';
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
 import { useToggleScrollWrapper } from '@/ui/utilities/scroll/hooks/useToggleScrollWrapper';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { useEffect } from 'react';
 
 export const RecordTableColumnHeadDropdownScrollEffect = () => {
   const isDropdownOpen = useAtomComponentStateValue(

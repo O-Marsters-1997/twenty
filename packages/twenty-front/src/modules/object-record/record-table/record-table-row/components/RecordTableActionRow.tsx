@@ -1,19 +1,11 @@
-import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
-import { RECORD_TABLE_COLUMN_MIN_WIDTH } from '@/object-record/record-table/constants/RecordTableColumnMinWidth';
-import { useRecordTableFirstColumnWidthOverride } from '@/object-record/record-table/hooks/useRecordTableFirstColumnWidthOverride';
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
-import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
-import { RecordTableDragAndDropPlaceholderCell } from '@/object-record/record-table/record-table-cell/components/RecordTableDragAndDropPlaceholderCell';
-import { RecordTableAddButtonPlaceholderCell } from '@/object-record/record-table/record-table-row/components/RecordTableAddButtonPlaceholderCell';
-import { RecordTableGroupSectionLastDynamicFillingCell } from '@/object-record/record-table/record-table-row/components/RecordTableGroupSectionLastDynamicFillingCell';
+import * as stylex from '@stylexjs/stylex';
 import {
   filterOutByProperty,
   findByProperty,
   sumByProperty,
 } from 'twenty-shared/utils';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   background,
@@ -22,6 +14,14 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
+import { RECORD_TABLE_COLUMN_MIN_WIDTH } from '@/object-record/record-table/constants/RecordTableColumnMinWidth';
+import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
+import { useRecordTableFirstColumnWidthOverride } from '@/object-record/record-table/hooks/useRecordTableFirstColumnWidthOverride';
+import { RecordTableDragAndDropPlaceholderCell } from '@/object-record/record-table/record-table-cell/components/RecordTableDragAndDropPlaceholderCell';
+import { RecordTableAddButtonPlaceholderCell } from '@/object-record/record-table/record-table-row/components/RecordTableAddButtonPlaceholderCell';
+import { RecordTableGroupSectionLastDynamicFillingCell } from '@/object-record/record-table/record-table-row/components/RecordTableGroupSectionLastDynamicFillingCell';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 import { actionRowMarker } from './RecordTableActionRow.stylex';
 
 const styles = stylex.create({

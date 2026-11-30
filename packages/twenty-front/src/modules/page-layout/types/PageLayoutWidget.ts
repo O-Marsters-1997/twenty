@@ -1,9 +1,9 @@
-import { type FieldConfiguration } from '@/page-layout/types/FieldConfiguration';
-import { type Nullable } from 'twenty-shared/types';
-import {
-  type FieldsConfiguration,
-  type PageLayoutWidget as PageLayoutWidgetGenerated,
-  type WidgetConfiguration,
+import type { Nullable } from 'twenty-shared/types';
+import type { FieldConfiguration } from '@/page-layout/types/FieldConfiguration';
+import type {
+  FieldsConfiguration,
+  PageLayoutWidget as PageLayoutWidgetGenerated,
+  WidgetConfiguration,
 } from '~/generated-metadata/graphql';
 
 export type PageLayoutWidget = Omit<

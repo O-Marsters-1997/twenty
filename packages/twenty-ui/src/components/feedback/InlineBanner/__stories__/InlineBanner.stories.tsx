@@ -1,9 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { InlineBanner } from '@ui/components/feedback/InlineBanner/InlineBanner';
 import { IconExternalLink } from '@ui/icon';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 const NO_AI_MODELS_MESSAGE = 'No AI models are enabled.';
 const MAILBOX_SYNC_LOST_MESSAGE =

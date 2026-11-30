@@ -1,14 +1,13 @@
 import { isNonEmptyArray } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { Fragment } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { useIsMobile } from '@ui/utilities/responsive/hooks/useIsMobile';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
+import { Fragment } from 'react';
 
 import { getShortcutPresentation } from './internal/getShortcutPresentation';
 import { shortcutStyles } from './Shortcut.stylex';
-import { type ShortcutProps } from './types/ShortcutProps';
+import type { ShortcutProps } from './types/ShortcutProps';
 
 export const Shortcut = ({
   shortcut,

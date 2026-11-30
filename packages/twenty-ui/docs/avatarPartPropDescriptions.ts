@@ -1,6 +1,6 @@
-import { type AvatarFallbackProps } from '../src/primitives/data-display/Avatar/types/AvatarFallbackProps';
-import { type AvatarImageProps } from '../src/primitives/data-display/Avatar/types/AvatarImageProps';
-import { type AvatarRootProps } from '../src/primitives/data-display/Avatar/types/AvatarRootProps';
+import type { AvatarFallbackProps } from '../src/primitives/data-display/Avatar/types/AvatarFallbackProps';
+import type { AvatarImageProps } from '../src/primitives/data-display/Avatar/types/AvatarImageProps';
+import type { AvatarRootProps } from '../src/primitives/data-display/Avatar/types/AvatarRootProps';
 
 import { AVATAR_PROP_DESCRIPTIONS } from './avatarPropDescriptions';
 

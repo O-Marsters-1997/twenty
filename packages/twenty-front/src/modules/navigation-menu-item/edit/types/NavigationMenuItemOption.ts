@@ -1,5 +1,5 @@
-import { type ReactNode } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { ReactNode } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
 
 export type NavigationMenuItemOption = {
   id: string;

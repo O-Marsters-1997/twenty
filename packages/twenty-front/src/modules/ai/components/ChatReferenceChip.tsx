@@ -1,12 +1,11 @@
-import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
-import { LinkChip } from '@/ui/navigation/link/components/LinkChip/LinkChip';
 import { useContext } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { Chip } from 'twenty-ui/primitives/data-display';
-
 import { ChatReferenceNavigationEnabledContext } from '@/ai/contexts/ChatReferenceNavigationEnabledContext';
 import { useChatReferenceTarget } from '@/ai/hooks/useChatReferenceTarget';
-import { type ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
+import type { ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
+import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
+import { LinkChip } from '@/ui/navigation/link/components/LinkChip/LinkChip';
 
 type ChatReferenceChipProps = {
   reference: ChatReferenceMatch;

@@ -1,11 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Input } from '@ui/primitives/input/Input/Input';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { ComponentDecorator } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { Autocomplete } from '../Autocomplete';
 import { AutocompleteExample } from './AutocompleteExample';

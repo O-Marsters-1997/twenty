@@ -1,10 +1,10 @@
-import { type CalendarEventParticipant } from '@/activities/calendar/types/CalendarEventParticipant';
-import { isTimelineCalendarEventParticipant } from '@/activities/calendar/types/guards/IsTimelineCalendarEventParticipant';
 import { isNonEmptyString } from '@sniptt/guards';
 import { isDefined } from 'twenty-shared/utils';
 import { AvatarGroup } from 'twenty-ui/components/data-display';
 import { Avatar } from 'twenty-ui/primitives/data-display';
-import { type TimelineCalendarEventParticipant } from '~/generated/graphql';
+import type { CalendarEventParticipant } from '@/activities/calendar/types/CalendarEventParticipant';
+import { isTimelineCalendarEventParticipant } from '@/activities/calendar/types/guards/IsTimelineCalendarEventParticipant';
+import type { TimelineCalendarEventParticipant } from '~/generated/graphql';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 type CalendarEventParticipantsAvatarGroupProps = {

@@ -1,4 +1,4 @@
-import { type StatusProps } from '../src/primitives/data-display/Status/types/StatusProps';
+import type { StatusProps } from '../src/primitives/data-display/Status/types/StatusProps';
 
 export const STATUS_PROP_DESCRIPTIONS = {
   color: 'Theme color used for the status background, text, and loader.',

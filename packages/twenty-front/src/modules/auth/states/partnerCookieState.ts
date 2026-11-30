@@ -1,5 +1,5 @@
-import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 import { isDefined, normalizePartner } from 'twenty-shared/utils';
+import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 
 export const partnerCookieState = createAtomState<{ partner: string } | null>({
   key: 'partnerCookie',

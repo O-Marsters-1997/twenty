@@ -1,4 +1,4 @@
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 
 export type ConnectedAccountGroup<TConnectedAccount = ConnectedAccount> = {
   id: string;

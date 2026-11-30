@@ -1,5 +1,5 @@
-import { workspaceAuthProvidersState } from '@/workspace/states/workspaceAuthProvidersState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { workspaceAuthProvidersState } from '@/workspace/states/workspaceAuthProvidersState';
 
 export const useHasMultipleAuthMethods = () => {
   const workspaceAuthProviders = useAtomStateValue(workspaceAuthProvidersState);

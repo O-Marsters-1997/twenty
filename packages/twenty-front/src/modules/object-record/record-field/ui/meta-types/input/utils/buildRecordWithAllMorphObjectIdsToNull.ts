@@ -1,6 +1,6 @@
-import { type FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
-import { type RelationType } from 'twenty-shared/types';
+import type { RelationType } from 'twenty-shared/types';
 import { computeMorphRelationGqlFieldName } from 'twenty-shared/utils';
+import type { FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
 
 export const buildRecordWithAllMorphObjectIdsToNull = ({
   morphRelations,

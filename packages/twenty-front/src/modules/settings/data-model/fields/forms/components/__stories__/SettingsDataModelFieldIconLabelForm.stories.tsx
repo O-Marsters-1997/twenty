@@ -1,12 +1,11 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { FormProviderDecorator } from '~/testing/decorators/FormProviderDecorator';
-import { IconsProviderDecorator } from '~/testing/decorators/IconsProviderDecorator';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
+import { ComponentDecorator } from 'twenty-ui/testing';
 
 import { SettingsDataModelFieldIconLabelForm } from '@/settings/data-model/fields/forms/components/SettingsDataModelFieldIconLabelForm';
-import { ComponentDecorator } from 'twenty-ui/testing';
+import { FormProviderDecorator } from '~/testing/decorators/FormProviderDecorator';
+import { IconsProviderDecorator } from '~/testing/decorators/IconsProviderDecorator';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   container: {

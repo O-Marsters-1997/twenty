@@ -1,6 +1,6 @@
-import { type Equal, type Expect } from '@/testing';
-import { type ExtractSerializedRelationProperties } from '@/types/ExtractSerializedRelationProperties';
-import { type SerializedRelation } from '@/types/SerializedRelation';
+import type { Equal, Expect } from '@/testing';
+import type { ExtractSerializedRelationProperties } from '@/types/ExtractSerializedRelationProperties';
+import type { SerializedRelation } from '@/types/SerializedRelation';
 
 type TestedRecord = {
   plainString: string;
@@ -21,7 +21,6 @@ type TestedRecord = {
 
 type TestResult = ExtractSerializedRelationProperties<TestedRecord>;
 
-// oxlint-disable-next-line unused-imports/no-unused-vars
 type Assertions = [
   Expect<
     Equal<
@@ -33,17 +32,13 @@ type Assertions = [
       | 'relationOptionalNullable'
     >
   >,
-
   Expect<
     Equal<ExtractSerializedRelationProperties<{ a: string; b: number }>, never>
   >,
-
   Expect<Equal<ExtractSerializedRelationProperties<string>, never>>,
   Expect<Equal<ExtractSerializedRelationProperties<number>, never>>,
   Expect<Equal<ExtractSerializedRelationProperties<null>, never>>,
-
   Expect<Equal<ExtractSerializedRelationProperties<object>, never>>,
-
   Expect<
     Equal<
       ExtractSerializedRelationProperties<
@@ -52,14 +47,12 @@ type Assertions = [
       'a' | 'b'
     >
   >,
-
   Expect<
     Equal<
       ExtractSerializedRelationProperties<{ rel: SerializedRelation } | string>,
       'rel'
     >
   >,
-
   // Types with string index signatures should return never
   // (string index signatures shouldn't be mistaken for the brand)
   Expect<

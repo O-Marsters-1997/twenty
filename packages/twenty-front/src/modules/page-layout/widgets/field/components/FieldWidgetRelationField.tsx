@@ -1,8 +1,8 @@
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import { type FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { FieldWidgetRelationRecordChips } from '@/page-layout/widgets/field/components/FieldWidgetRelationRecordChips';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type { FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import { FieldWidgetRelationRecordChips } from '@/page-layout/widgets/field/components/FieldWidgetRelationRecordChips';
 
 type FieldWidgetRelationFieldProps = {
   fieldDefinition: FieldDefinition<FieldRelationMetadata>;

@@ -1,6 +1,6 @@
-import { InlineBanner } from 'twenty-ui/components/feedback';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
+import { InlineBanner } from 'twenty-ui/components/feedback';
 import { IconExternalLink } from 'twenty-ui/icon';
 import { ComponentDecorator } from 'twenty-ui/testing';
 

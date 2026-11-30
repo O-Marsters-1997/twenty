@@ -1,8 +1,7 @@
-import { useCallback } from 'react';
-
-import { UPDATE_MESSAGE_FOLDERS } from '@/settings/accounts/graphql/mutations/updateMessageFolders';
 import { useApolloClient } from '@apollo/client/react';
+import { useCallback } from 'react';
 import { MessageFolderPendingSyncAction } from 'twenty-shared/types';
+import { UPDATE_MESSAGE_FOLDERS } from '@/settings/accounts/graphql/mutations/updateMessageFolders';
 
 type UpdateMessageFoldersSyncStatusArgs = {
   messageFolderIds: string[];

@@ -2,7 +2,7 @@ import {
   LightIconButton,
   type LightIconButtonProps,
 } from 'twenty-ui/components/input';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 
 type WidgetCardHeaderActionButtonProps = Omit<
   LightIconButtonProps,
@@ -18,7 +18,6 @@ export const WidgetCardHeaderActionButton = ({
   ...buttonProps
 }: WidgetCardHeaderActionButtonProps) => (
   <LightIconButton
-    // oxlint-disable-next-line react/jsx-props-no-spreading
     {...buttonProps}
     aria-label={label}
     title={label}

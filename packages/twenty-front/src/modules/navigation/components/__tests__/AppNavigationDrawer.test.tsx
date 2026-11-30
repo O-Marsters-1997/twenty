@@ -1,8 +1,8 @@
+import { render, screen } from '@testing-library/react';
+import type { ReactNode } from 'react';
+import { useIsMobile } from 'twenty-ui/utilities';
 import { AppNavigationDrawer } from '@/navigation/components/AppNavigationDrawer';
 import { useIsSettingsDrawer } from '@/navigation/hooks/useIsSettingsDrawer';
-import { useIsMobile } from 'twenty-ui/utilities';
-import { render, screen } from '@testing-library/react';
-import { type ReactNode } from 'react';
 
 jest.mock('@/navigation/hooks/useIsSettingsDrawer');
 jest.mock('twenty-ui/utilities', () => ({

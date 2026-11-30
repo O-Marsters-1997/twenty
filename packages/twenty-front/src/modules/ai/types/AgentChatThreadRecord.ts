@@ -1,4 +1,4 @@
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export type AgentChatThreadRecord = ObjectRecord & {
   title: string | null;

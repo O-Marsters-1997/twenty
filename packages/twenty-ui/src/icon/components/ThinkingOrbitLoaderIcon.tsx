@@ -1,4 +1,4 @@
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 
 type ThinkingOrbitLoaderIconProps = Pick<
   IconComponentProps,

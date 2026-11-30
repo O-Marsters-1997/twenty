@@ -1,4 +1,4 @@
-import { type FieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isFieldCurrencyValue } from '@/object-record/record-field/ui/types/guards/isFieldCurrencyValue';
 
 type HasCurrencyValueChangedParams = {

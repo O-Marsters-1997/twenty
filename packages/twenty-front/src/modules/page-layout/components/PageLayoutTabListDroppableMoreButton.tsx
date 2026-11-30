@@ -1,12 +1,11 @@
 import { pointerIntersection } from '@dnd-kit/collision';
 import { useDroppable } from '@dnd-kit/react';
-
+import * as stylex from '@stylexjs/stylex';
+import { backgroundTransparent } from 'twenty-ui/theme/tokens.stylex';
 import { PAGE_LAYOUT_TAB_LIST_DROPPABLE_IDS } from '@/page-layout/components/PageLayoutTabListDroppableIds';
 import { PAGE_LAYOUT_TAB_DND_TYPE } from '@/page-layout/constants/PageLayoutTabDndType';
-import { type PageLayoutTabMoreButtonDropData } from '@/page-layout/types/PageLayoutTabMoreButtonDropData';
+import type { PageLayoutTabMoreButtonDropData } from '@/page-layout/types/PageLayoutTabMoreButtonDropData';
 import { TabMoreButton } from '@/ui/layout/tab-list/components/TabMoreButton';
-import { backgroundTransparent } from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
 
 type PageLayoutTabListDroppableMoreButtonProps = {
   hiddenTabsCount: number;

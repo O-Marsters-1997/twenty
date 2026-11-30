@@ -1,17 +1,16 @@
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { SidePanelPages } from 'twenty-shared/types';
-
+import { IconDotsVertical } from 'twenty-ui/icon';
 import { useSidePanelExpandTarget } from '@/side-panel/hooks/useSidePanelExpandTarget';
 import {
   type SidePanelNavigationStackItem,
   sidePanelNavigationStackState,
 } from '@/side-panel/states/sidePanelNavigationStackState';
-import { type NonPageLayoutPurposeBuiltSidePanelPage } from '@/side-panel/types/SidePanelPage';
-import { type SidePanelExpandTarget } from '@/side-panel/types/SidePanelExpandTarget';
+import type { SidePanelExpandTarget } from '@/side-panel/types/SidePanelExpandTarget';
+import type { NonPageLayoutPurposeBuiltSidePanelPage } from '@/side-panel/types/SidePanelPage';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { IconDotsVertical } from 'twenty-ui/icon';
 
 const mockAskAiExpandTarget: SidePanelExpandTarget = {
   label: 'Expand chat',

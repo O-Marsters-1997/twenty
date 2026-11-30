@@ -1,7 +1,7 @@
-import { VariableTagChip } from '@/advanced-text-editor/extensions/variable-tag/VariableTagChip';
 import { Node } from '@tiptap/core';
 import { mergeAttributes, ReactNodeViewRenderer } from '@tiptap/react';
 import { extractRawVariableNamePart } from 'twenty-shared/workflow';
+import { VariableTagChip } from '@/advanced-text-editor/extensions/variable-tag/VariableTagChip';
 
 declare module '@tiptap/core' {
   interface Commands<ReturnType> {

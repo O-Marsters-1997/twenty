@@ -1,7 +1,5 @@
-import { IconAlignCenter, IconAlignLeft, IconAlignRight } from 'twenty-ui/icon';
-
-import { EmailFieldLabel } from '@/side-panel/pages/email-block-settings/components/EmailFieldLabel';
 import * as stylex from '@stylexjs/stylex';
+import { IconAlignCenter, IconAlignLeft, IconAlignRight } from 'twenty-ui/icon';
 import {
   backgroundTransparent,
   borderColor,
@@ -9,6 +7,7 @@ import {
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { EmailFieldLabel } from '@/side-panel/pages/email-block-settings/components/EmailFieldLabel';
 
 const styles = stylex.create({
   alignRow: {

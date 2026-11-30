@@ -2,8 +2,8 @@ import { TWENTY_STANDARD_APPLICATION_UNIVERSAL_IDENTIFIER } from '@/application/
 import { getSystemViewFieldGroupUniversalIdentifier } from '@/application/deterministic-identifier/get-system-view-field-group-universal-identifier.util';
 import { getSystemViewFieldUniversalIdentifier } from '@/application/deterministic-identifier/get-system-view-field-universal-identifier.util';
 import {
-  SYSTEM_VIEW_KEYS,
   getSystemViewUniversalIdentifier,
+  SYSTEM_VIEW_KEYS,
 } from '@/application/deterministic-identifier/get-system-view-universal-identifier.util';
 
 type StandardUniversalIdentifierHolder = { universalIdentifier: string };

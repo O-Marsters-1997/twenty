@@ -1,8 +1,8 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import {
   isFieldMetadataDateKind,
   isFieldMetadataSupportedInGroupBy,
 } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 
 export const isFieldMetadataItemAvailableAsCalendarField = (
   fieldMetadataItem: FieldMetadataItem,

@@ -1,6 +1,6 @@
 import { currentRecordSortsComponentState } from '@/object-record/record-sort/states/currentRecordSortsComponentState';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { type ViewSortEssential } from '@/views/types/ViewSortEssential';
+import type { ViewSortEssential } from '@/views/types/ViewSortEssential';
 
 export const useApplyViewSortsToCurrentRecordSorts = () => {
   const setCurrentRecordSorts = useSetAtomComponentState(

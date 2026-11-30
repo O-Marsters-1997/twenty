@@ -2,7 +2,7 @@ import { useLingui } from '@lingui/react/macro';
 import { Autocomplete } from 'twenty-ui/primitives/input';
 
 import { EmailRecipientSuggestionMenuItem } from '@/activities/emails/recipients/components/EmailRecipientSuggestionMenuItem';
-import { type EmailRecipientSuggestion } from '@/activities/emails/recipients/types/EmailRecipientSuggestion';
+import type { EmailRecipientSuggestion } from '@/activities/emails/recipients/types/EmailRecipientSuggestion';
 import { AutocompleteContent } from '@/ui/input/components/AutocompleteContent';
 
 type EmailRecipientSuggestionsDropdownContentProps = {

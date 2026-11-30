@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type DirectionProvider } from '../src/primitives/layout/DirectionProvider/DirectionProvider';
+import type { DirectionProvider } from '../src/primitives/layout/DirectionProvider/DirectionProvider';
 
 export const DIRECTION_PROVIDER_PROP_DESCRIPTIONS = {
   children: 'Controls that receive the direction context.',

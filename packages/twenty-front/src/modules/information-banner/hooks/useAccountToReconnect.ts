@@ -1,5 +1,5 @@
 import { currentUserState } from '@/auth/states/currentUserState';
-import { type InformationBannerKeys } from '@/information-banner/types/InformationBannerKeys';
+import type { InformationBannerKeys } from '@/information-banner/types/InformationBannerKeys';
 import { useMyConnectedAccounts } from '@/settings/accounts/hooks/useMyConnectedAccounts';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 

@@ -1,6 +1,6 @@
-import { type MouseEventHandler, type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import type { MouseEventHandler, ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import {
   borderColor,
   fontColor,

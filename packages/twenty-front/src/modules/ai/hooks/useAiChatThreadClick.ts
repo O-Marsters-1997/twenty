@@ -1,7 +1,7 @@
-import { useSelectAiChatThread } from '@/ai/hooks/useSelectAiChatThread';
 import { useNavigateToAiChatPage } from '@/ai/hooks/useNavigateToAiChatPage';
+import { useSelectAiChatThread } from '@/ai/hooks/useSelectAiChatThread';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { useOpenAskAiPageInSidePanel } from '@/side-panel/hooks/useOpenAskAiPageInSidePanel';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { isCurrentPathAiChatPage } from '~/utils/isCurrentPathAiChatPage';
 
 export type UseAiChatThreadClickOptions = {

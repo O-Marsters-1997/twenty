@@ -1,6 +1,6 @@
-import { type DateFormat } from '@/localization/constants/DateFormat';
-import { type TimeFormat } from '@/localization/constants/TimeFormat';
 import { createContext } from 'react';
+import type { DateFormat } from '@/localization/constants/DateFormat';
+import type { TimeFormat } from '@/localization/constants/TimeFormat';
 
 export type UserContextType = {
   dateFormat: DateFormat;

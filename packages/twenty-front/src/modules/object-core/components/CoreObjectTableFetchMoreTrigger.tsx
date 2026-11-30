@@ -1,5 +1,5 @@
-import { useCoreObjectTableFetchMore } from '@/object-core/hooks/useCoreObjectTableFetchMore';
 import * as stylex from '@stylexjs/stylex';
+import { useCoreObjectTableFetchMore } from '@/object-core/hooks/useCoreObjectTableFetchMore';
 
 const styles = stylex.create({
   fetchMoreTrigger: {

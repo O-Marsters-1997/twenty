@@ -1,6 +1,6 @@
-import { setupI18n, type I18n, type Messages } from '@lingui/core';
+import { type I18n, type Messages, setupI18n } from '@lingui/core';
 
-import { type AppLocale } from '@/translations/constants/AppLocales';
+import type { AppLocale } from '@/translations/constants/AppLocales';
 import { SOURCE_LOCALE } from '@/translations/constants/SourceLocale';
 
 export type LocaleMessagesMap = Partial<Record<AppLocale, Messages>>;

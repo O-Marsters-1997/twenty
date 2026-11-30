@@ -1,8 +1,6 @@
 import { mergeProps } from '@base-ui/react/merge-props';
-import { type TextInputComponentProps } from '@/ui/input/types/TextInputComponentProps';
-import { type TextInputSize } from '@/ui/input/types/TextInputSize';
-import { AutogrowWrapper } from '@/ui/input/components/internal/AutogrowWrapper/AutogrowWrapper';
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import React, {
   type ChangeEvent,
   type FocusEventHandler,
@@ -15,10 +13,6 @@ import { isDefined } from 'twenty-shared/utils';
 import { IconEye, IconEyeOff } from 'twenty-ui/icon';
 import { Field } from 'twenty-ui/primitives/input';
 import { useTheme } from 'twenty-ui/theme';
-import { combineRefs } from '~/utils/combineRefs';
-import { turnIntoEmptyStringIfWhitespacesOnly } from '~/utils/string/turnIntoEmptyStringIfWhitespacesOnly';
-import { PASSWORD_MANAGER_IGNORE_ATTRIBUTES } from '@/ui/input/constants/PasswordManagerIgnoreAttributes';
-import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
   borderColor,
@@ -30,6 +24,12 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AutogrowWrapper } from '@/ui/input/components/internal/AutogrowWrapper/AutogrowWrapper';
+import { PASSWORD_MANAGER_IGNORE_ATTRIBUTES } from '@/ui/input/constants/PasswordManagerIgnoreAttributes';
+import type { TextInputComponentProps } from '@/ui/input/types/TextInputComponentProps';
+import type { TextInputSize } from '@/ui/input/types/TextInputSize';
+import { combineRefs } from '~/utils/combineRefs';
+import { turnIntoEmptyStringIfWhitespacesOnly } from '~/utils/string/turnIntoEmptyStringIfWhitespacesOnly';
 
 const INPUT_TYPE_PASSWORD = 'password';
 
@@ -166,7 +166,6 @@ const TextInputComponent = forwardRef<
               id={instanceId}
               data-testid={dataTestId}
               autoComplete={autoComplete ?? 'off'}
-              // oxlint-disable-next-line react/jsx-props-no-spreading
               {...(ignorePasswordManagers &&
                 PASSWORD_MANAGER_IGNORE_ATTRIBUTES)}
               tabIndex={tabIndex ?? 0}
@@ -178,7 +177,6 @@ const TextInputComponent = forwardRef<
               required={required}
               value={value}
               maxLength={maxLength}
-              // oxlint-disable-next-line react/jsx-props-no-spreading
               {...mergedInputProps}
               ref={combinedRef}
               {...stylex.props(
@@ -278,19 +276,10 @@ const TextInputWithAutoGrowWrapper = forwardRef<
           sizeVariant={props.sizeVariant}
           node={isNonEmptyString(props.value) ? props.value : props.placeholder}
         >
-          <TextInputComponent
-            // oxlint-disable-next-line react/jsx-props-no-spreading
-            {...props}
-            ref={ref}
-            fullWidth={true}
-          />
+          <TextInputComponent {...props} ref={ref} fullWidth={true} />
         </StyledAutogrowWrapper>
       ) : (
-        <TextInputComponent
-          // oxlint-disable-next-line react/jsx-props-no-spreading
-          {...props}
-          ref={ref}
-        />
+        <TextInputComponent {...props} ref={ref} />
       )}
     </>
   );

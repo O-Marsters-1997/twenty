@@ -1,6 +1,6 @@
-import { isDefined } from '@/utils/validation';
 import { isNumber, isObject, isString } from '@sniptt/guards';
-import { type Difference } from 'microdiff';
+import type { Difference } from 'microdiff';
+import { isDefined } from '@/utils/validation';
 
 type ObjectType = Record<string, unknown>;
 type ArrayType = unknown[];

@@ -1,15 +1,14 @@
 import { isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
+import type { MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
+import { IconCheck } from '@ui/icon';
+import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import {
   type ComponentPropsWithoutRef,
   forwardRef,
   type ReactNode,
 } from 'react';
-
-import { type MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
-import { IconCheck } from '@ui/icon';
-import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import {
   animationDuration,

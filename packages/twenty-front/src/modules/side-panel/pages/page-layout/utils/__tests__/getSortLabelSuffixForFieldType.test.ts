@@ -1,5 +1,5 @@
-import { getSortLabelSuffixForFieldType } from '@/side-panel/pages/page-layout/utils/getSortLabelSuffixForFieldType';
 import { FieldMetadataType } from 'twenty-shared/types';
+import { getSortLabelSuffixForFieldType } from '@/side-panel/pages/page-layout/utils/getSortLabelSuffixForFieldType';
 import { GraphOrderBy } from '~/generated-metadata/graphql';
 
 describe('getSortLabelSuffixForFieldType', () => {

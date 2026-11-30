@@ -1,10 +1,10 @@
+import { isDefined } from 'twenty-shared/utils';
 import { computeBandScale } from '@/page-layout/widgets/graph/chart-core/utils/computeBandScale';
 import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
-import { type BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
-import { type BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
-import { type BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
-import { isDefined } from 'twenty-shared/utils';
+import type { BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
+import type { BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
+import type { BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 
 export const computeAllCategorySlices = ({
   data,

@@ -1,4 +1,4 @@
-import { type MessageChannel } from '@/accounts/types/MessageChannel';
+import type { MessageChannel } from '@/accounts/types/MessageChannel';
 
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 

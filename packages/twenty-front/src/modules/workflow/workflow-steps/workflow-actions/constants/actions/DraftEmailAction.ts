@@ -1,4 +1,4 @@
-import { type WorkflowActionType } from '@/workflow/types/Workflow';
+import type { WorkflowActionType } from '@/workflow/types/Workflow';
 
 export const DRAFT_EMAIL_ACTION: {
   defaultLabel: string;

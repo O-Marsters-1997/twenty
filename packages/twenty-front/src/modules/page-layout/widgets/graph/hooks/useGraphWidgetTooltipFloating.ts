@@ -1,5 +1,3 @@
-import { GRAPH_TOOLTIP_BOUNDARY_PADDING_PX } from '@/page-layout/widgets/graph/constants/GraphTooltipBoundaryPaddingPx';
-import { createVirtualElementFromSVGElement } from '@/page-layout/widgets/graph/utils/createVirtualElementFromSVGElement';
 import {
   autoUpdate,
   flip,
@@ -10,6 +8,8 @@ import {
 } from '@floating-ui/react';
 import { useMemo } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { GRAPH_TOOLTIP_BOUNDARY_PADDING_PX } from '@/page-layout/widgets/graph/constants/GraphTooltipBoundaryPaddingPx';
+import { createVirtualElementFromSVGElement } from '@/page-layout/widgets/graph/utils/createVirtualElementFromSVGElement';
 
 export const useGraphWidgetTooltipFloating = (
   referenceElement: Element | VirtualElement | null,

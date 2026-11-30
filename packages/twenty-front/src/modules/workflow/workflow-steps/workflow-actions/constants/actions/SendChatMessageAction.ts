@@ -1,4 +1,4 @@
-import { type WorkflowActionType } from '@/workflow/types/Workflow';
+import type { WorkflowActionType } from '@/workflow/types/Workflow';
 
 export const SEND_CHAT_MESSAGE_ACTION: {
   defaultLabel: string;

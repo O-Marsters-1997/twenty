@@ -1,11 +1,5 @@
-import { RecordCalendarGridDay } from '@/object-record/record-calendar/grid/components/RecordCalendarGridDay';
-import { RecordCalendarDragDropContext } from '@/object-record/record-calendar/components/RecordCalendarDragDropContext';
-import { useRecordCalendarDaysRange } from '@/object-record/record-calendar/hooks/useRecordCalendarDaysRange';
-import { recordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/recordCalendarSelectedDateComponentState';
-import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { isPlainDateInSameMonth } from 'twenty-shared/utils';
-import { ViewCalendarLayout } from '~/generated-metadata/graphql';
 import * as stylex from '@stylexjs/stylex';
+import { isPlainDateInSameMonth } from 'twenty-shared/utils';
 import {
   borderColor,
   borderRadius,
@@ -13,6 +7,12 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { RecordCalendarDragDropContext } from '@/object-record/record-calendar/components/RecordCalendarDragDropContext';
+import { RecordCalendarGridDay } from '@/object-record/record-calendar/grid/components/RecordCalendarGridDay';
+import { useRecordCalendarDaysRange } from '@/object-record/record-calendar/hooks/useRecordCalendarDaysRange';
+import { recordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/recordCalendarSelectedDateComponentState';
+import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
+import { ViewCalendarLayout } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   container: {

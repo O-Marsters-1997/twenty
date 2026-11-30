@@ -1,24 +1,24 @@
+import { useLingui } from '@lingui/react/macro';
+import { useContext } from 'react';
+import { IconCode, IconCopy, IconTerminal } from 'twenty-ui/icon';
+import { normalizeSearchText, useIsMobile } from 'twenty-ui/utilities';
 import { CommandMenuContext } from '@/command-menu-item/contexts/CommandMenuContext';
 import { useIsLogConsoleAllowed } from '@/log-console/hooks/useIsLogConsoleAllowed';
 import { logConsoleDisplayModeState } from '@/log-console/states/logConsoleDisplayModeState';
 import { useIsSettingsDrawer } from '@/navigation/hooks/useIsSettingsDrawer';
-import { useNavigationDrawerTogglePresentation } from '@/ui/navigation/navigation-drawer/hooks/useNavigationDrawerTogglePresentation';
 import { useSetAdvancedMode } from '@/navigation/hooks/useSetAdvancedMode';
-import { useToggleNavigationDrawer } from '@/ui/navigation/navigation-drawer/hooks/useToggleNavigationDrawer';
 import { sidePanelSearchState } from '@/side-panel/states/sidePanelSearchState';
-import { isAdvancedModeEnabledState } from '@/ui/navigation/navigation-drawer/states/isAdvancedModeEnabledState';
 import { isSelectOptionMatchingSearch } from '@/ui/input/components/internal/select/utils/isSelectOptionMatchingSearch';
-import { useColorScheme } from '@/workspace-member/hooks/useColorScheme';
-import { normalizeSearchText, useIsMobile } from 'twenty-ui/utilities';
+import { useNavigationDrawerTogglePresentation } from '@/ui/navigation/navigation-drawer/hooks/useNavigationDrawerTogglePresentation';
+import { useToggleNavigationDrawer } from '@/ui/navigation/navigation-drawer/hooks/useToggleNavigationDrawer';
+import { isAdvancedModeEnabledState } from '@/ui/navigation/navigation-drawer/states/isAdvancedModeEnabledState';
+import type { ColorScheme } from '@/ui/theme/types/ColorScheme';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
-import { useLingui } from '@lingui/react/macro';
-import { useContext } from 'react';
-import { IconCode, IconCopy, IconTerminal } from 'twenty-ui/icon';
+import { useColorScheme } from '@/workspace-member/hooks/useColorScheme';
 import { FeatureFlagKey } from '~/generated-metadata/graphql';
 import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import { type ColorScheme } from '@/ui/theme/types/ColorScheme';
 
 export const useCommandMenuAppActions = () => {
   const { t } = useLingui();

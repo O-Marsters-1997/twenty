@@ -1,4 +1,4 @@
-import { type FieldsWidgetGroup } from '@/page-layout/widgets/fields/types/FieldsWidgetGroup';
+import type { FieldsWidgetGroup } from '@/page-layout/widgets/fields/types/FieldsWidgetGroup';
 
 export const filterDraftGroupsForDisplay = (
   draftGroups: FieldsWidgetGroup[],

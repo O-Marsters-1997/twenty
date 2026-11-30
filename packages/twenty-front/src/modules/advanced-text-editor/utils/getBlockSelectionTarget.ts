@@ -1,9 +1,9 @@
-import {
-  isAdvancedTextEditorBlockNodeType,
-  type AdvancedTextEditorBlockNodeType,
-} from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 import { NodeSelection } from '@tiptap/pm/state';
+import {
+  type AdvancedTextEditorBlockNodeType,
+  isAdvancedTextEditorBlockNodeType,
+} from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 
 export type BlockSelectionTarget = {
   nodeType: AdvancedTextEditorBlockNodeType;

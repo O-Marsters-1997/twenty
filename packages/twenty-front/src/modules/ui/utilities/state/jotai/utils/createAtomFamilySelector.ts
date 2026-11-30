@@ -1,10 +1,9 @@
-import { atom, type Atom } from 'jotai';
+import { type Atom, atom } from 'jotai';
 import { selectAtom } from 'jotai/utils';
-
-import { type FamilySelector } from '@/ui/utilities/state/jotai/types/FamilySelector';
-import { type SelectorGetter } from '@/ui/utilities/state/jotai/types/SelectorCallbacks';
-import { buildGetHelper } from '@/ui/utilities/state/jotai/utils/buildGetHelper';
 import { isDefined } from 'twenty-shared/utils';
+import type { FamilySelector } from '@/ui/utilities/state/jotai/types/FamilySelector';
+import type { SelectorGetter } from '@/ui/utilities/state/jotai/types/SelectorCallbacks';
+import { buildGetHelper } from '@/ui/utilities/state/jotai/utils/buildGetHelper';
 
 export const createAtomFamilySelector = <ValueType, FamilyKey>({
   key,

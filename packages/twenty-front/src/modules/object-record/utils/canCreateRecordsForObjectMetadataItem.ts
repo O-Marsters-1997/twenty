@@ -1,6 +1,6 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ObjectPermissions } from 'twenty-shared/types';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { isObjectMetadataReadOnly } from '@/object-record/read-only/utils/isObjectMetadataReadOnly';
-import { type ObjectPermissions } from 'twenty-shared/types';
 
 type CanCreateRecordsForObjectMetadataItemParams = {
   objectPermissions?: Pick<ObjectPermissions, 'canUpdateObjectRecords'>;

@@ -1,10 +1,10 @@
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
+import { useIsMobile } from 'twenty-ui/utilities';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 import { RecordColumnResizeHandle } from '@/object-record/record-index/components/RecordColumnResizeHandle';
 import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
 import { resizedFieldMetadataIdComponentState } from '@/object-record/record-table/states/resizedFieldMetadataIdComponentState';
 import { useDragSelect } from '@/ui/utilities/drag-select/hooks/useDragSelect';
 import { useAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentState';
-import { useIsMobile } from 'twenty-ui/utilities';
 
 export const RecordTableHeaderResizeHandler = ({
   recordFieldIndex,

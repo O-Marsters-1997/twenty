@@ -1,5 +1,5 @@
+import type { EachTestingContext } from 'twenty-shared/testing';
 import { buildRecordFromKeysWithSameValue } from '~/utils/array/buildRecordFromKeysWithSameValue';
-import { type EachTestingContext } from 'twenty-shared/testing';
 
 type BuildRecordFromKeysWithSameValueTestContext = EachTestingContext<{
   array: string[];

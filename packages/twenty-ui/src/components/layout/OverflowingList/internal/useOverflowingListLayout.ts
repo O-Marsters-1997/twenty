@@ -1,6 +1,5 @@
-import { useLayoutEffect, useRef, useState } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useLayoutEffect, useRef, useState } from 'react';
 
 import { getVisibleItemCount } from './getVisibleItemCount';
 import { measureItemWidths } from './measureItemWidths';

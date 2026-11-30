@@ -1,10 +1,10 @@
-import { type RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 import {
   RecordFilterGroupLogicalOperator,
   ViewFilterOperand,
 } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
 const objectMetadataItem = getMockObjectMetadataItemOrThrow('opportunity');

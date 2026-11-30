@@ -1,6 +1,6 @@
-import { useScrollWrapperHTMLElement } from '@/ui/utilities/scroll/hooks/useScrollWrapperHTMLElement';
 import { useEffect } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { useScrollWrapperHTMLElement } from '@/ui/utilities/scroll/hooks/useScrollWrapperHTMLElement';
 
 type PageLayoutScrollResetEffectProps = {
   pageLayoutTabId?: string | null;

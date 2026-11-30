@@ -1,12 +1,3 @@
-import { useActiveFieldMetadataItems } from '@/object-metadata/hooks/useActiveFieldMetadataItems';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { useChangeRecordFieldVisibility } from '@/object-record/record-field/hooks/useChangeRecordFieldVisibility';
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
-import { type ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
-import { navigationMemorizedUrlState } from '@/ui/navigation/states/navigationMemorizedUrlState';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { useLingui } from '@lingui/react/macro';
 import { useCallback, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
@@ -14,6 +5,15 @@ import { SettingsPath } from 'twenty-shared/types';
 import { getSettingsPath, isNonEmptyArray } from 'twenty-shared/utils';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { IconSettings, useIcons } from 'twenty-ui/icon';
+import { useActiveFieldMetadataItems } from '@/object-metadata/hooks/useActiveFieldMetadataItems';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { useChangeRecordFieldVisibility } from '@/object-record/record-field/hooks/useChangeRecordFieldVisibility';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
+import type { ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
+import { navigationMemorizedUrlState } from '@/ui/navigation/states/navigationMemorizedUrlState';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 
 export const RecordTableHeaderPlusButtonContent = () => {
   const { t } = useLingui();

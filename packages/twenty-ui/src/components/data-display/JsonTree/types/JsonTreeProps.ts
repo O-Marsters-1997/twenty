@@ -1,6 +1,6 @@
-import { type JsonValue } from 'type-fest';
-import { type JsonTreeContextType } from '../internal/types/JsonTreeContextType';
-import { type JsonTreeEntry } from './JsonTreeEntry';
+import type { JsonValue } from 'type-fest';
+import type { JsonTreeContextType } from '../internal/types/JsonTreeContextType';
+import type { JsonTreeEntry } from './JsonTreeEntry';
 
 export type JsonTreeProps = Omit<
   JsonTreeContextType,

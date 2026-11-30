@@ -1,12 +1,12 @@
 import { t } from '@lingui/core/macro';
 import { EMAIL_IMAGE_MIME_TYPES } from 'twenty-shared/constants';
-import { FileFolder } from '~/generated-metadata/graphql';
+import { useToast } from 'twenty-ui/components/feedback';
 
-import { type UploadedImage } from '@/advanced-text-editor/types/UploadedImage';
+import type { UploadedImage } from '@/advanced-text-editor/types/UploadedImage';
 import { MAX_ATTACHMENT_SIZE } from '@/advanced-text-editor/utils/maxAttachmentSize';
 import { useDirectFileUpload } from '@/file/hooks/useDirectFileUpload';
 import { formatFileSize } from '@/file/utils/formatFileSize';
-import { useToast } from 'twenty-ui/components/feedback';
+import { FileFolder } from '~/generated-metadata/graphql';
 import { logError } from '~/utils/logError';
 
 export const useUploadEmailImage = () => {

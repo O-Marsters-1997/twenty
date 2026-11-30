@@ -1,8 +1,7 @@
 import { useQuery } from '@apollo/client/react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { GetCoreWorkflowVersionDocument } from '~/generated/graphql';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useCoreWorkflowVersion = (
   coreWorkflowVersionId: string | undefined,

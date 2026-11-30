@@ -1,8 +1,8 @@
-import { isNavigationDrawerExpandedState } from '@/ui/navigation/states/isNavigationDrawerExpanded';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import * as stylex from '@stylexjs/stylex';
 import { general, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useIsMobile } from 'twenty-ui/utilities';
+import { isNavigationDrawerExpandedState } from '@/ui/navigation/states/isNavigationDrawerExpanded';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({
   section: {

@@ -1,5 +1,5 @@
 import { useStore } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { RecordDragDropContextProvider } from '@/object-record/record-drag/components/RecordDragDropContextProvider';
 import { useProcessRecordGroupDrop } from '@/object-record/record-drag/hooks/useProcessRecordGroupDrop';

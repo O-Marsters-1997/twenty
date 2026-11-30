@@ -1,6 +1,6 @@
-import { type CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
-import { type DesignTokenLeaf } from '../types/DesignTokenLeaf';
-import { type DesignTokenNode } from '../types/DesignTokenNode';
+import type { CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
+import type { DesignTokenLeaf } from '../types/DesignTokenLeaf';
+import type { DesignTokenNode } from '../types/DesignTokenNode';
 import { pathToVarName } from './pathToVarName';
 
 const isLeaf = (

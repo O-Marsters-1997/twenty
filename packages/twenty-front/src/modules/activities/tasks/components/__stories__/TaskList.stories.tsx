@@ -1,9 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { TaskList } from '@/activities/tasks/components/TaskList';
-import { type Task } from '@/activities/types/Task';
-import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { TaskList } from '@/activities/tasks/components/TaskList';
+import type { Task } from '@/activities/types/Task';
+import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
 import { ContextStoreDecorator } from '~/testing/decorators/ContextStoreDecorator';
 import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
 import { ObjectMetadataItemsDecorator } from '~/testing/decorators/ObjectMetadataItemsDecorator';

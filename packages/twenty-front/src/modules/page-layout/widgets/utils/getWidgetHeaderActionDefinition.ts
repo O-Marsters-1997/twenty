@@ -1,14 +1,14 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { ComponentType } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { WidgetActionCalendarEventCreate } from '@/page-layout/widgets/calendar/components/WidgetActionCalendarEventCreate';
 import { WidgetActionChatThreadCreate } from '@/page-layout/widgets/chat-threads/components/WidgetActionChatThreadCreate';
 import { WidgetFieldActions } from '@/page-layout/widgets/components/WidgetFieldActions';
-import { WidgetActionCalendarEventCreate } from '@/page-layout/widgets/calendar/components/WidgetActionCalendarEventCreate';
 import { WidgetActionEmailCompose } from '@/page-layout/widgets/emails/components/WidgetActionEmailCompose';
 import { WidgetActionFileAttach } from '@/page-layout/widgets/files/components/WidgetActionFileAttach';
 import { WidgetActionNoteCreate } from '@/page-layout/widgets/notes/components/WidgetActionNoteCreate';
 import { WidgetActionTaskCreate } from '@/page-layout/widgets/tasks/components/WidgetActionTaskCreate';
 import { WidgetActionTimeline } from '@/page-layout/widgets/timeline/components/WidgetActionTimeline';
-import { type ComponentType } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import { WidgetType } from '~/generated-metadata/graphql';
 
 type WidgetHeaderActionComponentProps = {

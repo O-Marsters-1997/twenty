@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type Toaster } from '../src/components/feedback/Toaster/Toaster';
+import type { Toaster } from '../src/components/feedback/Toaster/Toaster';
 
 export const TOASTER_PROP_DESCRIPTIONS = {
   container:

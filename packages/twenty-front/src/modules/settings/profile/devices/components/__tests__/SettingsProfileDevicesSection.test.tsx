@@ -1,11 +1,10 @@
-import { AppToaster } from '@/ui/feedback/toast/components/AppToaster';
-import { ThemeProvider } from 'twenty-ui/theme';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
-
+import { ThemeProvider } from 'twenty-ui/theme';
 import { SettingsProfileDevicesSection } from '@/settings/profile/devices/components/SettingsProfileDevicesSection';
+import { AppToaster } from '@/ui/feedback/toast/components/AppToaster';
 import { CurrentUserSessionsDocument } from '~/generated-metadata/graphql';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 

@@ -1,10 +1,9 @@
 import { useEffect } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { useColumnDefinitionsFromObjectMetadata } from '@/object-metadata/hooks/useColumnDefinitionsFromObjectMetadata';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { useObjectNameSingularFromPlural } from '@/object-metadata/hooks/useObjectNameSingularFromPlural';
 import { useInitViewBar } from '@/views/hooks/useInitViewBar';
-import { isDefined } from 'twenty-shared/utils';
 
 type RecordIndexViewBarEffectProps = {
   objectNamePlural: string;

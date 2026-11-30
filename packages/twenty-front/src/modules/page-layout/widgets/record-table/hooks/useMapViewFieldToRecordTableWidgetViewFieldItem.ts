@@ -1,7 +1,7 @@
-import { useGetFieldMetadataItemByIdOrThrow } from '@/object-metadata/hooks/useGetFieldMetadataItemById';
-import { type RecordTableWidgetViewFieldItem } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewFieldItem';
-import { type ViewField } from '@/views/types/ViewField';
 import { useCallback } from 'react';
+import { useGetFieldMetadataItemByIdOrThrow } from '@/object-metadata/hooks/useGetFieldMetadataItemById';
+import type { RecordTableWidgetViewFieldItem } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewFieldItem';
+import type { ViewField } from '@/views/types/ViewField';
 
 export const useMapViewFieldToRecordTableWidgetViewFieldItem = () => {
   const { getFieldMetadataItemByIdOrThrow } =

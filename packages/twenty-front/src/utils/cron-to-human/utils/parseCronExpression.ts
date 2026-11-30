@@ -1,6 +1,6 @@
-import { type CronExpressionParts } from '~/utils/cron-to-human/types/CronExpressionParts';
 import { CronExpressionParser } from 'cron-parser';
 import { isDefined } from 'twenty-shared/utils';
+import type { CronExpressionParts } from '~/utils/cron-to-human/types/CronExpressionParts';
 import { normalizeWhitespace } from './normalizeWhitespace';
 
 export const parseCronExpression = (

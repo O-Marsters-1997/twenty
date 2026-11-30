@@ -1,26 +1,25 @@
-import { CalendarMonthCard } from '@/activities/calendar/components/CalendarMonthCard';
-import { CalendarContext } from '@/activities/calendar/contexts/CalendarContext';
-import { useCalendarEvents } from '@/activities/calendar/hooks/useCalendarEvents';
-import { CustomResolverFetchMoreLoader } from '@/activities/components/CustomResolverFetchMoreLoader';
-import { SkeletonLoader } from '@/activities/components/SkeletonLoader';
-import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
-import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
-import { StyledWidgetScrollContainer } from '@/ui/layout/components/WidgetContentContainer';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { format, getYear } from 'date-fns';
 import { Section } from 'twenty-ui/components/layout';
-
 import { Heading } from 'twenty-ui/primitives/typography';
-import { type TimelineCalendarEvent } from '~/generated/graphql';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
-import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { CalendarMonthCard } from '@/activities/calendar/components/CalendarMonthCard';
+import { CalendarContext } from '@/activities/calendar/contexts/CalendarContext';
+import { useCalendarEvents } from '@/activities/calendar/hooks/useCalendarEvents';
+import { CustomResolverFetchMoreLoader } from '@/activities/components/CustomResolverFetchMoreLoader';
+import { SkeletonLoader } from '@/activities/components/SkeletonLoader';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
+import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
+import { StyledWidgetScrollContainer } from '@/ui/layout/components/WidgetContentContainer';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import type { TimelineCalendarEvent } from '~/generated/graphql';
 
 const styles = stylex.create({
   container: {

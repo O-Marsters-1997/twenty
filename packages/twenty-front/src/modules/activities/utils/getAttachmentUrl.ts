@@ -1,4 +1,4 @@
-import { type AttachmentWithFile } from '@/activities/files/utils/filterAttachmentsWithFile';
+import type { AttachmentWithFile } from '@/activities/files/utils/filterAttachmentsWithFile';
 
 export const getAttachmentUrl = ({
   attachment,

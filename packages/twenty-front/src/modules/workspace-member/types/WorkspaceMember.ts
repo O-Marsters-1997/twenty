@@ -1,10 +1,10 @@
-import { type ColorScheme } from '@/ui/theme/types/ColorScheme';
-import { type UiScale } from '@/ui/theme/types/UiScale';
-import { type OpenRecordIn } from 'twenty-shared/types';
-import {
-  type WorkspaceMemberDateFormatEnum,
-  type WorkspaceMemberNumberFormatEnum,
-  type WorkspaceMemberTimeFormatEnum,
+import type { OpenRecordIn } from 'twenty-shared/types';
+import type { ColorScheme } from '@/ui/theme/types/ColorScheme';
+import type { UiScale } from '@/ui/theme/types/UiScale';
+import type {
+  WorkspaceMemberDateFormatEnum,
+  WorkspaceMemberNumberFormatEnum,
+  WorkspaceMemberTimeFormatEnum,
 } from '~/generated-metadata/graphql';
 
 export type WorkspaceMember = {

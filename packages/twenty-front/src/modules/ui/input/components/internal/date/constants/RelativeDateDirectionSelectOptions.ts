@@ -1,4 +1,4 @@
-import { type RelativeDateFilterDirection } from 'twenty-shared/utils';
+import type { RelativeDateFilterDirection } from 'twenty-shared/utils';
 
 type RelativeDateDirectionOption = {
   value: RelativeDateFilterDirection;

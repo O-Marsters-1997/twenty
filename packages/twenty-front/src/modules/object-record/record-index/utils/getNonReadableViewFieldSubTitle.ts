@@ -1,6 +1,6 @@
-import { type NonReadableViewFieldInfo } from '@/object-record/record-index/hooks/useHasCurrentViewNonReadableFields';
 import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
+import type { NonReadableViewFieldInfo } from '@/object-record/record-index/hooks/useHasCurrentViewNonReadableFields';
 
 export const getNonReadableViewFieldSubTitle = (
   nonReadableViewFieldInfo: NonReadableViewFieldInfo,

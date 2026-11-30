@@ -2,7 +2,7 @@ import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { act, fireEvent, render } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { SidePanelForDesktop } from '@/side-panel/components/SidePanelForDesktop';
 import { isSidePanelClosingState } from '@/side-panel/states/isSidePanelClosingState';

@@ -1,7 +1,6 @@
-import { useId, useState } from 'react';
-
 import { Card } from '@ui/primitives/surfaces/Card/Card';
 import { Text } from '@ui/primitives/typography/Text/Text';
+import { useId, useState } from 'react';
 
 import { ResizeHandle } from '../ResizeHandle';
 

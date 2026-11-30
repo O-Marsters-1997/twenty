@@ -1,11 +1,8 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { getLabelIdentifierFieldMetadataItem } from '@/object-metadata/utils/getLabelIdentifierFieldMetadataItem';
-import {
-  type OrderBy,
-  type RecordGqlOperationOrderBy,
-} from 'twenty-shared/types';
+import type { OrderBy, RecordGqlOperationOrderBy } from 'twenty-shared/types';
 import { getOrderByForRelationField as computeRelationOrderBy } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { getLabelIdentifierFieldMetadataItem } from '@/object-metadata/utils/getLabelIdentifierFieldMetadataItem';
 
 export const getOrderByForRelationField = ({
   field,

@@ -3,11 +3,11 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { isDefined, isSafeInternalPath } from 'twenty-shared/utils';
 
 import { useWorkspaceRouteObjects } from '@/app/routing/components/WorkspaceRouteObjectsProvider';
+import { isWorkspaceLocationAvailableOnSurface } from '@/app/routing/utils/isWorkspaceLocationAvailableOnSurface';
 import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 import { SIDE_PANEL_PATH_SEARCH_PARAM } from '@/side-panel/routing/constants/SidePanelPathSearchParam';
 import { useCurrentSidePanelRoutedPath } from '@/side-panel/routing/hooks/useCurrentSidePanelRoutedPath';
 import { useOpenRoutedPageInSidePanel } from '@/side-panel/routing/hooks/useOpenRoutedPageInSidePanel';
-import { isWorkspaceLocationAvailableOnSurface } from '@/app/routing/utils/isWorkspaceLocationAvailableOnSurface';
 
 export const SidePanelPathUrlSyncEffect = () => {
   const location = useLocation();
@@ -23,7 +23,6 @@ export const SidePanelPathUrlSyncEffect = () => {
 
   const pathInUrl = searchParams.get(SIDE_PANEL_PATH_SEARCH_PARAM);
   // This is an effect-to-effect loop guard, not user-visible application state.
-  // oxlint-disable-next-line twenty/no-state-useref
   const previousSyncStateRef = useRef<{
     pathInUrl: string | null;
     routedPath: string | null;

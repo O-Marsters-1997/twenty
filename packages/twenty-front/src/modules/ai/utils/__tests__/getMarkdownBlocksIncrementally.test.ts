@@ -1,7 +1,7 @@
 import { marked } from 'marked';
 
 import { EMPTY_MARKDOWN_BLOCK_SPLIT_CACHE } from '@/ai/constants/EmptyMarkdownBlockSplitCache';
-import { type MarkdownBlockSplitCache } from '@/ai/types/MarkdownBlockSplitCache';
+import type { MarkdownBlockSplitCache } from '@/ai/types/MarkdownBlockSplitCache';
 import { getMarkdownBlocksIncrementally } from '@/ai/utils/getMarkdownBlocksIncrementally';
 
 const lexerBlocks = (text: string): string[] =>

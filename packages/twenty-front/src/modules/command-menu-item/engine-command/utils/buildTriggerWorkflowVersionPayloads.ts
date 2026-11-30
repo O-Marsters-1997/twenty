@@ -1,8 +1,8 @@
-import { isBulkRecordsManualTrigger } from '@/command-menu-item/record/utils/isBulkRecordsManualTrigger';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type WorkflowTrigger } from '@/workflow/types/Workflow';
 import { isDefined } from 'twenty-shared/utils';
+import { isBulkRecordsManualTrigger } from '@/command-menu-item/record/utils/isBulkRecordsManualTrigger';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { WorkflowTrigger } from '@/workflow/types/Workflow';
 import {
   type CommandMenuItemAvailabilityType,
   CommandMenuItemAvailabilityType as CommandMenuItemAvailabilityTypeEnum,

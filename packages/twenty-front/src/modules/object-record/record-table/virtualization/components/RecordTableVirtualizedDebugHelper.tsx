@@ -1,3 +1,4 @@
+import { createPortal } from 'react-dom';
 import {
   SCROLL_SPEED_THRESHOLD_IN_ROWS_PER_SECOND_TO_ACTIVATE_LOW_DETAILS,
   SCROLL_SPEED_THRESHOLD_IN_ROWS_PER_SECOND_TO_DEACTIVATE_LOW_DETAILS,
@@ -5,7 +6,6 @@ import {
 import { TABLE_VIRTUALIZATION_DEBUG_ACTIVATED } from '@/object-record/record-table/virtualization/constants/TableVirtualizationDebugActivated';
 import { lowDetailsActivatedComponentState } from '@/object-record/record-table/virtualization/states/lowDetailsActivatedComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { createPortal } from 'react-dom';
 
 export const RecordTableVirtualizedDebugHelper = () => {
   const lowDetailsActivated = useAtomComponentStateValue(

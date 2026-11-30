@@ -1,14 +1,14 @@
 import * as stylex from '@stylexjs/stylex';
+import { useStore } from 'jotai';
+import { useRef, useState } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
 import { CommandMenuItem } from '@/command-menu/components/CommandMenuItem';
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
 import { TextInput } from '@/ui/input/components/TextInput';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
 import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
 import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
 import { currentFocusIdSelector } from '@/ui/utilities/focus/states/currentFocusIdSelector';
 import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
-import { useStore } from 'jotai';
-import { useRef, useState } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
 
 type CommandMenuItemTextInputProps = {
   id: string;

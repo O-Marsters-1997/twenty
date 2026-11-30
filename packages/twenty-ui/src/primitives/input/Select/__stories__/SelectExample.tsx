@@ -1,5 +1,5 @@
 import { Select } from '../Select';
-import { type SelectExampleProps } from './SelectExampleProps';
+import type { SelectExampleProps } from './SelectExampleProps';
 import { SELECT_ITEMS } from './selectItems';
 
 export const SelectExample = ({

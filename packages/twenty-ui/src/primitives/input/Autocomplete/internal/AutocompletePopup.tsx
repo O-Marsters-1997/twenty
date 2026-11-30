@@ -3,7 +3,7 @@ import { isFunction } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import {
@@ -16,7 +16,7 @@ import {
   spacing,
 } from '../../../../theme/tokens.stylex';
 import { autocompleteArrowMarker } from '../Autocomplete.stylex';
-import { type AutocompletePopupProps } from '../types/AutocompletePopupProps';
+import type { AutocompletePopupProps } from '../types/AutocompletePopupProps';
 
 export const AutocompletePopup = ({
   width,

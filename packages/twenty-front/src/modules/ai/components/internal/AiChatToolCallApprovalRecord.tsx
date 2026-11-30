@@ -1,11 +1,10 @@
 import { useLingui } from '@lingui/react/macro';
-import { isDefined } from 'twenty-shared/utils';
-
-import { RecordChip } from '@/object-record/components/RecordChip';
-import { AiChatToolCallApprovalRecordStoreEffect } from '@/ai/components/internal/AiChatToolCallApprovalRecordStoreEffect';
-import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { AiChatToolCallApprovalRecordStoreEffect } from '@/ai/components/internal/AiChatToolCallApprovalRecordStoreEffect';
+import { RecordChip } from '@/object-record/components/RecordChip';
+import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
 
 const styles = stylex.create({
   recordRow: {

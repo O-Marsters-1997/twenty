@@ -2,10 +2,10 @@ import {
   IconBrandGemini,
   IconBrandMistral,
   IconBrandXai,
+  type IconComponent,
   IconModelClaude,
   IconProviderOpenai,
   IconRobot,
-  type IconComponent,
 } from 'twenty-ui/icon';
 
 import { ModelFamily } from '~/generated-metadata/graphql';

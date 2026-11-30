@@ -1,18 +1,10 @@
-import { type MessageFolder } from '@/accounts/types/MessageFolder';
-import { SettingsAccountsMessageFolderIcon } from '@/settings/accounts/components/message-folders/SettingsAccountsMessageFolderIcon';
-import { SettingsMessageFoldersBreadcrumb } from '@/settings/accounts/components/message-folders/SettingsMessageFoldersBreadcrumb';
-import { type MessageFolderTreeNode } from '@/settings/accounts/components/message-folders/utils/computeMessageFolderTree';
-import { countNestedFolders } from '@/settings/accounts/components/message-folders/utils/countNestedFolders';
-import { formatFolderName } from '@/settings/accounts/components/message-folders/utils/formatFolderName';
-import { isFolderTreePartiallySelected } from '@/settings/accounts/components/message-folders/utils/isFolderTreePartiallySelected';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { MessageFolderPendingSyncAction } from 'twenty-shared/types';
+import { IconChevronDown, IconChevronUp } from 'twenty-ui/icon';
 import { Status } from 'twenty-ui/primitives/data-display';
 import { Checkbox } from 'twenty-ui/primitives/input';
-import { IconChevronDown, IconChevronUp } from 'twenty-ui/icon';
-
-import * as stylex from '@stylexjs/stylex';
 import {
   animationDuration,
   backgroundTransparent,
@@ -21,6 +13,13 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { MessageFolder } from '@/accounts/types/MessageFolder';
+import { SettingsAccountsMessageFolderIcon } from '@/settings/accounts/components/message-folders/SettingsAccountsMessageFolderIcon';
+import { SettingsMessageFoldersBreadcrumb } from '@/settings/accounts/components/message-folders/SettingsMessageFoldersBreadcrumb';
+import type { MessageFolderTreeNode } from '@/settings/accounts/components/message-folders/utils/computeMessageFolderTree';
+import { countNestedFolders } from '@/settings/accounts/components/message-folders/utils/countNestedFolders';
+import { formatFolderName } from '@/settings/accounts/components/message-folders/utils/formatFolderName';
+import { isFolderTreePartiallySelected } from '@/settings/accounts/components/message-folders/utils/isFolderTreePartiallySelected';
 
 type SettingsMessageFoldersTreeItemProps = {
   depth?: number;

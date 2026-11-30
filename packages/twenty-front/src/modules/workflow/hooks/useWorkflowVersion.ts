@@ -1,11 +1,11 @@
-import { useMemo } from 'react';
 import { useQuery } from '@apollo/client/react';
-import {
-  GetCoreWorkflowVersionDocument,
-  GetCoreWorkflowDocument,
-} from '~/generated/graphql';
-import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
+import { useMemo } from 'react';
 import { buildWorkflowVersionFromCore } from '@/object-core/workflows/utils/buildWorkflowVersionFromCore';
+import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
+import {
+  GetCoreWorkflowDocument,
+  GetCoreWorkflowVersionDocument,
+} from '~/generated/graphql';
 
 export const useWorkflowVersion = (workflowVersionId?: string) => {
   const client = useApolloCoreClient();

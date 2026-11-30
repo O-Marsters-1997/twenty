@@ -1,4 +1,4 @@
-import { type View } from '@/views/types/View';
+import type { View } from '@/views/types/View';
 
 export const computeRecordTableWidgetViewLoadContentSignature = (
   view: View,

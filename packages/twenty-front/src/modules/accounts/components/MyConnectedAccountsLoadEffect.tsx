@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { myConnectedAccountsState } from '@/accounts/states/myConnectedAccountsState';
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 import { useIsLogged } from '@/auth/hooks/useIsLogged';
 import { useIsOnAuthOrOnboardingPage } from '@/auth/hooks/useIsOnAuthOrOnboardingPage';
 import { GET_MY_CONNECTED_ACCOUNTS } from '@/settings/accounts/graphql/queries/getMyConnectedAccounts';

@@ -1,7 +1,7 @@
 import { createAtomComponentState } from '@/ui/utilities/state/jotai/utils/createAtomComponentState';
-import {
-  type WorkflowAction,
-  type WorkflowTrigger,
+import type {
+  WorkflowAction,
+  WorkflowTrigger,
 } from '@/workflow/types/Workflow';
 import { WorkflowVisualizerComponentInstanceContext } from '@/workflow/workflow-diagram/states/contexts/WorkflowVisualizerComponentInstanceContext';
 

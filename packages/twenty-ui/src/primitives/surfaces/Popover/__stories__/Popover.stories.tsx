@@ -1,7 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type CSSProperties, useState } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconX } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import {
@@ -11,12 +8,14 @@ import {
   ComponentDecorator,
 } from '@ui/testing';
 import { ThemeProvider } from '@ui/theme/ThemeProvider';
+import { type CSSProperties, useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { Popover } from '../Popover';
-import { type PopoverPortalProps } from '../types/PopoverPortalProps';
-import { type PopoverPositionerProps } from '../types/PopoverPositionerProps';
-import { type PopoverRootProps } from '../types/PopoverRootProps';
-import { type PopoverSide } from '../types/PopoverSide';
+import type { PopoverPortalProps } from '../types/PopoverPortalProps';
+import type { PopoverPositionerProps } from '../types/PopoverPositionerProps';
+import type { PopoverRootProps } from '../types/PopoverRootProps';
+import type { PopoverSide } from '../types/PopoverSide';
 
 type PopoverStoryProps = PopoverRootProps &
   Pick<PopoverPositionerProps, 'side' | 'align'> &

@@ -1,6 +1,5 @@
-import { CARD_ACTION_CLASS_NAME } from '@/ui/layout/card/styles/CardActionClassName';
 import * as stylex from '@stylexjs/stylex';
-import { type MouseEvent, type PropsWithChildren } from 'react';
+import type { MouseEvent, PropsWithChildren } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { Card } from 'twenty-ui/primitives/surfaces';
 import {
@@ -8,6 +7,7 @@ import {
   borderColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { CARD_ACTION_CLASS_NAME } from '@/ui/layout/card/styles/CardActionClassName';
 
 const styles = stylex.create({
   row: {

@@ -1,7 +1,6 @@
-import { useState } from 'react';
-
 import { Avatar, Tag } from '@ui/primitives/data-display';
 import { ListItem } from '@ui/primitives/navigation/ListItem/ListItem';
+import { useState } from 'react';
 
 type ListItemPickerExampleProps = {
   multiple?: boolean;

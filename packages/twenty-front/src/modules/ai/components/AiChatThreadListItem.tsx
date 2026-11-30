@@ -1,29 +1,28 @@
-import { type MouseEvent, useId } from 'react';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { type MouseEvent, useId } from 'react';
 import { Key } from 'ts-key-enum';
 import { isDefined } from 'twenty-shared/utils';
 import { Checkbox } from 'twenty-ui/primitives/input';
-
-import { AiChatThreadActionsDropdown } from '@/ai/components/AiChatThreadActionsDropdown';
-import { AiChatThreadActivityTime } from '@/ai/components/AiChatThreadActivityTime';
-import { AiChatThreadAvatar } from '@/ai/components/AiChatThreadAvatar';
-import { AiChatThreadSubtitle } from '@/ai/components/AiChatThreadSubtitle';
-import { AiChatThreadTitle } from '@/ai/components/AiChatThreadTitle';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
-import { useAiChatThreadRename } from '@/ai/hooks/useAiChatThreadRename';
-import { getCommandMenuDropdownIdFromCommandMenuId } from '@/command-menu-item/utils/getCommandMenuDropdownIdFromCommandMenuId';
-import { TextInput } from '@/ui/input/components/TextInput';
-import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
-import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import * as stylex from '@stylexjs/stylex';
-import { itemMarker } from './AiChatThreadListItem.stylex';
+import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   accent,
   backgroundTransparent,
   borderColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
+import { AiChatThreadActionsDropdown } from '@/ai/components/AiChatThreadActionsDropdown';
+import { AiChatThreadActivityTime } from '@/ai/components/AiChatThreadActivityTime';
+import { AiChatThreadAvatar } from '@/ai/components/AiChatThreadAvatar';
+import { AiChatThreadSubtitle } from '@/ai/components/AiChatThreadSubtitle';
+import { AiChatThreadTitle } from '@/ai/components/AiChatThreadTitle';
+import { useAiChatThreadRename } from '@/ai/hooks/useAiChatThreadRename';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import { getCommandMenuDropdownIdFromCommandMenuId } from '@/command-menu-item/utils/getCommandMenuDropdownIdFromCommandMenuId';
+import { TextInput } from '@/ui/input/components/TextInput';
+import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
+import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
+import { itemMarker } from './AiChatThreadListItem.stylex';
 
 const styles = stylex.create({
   item: {

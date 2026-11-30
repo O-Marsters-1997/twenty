@@ -1,12 +1,11 @@
 import * as stylex from '@stylexjs/stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
 import { useParams } from 'react-router-dom';
-
+import { isDefined } from 'twenty-shared/utils';
+import { media } from 'twenty-ui/theme/constants.stylex';
 import { CommandMenuComponentInstanceContext } from '@/command-menu/states/contexts/CommandMenuComponentInstanceContext';
 import { PageLayoutRenderer } from '@/page-layout/components/PageLayoutRenderer';
 import { LayoutRenderingProvider } from '@/ui/layout/contexts/LayoutRenderingContext';
 import { PageCardLayout } from '@/ui/layout/page/components/PageCardLayout';
-import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 import { StandalonePageHeader } from '~/pages/page-layout/StandalonePageHeader';
 

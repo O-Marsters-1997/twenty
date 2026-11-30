@@ -1,4 +1,4 @@
-import { type LoaderProps } from '../src/primitives/feedback/Loader/types/LoaderProps';
+import type { LoaderProps } from '../src/primitives/feedback/Loader/types/LoaderProps';
 
 export const LOADER_PROP_DESCRIPTIONS = {
   color:

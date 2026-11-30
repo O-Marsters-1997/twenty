@@ -1,12 +1,12 @@
 import { useLingui } from '@lingui/react/macro';
-import { isDefined } from 'twenty-shared/utils';
 import { useNavigate } from 'react-router-dom';
+import { isDefined } from 'twenty-shared/utils';
 
 import { useWorkspaceRouteObjects } from '@/app/routing/components/WorkspaceRouteObjectsProvider';
 import { isWorkspaceLocationExpandableFromSidePanel } from '@/app/routing/utils/isWorkspaceLocationAvailableOnSurface';
 import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 import { useCurrentSidePanelRoutedPath } from '@/side-panel/routing/hooks/useCurrentSidePanelRoutedPath';
-import { type SidePanelExpandTarget } from '@/side-panel/types/SidePanelExpandTarget';
+import type { SidePanelExpandTarget } from '@/side-panel/types/SidePanelExpandTarget';
 
 // Only for routes whose in-progress state survives moving between surface stores
 export const useExpandRoutedSidePanelPage =

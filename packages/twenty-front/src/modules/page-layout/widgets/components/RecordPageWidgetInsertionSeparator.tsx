@@ -1,15 +1,15 @@
-import { useNavigateToMoreWidgets } from '@/page-layout/hooks/useNavigateToMoreWidgets';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { IconButton } from 'twenty-ui/components/input';
 import { IconPlus } from 'twenty-ui/icon';
 import {
-  spacing,
   backgroundTransparent,
   borderColor,
   borderRadius,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
+import { useNavigateToMoreWidgets } from '@/page-layout/hooks/useNavigateToMoreWidgets';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { separatorMarker } from './RecordPageWidgetInsertionSeparator.stylex';
 
 type RecordPageWidgetInsertionSeparatorProps = {

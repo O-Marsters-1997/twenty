@@ -1,5 +1,5 @@
-import { isConfiguredJunctionRelationField } from '@/object-record/record-field/ui/utils/junction/isConfiguredJunctionRelationField';
 import { FieldMetadataType } from 'twenty-shared/types';
+import { isConfiguredJunctionRelationField } from '@/object-record/record-field/ui/utils/junction/isConfiguredJunctionRelationField';
 
 describe('isConfiguredJunctionRelationField', () => {
   it.each([

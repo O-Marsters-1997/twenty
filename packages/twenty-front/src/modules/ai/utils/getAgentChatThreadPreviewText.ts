@@ -2,10 +2,10 @@ import { t } from '@lingui/core/macro';
 import { isString } from '@sniptt/guards';
 import { isDefined, isNonEmptyString } from 'twenty-shared/utils';
 
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { getAgentChatSenderLabel } from '@/ai/utils/getAgentChatSenderLabel';
 import { getChatReferenceSegments } from '@/ai/utils/getChatReferenceSegments';
-import { type PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
+import type { PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
 import { getPlainTextFromMarkdown } from '~/utils/string/getPlainTextFromMarkdown';
 
 // Members' messages carry who wrote them; agent replies read as plain text,

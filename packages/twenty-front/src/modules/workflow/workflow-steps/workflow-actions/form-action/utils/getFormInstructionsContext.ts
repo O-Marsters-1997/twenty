@@ -1,7 +1,7 @@
-import { type WorkflowRun } from '@/workflow/types/Workflow';
+import { isDefined } from 'twenty-shared/utils';
+import type { WorkflowRun } from '@/workflow/types/Workflow';
 import { getIsDescendantOfIterator } from '@/workflow/workflow-steps/utils/getIsDescendantOfIterator';
 import { getWorkflowRunStepContext } from '@/workflow/workflow-steps/utils/getWorkflowRunStepContext';
-import { isDefined } from 'twenty-shared/utils';
 
 export const getFormInstructionsContext = ({
   stepId,

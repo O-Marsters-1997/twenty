@@ -1,11 +1,11 @@
-import { type FilterableTimelineActivity } from '@/activities/timeline-activities/types/FilterableTimelineActivity';
-import { type TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
-import { getTimelineActivityType } from '@/activities/timeline-activities/utils/getTimelineActivityType';
 import {
   parseTimelineActivityAction,
   type TimelineActivityAction,
 } from 'twenty-shared/timeline';
 import { isDefined } from 'twenty-shared/utils';
+import type { FilterableTimelineActivity } from '@/activities/timeline-activities/types/FilterableTimelineActivity';
+import type { TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
+import { getTimelineActivityType } from '@/activities/timeline-activities/utils/getTimelineActivityType';
 
 export const getTimelineActivityAction = (
   timelineActivity: FilterableTimelineActivity,

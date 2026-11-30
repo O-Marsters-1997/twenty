@@ -1,13 +1,5 @@
-import { useInstalledApplications } from '@/applications/hooks/useInstalledApplications';
-import { SettingsRolesTableHeader } from '@/settings/roles/components/SettingsRolesTableHeader';
-import { SettingsRolesTableRow } from '@/settings/roles/components/SettingsRolesTableRow';
-import { useSettingsAllRoles } from '@/settings/roles/hooks/useSettingsAllRoles';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
-import { Table } from '@/ui/layout/table/components/Table';
-import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { SettingsPath } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
@@ -24,10 +16,18 @@ import {
 } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
 import { themeCssVariables } from 'twenty-ui/theme';
+import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useInstalledApplications } from '@/applications/hooks/useInstalledApplications';
+import { SettingsRolesTableHeader } from '@/settings/roles/components/SettingsRolesTableHeader';
+import { SettingsRolesTableRow } from '@/settings/roles/components/SettingsRolesTableRow';
+import { useSettingsAllRoles } from '@/settings/roles/hooks/useSettingsAllRoles';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
+import { Table } from '@/ui/layout/table/components/Table';
+import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { useNavigateSettings } from '~/hooks/useNavigateSettings';
 import { sortByAscString } from '~/utils/array/sortByAscString';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   createRoleSection: {

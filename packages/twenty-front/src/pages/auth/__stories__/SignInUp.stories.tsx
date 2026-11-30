@@ -1,20 +1,19 @@
-import { getOperationName } from '~/utils/getOperationName';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { HttpResponse, graphql } from 'msw';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { graphql, HttpResponse } from 'msw';
 import { useEffect } from 'react';
 import { fireEvent, within } from 'storybook/test';
+import { AppPath } from 'twenty-shared/types';
 
 import { captchaTokenState } from '@/captcha/states/captchaTokenState';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { GET_CURRENT_USER } from '@/users/graphql/queries/getCurrentUser';
+import { SignInUp } from '~/pages/auth/SignInUp';
 import {
   PageDecorator,
   type PageDecoratorArgs,
 } from '~/testing/decorators/PageDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
-
-import { AppPath } from 'twenty-shared/types';
-import { SignInUp } from '~/pages/auth/SignInUp';
+import { getOperationName } from '~/utils/getOperationName';
 
 const CaptchaTokenSetterEffect = () => {
   const setCaptchaToken = useSetAtomState(captchaTokenState);

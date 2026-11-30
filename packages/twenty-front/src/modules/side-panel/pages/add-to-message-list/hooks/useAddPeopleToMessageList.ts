@@ -1,12 +1,12 @@
-import { useTrackedQueueJob } from '@/queue-job/hooks/useTrackedQueueJob';
-import { type TrackedJobStatus } from '@/queue-job/types/TrackedJobStatus';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { useCallback } from 'react';
-import { type RecordGqlOperationFilter } from 'twenty-shared/types';
+import type { RecordGqlOperationFilter } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components';
+import { useTrackedQueueJob } from '@/queue-job/hooks/useTrackedQueueJob';
+import type { TrackedJobStatus } from '@/queue-job/types/TrackedJobStatus';
 import {
   JobState,
   TriggerAddPeopleToMessageListJobDocument,

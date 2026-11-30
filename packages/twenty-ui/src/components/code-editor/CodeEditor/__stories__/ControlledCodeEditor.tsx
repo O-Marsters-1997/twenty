@@ -1,10 +1,9 @@
-import { useState } from 'react';
-
 import { Button } from '@ui/primitives/input/Button/Button';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useState } from 'react';
 
 import { CodeEditor } from '../CodeEditor';
-import { type CodeEditorProps } from '../types/CodeEditorProps';
+import type { CodeEditorProps } from '../types/CodeEditorProps';
 
 export const ControlledCodeEditor = (props: CodeEditorProps) => {
   const [value, setValue] = useState('Initial controlled value');

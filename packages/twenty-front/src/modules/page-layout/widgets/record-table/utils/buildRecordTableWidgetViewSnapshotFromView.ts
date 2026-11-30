@@ -1,10 +1,10 @@
-import { type FlatViewField } from '@/metadata-store/types/FlatViewField';
-import { type FlatViewFilter } from '@/metadata-store/types/FlatViewFilter';
-import { type FlatViewFilterGroup } from '@/metadata-store/types/FlatViewFilterGroup';
-import { type FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
-import { type FlatViewSort } from '@/metadata-store/types/FlatViewSort';
-import { type RecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
-import { type View } from '@/views/types/View';
+import type { FlatViewField } from '@/metadata-store/types/FlatViewField';
+import type { FlatViewFilter } from '@/metadata-store/types/FlatViewFilter';
+import type { FlatViewFilterGroup } from '@/metadata-store/types/FlatViewFilterGroup';
+import type { FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
+import type { FlatViewSort } from '@/metadata-store/types/FlatViewSort';
+import type { RecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
+import type { View } from '@/views/types/View';
 
 export const buildRecordTableWidgetViewSnapshotFromView = (
   view: View,

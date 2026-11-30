@@ -1,9 +1,26 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { AnimatePresence, motion } from 'framer-motion';
+import { useRef } from 'react';
+import { Key } from 'ts-key-enum';
+import { SidePanelPages } from 'twenty-shared/types';
+import { useTheme } from 'twenty-ui/theme';
+import {
+  background,
+  borderColor,
+  fontColor,
+  fontSize,
+  fontWeight,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
 import { SidePanelBackButton } from '@/side-panel/components/SidePanelBackButton';
 import { SidePanelCloseButton } from '@/side-panel/components/SidePanelCloseButton';
+import { SidePanelExpandButton } from '@/side-panel/components/SidePanelExpandButton';
 import { SidePanelPageInfo } from '@/side-panel/components/SidePanelPageInfo';
+import { headerTitlePortalMarker } from '@/side-panel/components/SidePanelTopBar.stylex';
 import { SidePanelTopBarEscapeHotkeyEffect } from '@/side-panel/components/SidePanelTopBarEscapeHotkeyEffect';
 import { SidePanelTopBarInputFocusEffect } from '@/side-panel/components/SidePanelTopBarInputFocusEffect';
-import { SidePanelExpandButton } from '@/side-panel/components/SidePanelExpandButton';
 import { SidePanelTopBarRightCornerIcon } from '@/side-panel/components/SidePanelTopBarRightCornerIcon';
 import { COMMAND_MENU_SIDE_PANEL_PAGES } from '@/side-panel/constants/CommandMenuSidePanelPages';
 import { SIDE_PANEL_FOCUS_ID } from '@/side-panel/constants/SidePanelFocusId';
@@ -17,25 +34,8 @@ import { sidePanelSearchState } from '@/side-panel/states/sidePanelSearchState';
 import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
 import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
 import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
-import { headerTitlePortalMarker } from '@/side-panel/components/SidePanelTopBar.stylex';
-import { useLingui } from '@lingui/react/macro';
-import { AnimatePresence, motion } from 'framer-motion';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useRef } from 'react';
-import { Key } from 'ts-key-enum';
-import { SidePanelPages } from 'twenty-shared/types';
-import { useIsMobile } from 'twenty-ui/utilities';
-import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
-import {
-  background,
-  borderColor,
-  fontColor,
-  fontSize,
-  fontWeight,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   inputContainer: (height: number) => ({

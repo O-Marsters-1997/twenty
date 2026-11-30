@@ -1,5 +1,5 @@
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
-import { type User } from '~/generated-metadata/graphql';
+import type { User } from '~/generated-metadata/graphql';
 
 export type CurrentUser = Pick<
   User,

@@ -1,8 +1,7 @@
 import { useStore } from 'jotai';
-import { v4 } from 'uuid';
-
 import { SidePanelPages } from 'twenty-shared/types';
 import { IconVersions } from 'twenty-ui/icon';
+import { v4 } from 'uuid';
 
 import { useNavigateSidePanel } from '@/side-panel/hooks/useNavigateSidePanel';
 import { sidePanelWorkflowVersionIdComponentState } from '@/side-panel/pages/workflow/states/sidePanelWorkflowVersionIdComponentState';

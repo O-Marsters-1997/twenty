@@ -1,13 +1,12 @@
-import { currentUserState } from '@/auth/states/currentUserState';
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
-import { NO_PREVIOUS_ONBOARDING_STEP_ERROR_CODE } from '@/onboarding/constants/NoPreviousOnboardingStepErrorCode';
-import { onboardingNavigationDirectionState } from '@/onboarding/states/onboardingNavigationDirectionState';
 import { useMutation } from '@apollo/client/react';
-
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components/feedback';
+import { currentUserState } from '@/auth/states/currentUserState';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
+import { NO_PREVIOUS_ONBOARDING_STEP_ERROR_CODE } from '@/onboarding/constants/NoPreviousOnboardingStepErrorCode';
+import { onboardingNavigationDirectionState } from '@/onboarding/states/onboardingNavigationDirectionState';
 
 import { GoBackToPreviousOnboardingStepDocument } from '~/generated-metadata/graphql';
 import { isGraphqlErrorOfType } from '~/utils/is-graphql-error-of-type.util';

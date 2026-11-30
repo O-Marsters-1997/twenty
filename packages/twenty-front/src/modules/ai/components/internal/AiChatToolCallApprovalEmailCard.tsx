@@ -1,8 +1,9 @@
 import { useLingui } from '@lingui/react/macro';
 import { isString } from '@sniptt/guards';
-import { type JSONContent } from '@tiptap/core';
+import * as stylex from '@stylexjs/stylex';
+import type { JSONContent } from '@tiptap/core';
 import { useState } from 'react';
-import { type ProposedToolCall } from 'twenty-shared/ai';
+import type { ProposedToolCall } from 'twenty-shared/ai';
 import {
   isPlainObject,
   parseCanonicalTipTapJsonDocument,
@@ -10,16 +11,6 @@ import {
 import { LightButton } from 'twenty-ui/components/input';
 import { IconDeviceFloppy, IconSend, IconTrash } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-
-import { parseEmailRecipients } from '@/activities/emails/recipients/utils/parseEmailRecipients';
-import { serializeEmailRecipients } from '@/activities/emails/recipients/utils/serializeEmailRecipients';
-import { INLINE_EMAIL_BODY_EDITOR_PROFILE } from '@/activities/emails/editor/constants/InlineEmailBodyEditorProfile';
-import { FormAdvancedTextFieldInput } from '@/advanced-text-editor/components/FormAdvancedTextFieldInput';
-import { serializeJsonContentAsAdvancedTextEditorDocument } from '@/advanced-text-editor/utils/serializeJsonContentAsAdvancedTextEditorDocument';
-import { AiChatEmailRecipientsRow } from '@/ai/components/internal/AiChatEmailRecipientsRow';
-import { AiChatToolCallApprovalCardLayout } from '@/ai/components/internal/AiChatToolCallApprovalCardLayout';
-import { useAnswerToolCallApproval } from '@/ai/hooks/useAnswerToolCallApproval';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderColor,
   fontColor,
@@ -27,6 +18,14 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { INLINE_EMAIL_BODY_EDITOR_PROFILE } from '@/activities/emails/editor/constants/InlineEmailBodyEditorProfile';
+import { parseEmailRecipients } from '@/activities/emails/recipients/utils/parseEmailRecipients';
+import { serializeEmailRecipients } from '@/activities/emails/recipients/utils/serializeEmailRecipients';
+import { FormAdvancedTextFieldInput } from '@/advanced-text-editor/components/FormAdvancedTextFieldInput';
+import { serializeJsonContentAsAdvancedTextEditorDocument } from '@/advanced-text-editor/utils/serializeJsonContentAsAdvancedTextEditorDocument';
+import { AiChatEmailRecipientsRow } from '@/ai/components/internal/AiChatEmailRecipientsRow';
+import { AiChatToolCallApprovalCardLayout } from '@/ai/components/internal/AiChatToolCallApprovalCardLayout';
+import { useAnswerToolCallApproval } from '@/ai/hooks/useAnswerToolCallApproval';
 
 const EMAIL_TOOL_NAMES = {
   send: 'send_email',

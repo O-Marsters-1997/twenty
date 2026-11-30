@@ -1,5 +1,5 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { capitalize } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 export const getCombinedFindManyRecordsQueryFilteringPart = (
   objectMetadataItem: EnrichedObjectMetadataItem,

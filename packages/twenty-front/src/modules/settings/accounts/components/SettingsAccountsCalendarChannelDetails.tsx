@@ -1,15 +1,15 @@
-import { type CalendarChannel } from '@/accounts/types/CalendarChannel';
-import { UPDATE_CALENDAR_CHANNEL } from '@/settings/accounts/graphql/mutations/updateCalendarChannel';
 import { useMutation } from '@apollo/client/react';
-import { SettingsAccountsEventVisibilitySettingsCard } from '@/settings/accounts/components/SettingsAccountsCalendarVisibilitySettingsCard';
-import { SettingsOptionCardContentSwitch } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSwitch';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { Section } from 'twenty-ui/components/layout';
 import { IconUserPlus } from 'twenty-ui/icon';
 import { Card } from 'twenty-ui/primitives/surfaces';
-import { type CalendarChannelVisibility } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { CalendarChannel } from '@/accounts/types/CalendarChannel';
+import { SettingsAccountsEventVisibilitySettingsCard } from '@/settings/accounts/components/SettingsAccountsCalendarVisibilitySettingsCard';
+import { UPDATE_CALENDAR_CHANNEL } from '@/settings/accounts/graphql/mutations/updateCalendarChannel';
+import { SettingsOptionCardContentSwitch } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSwitch';
+import type { CalendarChannelVisibility } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   detailsContainer: {

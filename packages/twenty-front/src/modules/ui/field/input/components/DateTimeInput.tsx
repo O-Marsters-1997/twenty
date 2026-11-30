@@ -1,12 +1,11 @@
+import { useStore } from 'jotai';
 import { useCallback, useRef, useState } from 'react';
-
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
+import type { Temporal } from 'temporal-polyfill';
+import type { Nullable } from 'twenty-shared/types';
 import { DateTimePicker } from '@/ui/input/components/internal/date/components/DateTimePicker';
 import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
 import { currentFocusIdSelector } from '@/ui/utilities/focus/states/currentFocusIdSelector';
-import { useStore } from 'jotai';
-import { type Temporal } from 'temporal-polyfill';
-import { type Nullable } from 'twenty-shared/types';
 
 type DateTimeInputProps = {
   instanceId: string;

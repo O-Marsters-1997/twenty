@@ -1,5 +1,5 @@
 import { isDefined } from '@/utils';
-import { type BaseOutputSchemaV2 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
+import type { BaseOutputSchemaV2 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
 
 const buildPath = (parentPath: string, key: string): string =>
   parentPath ? `${parentPath}.${key}` : key;

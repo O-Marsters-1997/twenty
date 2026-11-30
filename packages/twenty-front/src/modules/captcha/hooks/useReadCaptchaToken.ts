@@ -1,7 +1,7 @@
-import { captchaTokenState } from '@/captcha/states/captchaTokenState';
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-import { useStore } from 'jotai';
+import { captchaTokenState } from '@/captcha/states/captchaTokenState';
 
 export const useReadCaptchaToken = () => {
   const store = useStore();

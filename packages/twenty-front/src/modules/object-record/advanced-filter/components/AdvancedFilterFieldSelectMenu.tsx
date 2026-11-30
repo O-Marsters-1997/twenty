@@ -1,4 +1,9 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { useLingui } from '@lingui/react/macro';
+import { Fragment, useContext } from 'react';
+import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
+import { Dropdown, useDropdownPage } from 'twenty-ui/components/navigation';
+import { useIcons } from 'twenty-ui/icon';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { useAdvancedFilterFieldSelectDropdown } from '@/object-record/advanced-filter/hooks/useAdvancedFilterFieldSelectDropdown';
 import { useApplyAdvancedFilterSourceField } from '@/object-record/advanced-filter/hooks/useApplyAdvancedFilterSourceField';
 import { usePushFocusForLeafFieldValuePicker } from '@/object-record/advanced-filter/hooks/usePushFocusForLeafFieldValuePicker';
@@ -8,11 +13,6 @@ import { visibleRecordFieldsComponentSelector } from '@/object-record/record-fie
 import { useFilterableFieldMetadataItems } from '@/object-record/record-filter/hooks/useFilterableFieldMetadataItems';
 import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 import { useAtomComponentSelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorValue';
-import { useLingui } from '@lingui/react/macro';
-import { Fragment, useContext } from 'react';
-import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
-import { Dropdown, useDropdownPage } from 'twenty-ui/components/navigation';
-import { useIcons } from 'twenty-ui/icon';
 
 type AdvancedFilterFieldSelectMenuProps = {
   recordFilterId: string;

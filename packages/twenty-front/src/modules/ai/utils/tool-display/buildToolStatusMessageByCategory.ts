@@ -3,7 +3,7 @@ import { ToolCategory } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 
 import { ACTION_TOOL_STATUS_LABELS } from '@/ai/constants/ActionToolStatusLabels';
-import { type ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
+import type { ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
 import { buildCrudToolStatusMessage } from '@/ai/utils/tool-display/buildCrudToolStatusMessage';
 import { buildGenericToolStatusMessage } from '@/ai/utils/tool-display/buildGenericToolStatusMessage';
 import { pickStatusLabel } from '@/ai/utils/tool-display/pickStatusLabel';

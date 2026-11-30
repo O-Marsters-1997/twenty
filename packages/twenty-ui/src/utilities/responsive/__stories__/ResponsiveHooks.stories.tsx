@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input';
 import { Text } from '@ui/primitives/typography';
 import { ComponentDecorator, overrideMediaQueryMatches } from '@ui/testing';
+import { useState } from 'react';
+import { expect, userEvent, within } from 'storybook/test';
 import { MOBILE_MEDIA_QUERY } from '../constants/MobileMediaQuery';
 import { TOUCH_DEVICE_MEDIA_QUERY } from '../constants/TouchDeviceMediaQuery';
 import { useIsMobile } from '../hooks/useIsMobile';

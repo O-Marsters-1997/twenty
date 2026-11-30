@@ -1,4 +1,4 @@
-import { type TextareaProps } from '../src/primitives/input/Textarea/types/TextareaProps';
+import type { TextareaProps } from '../src/primitives/input/Textarea/types/TextareaProps';
 
 export const TEXTAREA_PROP_DESCRIPTIONS = {
   ref: 'Ref to the native textarea element.',

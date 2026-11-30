@@ -1,10 +1,10 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import {
-  spacing,
   fontColor,
   fontSize,
   fontWeight,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

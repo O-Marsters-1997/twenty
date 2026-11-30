@@ -1,5 +1,5 @@
-import { type CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
-import { type CoreAgentRunListItem } from '@/object-core/agents/types/CoreAgentRunListItem';
+import type { CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
+import type { CoreAgentRunListItem } from '@/object-core/agents/types/CoreAgentRunListItem';
 
 // Runs sharing a conversation fold under it, placed at its latest run; a
 // conversation with a single run stays a plain row

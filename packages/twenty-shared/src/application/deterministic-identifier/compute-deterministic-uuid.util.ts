@@ -1,6 +1,6 @@
 import { v5 } from 'uuid';
 
-import { type DeterministicEntityNamespace } from '@/application/deterministic-identifier/deterministic-entity-namespace.type';
+import type { DeterministicEntityNamespace } from '@/application/deterministic-identifier/deterministic-entity-namespace.type';
 
 export const computeDeterministicUuid = ({
   entityNamespace,

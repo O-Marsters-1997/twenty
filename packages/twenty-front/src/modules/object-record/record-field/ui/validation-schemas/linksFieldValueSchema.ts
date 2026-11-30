@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { type FieldLinksValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldLinksValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const linksFieldValueSchema = z.object({
   primaryLinkLabel: z.string().nullable(),

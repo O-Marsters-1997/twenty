@@ -3,7 +3,7 @@ import { BaseEmail } from 'src/components/BaseEmail';
 import { MainText } from 'src/components/MainText';
 import { Title } from 'src/components/Title';
 import { createI18nInstance } from 'src/utils/i18n.utils';
-import { type APP_LOCALES } from 'twenty-shared/translations';
+import type { APP_LOCALES } from 'twenty-shared/translations';
 
 type TwoFactorAuthenticationResetEmailProps = {
   workspaceDisplayName: string;

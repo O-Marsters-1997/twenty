@@ -1,9 +1,9 @@
-import { type IconComponent } from 'twenty-ui/icon';
-import {
-  type AvatarProps,
-  type AvatarShape,
+import type { Nullable } from 'twenty-shared/types';
+import type { IconComponent } from 'twenty-ui/icon';
+import type {
+  AvatarProps,
+  AvatarShape,
 } from 'twenty-ui/primitives/data-display';
-import { type Nullable } from 'twenty-shared/types';
 
 export type AvatarOrIconProps = Pick<
   AvatarProps,

@@ -1,4 +1,4 @@
-import { type FocusEvent } from 'react';
+import type { FocusEvent } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 export const isFocusMovingWithinSelect = ({

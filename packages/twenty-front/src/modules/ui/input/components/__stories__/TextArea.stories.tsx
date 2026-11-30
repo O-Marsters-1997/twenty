@@ -1,9 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
-
-import { TextArea, type TextAreaProps } from '@/ui/input/components/TextArea';
 import { expect, userEvent, within } from 'storybook/test';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { TextArea, type TextAreaProps } from '@/ui/input/components/TextArea';
 
 type RenderProps = TextAreaProps;
 
@@ -14,7 +13,6 @@ const Render = (args: RenderProps) => {
     setValue(text);
   };
 
-  // oxlint-disable-next-line react/jsx-props-no-spreading
   return <TextArea {...args} value={value} onChange={handleChange} />;
 };
 

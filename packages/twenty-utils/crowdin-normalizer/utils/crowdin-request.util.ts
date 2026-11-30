@@ -1,5 +1,5 @@
 import { CrowdinApiError } from '../errors/crowdin-api.error';
-import { type CrowdinContext } from '../types/crowdin-context.type';
+import type { CrowdinContext } from '../types/crowdin-context.type';
 
 const CROWDIN_BASE_URL = 'https://twenty.api.crowdin.com/api/v2';
 

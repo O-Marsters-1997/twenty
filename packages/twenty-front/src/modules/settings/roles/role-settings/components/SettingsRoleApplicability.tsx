@@ -1,10 +1,9 @@
 import { t } from '@lingui/core/macro';
-
+import * as stylex from '@stylexjs/stylex';
 import { Section } from 'twenty-ui/components/layout';
 import { IconKey, IconLego, IconUsers } from 'twenty-ui/icon';
 import { Checkbox } from 'twenty-ui/primitives/input';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   animationDuration,
   backgroundTransparent,

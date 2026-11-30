@@ -1,12 +1,12 @@
+import { isNumber } from '@sniptt/guards';
 import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 import { TEXT_MARGIN_EXTRAS } from '@/page-layout/widgets/graph/constants/TextMarginExtras';
 import { TEXT_MARGIN_LIMITS } from '@/page-layout/widgets/graph/constants/TextMarginLimits';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { computeLeftAxisTitleWidth } from '@/page-layout/widgets/graph/utils/computeLeftAxisTitleWidth';
 import { estimateLineHeight } from '@/page-layout/widgets/graph/utils/estimateLineHeight';
 import { estimateRotatedHeight } from '@/page-layout/widgets/graph/utils/estimateRotatedHeight';
 import { getMaxLabelLength } from '@/page-layout/widgets/graph/utils/getMaxLabelLength';
-import { isNumber } from '@sniptt/guards';
 
 const clamp = (value: number, min: number, max: number) =>
   Math.min(Math.max(value, min), max);

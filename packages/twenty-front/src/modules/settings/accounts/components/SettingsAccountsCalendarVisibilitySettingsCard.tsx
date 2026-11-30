@@ -1,9 +1,8 @@
+import { msg } from '@lingui/core/macro';
 import * as stylex from '@stylexjs/stylex';
-
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { SettingsAccountsVisibilityIcon } from '@/settings/accounts/components/SettingsAccountsVisibilityIcon';
 import { SettingsRadioSettingsCard } from '@/settings/components/SettingsRadioSettingsCard';
-import { msg } from '@lingui/core/macro';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { CalendarChannelVisibility } from '~/generated-metadata/graphql';
 
 type SettingsAccountsEventVisibilitySettingsCardProps = {

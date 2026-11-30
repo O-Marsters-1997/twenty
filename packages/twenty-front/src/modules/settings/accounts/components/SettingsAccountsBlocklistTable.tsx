@@ -1,12 +1,12 @@
-import { type BlocklistItem } from '@/accounts/types/BlocklistItem';
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { BlocklistItem } from '@/accounts/types/BlocklistItem';
 import { SettingsAccountsBlocklistTableRow } from '@/settings/accounts/components/SettingsAccountsBlocklistTableRow';
 import { Table } from '@/ui/layout/table/components/Table';
 import { TableBody } from '@/ui/layout/table/components/TableBody';
 import { TableHeader } from '@/ui/layout/table/components/TableHeader';
 import { TableRow } from '@/ui/layout/table/components/TableRow';
-import { t } from '@lingui/core/macro';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type SettingsAccountsBlocklistTableProps = {
   blocklist: BlocklistItem[];

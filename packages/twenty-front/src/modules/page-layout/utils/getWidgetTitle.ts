@@ -2,8 +2,8 @@ import { t } from '@lingui/core/macro';
 import { assertUnreachable } from 'twenty-shared/utils';
 import {
   BarChartLayout,
-  WidgetConfigurationType,
   type WidgetConfiguration,
+  WidgetConfigurationType,
 } from '~/generated-metadata/graphql';
 
 export const getWidgetTitle = (

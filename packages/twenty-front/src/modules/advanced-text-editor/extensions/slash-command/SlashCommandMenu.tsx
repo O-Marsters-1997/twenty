@@ -1,8 +1,8 @@
-import { type Editor, type Range } from '@tiptap/core';
+import type { Editor, Range } from '@tiptap/core';
 import { forwardRef, useCallback, useState } from 'react';
 import { MenuItemSuggestion } from 'twenty-ui/components/navigation';
 
-import { type SlashCommandItem } from '@/advanced-text-editor/extensions/slash-command/SlashCommand';
+import type { SlashCommandItem } from '@/advanced-text-editor/extensions/slash-command/SlashCommand';
 import { SuggestionMenu } from '@/ui/suggestion/components/SuggestionMenu';
 
 export type SlashCommandMenuProps = {

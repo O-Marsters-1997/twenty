@@ -1,9 +1,9 @@
 import { useMutation } from '@apollo/client/react';
 
-import {
-  type MessageChannelContactAutoCreationPolicy,
-  type MessageChannelType,
-  type MessageChannelVisibility,
+import type {
+  MessageChannelContactAutoCreationPolicy,
+  MessageChannelType,
+  MessageChannelVisibility,
 } from 'twenty-shared/types';
 import { useToast } from 'twenty-ui/components/feedback';
 

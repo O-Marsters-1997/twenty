@@ -1,8 +1,7 @@
+import { withMockPointerCapture } from '@ui/primitives/layout/ResizeHandle/__stories__/withMockPointerCapture';
 import { expect, fireEvent, userEvent, within } from 'storybook/test';
 
-import { withMockPointerCapture } from '@ui/primitives/layout/ResizeHandle/__stories__/withMockPointerCapture';
-
-import { type ResizeHandleProps } from '../types/ResizeHandleProps';
+import type { ResizeHandleProps } from '../types/ResizeHandleProps';
 
 export const playCancelledResize = async ({
   canvasElement,

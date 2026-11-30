@@ -1,19 +1,18 @@
 import { useLingui } from '@lingui/react/macro';
-import { IconFilter } from 'twenty-ui/icon';
+import * as stylex from '@stylexjs/stylex';
+import { MAX_CORE_WORKFLOW_FILTER_RULES } from 'twenty-shared/constants';
 import { IconButton } from 'twenty-ui/components/input';
-
-import { findCoreWorkflowFilterField } from '@/object-core/workflows/utils/findCoreWorkflowFilterField';
+import { IconFilter } from 'twenty-ui/icon';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useOpenCoreWorkflowFiltersSidePanel } from '@/object-core/workflows/hooks/useOpenCoreWorkflowFiltersSidePanel';
 import { coreWorkflowsFilterSettingsState } from '@/object-core/workflows/states/coreWorkflowsFilterSettingsState';
+import { findCoreWorkflowFilterField } from '@/object-core/workflows/utils/findCoreWorkflowFilterField';
 import { getCoreWorkflowFilterChipLabel } from '@/object-core/workflows/utils/getCoreWorkflowFilterChipLabel';
 import { isUsableCoreWorkflowFilterRule } from '@/object-core/workflows/utils/isUsableCoreWorkflowFilterRule';
-import { MAX_CORE_WORKFLOW_FILTER_RULES } from 'twenty-shared/constants';
 import { removeCoreWorkflowFilterRule } from '@/object-core/workflows/utils/removeCoreWorkflowFilterRule';
 import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { SortOrFilterChip } from '@/views/components/SortOrFilterChip';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

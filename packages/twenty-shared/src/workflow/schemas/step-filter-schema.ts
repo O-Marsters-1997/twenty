@@ -1,5 +1,5 @@
-import { ViewFilterOperandDeprecated } from '@/types';
 import { z } from 'zod';
+import { ViewFilterOperandDeprecated } from '@/types';
 import { ViewFilterOperand } from '../../types/ViewFilterOperand';
 
 export const stepFilterSchema = z.object({

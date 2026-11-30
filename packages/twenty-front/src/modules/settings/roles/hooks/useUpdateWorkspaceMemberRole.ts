@@ -1,9 +1,9 @@
+import { useMutation } from '@apollo/client/react';
 import { settingsDraftRoleFamilyState } from '@/settings/roles/states/settingsDraftRoleFamilyState';
 import { settingsPersistedRoleFamilyState } from '@/settings/roles/states/settingsPersistedRoleFamilyState';
-import { type PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
+import type { PartialWorkspaceMember } from '@/settings/roles/types/RoleWithPartialMembers';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
 import { useSetAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomFamilyState';
-import { useMutation } from '@apollo/client/react';
 import { UpdateWorkspaceMemberRoleDocument } from '~/generated-metadata/graphql';
 
 type AddWorkspaceMemberToRoleAndUpdateStateParams = {

@@ -1,13 +1,13 @@
-import { useLabelIdentifierFieldMetadataItem } from '@/object-metadata/hooks/useLabelIdentifierFieldMetadataItem';
 import {
   CoreObjectNameSingular,
   type RecordGqlFields,
 } from 'twenty-shared/types';
+import { isDefined, pascalCase } from 'twenty-shared/utils';
+import { useLabelIdentifierFieldMetadataItem } from '@/object-metadata/hooks/useLabelIdentifierFieldMetadataItem';
 import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
 import { isFieldValueEmpty } from '@/object-record/record-field/ui/utils/isFieldValueEmpty';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { getFieldPreviewValue } from '@/settings/data-model/fields/preview/utils/getFieldPreviewValue';
-import { isDefined, pascalCase } from 'twenty-shared/utils';
 
 type UsePreviewRecordParams = {
   objectNameSingular: string;
@@ -25,7 +25,7 @@ export const usePreviewRecord = ({
 
   const skip = skipFromProps || !labelIdentifierFieldMetadataItem;
 
-  let recordGqlFields: RecordGqlFields | undefined = undefined;
+  let recordGqlFields: RecordGqlFields | undefined;
   if (objectNameSingular === CoreObjectNameSingular.NoteTarget)
     recordGqlFields = { id: true, note: true };
   if (objectNameSingular === CoreObjectNameSingular.TaskTarget)

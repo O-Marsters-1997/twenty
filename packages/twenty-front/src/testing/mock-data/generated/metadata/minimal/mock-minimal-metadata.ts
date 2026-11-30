@@ -1,4 +1,3 @@
-/* oxlint-disable */
 // @ts-nocheck
 import { type MinimalMetadata } from '@/metadata-store/types/MinimalMetadata';
 

@@ -1,16 +1,15 @@
 import { useLingui } from '@lingui/react/macro';
-
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { useColorScheme } from '@/workspace-member/hooks/useColorScheme';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { Section } from 'twenty-ui/components/layout';
 import { RadioGroup } from 'twenty-ui/primitives/input';
-import { SettingsAppearanceOption } from '~/pages/settings/profile/appearance/components/SettingsAppearanceOption';
-import { type ColorScheme } from '@/ui/theme/types/ColorScheme';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { media } from 'twenty-ui/theme/constants.stylex';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import type { ColorScheme } from '@/ui/theme/types/ColorScheme';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { useColorScheme } from '@/workspace-member/hooks/useColorScheme';
+import { SettingsAppearanceOption } from '~/pages/settings/profile/appearance/components/SettingsAppearanceOption';
 
 const styles = stylex.create({
   choices: {

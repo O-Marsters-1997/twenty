@@ -1,10 +1,10 @@
+import * as stylex from '@stylexjs/stylex';
+import { EditorContent } from '@tiptap/react';
 import { ImageBubbleMenu } from '@/advanced-text-editor/components/ImageBubbleMenu';
 import { LinkBubbleMenu } from '@/advanced-text-editor/components/LinkBubbleMenu';
 import { TextBubbleMenu } from '@/advanced-text-editor/components/TextBubbleMenu';
-import { type AdvancedTextEditorComponentProps } from '@/advanced-text-editor/types/AdvancedTextEditorComponentProps';
+import type { AdvancedTextEditorComponentProps } from '@/advanced-text-editor/types/AdvancedTextEditorComponentProps';
 import { hasEditorExtension } from '@/advanced-text-editor/utils/hasEditorExtension';
-import * as stylex from '@stylexjs/stylex';
-import { EditorContent } from '@tiptap/react';
 import '~/third-party-styles/advanced-text-editor.css';
 
 const styles = stylex.create({

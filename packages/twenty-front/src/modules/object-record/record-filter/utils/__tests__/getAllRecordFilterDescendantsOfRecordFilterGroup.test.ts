@@ -1,9 +1,9 @@
-import { type RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
 import { RecordFilterGroupLogicalOperator } from 'twenty-shared/types';
-import { sortByProperty } from '~/utils/array/sortByProperty';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import { RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
 import { getAllRecordFilterDescendantsOfRecordFilterGroup } from '@/object-record/record-filter/utils/getAllRecordFilterDescendantsOfRecordFilterGroup';
+import type { RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
+import { sortByProperty } from '~/utils/array/sortByProperty';
 
 const MOCK_RECORD_FILTER_FIELDS: RecordFilter = {
   id: 'filter-1',

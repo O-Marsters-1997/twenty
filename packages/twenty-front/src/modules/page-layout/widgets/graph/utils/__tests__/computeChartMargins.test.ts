@@ -1,5 +1,5 @@
 import { TEXT_MARGIN_LIMITS } from '@/page-layout/widgets/graph/constants/TextMarginLimits';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { computeChartMargins } from '@/page-layout/widgets/graph/utils/computeChartMargins';
 
 describe('computeChartMargins', () => {

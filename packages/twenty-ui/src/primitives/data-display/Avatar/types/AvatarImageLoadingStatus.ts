@@ -1,3 +1,3 @@
-import { type AvatarRootState } from './AvatarRootState';
+import type { AvatarRootState } from './AvatarRootState';
 
 export type AvatarImageLoadingStatus = AvatarRootState['imageLoadingStatus'];

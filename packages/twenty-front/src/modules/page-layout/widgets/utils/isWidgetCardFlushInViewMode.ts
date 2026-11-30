@@ -1,4 +1,4 @@
-import { type WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
+import type { WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
 
 type IsWidgetCardFlushInViewModeParams = {
   isEditable: boolean;

@@ -1,9 +1,9 @@
-import { type BroadcastEntityName } from '@/browser-event/types/BroadcastEntityName';
-import { type MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
 import { isDefined } from 'twenty-shared/utils';
+import type { BroadcastEntityName } from '@/browser-event/types/BroadcastEntityName';
+import type { MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
 import {
-  MetadataEventAction,
   type MetadataEvent,
+  MetadataEventAction,
 } from '~/generated-metadata/graphql';
 
 export const turnSseMetadataEventsToMetadataOperationBrowserEvents = <

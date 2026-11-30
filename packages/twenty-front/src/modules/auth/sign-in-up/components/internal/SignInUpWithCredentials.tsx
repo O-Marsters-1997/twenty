@@ -1,16 +1,22 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useMemo, useState } from 'react';
+import { useFormContext } from 'react-hook-form';
+import { isDefined } from 'twenty-shared/utils';
+import { MainButton } from 'twenty-ui/components/input';
+import { Loader } from 'twenty-ui/primitives/feedback';
+import { LastUsedPill } from '@/auth/sign-in-up/components/internal/LastUsedPill';
+import { SignInUpEmailField } from '@/auth/sign-in-up/components/internal/SignInUpEmailField';
+import { SignInUpPasswordField } from '@/auth/sign-in-up/components/internal/SignInUpPasswordField';
+import { StyledSsoButtonContainer } from '@/auth/sign-in-up/components/internal/SignInUpSsoButtonStyles';
 import { useHasMultipleAuthMethods } from '@/auth/sign-in-up/hooks/useHasMultipleAuthMethods';
 import { useSignInUp } from '@/auth/sign-in-up/hooks/useSignInUp';
-import { type Form } from '@/auth/sign-in-up/hooks/useSignInUpForm';
+import type { Form } from '@/auth/sign-in-up/hooks/useSignInUpForm';
 import { lastAuthenticatedMethodState } from '@/auth/states/lastAuthenticatedMethodState';
 import {
   SignInUpStep,
   signInUpStepState,
 } from '@/auth/states/signInUpStepState';
-
-import { LastUsedPill } from '@/auth/sign-in-up/components/internal/LastUsedPill';
-import { SignInUpEmailField } from '@/auth/sign-in-up/components/internal/SignInUpEmailField';
-import { SignInUpPasswordField } from '@/auth/sign-in-up/components/internal/SignInUpPasswordField';
-import { StyledSsoButtonContainer } from '@/auth/sign-in-up/components/internal/SignInUpSsoButtonStyles';
 import { AuthenticatedMethod } from '@/auth/types/AuthenticatedMethod';
 import { SignInUpMode } from '@/auth/types/SignInUpMode';
 import { isRequestingCaptchaTokenState } from '@/captcha/states/isRequestingCaptchaTokenState';
@@ -19,13 +25,6 @@ import { isDDLLockedState } from '@/client-config/states/isDDLLockedState';
 import { InputHint } from '@/ui/input/components/internal/InputHint/InputHint';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useLingui } from '@lingui/react/macro';
-import { useMemo, useState } from 'react';
-import { useFormContext } from 'react-hook-form';
-import { isDefined } from 'twenty-shared/utils';
-import { MainButton } from 'twenty-ui/components/input';
-import { Loader } from 'twenty-ui/primitives/feedback';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   form: {

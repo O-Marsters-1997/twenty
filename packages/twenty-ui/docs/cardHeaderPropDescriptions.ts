@@ -1,4 +1,4 @@
-import { type CardHeaderProps } from '../src/primitives/surfaces/Card/types/CardHeaderProps';
+import type { CardHeaderProps } from '../src/primitives/surfaces/Card/types/CardHeaderProps';
 
 export const CARD_HEADER_PROP_DESCRIPTIONS = {
   children:

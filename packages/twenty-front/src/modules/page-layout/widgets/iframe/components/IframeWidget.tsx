@@ -1,15 +1,15 @@
-import { useIsPageLayoutInEditMode } from '@/page-layout/hooks/useIsPageLayoutInEditMode';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { PageLayoutWidgetNoDataDisplay } from '@/page-layout/widgets/components/PageLayoutWidgetNoDataDisplay';
-import { WidgetSkeletonLoader } from '@/page-layout/widgets/components/WidgetSkeletonLoader';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { getSafeUrl, isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
 import {
-  spacing,
   background,
   borderRadius,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useIsPageLayoutInEditMode } from '@/page-layout/hooks/useIsPageLayoutInEditMode';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { PageLayoutWidgetNoDataDisplay } from '@/page-layout/widgets/components/PageLayoutWidgetNoDataDisplay';
+import { WidgetSkeletonLoader } from '@/page-layout/widgets/components/WidgetSkeletonLoader';
 
 const styles = stylex.create({
   container: {

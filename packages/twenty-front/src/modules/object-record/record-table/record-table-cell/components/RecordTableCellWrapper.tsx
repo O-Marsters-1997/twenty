@@ -1,9 +1,9 @@
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
+import { useMemo } from 'react';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 import { RecordTableCellContext } from '@/object-record/record-table/contexts/RecordTableCellContext';
 import { useRecordTableRowContextOrThrow } from '@/object-record/record-table/contexts/RecordTableRowContext';
 import { RecordTableCellFieldContextWrapper } from '@/object-record/record-table/record-table-cell/components/RecordTableCellFieldContextWrapper';
-import { type TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
-import { useMemo } from 'react';
+import type { TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
 
 export const RecordTableCellWrapper = ({
   children,

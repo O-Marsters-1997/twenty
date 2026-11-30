@@ -1,4 +1,4 @@
-import { type JSX } from 'react';
+import type { JSX } from 'react';
 import { Heading } from 'react-email';
 
 type SubTitleProps = {

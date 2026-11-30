@@ -1,9 +1,9 @@
 import { act, renderHook } from '@testing-library/react';
 import { Provider } from 'jotai';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { useStepBar } from '@/ui/navigation/step-bar/hooks/useStepBar';
 
 import { stepBarInternalState } from '@/ui/navigation/step-bar/states/stepBarInternalState';
-import { useStepBar } from '@/ui/navigation/step-bar/hooks/useStepBar';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const renderHooks = (initialStep: number) => {
   const { result } = renderHook(

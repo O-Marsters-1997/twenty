@@ -1,18 +1,17 @@
 import { isNonEmptyString } from '@sniptt/guards';
-import { v4 } from 'uuid';
-
-import {
-  type Errors,
-  type ImportedStructuredRowMetadata,
-} from '@/spreadsheet-import/steps/components/ValidationStep/types';
-import {
-  type ImportedStructuredRow,
-  type SpreadsheetImportFields,
-  type SpreadsheetImportInfo,
-  type SpreadsheetImportRowHook,
-  type SpreadsheetImportTableHook,
-} from '@/spreadsheet-import/types';
 import { isDefined } from 'twenty-shared/utils';
+import { v4 } from 'uuid';
+import type {
+  Errors,
+  ImportedStructuredRowMetadata,
+} from '@/spreadsheet-import/steps/components/ValidationStep/types';
+import type {
+  ImportedStructuredRow,
+  SpreadsheetImportFields,
+  SpreadsheetImportInfo,
+  SpreadsheetImportRowHook,
+  SpreadsheetImportTableHook,
+} from '@/spreadsheet-import/types';
 
 export const addErrorsAndRunHooks = (
   data: (ImportedStructuredRow & Partial<ImportedStructuredRowMetadata>)[],
@@ -55,7 +54,7 @@ export const addErrorsAndRunHooks = (
           values.forEach((value) => {
             if (
               fieldValidationDefinition.allowEmpty === true &&
-              (!isDefined(value) || value === '' || !Boolean(value))
+              (!isDefined(value) || value === '' || !value)
             ) {
               return;
             }

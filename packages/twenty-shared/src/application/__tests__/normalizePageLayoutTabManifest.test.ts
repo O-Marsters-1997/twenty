@@ -1,15 +1,15 @@
-import { normalizePageLayoutTabManifest } from '../normalizePageLayoutTabManifest';
-import {
-  type PageLayoutTabManifest,
-  type PageLayoutWidgetManifest,
-} from '../pageLayoutManifestType';
+import { DEFAULT_WIDGET_SIZE } from '../../constants';
 import {
   PageLayoutTabLayoutMode,
   PageLayoutType,
   PageLayoutWidgetVerticalListHeightBehavior,
   WidgetType,
 } from '../../types';
-import { DEFAULT_WIDGET_SIZE } from '../../constants';
+import { normalizePageLayoutTabManifest } from '../normalizePageLayoutTabManifest';
+import type {
+  PageLayoutTabManifest,
+  PageLayoutWidgetManifest,
+} from '../pageLayoutManifestType';
 
 const widget: PageLayoutWidgetManifest = {
   universalIdentifier: 'widget',

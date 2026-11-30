@@ -10,7 +10,7 @@ import {
   useCoreAgents,
 } from '@/object-core/agents/hooks/useCoreAgents';
 import { useCreateCoreAgent } from '@/object-core/agents/hooks/useCreateCoreAgent';
-import { type CoreAgent } from '@/object-core/agents/types/CoreAgent';
+import type { CoreAgent } from '@/object-core/agents/types/CoreAgent';
 import { getCoreAgentLink } from '@/object-core/agents/utils/getCoreAgentLink';
 import { CoreObjectIndexPageLayout } from '@/object-core/components/CoreObjectIndexPageLayout';
 import { CoreObjectTable } from '@/object-core/components/CoreObjectTable';

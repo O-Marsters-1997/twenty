@@ -1,5 +1,5 @@
-import { type FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const uploadMultipleFiles = async (
   files: File[],

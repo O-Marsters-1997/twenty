@@ -1,14 +1,11 @@
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { t } from '@lingui/core/macro';
-import { type ReactNode } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { IconAlertCircle, IconRefresh } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import { isDefined } from 'twenty-shared/utils';
-
-import { type AiChatError } from '@/ai/types/AiChatError';
 import { useTheme } from 'twenty-ui/theme';
-import { getErrorMessageFromApolloError } from '~/utils/get-error-message-from-apollo-error.util';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -19,6 +16,8 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { AiChatError } from '@/ai/types/AiChatError';
+import { getErrorMessageFromApolloError } from '~/utils/get-error-message-from-apollo-error.util';
 
 const styles = stylex.create({
   errorContainer: {

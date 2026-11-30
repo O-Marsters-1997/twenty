@@ -1,17 +1,17 @@
 import { useLingui } from '@lingui/react/macro';
 import { isNumber, isString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { Children, isValidElement } from 'react';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconCopy } from 'twenty-ui/icon';
-import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
-import { containerMarker } from './MarkdownCodeBlock.stylex';
 import {
   animationDuration,
   background,
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
+import { containerMarker } from './MarkdownCodeBlock.stylex';
 
 const extractTextFromNode = (node: React.ReactNode): string => {
   if (isString(node) || isNumber(node)) {

@@ -1,10 +1,11 @@
-import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
 import { t } from '@lingui/core/macro';
-import { type StepFilter } from 'twenty-shared/types';
+import * as stylex from '@stylexjs/stylex';
+import type { StepFilter } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { CoreWorkflowFilterAddRuleButton } from '@/object-core/workflows/components/CoreWorkflowFilterAddRuleButton';
 import { CoreWorkflowFilterColumn } from '@/object-core/workflows/components/CoreWorkflowFilterColumn';
+import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
 import { useAtomComponentSelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorValue';
 import { WorkflowEditActionFilterBodyEffect } from '@/workflow/workflow-steps/filters/components/WorkflowEditActionFilterBodyEffect';
 import { WorkflowStepFilterAddRootStepFilterButton } from '@/workflow/workflow-steps/filters/components/WorkflowStepFilterAddRootStepFilterButton';
@@ -13,10 +14,8 @@ import { StepFilterGroupsComponentInstanceContext } from '@/workflow/workflow-st
 import { StepFiltersComponentInstanceContext } from '@/workflow/workflow-steps/filters/states/context/StepFiltersComponentInstanceContext';
 import { WorkflowStepFilterContext } from '@/workflow/workflow-steps/filters/states/context/WorkflowStepFilterContext';
 import { rootLevelStepFilterGroupComponentSelector } from '@/workflow/workflow-steps/filters/states/rootLevelStepFilterGroupComponentSelector';
-import { type FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
+import type { FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
 import { isStepFilterGroupChildAStepFilterGroup } from '@/workflow/workflow-steps/filters/utils/isStepFilterGroupChildAStepFilterGroup';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

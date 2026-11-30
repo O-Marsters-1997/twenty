@@ -1,8 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { fontSize, fontWeight } from 'twenty-ui/theme/tokens.stylex';
 import type { WorkflowRunStepStatus } from '@/workflow/types/Workflow';
 import { getWorkflowDiagramColors } from '@/workflow/workflow-diagram/utils/getWorkflowDiagramColors';
-import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
-import { fontSize, fontWeight } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   root: {

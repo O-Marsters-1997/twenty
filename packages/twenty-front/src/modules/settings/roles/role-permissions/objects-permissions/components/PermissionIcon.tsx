@@ -1,10 +1,10 @@
+import * as stylex from '@stylexjs/stylex';
+import { useTheme } from 'twenty-ui/theme';
+import { borderRadius, color, spacing } from 'twenty-ui/theme/tokens.stylex';
 import {
   SETTINGS_ROLE_OBJECT_PERMISSION_ICON_CONFIG,
   type SettingsRoleObjectPermissionKey,
 } from '@/settings/roles/role-permissions/objects-permissions/constants/SettingsRoleObjectPermissionIconConfig';
-import * as stylex from '@stylexjs/stylex';
-import { useTheme } from 'twenty-ui/theme';
-import { borderRadius, color, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type PermissionIconProps = {
   permission: SettingsRoleObjectPermissionKey;

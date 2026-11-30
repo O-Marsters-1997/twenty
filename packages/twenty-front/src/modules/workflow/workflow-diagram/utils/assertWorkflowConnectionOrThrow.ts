@@ -1,6 +1,6 @@
-import { type WorkflowConnection } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
-import { type Connection } from '@xyflow/react';
+import type { Connection } from '@xyflow/react';
 import { isDefined } from 'twenty-shared/utils';
+import type { WorkflowConnection } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 
 type AssertWorkflowConnectionOrThrow = (
   connection: Connection,

@@ -1,8 +1,3 @@
-import {
-  makeTab,
-  makeWidget,
-} from '@/page-layout/testing/pageLayoutDraftFixtures';
-import { usePageLayoutHeaderInfo } from '@/side-panel/components/hooks/usePageLayoutHeaderInfo';
 import { renderHook } from '@testing-library/react';
 import { SidePanelPages } from 'twenty-shared/types';
 import {
@@ -10,6 +5,11 @@ import {
   IconListDetails,
   IconPerspective,
 } from 'twenty-ui/icon';
+import {
+  makeTab,
+  makeWidget,
+} from '@/page-layout/testing/pageLayoutDraftFixtures';
+import { usePageLayoutHeaderInfo } from '@/side-panel/components/hooks/usePageLayoutHeaderInfo';
 import {
   PageLayoutTabLayoutMode,
   PageLayoutWidgetVerticalListHeightBehavior,

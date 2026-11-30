@@ -1,4 +1,4 @@
-import { type FieldMetadataType } from './FieldMetadataType';
+import type { FieldMetadataType } from './FieldMetadataType';
 
 export type EnumFieldMetadataType =
   | FieldMetadataType.RATING

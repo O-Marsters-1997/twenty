@@ -1,25 +1,25 @@
+import type { JSONContent } from '@tiptap/core';
+import { Fragment, type JSX, type ReactNode } from 'react';
+import type { InheritedTypography } from 'src/utils/email-renderer/utils/inherited-typography';
+import {
+  isRenderedEmailDocumentNodeType,
+  type RenderedEmailDocumentNodeType,
+  TIPTAP_NODE_TYPES,
+} from 'twenty-shared/utils';
 import { bulletList } from '@/utils/email-renderer/nodes/bullet-list';
 import { button } from '@/utils/email-renderer/nodes/button';
 import { columns } from '@/utils/email-renderer/nodes/columns';
 import { divider } from '@/utils/email-renderer/nodes/divider';
-import { html } from '@/utils/email-renderer/nodes/html';
-import { section } from '@/utils/email-renderer/nodes/section';
 import { hardBreak } from '@/utils/email-renderer/nodes/hard-break';
 import { heading } from '@/utils/email-renderer/nodes/heading';
+import { html } from '@/utils/email-renderer/nodes/html';
 import { image } from '@/utils/email-renderer/nodes/image';
 import { listItem } from '@/utils/email-renderer/nodes/list-item';
 import { orderedList } from '@/utils/email-renderer/nodes/ordered-list';
 import { paragraph } from '@/utils/email-renderer/nodes/paragraph';
+import { section } from '@/utils/email-renderer/nodes/section';
 import { text } from '@/utils/email-renderer/nodes/text';
 import { variableTag } from '@/utils/email-renderer/nodes/variable-tag';
-import { type JSONContent } from '@tiptap/core';
-import { Fragment, type JSX, type ReactNode } from 'react';
-import { type InheritedTypography } from 'src/utils/email-renderer/utils/inherited-typography';
-import {
-  isRenderedEmailDocumentNodeType,
-  TIPTAP_NODE_TYPES,
-  type RenderedEmailDocumentNodeType,
-} from 'twenty-shared/utils';
 
 type EmailNodeRenderer = (
   node: JSONContent,

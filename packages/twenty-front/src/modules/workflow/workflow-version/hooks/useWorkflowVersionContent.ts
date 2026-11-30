@@ -1,10 +1,9 @@
-import { useMemo } from 'react';
-import { GetCoreWorkflowVersionDocument } from '~/generated/graphql';
 import { useQuery } from '@apollo/client/react';
+import { useMemo } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
-import { type WorkflowVersion } from '@/workflow/types/Workflow';
+import type { WorkflowVersion } from '@/workflow/types/Workflow';
+import { GetCoreWorkflowVersionDocument } from '~/generated/graphql';
 
 export type WorkflowVersionContent = {
   workflowVersionId: string;

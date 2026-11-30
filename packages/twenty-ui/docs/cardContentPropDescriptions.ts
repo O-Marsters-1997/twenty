@@ -1,4 +1,4 @@
-import { type CardContentProps } from '../src/primitives/surfaces/Card/types/CardContentProps';
+import type { CardContentProps } from '../src/primitives/surfaces/Card/types/CardContentProps';
 
 export const CARD_CONTENT_PROP_DESCRIPTIONS = {
   children: 'Content displayed in the padded body.',

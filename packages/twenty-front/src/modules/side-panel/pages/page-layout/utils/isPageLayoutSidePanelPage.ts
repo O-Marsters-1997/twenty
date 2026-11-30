@@ -1,6 +1,6 @@
 import { SidePanelPages } from 'twenty-shared/types';
 
-import { type PageLayoutSidePanelPage } from '@/side-panel/pages/page-layout/types/PageLayoutSidePanelPage';
+import type { PageLayoutSidePanelPage } from '@/side-panel/pages/page-layout/types/PageLayoutSidePanelPage';
 
 const PAGE_LAYOUT_SIDE_PANEL_PAGES: PageLayoutSidePanelPage[] = [
   SidePanelPages.PageLayoutDashboardWidgetTypeSelect,

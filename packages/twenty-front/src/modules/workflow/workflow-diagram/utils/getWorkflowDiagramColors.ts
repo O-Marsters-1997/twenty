@@ -1,5 +1,5 @@
-import type { WorkflowRunStepStatus } from '@/workflow/types/Workflow';
 import { themeCssVariables } from 'twenty-ui/theme';
+import type { WorkflowRunStepStatus } from '@/workflow/types/Workflow';
 
 type WorkflowDiagramColors = {
   background: string;

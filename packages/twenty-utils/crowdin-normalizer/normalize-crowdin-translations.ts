@@ -1,9 +1,9 @@
 import { NORMALIZATION_RULES } from './constants/normalization-rules.constant';
-import { type CrowdinContext } from './types/crowdin-context.type';
-import { type CrowdinTranslation } from './types/crowdin-translation.type';
-import {
-  type CatalogFormat,
-  type NormalizationRule,
+import type { CrowdinContext } from './types/crowdin-context.type';
+import type { CrowdinTranslation } from './types/crowdin-translation.type';
+import type {
+  CatalogFormat,
+  NormalizationRule,
 } from './types/normalization-rule.type';
 import { addTranslation } from './utils/add-translation.util';
 import { deleteTranslation } from './utils/delete-translation.util';

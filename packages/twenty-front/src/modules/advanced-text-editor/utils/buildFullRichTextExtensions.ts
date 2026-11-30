@@ -1,9 +1,4 @@
-import { ResizableImage } from '@/advanced-text-editor/extensions/resizable-image/ResizableImage';
-import { UploadImageExtension } from '@/advanced-text-editor/extensions/resizable-image/UploadImageExtension';
-import { SlashCommand } from '@/advanced-text-editor/extensions/slash-command/SlashCommand';
-import { VariableTag } from '@/advanced-text-editor/extensions/variable-tag/VariableTag';
-import { type AdvancedTextEditorExtensionContext } from '@/advanced-text-editor/types/AdvancedTextEditorExtensionContext';
-import { type AnyExtension } from '@tiptap/core';
+import type { AnyExtension } from '@tiptap/core';
 import { Bold } from '@tiptap/extension-bold';
 import { Heading } from '@tiptap/extension-heading';
 import { Italic } from '@tiptap/extension-italic';
@@ -11,6 +6,11 @@ import { Link } from '@tiptap/extension-link';
 import { ListKit } from '@tiptap/extension-list';
 import { Strike } from '@tiptap/extension-strike';
 import { Underline } from '@tiptap/extension-underline';
+import { ResizableImage } from '@/advanced-text-editor/extensions/resizable-image/ResizableImage';
+import { UploadImageExtension } from '@/advanced-text-editor/extensions/resizable-image/UploadImageExtension';
+import { SlashCommand } from '@/advanced-text-editor/extensions/slash-command/SlashCommand';
+import { VariableTag } from '@/advanced-text-editor/extensions/variable-tag/VariableTag';
+import type { AdvancedTextEditorExtensionContext } from '@/advanced-text-editor/types/AdvancedTextEditorExtensionContext';
 
 export const buildFullRichTextExtensions = (
   context: AdvancedTextEditorExtensionContext,

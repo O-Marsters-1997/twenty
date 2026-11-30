@@ -1,6 +1,6 @@
 import {
-  relativeDateFilterSchema,
   type RelativeDateFilter,
+  relativeDateFilterSchema,
 } from '@/utils/filter/dates/utils/relativeDateFilterSchema';
 
 export const safeParseRelativeDateFilterJsonStringified = (

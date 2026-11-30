@@ -17,12 +17,12 @@ export type {
   MetadataLabelPlaceholderValues,
 } from './metadata-label-placeholder';
 export {
-  METADATA_LABEL_PLACEHOLDER_NAMES,
-  OBJECT_METADATA_LABEL_PLACEHOLDER_NAMES,
-  getMetadataLabelPlaceholder,
-  METADATA_LABEL_PLACEHOLDER_PASS_THROUGH,
   buildObjectMetadataLabelPlaceholderValues,
+  getMetadataLabelPlaceholder,
   hasObjectMetadataLabelPlaceholder,
+  METADATA_LABEL_PLACEHOLDER_NAMES,
+  METADATA_LABEL_PLACEHOLDER_PASS_THROUGH,
+  OBJECT_METADATA_LABEL_PLACEHOLDER_NAMES,
 } from './metadata-label-placeholder';
 export type {
   TranslatableMetadataName,

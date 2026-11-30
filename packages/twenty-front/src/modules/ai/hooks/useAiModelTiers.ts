@@ -2,13 +2,13 @@ import { useMemo } from 'react';
 import { AI_MODEL_TIERS, type AiModelTier } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
+import type { ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
 import { getAiModelTierLabel } from '@/ai/utils/getAiModelTierLabel';
 import { getPercentDelta } from '@/ai/utils/getPercentDelta';
 import { hasCostPerTaskForEveryModel } from '@/ai/utils/hasCostPerTaskForEveryModel';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { aiModelTiersState } from '@/client-config/states/aiModelTiersState';
 import { aiModelsState } from '@/client-config/states/aiModelsState';
+import { aiModelTiersState } from '@/client-config/states/aiModelTiersState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const REFERENCE_TIER: AiModelTier = 'balanced';

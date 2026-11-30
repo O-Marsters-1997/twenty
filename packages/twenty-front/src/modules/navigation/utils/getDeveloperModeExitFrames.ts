@@ -1,5 +1,5 @@
 import { DEVELOPER_MODE_TYPING_DELAYS_IN_MS } from '@/navigation/constants/DeveloperModeTypingDelaysInMs';
-import { type DeveloperModeTypingFrame } from '@/navigation/types/DeveloperModeTypingFrame';
+import type { DeveloperModeTypingFrame } from '@/navigation/types/DeveloperModeTypingFrame';
 
 export const getDeveloperModeExitFrames = (
   label: string,

@@ -1,9 +1,8 @@
+import { Button } from '@ui/primitives/input/Button/Button';
 import { useState } from 'react';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-
 import { SettingsRow } from '../SettingsRow';
-import { type SettingsRowProps } from '../types/SettingsRowProps';
+import type { SettingsRowProps } from '../types/SettingsRowProps';
 
 export const ControlledSettingsRowFormExample = ({
   defaultChecked = false,

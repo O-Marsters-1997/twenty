@@ -1,9 +1,8 @@
 import { SortableKeyboardPlugin } from '@dnd-kit/dom/sortable';
 import { useSortable } from '@dnd-kit/react/sortable';
-import { type ReactNode } from 'react';
-
-import { SortableDropTargetRefContext } from '@/navigation-menu-item/common/contexts/SortableDropTargetRefContext';
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { SortableDropTargetRefContext } from '@/navigation-menu-item/common/contexts/SortableDropTargetRefContext';
 
 const SORTABLE_COLLISION_PRIORITY = 3;
 

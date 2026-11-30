@@ -1,3 +1,4 @@
+import { isDefined } from 'twenty-shared/utils';
 import {
   makeDraft,
   makeTab,
@@ -5,7 +6,6 @@ import {
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
 import { isVerticalListPosition } from '@/page-layout/utils/isVerticalListPosition';
 import { normalizeVerticalListWidgetsInDraftPageLayout } from '@/page-layout/utils/normalizeVerticalListWidgetsInDraftPageLayout';
-import { isDefined } from 'twenty-shared/utils';
 import {
   PageLayoutTabLayoutMode,
   WidgetType,

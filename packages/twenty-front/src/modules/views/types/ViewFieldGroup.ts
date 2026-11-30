@@ -1,4 +1,4 @@
-import { type ViewField } from '@/views/types/ViewField';
+import type { ViewField } from '@/views/types/ViewField';
 
 export type ViewFieldGroup = {
   id: string;

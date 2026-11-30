@@ -1,6 +1,6 @@
-import {
-  type WorkflowIteratorAction,
-  type WorkflowStep,
+import type {
+  WorkflowIteratorAction,
+  WorkflowStep,
 } from '@/workflow/types/Workflow';
 import { isLastStepOfLoop } from '@/workflow/workflow-diagram/utils/isLastStepOfLoop';
 

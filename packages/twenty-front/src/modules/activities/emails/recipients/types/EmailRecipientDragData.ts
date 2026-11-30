@@ -1,4 +1,4 @@
-import { type EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
+import type { EmailRecipientsFieldId } from '@/activities/emails/recipients/types/EmailRecipientsFieldId';
 
 export type EmailRecipientDragData = {
   fieldId: EmailRecipientsFieldId;

@@ -1,5 +1,5 @@
-import { type PointerEventListener } from '@/ui/utilities/pointer-event/types/PointerEventListener';
 import { useCallback, useEffect } from 'react';
+import type { PointerEventListener } from '@/ui/utilities/pointer-event/types/PointerEventListener';
 
 export const useTrackPointer = ({
   shouldTrackPointer = true,

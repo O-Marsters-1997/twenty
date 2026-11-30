@@ -3,7 +3,7 @@ import { useLingui } from '@lingui/react/macro';
 import { useNavigateToAiChatPage } from '@/ai/hooks/useNavigateToAiChatPage';
 import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
 import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/states/isLayoutCustomizationModeEnabledState';
-import { type SidePanelExpandTarget } from '@/side-panel/types/SidePanelExpandTarget';
+import type { SidePanelExpandTarget } from '@/side-panel/types/SidePanelExpandTarget';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 export const useExpandAskAiSidePanelPage = (): SidePanelExpandTarget => {

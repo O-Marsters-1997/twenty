@@ -1,6 +1,6 @@
-import { recordStoreFamilySelector } from '@/object-record/record-store/states/selectors/recordStoreFamilySelector';
-import { useEffect } from 'react';
 import { useSetAtom } from 'jotai';
+import { useEffect } from 'react';
+import { recordStoreFamilySelector } from '@/object-record/record-store/states/selectors/recordStoreFamilySelector';
 
 type SettingsDataModelSetFieldValueEffectProps = {
   recordId: string;

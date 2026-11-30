@@ -1,4 +1,4 @@
-import { type DataResidency } from 'twenty-shared/ai';
+import type { DataResidency } from 'twenty-shared/ai';
 
 export const DATA_RESIDENCY_CONFIG: Record<
   DataResidency,

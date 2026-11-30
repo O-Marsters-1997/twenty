@@ -1,6 +1,6 @@
 import { act, renderHook } from '@testing-library/react';
 import { createStore, Provider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { useOptimisticallyRestoreOnSend } from '@/ai/hooks/useOptimisticallyRestoreOnSend';
 import { agentChatThreadParticipantsState } from '@/ai/states/agentChatThreadParticipantsState';

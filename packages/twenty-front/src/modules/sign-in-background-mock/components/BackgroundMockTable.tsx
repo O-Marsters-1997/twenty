@@ -1,12 +1,8 @@
-import { BackgroundMockTableRow } from '@/sign-in-background-mock/components/BackgroundMockTableRow';
-import { BACKGROUND_MOCK_COLUMNS } from '@/sign-in-background-mock/constants/BackgroundMockColumns';
-import { BACKGROUND_MOCK_COMPANIES } from '@/sign-in-background-mock/constants/BackgroundMockCompanies';
-import { BACKGROUND_MOCK_TABLE_DIMENSIONS } from '@/sign-in-background-mock/constants/BackgroundMockTableDimensions';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import * as stylex from '@stylexjs/stylex';
 import { IconChevronDown, IconPlus, useIcons } from 'twenty-ui/icon';
 import { Checkbox } from 'twenty-ui/primitives/input';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -15,6 +11,10 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { BackgroundMockTableRow } from '@/sign-in-background-mock/components/BackgroundMockTableRow';
+import { BACKGROUND_MOCK_COLUMNS } from '@/sign-in-background-mock/constants/BackgroundMockColumns';
+import { BACKGROUND_MOCK_COMPANIES } from '@/sign-in-background-mock/constants/BackgroundMockCompanies';
+import { BACKGROUND_MOCK_TABLE_DIMENSIONS } from '@/sign-in-background-mock/constants/BackgroundMockTableDimensions';
 
 const styles = stylex.create({
   tableWrapper: {

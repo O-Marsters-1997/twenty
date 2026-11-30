@@ -1,4 +1,4 @@
-import { type RecordGqlFields } from 'twenty-shared/types';
+import type { RecordGqlFields } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 
 export const isRecordGqlFieldsNode = (

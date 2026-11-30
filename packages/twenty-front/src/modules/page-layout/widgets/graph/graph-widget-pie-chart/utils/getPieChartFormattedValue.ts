@@ -1,12 +1,11 @@
+import type { ComputedDatum } from '@nivo/pie';
+import { isDefined } from 'twenty-shared/utils';
+import type { PieChartDataItemWithColor } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartDataItem';
+import type { PieChartEnrichedData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartEnrichedData';
 import {
   formatGraphValue,
   type GraphValueFormatOptions,
 } from '@/page-layout/widgets/graph/utils/graphFormatters';
-import { type ComputedDatum } from '@nivo/pie';
-import { isDefined } from 'twenty-shared/utils';
-
-import { type PieChartDataItemWithColor } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartDataItem';
-import { type PieChartEnrichedData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartEnrichedData';
 
 type GetPieChartFormattedValueParams = {
   datum: ComputedDatum<PieChartDataItemWithColor>;

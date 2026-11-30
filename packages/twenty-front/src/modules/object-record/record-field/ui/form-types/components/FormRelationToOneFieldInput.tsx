@@ -1,12 +1,12 @@
-import { FormSingleRecordPicker } from '@/object-record/record-field/ui/form-types/components/FormSingleRecordPicker';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import {
-  type FieldRelationToOneValue,
-  type FieldRelationValue,
-} from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isObject } from '@sniptt/guards';
 import { isDefined } from 'twenty-shared/utils';
-import { type JsonValue } from 'type-fest';
+import type { JsonValue } from 'type-fest';
+import { FormSingleRecordPicker } from '@/object-record/record-field/ui/form-types/components/FormSingleRecordPicker';
+import type {
+  FieldRelationToOneValue,
+  FieldRelationValue,
+} from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 
 export type FormRelationToOneFieldInputProps = {
   label?: string;

@@ -1,6 +1,6 @@
-import { formatRecordCalendarWeekRange } from '@/object-record/record-calendar/utils/formatRecordCalendarWeekRange';
 import { enUS } from 'date-fns/locale';
 import { Temporal } from 'temporal-polyfill';
+import { formatRecordCalendarWeekRange } from '@/object-record/record-calendar/utils/formatRecordCalendarWeekRange';
 
 describe('formatRecordCalendarWeekRange', () => {
   it('formats a week within one month', () => {

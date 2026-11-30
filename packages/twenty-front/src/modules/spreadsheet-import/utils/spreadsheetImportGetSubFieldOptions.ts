@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type SpreadsheetImportFieldOption } from '@/spreadsheet-import/types/SpreadsheetImportFieldOption';
 import { normalizeSearchText } from 'twenty-ui/utilities';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { SpreadsheetImportFieldOption } from '@/spreadsheet-import/types/SpreadsheetImportFieldOption';
 
 export const getSubFieldOptions = (
   fieldMetadataItem: FieldMetadataItem,

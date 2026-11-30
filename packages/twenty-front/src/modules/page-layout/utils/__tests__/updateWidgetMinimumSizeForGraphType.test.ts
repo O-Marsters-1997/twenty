@@ -1,7 +1,7 @@
+import type { ResponsiveLayouts } from 'react-grid-layout';
 import { getWidgetSize } from '@/page-layout/utils/getWidgetSize';
 import { updateLayoutItemConstraints } from '@/page-layout/utils/updateLayoutItemConstraints';
 import { updateWidgetMinimumSizeForGraphType } from '@/page-layout/utils/updateWidgetMinimumSizeForGraphType';
-import { type ResponsiveLayouts } from 'react-grid-layout';
 import { WidgetConfigurationType } from '~/generated-metadata/graphql';
 
 jest.mock('../getWidgetSize');

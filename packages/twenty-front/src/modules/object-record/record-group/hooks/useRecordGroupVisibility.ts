@@ -1,7 +1,7 @@
 import { useStore } from 'jotai';
-
+import { useCallback } from 'react';
 import { recordGroupDefinitionFamilyState } from '@/object-record/record-group/states/recordGroupDefinitionFamilyState';
-import { type RecordGroupDefinition } from '@/object-record/record-group/types/RecordGroupDefinition';
+import type { RecordGroupDefinition } from '@/object-record/record-group/types/RecordGroupDefinition';
 import { recordIndexGroupLoadLimitComponentState } from '@/object-record/record-index/states/recordIndexGroupLoadLimitComponentState';
 import { recordIndexGroupLoadLimitSaveComponentState } from '@/object-record/record-index/states/recordIndexGroupLoadLimitSaveComponentState';
 import { recordIndexShouldHideEmptyRecordGroupsComponentState } from '@/object-record/record-index/states/recordIndexShouldHideEmptyRecordGroupsComponentState';
@@ -9,7 +9,6 @@ import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/h
 import { useSaveCurrentViewGroups } from '@/views/hooks/useSaveCurrentViewGroups';
 import { useUpdateCurrentView } from '@/views/hooks/useUpdateCurrentView';
 import { recordGroupDefinitionToViewGroup } from '@/views/utils/recordGroupDefinitionToViewGroup';
-import { useCallback } from 'react';
 
 export const useRecordGroupVisibility = () => {
   const store = useStore();

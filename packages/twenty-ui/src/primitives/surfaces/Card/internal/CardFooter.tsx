@@ -2,11 +2,11 @@ import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { focusStyles } from '../../../../styles/focus.stylex';
 import { cardStyles } from '../Card.stylex';
-import { type CardFooterProps } from '../types/CardFooterProps';
+import type { CardFooterProps } from '../types/CardFooterProps';
 
 export const CardFooter = ({
   className,

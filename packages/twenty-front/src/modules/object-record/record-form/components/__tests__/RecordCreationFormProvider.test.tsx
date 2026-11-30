@@ -1,15 +1,15 @@
-import { RecordCreationFormProvider } from '@/object-record/record-form/components/RecordCreationFormProvider';
-import { useRecordCreationFormContextOrThrow } from '@/object-record/record-form/contexts/RecordCreationFormContext';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
-import {
-  sidePanelNavigationStackState,
-  type SidePanelNavigationStackItem,
-} from '@/side-panel/states/sidePanelNavigationStackState';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { act, renderHook } from '@testing-library/react';
 import { createStore, Provider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
+import { RecordCreationFormProvider } from '@/object-record/record-form/components/RecordCreationFormProvider';
+import { useRecordCreationFormContextOrThrow } from '@/object-record/record-form/contexts/RecordCreationFormContext';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
+import {
+  type SidePanelNavigationStackItem,
+  sidePanelNavigationStackState,
+} from '@/side-panel/states/sidePanelNavigationStackState';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
 const mockNavigateSidePanelMenu = jest.fn();

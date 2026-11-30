@@ -1,6 +1,3 @@
-import { SubMatchingSelectControlContainer } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/SubMatchingSelectControlContainer';
-
-import { type SpreadsheetMatchedOptions } from '@/spreadsheet-import/types/SpreadsheetMatchedOptions';
 import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
@@ -8,6 +5,8 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { SubMatchingSelectControlContainer } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/SubMatchingSelectControlContainer';
+import type { SpreadsheetMatchedOptions } from '@/spreadsheet-import/types/SpreadsheetMatchedOptions';
 
 export type SubMatchingSelectRowLeftSelectProps = {
   option: SpreadsheetMatchedOptions | Partial<SpreadsheetMatchedOptions>;

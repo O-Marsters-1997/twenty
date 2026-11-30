@@ -1,11 +1,10 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import React from 'react';
 import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
 import { themeCssVariables } from 'twenty-ui/theme';
-
 import { SPREADSHEET_IMPORT_MODAL_ID } from '@/spreadsheet-import/constants/SpreadsheetImportModalId';
 import { spreadsheetImportDialogState } from '@/spreadsheet-import/states/spreadsheetImportDialogState';
 import { matchColumnsState } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/states/initialComputedColumnsState';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
@@ -58,7 +57,6 @@ export const SpreadsheetImportProvider = (
         <React.Suspense fallback={<LoadingSkeleton />}>
           <SpreadsheetImport
             onClose={handleClose}
-            // oxlint-disable-next-line react/jsx-props-no-spreading
             {...spreadsheetImportDialog.options}
           />
         </React.Suspense>

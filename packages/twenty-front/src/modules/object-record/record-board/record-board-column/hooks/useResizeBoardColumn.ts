@@ -5,16 +5,14 @@ import {
   useState,
 } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-
-import { getUiZoom } from '@/ui/theme/utils/getUiZoom';
-
 import { RecordBoardContext } from '@/object-record/record-board/contexts/RecordBoardContext';
 import { clampRecordBoardColumnWidth } from '@/object-record/record-board/utils/clampRecordBoardColumnWidth';
 import { setRecordBoardColumnWidthCssVariable } from '@/object-record/record-board/utils/setRecordBoardColumnWidthCssVariable';
 import { recordIndexKanbanColumnWidthComponentState } from '@/object-record/record-index/states/recordIndexKanbanColumnWidthComponentState';
+import { getUiZoom } from '@/ui/theme/utils/getUiZoom';
 import { useDragSelect } from '@/ui/utilities/drag-select/hooks/useDragSelect';
-import { type PointerEventListener } from '@/ui/utilities/pointer-event/types/PointerEventListener';
 import { useTrackPointer } from '@/ui/utilities/pointer-event/hooks/useTrackPointer';
+import type { PointerEventListener } from '@/ui/utilities/pointer-event/types/PointerEventListener';
 import { useAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentState';
 import { useUpdateViewKanbanColumnWidth } from '@/views/hooks/useUpdateViewKanbanColumnWidth';
 

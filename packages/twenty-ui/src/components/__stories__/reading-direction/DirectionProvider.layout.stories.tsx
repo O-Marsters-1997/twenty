@@ -1,5 +1,5 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { A11Y_DEFER_COLOR_CONTRAST } from '@ui/testing';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 import { DirectionalLayoutExample } from './DirectionalLayoutExample';

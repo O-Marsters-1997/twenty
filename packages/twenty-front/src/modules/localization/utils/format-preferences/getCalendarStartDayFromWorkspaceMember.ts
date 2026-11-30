@@ -1,8 +1,8 @@
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
 import { CalendarStartDay } from 'twenty-shared/constants';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
 
 import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
-import { type WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
+import type { WorkspaceMember } from '@/workspace-member/types/WorkspaceMember';
 
 export const getCalendarStartDayFromWorkspaceMember = (
   workspaceMember: WorkspaceMember | CurrentWorkspaceMember,

@@ -1,5 +1,5 @@
-import { type ShortcutDefinition } from 'twenty-ui/primitives/typography';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
+import type { ShortcutDefinition } from 'twenty-ui/primitives/typography';
 
 export type SidePanelFooterCommandMenuItem = {
   id: string;

@@ -1,10 +1,9 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, expect, it, vi } from 'vitest';
-import { createRef } from 'react';
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
-
 import { Tooltip } from '@ui/primitives/surfaces/Tooltip/Tooltip';
+import { createRef } from 'react';
+import { describe, expect, it, vi } from 'vitest';
 
 import { OverflowingTextWithTooltip } from '../OverflowingTextWithTooltip';
 

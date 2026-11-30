@@ -1,12 +1,12 @@
-import { type FlatViewField } from '@/metadata-store/types/FlatViewField';
-import { type FlatViewFieldGroup } from '@/metadata-store/types/FlatViewFieldGroup';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import {
-  type FieldsWidgetGroup,
-  type FieldsWidgetGroupField,
-} from '@/page-layout/widgets/fields/types/FieldsWidgetGroup';
-import { type FieldsWidgetEditorMode } from '@/page-layout/widgets/fields/types/FieldsWidgetEditorMode';
 import { isDefined } from 'twenty-shared/utils';
+import type { FlatViewField } from '@/metadata-store/types/FlatViewField';
+import type { FlatViewFieldGroup } from '@/metadata-store/types/FlatViewFieldGroup';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldsWidgetEditorMode } from '@/page-layout/widgets/fields/types/FieldsWidgetEditorMode';
+import type {
+  FieldsWidgetGroup,
+  FieldsWidgetGroupField,
+} from '@/page-layout/widgets/fields/types/FieldsWidgetGroup';
 
 type BuildResult = {
   editorMode: FieldsWidgetEditorMode;

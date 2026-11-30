@@ -1,9 +1,8 @@
 import { isDefined } from 'twenty-shared/utils';
-import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';
-
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { getWidgetGridPosition } from '@/page-layout/utils/getWidgetGridPosition';
+import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';
 
 type MoveWidgetToGridTabInDraftParams = {
   widgetId: string;

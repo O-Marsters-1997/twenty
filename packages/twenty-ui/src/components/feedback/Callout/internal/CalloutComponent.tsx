@@ -2,25 +2,25 @@ import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
 
 import { IconHelp, IconX } from '@ui/icon/components/TablerIcons';
-import { Button } from '@ui/primitives/input/Button/Button';
 import { FEEDBACK_STATUS_COLORS } from '@ui/primitives/feedback/internal/constants/FeedbackStatusColors';
+import { Button } from '@ui/primitives/input/Button/Button';
 import { themeCssVariables } from '@ui/theme';
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import {
   borderRadius,
-  color as themeColor,
-  fontColor,
   font,
+  fontColor,
   fontSize,
   fontWeight,
   iconSize,
   spacing,
+  color as themeColor,
 } from '../../../../theme/tokens.stylex';
-import { type CalloutProps } from '../types/CalloutProps';
+import type { CalloutProps } from '../types/CalloutProps';
 
 export const CalloutComponent = ({
   status = 'info',

@@ -1,11 +1,11 @@
+import groupBy from 'lodash.groupby';
+import { FieldMetadataType } from 'twenty-shared/types';
 import { useLabelIdentifierFieldMetadataItem } from '@/object-metadata/hooks/useLabelIdentifierFieldMetadataItem';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
 import { categorizeRelationFields } from '@/object-record/record-field-list/utils/categorizeRelationFields';
 import { isFieldCellSupported } from '@/object-record/utils/isFieldCellSupported';
-import groupBy from 'lodash.groupby';
-import { FieldMetadataType } from 'twenty-shared/types';
 
 type UseFieldListFieldMetadataItemsProps = {
   objectNameSingular: string;

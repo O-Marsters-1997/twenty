@@ -1,3 +1,4 @@
+import type { RecordGqlOperationOrderBy } from 'twenty-shared/types';
 import { hasObjectMetadataItemPositionField } from '@/object-metadata/utils/hasObjectMetadataItemPositionField';
 import { useRecordCalendarContextOrThrow } from '@/object-record/record-calendar/contexts/RecordCalendarContext';
 import { useRecordCalendarQueryDateRangeFilter } from '@/object-record/record-calendar/hooks/useRecordCalendarQueryDateRangeFilter';
@@ -6,7 +7,6 @@ import { recordCalendarSelectedDateComponentState } from '@/object-record/record
 import { useListenToEventsForQuery } from '@/sse-db-event/hooks/useListenToEventsForQuery';
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { type RecordGqlOperationOrderBy } from 'twenty-shared/types';
 
 export const RecordCalendarSSESubscribeEffect = () => {
   const recordCalendarId = useAvailableComponentInstanceIdOrThrow(

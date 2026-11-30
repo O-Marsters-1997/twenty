@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type MouseEvent, type ReactNode } from 'react';
+import type { MouseEvent, ReactNode } from 'react';
 import { IconX } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
 import {

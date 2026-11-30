@@ -1,6 +1,6 @@
 import { Children, isValidElement, type ReactNode } from 'react';
 
-import { type WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
+import type { WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
 import { getWorkspaceRouteObjectsForSurface } from '@/app/routing/utils/getWorkspaceRouteObjectsForSurface';
 import { RouteContextStoreProvider } from '@/context-store/components/RouteContextStoreProvider';
 

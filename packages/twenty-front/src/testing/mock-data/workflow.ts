@@ -1,4 +1,4 @@
-import { type RecordGqlConnection } from '@/object-record/graphql/types/RecordGqlConnection';
+import type { RecordGqlConnection } from '@/object-record/graphql/types/RecordGqlConnection';
 
 // Keep function wrappers as aliases for backward compatibility — they just
 // return the pre-computed constants so callers can be migrated gradually.

@@ -1,6 +1,6 @@
 import { msg } from '@lingui/core/macro';
 import { DEFAULT_VISIBLE_ADDRESS_SUBFIELDS } from 'twenty-shared/constants';
-import { type AllowedAddressSubField } from 'twenty-shared/types';
+import type { AllowedAddressSubField } from 'twenty-shared/types';
 
 export const DEFAULT_SELECTION_ADDRESS_WITH_MESSAGES: {
   value: AllowedAddressSubField;

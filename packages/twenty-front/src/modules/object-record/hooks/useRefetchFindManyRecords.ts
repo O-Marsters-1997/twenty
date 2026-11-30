@@ -1,5 +1,5 @@
-import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { capitalize } from 'twenty-shared/utils';
+import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 
 export const useRefetchFindManyRecords = ({
   objectMetadataNamePlural,

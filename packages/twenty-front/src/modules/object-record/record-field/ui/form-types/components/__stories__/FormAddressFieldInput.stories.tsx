@@ -1,6 +1,6 @@
-import { FormAddressFieldInput } from '@/object-record/record-field/ui/form-types/components/FormAddressFieldInput';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn, userEvent, within } from 'storybook/test';
+import { FormAddressFieldInput } from '@/object-record/record-field/ui/form-types/components/FormAddressFieldInput';
 import { WorkflowStepDecorator } from '~/testing/decorators/WorkflowStepDecorator';
 
 const meta: Meta<typeof FormAddressFieldInput> = {

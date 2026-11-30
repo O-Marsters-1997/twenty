@@ -1,3 +1,3 @@
-import { type PopoverPositionerProps } from './PopoverPositionerProps';
+import type { PopoverPositionerProps } from './PopoverPositionerProps';
 
 export type PopoverSide = NonNullable<PopoverPositionerProps['side']>;

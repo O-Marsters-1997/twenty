@@ -1,21 +1,21 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { createStore } from 'jotai';
+import { expect, waitFor, within } from 'storybook/test';
+import { PageLayoutContentProvider } from '@/page-layout/contexts/PageLayoutContentContext';
 import {
   PAGE_LAYOUT_TEST_INSTANCE_ID,
   PageLayoutTestWrapper,
 } from '@/page-layout/hooks/__tests__/PageLayoutTestWrapper';
 import { pageLayoutDraftComponentState } from '@/page-layout/states/pageLayoutDraftComponentState';
 import { pageLayoutPersistedComponentState } from '@/page-layout/states/pageLayoutPersistedComponentState';
-import { type PageLayout } from '@/page-layout/types/PageLayout';
 import {
   makeDraft,
   makeTab,
   makeWidget,
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
-import { PageLayoutContentProvider } from '@/page-layout/contexts/PageLayoutContentContext';
+import type { PageLayout } from '@/page-layout/types/PageLayout';
 import { WidgetCardShell } from '@/page-layout/widgets/components/WidgetCardShell';
-import { type WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { createStore } from 'jotai';
-import { expect, waitFor, within } from 'storybook/test';
+import type { WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
 import {
   PageLayoutTabLayoutMode,
   PageLayoutType,

@@ -1,10 +1,10 @@
-import { SettingsRadioCardContainer } from '@/settings/components/SettingsRadioCardContainer';
-import { SettingsRadioSettingsCard } from '@/settings/components/SettingsRadioSettingsCard';
 import { msg } from '@lingui/core/macro';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { SettingsRadioCardContainer } from '@/settings/components/SettingsRadioCardContainer';
+import { SettingsRadioSettingsCard } from '@/settings/components/SettingsRadioSettingsCard';
 
 const SettingsRadioCardsExample = ({
   onChange,

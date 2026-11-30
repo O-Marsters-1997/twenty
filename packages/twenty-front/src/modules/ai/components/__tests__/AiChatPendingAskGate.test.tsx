@@ -2,14 +2,14 @@ import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import {
-  type AskQuestionItem,
-  type ProposedToolCall,
-  type RequestFormField,
+import type {
+  AskQuestionItem,
+  ProposedToolCall,
+  RequestFormField,
 } from 'twenty-shared/ai';
 
 import { AiChatPendingAskGate } from '@/ai/components/AiChatPendingAskGate';
-import { type AgentChatPendingQuestion } from '@/ai/types/AgentChatPendingQuestion';
+import type { AgentChatPendingQuestion } from '@/ai/types/AgentChatPendingQuestion';
 
 const useAgentChatPendingToolCalls = jest.fn();
 let displayedThreadId = 'thread-1';

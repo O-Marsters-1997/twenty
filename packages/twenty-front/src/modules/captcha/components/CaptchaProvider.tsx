@@ -1,8 +1,7 @@
 import React, { useMemo } from 'react';
-
+import { useLocation } from 'react-router-dom';
 import { CaptchaProviderScriptLoaderEffect } from '@/captcha/components/CaptchaProviderScriptLoaderEffect';
 import { isCaptchaRequiredForPath } from '@/captcha/utils/isCaptchaRequiredForPath';
-import { useLocation } from 'react-router-dom';
 
 export const CaptchaProvider = React.memo(
   ({ children }: React.PropsWithChildren) => {

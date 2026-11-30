@@ -1,7 +1,7 @@
-import { type PieChartConvertibleFields } from '@/side-panel/pages/page-layout/types/PieChartConvertibleFields';
-import {
-  type BarChartConfiguration,
-  type LineChartConfiguration,
+import type { PieChartConvertibleFields } from '@/side-panel/pages/page-layout/types/PieChartConvertibleFields';
+import type {
+  BarChartConfiguration,
+  LineChartConfiguration,
 } from '~/generated-metadata/graphql';
 
 export const convertBarOrLineChartConfigToPieChart = (

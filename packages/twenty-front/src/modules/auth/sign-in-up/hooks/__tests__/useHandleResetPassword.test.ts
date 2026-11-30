@@ -1,18 +1,16 @@
+import { useMutation } from '@apollo/client/react';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode, createElement } from 'react';
-
+import { createElement, type ReactNode } from 'react';
+import { SOURCE_LOCALE } from 'twenty-shared/translations';
 import { useHandleResetPassword } from '@/auth/sign-in-up/hooks/useHandleResetPassword';
 import { workspacePublicDataState } from '@/auth/states/workspacePublicDataState';
 import { useReadCaptchaToken } from '@/captcha/hooks/useReadCaptchaToken';
 import { useCaptcha } from '@/client-config/hooks/useCaptcha';
-
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { useMutation } from '@apollo/client/react';
-import { SOURCE_LOCALE } from 'twenty-shared/translations';
-import { type PublicWorkspaceData } from '~/generated-metadata/graphql';
+import type { PublicWorkspaceData } from '~/generated-metadata/graphql';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
 const mockEnqueueToast = jest.fn();

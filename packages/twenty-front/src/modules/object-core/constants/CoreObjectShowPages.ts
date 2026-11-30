@@ -1,7 +1,7 @@
-import { lazy, type ComponentType, type LazyExoticComponent } from 'react';
+import { type ComponentType, type LazyExoticComponent, lazy } from 'react';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 
-import { type CoreObjectShowPageProps } from '@/object-core/types/CoreObjectShowPageProps';
+import type { CoreObjectShowPageProps } from '@/object-core/types/CoreObjectShowPageProps';
 
 type CoreObjectShowPageComponent = LazyExoticComponent<
   ComponentType<CoreObjectShowPageProps>

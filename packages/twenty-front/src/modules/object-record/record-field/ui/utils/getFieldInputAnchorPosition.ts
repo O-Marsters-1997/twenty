@@ -1,4 +1,4 @@
-import { type FieldInputAnchorPosition } from '@/object-record/record-field/ui/types/FieldInputAnchorPosition';
+import type { FieldInputAnchorPosition } from '@/object-record/record-field/ui/types/FieldInputAnchorPosition';
 import { getFloatingReferenceScale } from '@/ui/layout/overlay/utils/getFloatingReferenceScale';
 
 export const getFieldInputAnchorPosition = ({

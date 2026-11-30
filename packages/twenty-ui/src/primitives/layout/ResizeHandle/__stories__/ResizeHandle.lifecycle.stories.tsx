@@ -1,8 +1,7 @@
 import { DirectionProvider } from '@base-ui/react/direction-provider';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fireEvent, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from '@ui/testing';
+import { expect, fireEvent, fn, userEvent, within } from 'storybook/test';
 
 import { ResizeHandle } from '../ResizeHandle';
 

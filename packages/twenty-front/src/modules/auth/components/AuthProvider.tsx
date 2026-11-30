@@ -1,4 +1,4 @@
-import React from 'react';
+import type React from 'react';
 
 import { AuthContext } from '@/auth/contexts/AuthContext';
 import { currentWorkspaceDeletedMembersState } from '@/auth/states/currentWorkspaceDeletedMembersState';

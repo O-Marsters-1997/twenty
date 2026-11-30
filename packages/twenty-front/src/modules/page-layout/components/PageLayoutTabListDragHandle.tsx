@@ -1,7 +1,7 @@
 import { useContext } from 'react';
 
 import { TabListItem } from '@/ui/layout/tab-list/components/TabListItem';
-import { type TabListItemProps } from '@/ui/layout/tab-list/types/TabListItemProps';
+import type { TabListItemProps } from '@/ui/layout/tab-list/types/TabListItemProps';
 import { DragDropItemSortableHandleRefContext } from '@/ui/utilities/drag-and-drop/context/DragDropItemSortableHandleRefContext';
 
 type PageLayoutTabListDragHandleProps = Pick<

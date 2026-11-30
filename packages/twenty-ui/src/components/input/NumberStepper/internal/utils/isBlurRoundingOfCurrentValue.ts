@@ -1,6 +1,6 @@
 import { formatNumber } from '@base-ui/utils/formatNumber';
 
-import { type NumberFieldRootChangeEventReason } from '@ui/primitives/input/NumberField/types/NumberFieldRootChangeEventReason';
+import type { NumberFieldRootChangeEventReason } from '@ui/primitives/input/NumberField/types/NumberFieldRootChangeEventReason';
 
 import { NUMBER_STEPPER_FORMAT } from '../constants/NumberStepperFormat';
 

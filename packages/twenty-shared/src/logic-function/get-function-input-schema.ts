@@ -17,7 +17,7 @@ import {
   type VariableStatement,
 } from 'typescript';
 
-import { type InputJsonSchema } from '@/logic-function';
+import type { InputJsonSchema } from '@/logic-function';
 import { isDefined } from '@/utils/validation/isDefined';
 
 const TWENTY_RECORD_TYPE_NAME = 'TwentyRecord';

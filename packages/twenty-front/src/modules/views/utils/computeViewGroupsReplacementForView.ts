@@ -1,5 +1,5 @@
-import { type FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
-import { type UpdateViewMutation } from '~/generated-metadata/graphql';
+import type { FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
+import type { UpdateViewMutation } from '~/generated-metadata/graphql';
 
 type UpdatedViewGroup = UpdateViewMutation['updateView']['viewGroups'][number];
 

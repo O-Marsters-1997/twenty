@@ -1,10 +1,6 @@
 import { isDefined } from '@/utils';
 
-import {
-  type BaseOutputSchemaV2,
-  type Leaf,
-  type Node,
-} from '../types/BaseOutputSchema';
+import type { BaseOutputSchemaV2, Leaf, Node } from '../types/BaseOutputSchema';
 
 export const isFlattenedArrayOutputSchema = (
   schema: BaseOutputSchemaV2 | undefined,

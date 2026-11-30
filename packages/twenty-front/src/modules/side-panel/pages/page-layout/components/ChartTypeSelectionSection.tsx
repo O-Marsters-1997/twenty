@@ -1,10 +1,9 @@
-import { GRAPH_TYPE_INFORMATION } from '@/side-panel/pages/page-layout/constants/GraphTypeInformation';
-
-import { GraphType } from '@/side-panel/pages/page-layout/types/GraphType';
 import { t } from '@lingui/core/macro';
-import { MenuPicker } from 'twenty-ui/components/navigation';
 import * as stylex from '@stylexjs/stylex';
+import { MenuPicker } from 'twenty-ui/components/navigation';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { GRAPH_TYPE_INFORMATION } from '@/side-panel/pages/page-layout/constants/GraphTypeInformation';
+import { GraphType } from '@/side-panel/pages/page-layout/types/GraphType';
 
 const graphTypeOptions = [
   GraphType.VERTICAL_BAR,

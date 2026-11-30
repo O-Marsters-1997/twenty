@@ -1,8 +1,8 @@
 import { DEFAULT_VISIBLE_ADDRESS_SUBFIELDS } from '@/constants';
-import {
-  type AllowedAddressSubField,
-  type FieldMetadataSettingsMapping,
-  type FieldMetadataType,
+import type {
+  AllowedAddressSubField,
+  FieldMetadataSettingsMapping,
+  FieldMetadataType,
 } from '@/types';
 import { isNonEmptyArray } from '@/utils';
 

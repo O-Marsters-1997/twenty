@@ -1,8 +1,20 @@
+import { t } from '@lingui/core/macro';
+import { isString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import { isDefined, parseJson } from 'twenty-shared/utils';
+import {
+  type BodyType,
+  CONTENT_TYPE_VALUES_HTTP_REQUEST,
+} from 'twenty-shared/workflow';
+import { IconFileText, IconKey } from 'twenty-ui/icon';
+import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { JsonValue } from 'type-fest';
 import { FormRawJsonFieldInput } from '@/object-record/record-field/ui/form-types/components/FormRawJsonFieldInput';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
 import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
-import { Select } from '@/ui/input/components/Select';
 import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
+import { Select } from '@/ui/input/components/Select';
 import {
   BODY_TYPES,
   DEFAULT_JSON_BODY_PLACEHOLDER,
@@ -12,19 +24,7 @@ import {
 import { getBodyTypeFromHeaders } from '@/workflow/workflow-steps/workflow-actions/http-request-action/utils/getBodyTypeFromHeaders';
 import { parseHttpJsonBodyWithoutVariablesOrThrow } from '@/workflow/workflow-steps/workflow-actions/http-request-action/utils/parseHttpJsonBodyWithoutVariablesOrThrow';
 import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
-import { t } from '@lingui/core/macro';
-import { isString } from '@sniptt/guards';
-import { useState } from 'react';
-import { isDefined, parseJson } from 'twenty-shared/utils';
-import {
-  CONTENT_TYPE_VALUES_HTTP_REQUEST,
-  type BodyType,
-} from 'twenty-shared/workflow';
-import { IconFileText, IconKey } from 'twenty-ui/icon';
-import { type JsonValue } from 'type-fest';
 import { KeyValuePairInput } from './KeyValuePairInput';
-import * as stylex from '@stylexjs/stylex';
-import { spacing, fontColor, fontSize } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

@@ -1,5 +1,5 @@
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
-
 import { AiChatTab } from '@/ai/components/AiChatTab';
 import { AI_CHAT_SURFACE } from '@/ai/constants/AiChatSurface';
 import { AiChatSurfaceContext } from '@/ai/contexts/AiChatSurfaceContext';
@@ -8,7 +8,6 @@ import { ChatWidgetThreadSyncEffect } from '@/page-layout/widgets/chat/component
 import { useTargetRecord } from '@/ui/layout/contexts/useTargetRecord';
 import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
 import { isCurrentPathAiChatPage } from '~/utils/isCurrentPathAiChatPage';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   chatContainer: {

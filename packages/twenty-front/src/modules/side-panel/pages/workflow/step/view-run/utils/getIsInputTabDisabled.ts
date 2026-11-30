@@ -1,5 +1,5 @@
-import { type WorkflowRunStepStatus } from '@/workflow/types/Workflow';
 import { TRIGGER_STEP_ID } from 'twenty-shared/workflow';
+import type { WorkflowRunStepStatus } from '@/workflow/types/Workflow';
 
 export const getIsInputTabDisabled = ({
   stepExecutionStatus,

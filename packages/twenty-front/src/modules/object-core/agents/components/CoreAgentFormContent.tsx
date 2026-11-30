@@ -1,4 +1,5 @@
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { Section } from 'twenty-ui/components/layout';
@@ -10,16 +11,27 @@ import {
   useIcons,
 } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-
-import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { isOwnedByInstalledApplication } from '@/applications/utils/isOwnedByInstalledApplication';
+import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { CoreAgentRoleTab } from '@/object-core/agents/components/CoreAgentRoleTab';
+import { CoreAgentRunsTab } from '@/object-core/agents/components/CoreAgentRunsTab';
+import { CoreAgentSettingsTab } from '@/object-core/agents/components/CoreAgentSettingsTab';
+import { CoreAgentTriggersTab } from '@/object-core/agents/components/CoreAgentTriggersTab';
+import { CORE_AGENT_DETAIL_TABS } from '@/object-core/agents/constants/CoreAgentDetailTabs';
+import { useCoreAgentFormState } from '@/object-core/agents/hooks/useCoreAgentFormState';
+import { useCoreAgentSave } from '@/object-core/agents/hooks/useCoreAgentSave';
+import { getCoreAgentBreadcrumbLinks } from '@/object-core/agents/utils/getCoreAgentBreadcrumbLinks';
+import { getCoreAgentInitialFormValues } from '@/object-core/agents/utils/getCoreAgentInitialFormValues';
+import { isCoreAgentRoleDirty } from '@/object-core/agents/utils/isCoreAgentRoleDirty';
+import type { CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
 import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
 import { SettingsTabBar } from '@/settings/components/layout/SettingsTabBar';
-import { getCoreAgentBreadcrumbLinks } from '@/object-core/agents/utils/getCoreAgentBreadcrumbLinks';
+import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
 import { SettingsRolesQueryEffect } from '@/settings/roles/components/SettingsRolesQueryEffect';
 import { SettingsRoleDraftSyncEffect } from '@/settings/roles/role/components/SettingsRoleDraftSyncEffect';
 import { settingsDraftRoleFamilyState } from '@/settings/roles/states/settingsDraftRoleFamilyState';
 import { settingsPersistedRoleFamilyState } from '@/settings/roles/states/settingsPersistedRoleFamilyState';
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
@@ -29,19 +41,6 @@ import {
   FeatureFlagKey,
   type FindOneAgentQuery,
 } from '~/generated-metadata/graphql';
-import { CoreAgentRoleTab } from '@/object-core/agents/components/CoreAgentRoleTab';
-import { CoreAgentRunsTab } from '@/object-core/agents/components/CoreAgentRunsTab';
-import { CoreAgentSettingsTab } from '@/object-core/agents/components/CoreAgentSettingsTab';
-import { CoreAgentTriggersTab } from '@/object-core/agents/components/CoreAgentTriggersTab';
-import { CORE_AGENT_DETAIL_TABS } from '@/object-core/agents/constants/CoreAgentDetailTabs';
-import { useCoreAgentFormState } from '@/object-core/agents/hooks/useCoreAgentFormState';
-import { useCoreAgentSave } from '@/object-core/agents/hooks/useCoreAgentSave';
-import { type CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
-import { getCoreAgentInitialFormValues } from '@/object-core/agents/utils/getCoreAgentInitialFormValues';
-import { isCoreAgentRoleDirty } from '@/object-core/agents/utils/isCoreAgentRoleDirty';
-import { isOwnedByInstalledApplication } from '@/applications/utils/isOwnedByInstalledApplication';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   contentContainer: {

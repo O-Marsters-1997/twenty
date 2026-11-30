@@ -1,9 +1,9 @@
-import { METADATA_OPERATION_BROWSER_EVENT_NAME } from '@/browser-event/constants/MetadataOperationBrowserEventName';
-import { type BroadcastEntityName } from '@/browser-event/types/BroadcastEntityName';
-import { type MetadataOperation } from '@/browser-event/types/MetadataOperation';
-import { type MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
 import { useEffect } from 'react';
 import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
+import { METADATA_OPERATION_BROWSER_EVENT_NAME } from '@/browser-event/constants/MetadataOperationBrowserEventName';
+import type { BroadcastEntityName } from '@/browser-event/types/BroadcastEntityName';
+import type { MetadataOperation } from '@/browser-event/types/MetadataOperation';
+import type { MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
 
 export const useListenToMetadataOperationBrowserEvent = <
   T extends Record<string, unknown>,

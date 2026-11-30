@@ -1,15 +1,15 @@
+import { useStore } from 'jotai';
+import { useCallback, useContext } from 'react';
+import type { Nullable } from 'twenty-shared/types';
 import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { transformAggregateRawValueIntoAggregateDisplayValue } from '@/object-record/record-aggregate/utils/transformAggregateRawValueIntoAggregateDisplayValue';
 import { recordIndexAggregateDisplayValueForGroupValueComponentFamilyState } from '@/object-record/record-index/states/recordIndexAggregateDisplayValueForGroupValueComponentFamilyState';
-import { type ExtendedAggregateOperations } from '@/object-record/record-table/types/ExtendedAggregateOperations';
+import type { ExtendedAggregateOperations } from '@/object-record/record-table/types/ExtendedAggregateOperations';
 import { useAtomComponentFamilyStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateCallbackState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { UserContext } from '@/users/contexts/UserContext';
-import { useStore } from 'jotai';
-import { useCallback, useContext } from 'react';
-import { type Nullable } from 'twenty-shared/types';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
 
 export const useSetRecordIndexAggregateDisplayValueForRecordGroupValue = () => {
   const { dateFormat, timeFormat, timeZone } = useContext(UserContext);

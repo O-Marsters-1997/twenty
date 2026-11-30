@@ -1,4 +1,4 @@
-import { type CrowdinContext } from '../types/crowdin-context.type';
+import type { CrowdinContext } from '../types/crowdin-context.type';
 import { fetchAllPages } from './fetch-all-pages.util';
 
 export async function fetchSourceStringsById(

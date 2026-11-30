@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type NumberStepper } from '../src/components/input/NumberStepper/NumberStepper';
+import type { NumberStepper } from '../src/components/input/NumberStepper/NumberStepper';
 
 export const NUMBER_STEPPER_PROP_DESCRIPTIONS = {
   value: 'Controlled numeric value. Use null for an empty field.',

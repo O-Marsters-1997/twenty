@@ -1,14 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { action } from 'storybook/actions';
-
-import {
-  A11Y_DEFER_COLOR_CONTRAST,
-  CatalogDecorator,
-  ComponentDecorator,
-  type CatalogStory,
-} from '@ui/testing';
-
-import { Button } from '@ui/primitives/input/Button/Button';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import {
   IconBell,
   IconCopy,
@@ -16,10 +6,18 @@ import {
   IconSettings,
   IconTrash,
 } from '@ui/icon';
+import { Button } from '@ui/primitives/input/Button/Button';
 import { ListItem } from '@ui/primitives/navigation/ListItem/ListItem';
-import { type ListItemColor } from '@ui/primitives/navigation/ListItem/types/ListItemColor';
-import { type ListItemIndicator } from '@ui/primitives/navigation/ListItem/types/ListItemIndicator';
-import { type ListItemProps } from '@ui/primitives/navigation/ListItem/types/ListItemProps';
+import type { ListItemColor } from '@ui/primitives/navigation/ListItem/types/ListItemColor';
+import type { ListItemIndicator } from '@ui/primitives/navigation/ListItem/types/ListItemIndicator';
+import type { ListItemProps } from '@ui/primitives/navigation/ListItem/types/ListItemProps';
+import {
+  A11Y_DEFER_COLOR_CONTRAST,
+  CatalogDecorator,
+  type CatalogStory,
+  ComponentDecorator,
+} from '@ui/testing';
+import { action } from 'storybook/actions';
 
 const meta: Meta<typeof ListItem> = {
   title: 'UI/Navigation/ListItem',

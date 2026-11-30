@@ -1,6 +1,6 @@
+import { useIsMobile } from 'twenty-ui/utilities';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
 import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
-import { useIsMobile } from 'twenty-ui/utilities';
 import {
   FeatureFlagKey,
   PermissionFlagType,

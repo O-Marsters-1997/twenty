@@ -1,4 +1,4 @@
-import { type WebhookFormValues } from '@/settings/developers/validation-schemas/webhookFormSchema';
+import type { WebhookFormValues } from '@/settings/developers/validation-schemas/webhookFormSchema';
 import { cleanAndFormatOperations } from './cleanAndFormatOperations';
 
 export const createWebhookCreateInput = (formValues: WebhookFormValues) => {

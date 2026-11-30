@@ -1,9 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode, Ref } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { borderColor, general, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { layoutSize } from '@/ui/layout/constants/layout.stylex';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, general, spacing } from 'twenty-ui/theme/tokens.stylex';
-import { type ReactNode, type Ref } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 const styles = stylex.create({
   container: {

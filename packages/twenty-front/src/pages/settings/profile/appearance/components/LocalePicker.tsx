@@ -1,21 +1,20 @@
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { getDateFnsLocale } from '@/ui/field/display/utils/getDateFnsLocale';
-import { Select } from '@/ui/input/components/Select';
-import { useUpdateWorkspaceMemberSettings } from '@/workspace-member/hooks/useUpdateWorkspaceMemberSettings';
-
-import { useInvalidateMetadataStore } from '@/metadata-store/hooks/useInvalidateMetadataStore';
-import { useStore } from 'jotai';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { enUS } from 'date-fns/locale';
-import { type APP_LOCALES } from 'twenty-shared/translations';
+import { useStore } from 'jotai';
+import type { APP_LOCALES } from 'twenty-shared/translations';
 import { isDefined } from 'twenty-shared/utils';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { useLocaleOptions } from '@/localization/hooks/useLocaleOptions';
 import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import { useInvalidateMetadataStore } from '@/metadata-store/hooks/useInvalidateMetadataStore';
+import { getDateFnsLocale } from '@/ui/field/display/utils/getDateFnsLocale';
+import { Select } from '@/ui/input/components/Select';
+import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
+import { useUpdateWorkspaceMemberSettings } from '@/workspace-member/hooks/useUpdateWorkspaceMemberSettings';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 import { logError } from '~/utils/logError';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {
@@ -71,7 +70,6 @@ export const LocalePicker = () => {
     try {
       localStorage.setItem('locale', value);
     } catch (error) {
-      // oxlint-disable-next-line no-console
       console.log('Failed to save locale to localStorage:', error);
     }
     invalidateMetadataStore();

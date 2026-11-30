@@ -1,29 +1,28 @@
 import { t } from '@lingui/core/macro';
-
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import { isArray, isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useId, useState } from 'react';
+import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
+import { isStandaloneVariableString } from 'twenty-shared/workflow';
+import { Dropdown } from 'twenty-ui/components/navigation';
+import { IconChevronDown } from 'twenty-ui/icon';
+import { Field, type SelectOption } from 'twenty-ui/primitives/input';
+import { useTheme } from 'twenty-ui/theme';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
 import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
 import { FormFieldPlaceholder } from '@/object-record/record-field/ui/form-types/components/FormFieldPlaceholder';
 import { VariableChipStandalone } from '@/object-record/record-field/ui/form-types/components/VariableChipStandalone';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import { type FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { MultiSelectDisplay } from '@/ui/field/display/components/MultiSelectDisplay';
 import { MultiSelectInput } from '@/ui/field/input/components/MultiSelectInput';
-import { Field, type SelectOption } from 'twenty-ui/primitives/input';
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { isStandaloneVariableString } from 'twenty-shared/workflow';
-import { isArray, isNonEmptyString } from '@sniptt/guards';
-import { useId, useState } from 'react';
-import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
-import { Dropdown } from 'twenty-ui/components/navigation';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
 import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
 import { preventDropdownDismissOnInputElement } from '@/ui/layout/dropdown/utils/preventDropdownDismissOnInputElement';
-import { IconChevronDown } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type FormMultiSelectFieldInputProps = {
   label?: string;

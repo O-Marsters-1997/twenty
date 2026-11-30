@@ -1,4 +1,4 @@
-import { type BillableOperations } from '@/application/billableOperationsType';
+import type { BillableOperations } from '@/application/billableOperationsType';
 
 export const RECURRING_CHARGE_PERIODS = ['MONTH'] as const;
 

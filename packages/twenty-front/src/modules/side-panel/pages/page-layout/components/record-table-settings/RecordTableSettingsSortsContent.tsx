@@ -1,15 +1,15 @@
-import { type RecordSort } from '@/object-record/record-sort/types/RecordSort';
-import { currentRecordSortsComponentState } from '@/object-record/record-sort/states/currentRecordSortsComponentState';
-import { useAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentState';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { IconArrowsSort, IconTrash } from 'twenty-ui/icon';
 import { Button, type SelectOption } from 'twenty-ui/primitives/input';
-import { Select } from '@/ui/input/components/Select';
-import { v4 as uuidv4 } from 'uuid';
-import { ViewSortDirection } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { v4 as uuidv4 } from 'uuid';
+import { currentRecordSortsComponentState } from '@/object-record/record-sort/states/currentRecordSortsComponentState';
+import type { RecordSort } from '@/object-record/record-sort/types/RecordSort';
+import { Select } from '@/ui/input/components/Select';
+import { useAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentState';
+import { ViewSortDirection } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   sortItemContainer: {

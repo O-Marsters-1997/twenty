@@ -1,18 +1,16 @@
-import { Button } from 'twenty-ui/primitives/input';
-import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
-import { type ConfirmationDialogProps } from '@/ui/layout/dialog/types/ConfirmationDialogProps';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useState } from 'react';
-
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { msg } from '@lingui/core/macro';
 import { useLingui } from '@lingui/react/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
 import { Section } from 'twenty-ui/components/layout';
+import { Button } from 'twenty-ui/primitives/input';
 import { Dialog } from 'twenty-ui/primitives/surfaces';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import type { ConfirmationDialogProps } from '@/ui/layout/dialog/types/ConfirmationDialogProps';
 
 const styles = stylex.create({
   popup: {

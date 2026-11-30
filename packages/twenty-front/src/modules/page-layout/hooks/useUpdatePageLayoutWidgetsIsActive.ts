@@ -1,12 +1,12 @@
-import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
-import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { type FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
-import { useMutation } from '@apollo/client/react';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
+import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { CrudOperationType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components/feedback';
+import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
+import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
+import type { FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
 import { UpdatePageLayoutWidgetIsActiveDocument } from '~/generated-metadata/graphql';
 
 export type PageLayoutWidgetIsActiveUpdate = {

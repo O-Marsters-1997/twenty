@@ -1,4 +1,4 @@
-import { type BaseOutputSchemaV2 } from '../../types/BaseOutputSchema';
+import type { BaseOutputSchemaV2 } from '../../types/BaseOutputSchema';
 import { collectOutputSchemaPaths } from '../collect-output-schema-paths';
 
 describe('collectOutputSchemaPaths', () => {

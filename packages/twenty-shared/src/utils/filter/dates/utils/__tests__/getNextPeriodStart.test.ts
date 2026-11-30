@@ -1,7 +1,6 @@
+import { Temporal } from 'temporal-polyfill';
 import { FirstDayOfTheWeek } from '@/types';
 import { getNextPeriodStart } from '@/utils/filter/dates/utils/getNextPeriodStart';
-
-import { Temporal } from 'temporal-polyfill';
 
 describe('getNextPeriodStart', () => {
   const referenceDateTimeJanuary = Temporal.ZonedDateTime.from(

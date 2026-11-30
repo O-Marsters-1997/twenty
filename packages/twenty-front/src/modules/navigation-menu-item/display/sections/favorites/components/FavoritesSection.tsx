@@ -1,11 +1,9 @@
-import { NavigationMenuItemAddDropdown } from '@/navigation-menu-item/edit/components/NavigationMenuItemAddDropdown';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useCallback, useContext, useMemo } from 'react';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconHeartOff, IconPlus } from 'twenty-ui/icon';
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
 import { general } from 'twenty-ui/theme/tokens.stylex';
-
 import { NavigationMenuItemDroppableIds } from '@/navigation-menu-item/common/constants/NavigationMenuItemDroppableIds';
 import { NavigationSections } from '@/navigation-menu-item/common/constants/NavigationSections';
 import { NavigationMenuItemDragContext } from '@/navigation-menu-item/common/contexts/NavigationMenuItemDragContext';
@@ -20,10 +18,11 @@ import { useReadableNavigationMenuItems } from '@/navigation-menu-item/display/h
 import { useSortedNavigationMenuItems } from '@/navigation-menu-item/display/hooks/useSortedNavigationMenuItems';
 import { NavigationMenuItemOrphanDropTarget } from '@/navigation-menu-item/display/sections/components/NavigationMenuItemOrphanDropTarget';
 import { NavigationMenuItemSection } from '@/navigation-menu-item/display/sections/components/NavigationMenuItemSection';
+import { NavigationMenuItemAddDropdown } from '@/navigation-menu-item/edit/components/NavigationMenuItemAddDropdown';
 import { useNavigationSection } from '@/ui/navigation/navigation-drawer/hooks/useNavigationSection';
 import { isNavigationSectionOpenFamilyState } from '@/ui/navigation/navigation-drawer/states/isNavigationSectionOpenFamilyState';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
-import * as stylex from '@stylexjs/stylex';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   listItemRow: {

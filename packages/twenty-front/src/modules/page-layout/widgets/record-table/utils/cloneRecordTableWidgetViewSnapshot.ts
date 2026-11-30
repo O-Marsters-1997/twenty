@@ -1,6 +1,6 @@
-import { type RecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
 import { isDefined } from 'twenty-shared/utils';
 import { v4 as uuidv4 } from 'uuid';
+import type { RecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
 
 export const cloneRecordTableWidgetViewSnapshot = (
   sourceSnapshot: RecordTableWidgetViewSnapshot,

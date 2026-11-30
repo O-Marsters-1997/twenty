@@ -1,13 +1,13 @@
-import { GraphQLPlayground } from '@/settings/mcp-and-apis/components/GraphQLPlayground';
-import { playgroundApiKeyState } from '@/settings/mcp-and-apis/states/playgroundApiKeyState';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type Environment } from 'monaco-editor';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { Environment } from 'monaco-editor';
 import { useEffect } from 'react';
 import { action } from 'storybook/actions';
 import { ComponentDecorator } from 'twenty-ui/testing';
-import { graphqlMocks } from '~/testing/graphqlMocks';
+import { GraphQLPlayground } from '@/settings/mcp-and-apis/components/GraphQLPlayground';
+import { playgroundApiKeyState } from '@/settings/mcp-and-apis/states/playgroundApiKeyState';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
+import { graphqlMocks } from '~/testing/graphqlMocks';
 
 const PlaygroundApiKeySetterEffect = () => {
   const setPlaygroundApiKey = useSetAtomState(playgroundApiKeyState);

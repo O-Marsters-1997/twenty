@@ -1,6 +1,6 @@
-import { type FieldConfiguration } from '@/page-layout/types/FieldConfiguration';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { assertIsDefinedOrThrow } from 'twenty-shared/utils';
+import type { FieldConfiguration } from '@/page-layout/types/FieldConfiguration';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { WidgetConfigurationType } from '~/generated-metadata/graphql';
 
 type AssertFieldWidgetOrThrow = (

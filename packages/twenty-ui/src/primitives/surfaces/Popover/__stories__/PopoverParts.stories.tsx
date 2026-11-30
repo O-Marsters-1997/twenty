@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useRef, useState } from 'react';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-
-import { Text } from '@ui/primitives/typography/Text/Text';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
 import { Card } from '@ui/primitives/surfaces/Card/Card';
+import { Text } from '@ui/primitives/typography/Text/Text';
 import { ComponentDecorator } from '@ui/testing';
 import { ThemeProvider } from '@ui/theme/ThemeProvider';
+import { useRef, useState } from 'react';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 import { Popover } from '../Popover';
 

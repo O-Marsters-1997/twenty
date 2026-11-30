@@ -1,12 +1,12 @@
-import {
-  type ApiConfig,
-  type AuthProviders,
-  type Captcha,
-  type ClientAiEvaluationModelConfig,
-  type ClientAiModelConfig,
-  type ClientAiModelTierConfig,
-  type PublicFeatureFlag,
-  type Support,
+import type {
+  ApiConfig,
+  AuthProviders,
+  Captcha,
+  ClientAiEvaluationModelConfig,
+  ClientAiModelConfig,
+  ClientAiModelTierConfig,
+  PublicFeatureFlag,
+  Support,
 } from '~/generated-metadata/graphql';
 
 export type ClientConfig = {

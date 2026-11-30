@@ -1,4 +1,4 @@
-import { type ColorLabels } from '../types/ColorLabels';
+import type { ColorLabels } from '../types/ColorLabels';
 
 export const DEFAULT_COLOR_LABELS: ColorLabels = {
   gray: 'Gray',

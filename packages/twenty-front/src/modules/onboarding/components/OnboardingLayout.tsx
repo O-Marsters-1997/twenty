@@ -1,10 +1,10 @@
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { background } from 'twenty-ui/theme/tokens.stylex';
+import { useMediaQuery } from 'twenty-ui/utilities';
 import { OnboardingHeader } from '@/onboarding/components/OnboardingHeader';
 import { ONBOARDING_BACKGROUND_COMPONENT_MIN_VIEWPORT_WIDTH } from '@/onboarding/constants/OnboardingBackgroundComponentMinViewportWidth';
-import { type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { useMediaQuery } from 'twenty-ui/utilities';
-import * as stylex from '@stylexjs/stylex';
-import { background } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   background: {

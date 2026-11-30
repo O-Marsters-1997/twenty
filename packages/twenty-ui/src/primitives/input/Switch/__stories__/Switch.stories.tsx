@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import {
   A11Y_DEFER_COLOR_CONTRAST,
@@ -9,8 +9,8 @@ import {
 import { themeCssVariables } from '@ui/theme';
 
 import { Switch } from '../Switch';
-import { type SwitchProps } from '../types/SwitchProps';
-import { type SwitchSize } from '../types/SwitchSize';
+import type { SwitchProps } from '../types/SwitchProps';
+import type { SwitchSize } from '../types/SwitchSize';
 
 const meta: Meta<typeof Switch> = {
   title: 'UI/Input/Switch/Switch',

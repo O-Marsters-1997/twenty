@@ -1,36 +1,35 @@
-import { formatAiChatTokens } from '@/ai/utils/formatAiChatTokens';
 import { FloatingPortal, useTransitionStyles } from '@floating-ui/react';
 import { useLingui } from '@lingui/react/macro';
-import { useState } from 'react';
+import * as stylex from '@stylexjs/stylex';
 import { useReducedMotion } from 'framer-motion';
+import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { MetricRow } from 'twenty-ui/components/data-display';
+import { IconWindow } from 'twenty-ui/icon';
 import { ProgressRing } from 'twenty-ui/primitives/feedback';
 import { Button } from 'twenty-ui/primitives/input';
-import { IconWindow } from 'twenty-ui/icon';
 import { Separator } from 'twenty-ui/primitives/layout';
 import { useTheme } from 'twenty-ui/theme';
-
-import { AiChatContextUsageDetails } from '@/ai/components/internal/AiChatContextUsageDetails';
-import { useAiChatHoverCard } from '@/ai/hooks/useAiChatHoverCard';
-import { useAiModelTiers } from '@/ai/hooks/useAiModelTiers';
-import { useWorkspaceAiModelTiers } from '@/ai/hooks/useWorkspaceAiModelTiers';
-import { useIsWorkspaceSetupChat } from '@/ai/hooks/useIsWorkspaceSetupChat';
-import { agentChatUsageFamilyState } from '@/ai/states/agentChatUsageFamilyState';
-import { agentChatUserSelectedModelTierState } from '@/ai/states/agentChatUserSelectedModelTierState';
-import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
-import { getContextWindowRingColor } from '@/ai/utils/getContextWindowRingColor';
-import { StyledInformationCard } from '@/ui/layout/information-card/components/StyledInformationCard';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { formatNumber } from '@/localization/utils/formatNumber';
-import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
-import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
   borderRadius,
   color,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AiChatContextUsageDetails } from '@/ai/components/internal/AiChatContextUsageDetails';
+import { useAiChatHoverCard } from '@/ai/hooks/useAiChatHoverCard';
+import { useAiModelTiers } from '@/ai/hooks/useAiModelTiers';
+import { useIsWorkspaceSetupChat } from '@/ai/hooks/useIsWorkspaceSetupChat';
+import { useWorkspaceAiModelTiers } from '@/ai/hooks/useWorkspaceAiModelTiers';
+import { agentChatUsageFamilyState } from '@/ai/states/agentChatUsageFamilyState';
+import { agentChatUserSelectedModelTierState } from '@/ai/states/agentChatUserSelectedModelTierState';
+import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
+import { formatAiChatTokens } from '@/ai/utils/formatAiChatTokens';
+import { getContextWindowRingColor } from '@/ai/utils/getContextWindowRingColor';
+import { formatNumber } from '@/localization/utils/formatNumber';
+import { StyledInformationCard } from '@/ui/layout/information-card/components/StyledInformationCard';
+import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({
   trigger: {
@@ -135,7 +134,6 @@ export const AiChatContextUsageButton = () => {
             ? t`Context and usage, ${formattedPercentage}% of context window used`
             : t`Context and usage, context window unavailable`
         }
-        // oxlint-disable-next-line react/jsx-props-no-spreading
         {...getReferenceProps()}
         {...stylex.props(styles.trigger)}
       >
@@ -152,7 +150,6 @@ export const AiChatContextUsageButton = () => {
             ref={refs.setFloating}
             style={{ ...floatingStyles, ...transitionStyles }}
             aria-label={t`Context and usage`}
-            // oxlint-disable-next-line react/jsx-props-no-spreading
             {...getFloatingProps()}
           >
             <MetricRow

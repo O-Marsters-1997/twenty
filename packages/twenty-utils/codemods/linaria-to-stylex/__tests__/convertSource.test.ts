@@ -69,21 +69,22 @@ export const Example = () => <div className={active} />;
 const Example = () => <StyledLink />;
 `);
 
-    expect(output).toContain(
-      "color: { default: 'blue', ':hover': 'red' },",
-    );
+    expect(output).toContain("color: { default: 'blue', ':hover': 'red' },");
     expect(output).toContain(`content: { default: null, '::before': "''" },`);
   });
 
   it('maps the mobile media query to media.mobile', () => {
-    const { output } = convert(`const StyledBox = styled.div\`
+    const { output } = convert(
+      `const StyledBox = styled.div\`
   padding: 8px;
   @media (max-width: \${MOBILE_VIEWPORT}px) { padding: 4px; }
 \`;
 const Example = () => <StyledBox />;
-`, `import { styled } from '@linaria/react';
+`,
+      `import { styled } from '@linaria/react';
 import { MOBILE_VIEWPORT } from 'twenty-ui/theme';
-`);
+`,
+    );
 
     expect(output).toContain(
       "import { media } from 'twenty-ui/theme/constants.stylex';",
@@ -142,7 +143,8 @@ const Example = () => <StyledBox />;
   });
 
   it('reports ${StyledX} references on both blocks', () => {
-    const { findings, convertedCount } = convert(`const StyledInner = styled.div\`
+    const { findings, convertedCount } =
+      convert(`const StyledInner = styled.div\`
   color: red;
 \`;
 const StyledOuter = styled.div\`

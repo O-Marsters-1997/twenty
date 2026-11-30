@@ -1,7 +1,7 @@
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
-import { type getDefaultStore } from 'jotai';
+import type { getDefaultStore } from 'jotai';
 import { MemoryRouter } from 'react-router-dom';
 import { SidePanelPages } from 'twenty-shared/types';
 import { IconTable } from 'twenty-ui/icon';

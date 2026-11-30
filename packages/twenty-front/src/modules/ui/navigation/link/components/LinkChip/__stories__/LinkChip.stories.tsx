@@ -1,4 +1,5 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { MemoryRouter } from 'react-router-dom';
 import { IconUser, IconX } from 'twenty-ui/icon';
 import {
   Avatar,
@@ -11,7 +12,6 @@ import {
   type CatalogStory,
   ComponentDecorator,
 } from 'twenty-ui/testing';
-import { MemoryRouter } from 'react-router-dom';
 
 import { LinkChip } from '@/ui/navigation/link/components/LinkChip/LinkChip';
 

@@ -1,13 +1,13 @@
 import { t } from '@lingui/core/macro';
-import { type ThemeColor } from 'twenty-ui/theme';
+import type { ThemeColor } from 'twenty-ui/theme';
 
-import { type VerificationRecordGroupKey } from '@/settings/emailing-domains/types/VerificationRecordGroupKey';
+import type { VerificationRecordGroupKey } from '@/settings/emailing-domains/types/VerificationRecordGroupKey';
+import { getEmailingDomainStatusDisplay } from '@/settings/emailing-domains/utils/getEmailingDomainStatusDisplay';
 import {
   type EmailingDomain,
   EmailingDomainStatus,
   UnsubscribeHostnameStatus,
 } from '~/generated-metadata/graphql';
-import { getEmailingDomainStatusDisplay } from '@/settings/emailing-domains/utils/getEmailingDomainStatusDisplay';
 
 type VerificationRecordGroupStatusDisplay = {
   label: string;

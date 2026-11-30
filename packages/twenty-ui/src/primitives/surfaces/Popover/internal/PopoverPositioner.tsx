@@ -3,10 +3,10 @@ import * as stylex from '@stylexjs/stylex';
 
 import { useProvidedTextDirection } from '@ui/primitives/layout/DirectionProvider/internal/useProvidedTextDirection';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { popoverStyles } from '../Popover.stylex';
-import { type PopoverPositionerProps } from '../types/PopoverPositionerProps';
+import type { PopoverPositionerProps } from '../types/PopoverPositionerProps';
 
 export const PopoverPositioner = ({
   className,

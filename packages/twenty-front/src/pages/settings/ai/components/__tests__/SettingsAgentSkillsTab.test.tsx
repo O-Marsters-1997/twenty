@@ -2,18 +2,17 @@ import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen, within } from '@testing-library/react';
 import { userEvent } from '@testing-library/user-event';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { MemoryRouter } from 'react-router-dom';
 import {
   TWENTY_STANDARD_APPLICATION_NAME,
   TWENTY_STANDARD_APPLICATION_UNIVERSAL_IDENTIFIER,
 } from 'twenty-shared/application';
-
+import { SOURCE_LOCALE } from 'twenty-shared/translations';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { isAdvancedModeEnabledState } from '@/ui/navigation/navigation-drawer/states/isAdvancedModeEnabledState';
-import { SOURCE_LOCALE } from 'twenty-shared/translations';
-import { messages as frMessages } from '~/locales/generated/fr-FR';
 import { FindManySkillsDocument } from '~/generated-metadata/graphql';
+import { messages as frMessages } from '~/locales/generated/fr-FR';
 import { SettingsAgentSkillsTab } from '~/pages/settings/ai/components/SettingsAgentSkillsTab';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 import { mockCurrentWorkspace } from '~/testing/mock-data/users';
@@ -101,7 +100,9 @@ const CUSTOM_SKILL = buildSkill({
 
 const renderSkillsTab = ({
   isAdvancedModeEnabled = false,
-}: { isAdvancedModeEnabled?: boolean } = {}) => {
+}: {
+  isAdvancedModeEnabled?: boolean;
+} = {}) => {
   const Wrapper = getJestMetadataAndApolloMocksWrapper({
     apolloMocks: [
       {

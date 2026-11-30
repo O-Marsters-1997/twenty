@@ -1,13 +1,12 @@
 import { useMutation } from '@apollo/client/react';
 import { isDefined } from 'twenty-shared/utils';
-import {
-  type CreateNavigationMenuItemInput,
-  CreateManyNavigationMenuItemsDocument,
-  type NavigationMenuItem,
-} from '~/generated-metadata/graphql';
-
 import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
 import { buildOptimisticNavigationMenuItem } from '@/navigation-menu-item/common/utils/buildOptimisticNavigationMenuItem';
+import {
+  CreateManyNavigationMenuItemsDocument,
+  type CreateNavigationMenuItemInput,
+  type NavigationMenuItem,
+} from '~/generated-metadata/graphql';
 
 export const useCreateManyNavigationMenuItems = () => {
   const { addToDraft, removeFromDraft, applyChanges } =

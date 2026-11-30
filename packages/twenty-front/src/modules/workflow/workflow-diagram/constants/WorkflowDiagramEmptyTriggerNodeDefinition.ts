@@ -1,6 +1,6 @@
-import { type WorkflowDiagramEmptyTriggerNodeData } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
-import { type Node } from '@xyflow/react';
+import type { Node } from '@xyflow/react';
 import { TRIGGER_STEP_ID } from 'twenty-shared/workflow';
+import type { WorkflowDiagramEmptyTriggerNodeData } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 
 export const WORKFLOW_DIAGRAM_EMPTY_TRIGGER_NODE_DEFINITION = {
   id: TRIGGER_STEP_ID,

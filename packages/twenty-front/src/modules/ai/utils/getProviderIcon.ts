@@ -1,8 +1,8 @@
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 
 import { PROVIDER_ICON_CONFIG } from '@/ai/constants/ProviderIconConfig';
-import { isKnownProviderId } from '@/ai/utils/isKnownProviderId';
 import { getModelsDevLogoIcon } from '@/ai/utils/getModelsDevLogoIcon';
+import { isKnownProviderId } from '@/ai/utils/isKnownProviderId';
 
 export const getProviderIcon = (providerType: string): IconComponent =>
   isKnownProviderId(providerType)

@@ -1,5 +1,5 @@
-import { type ReactNode } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 // Bottom separator is an ::after (not border-bottom), and the bar keeps full

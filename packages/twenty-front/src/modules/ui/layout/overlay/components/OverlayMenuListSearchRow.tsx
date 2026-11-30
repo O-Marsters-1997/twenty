@@ -1,6 +1,6 @@
 import { t } from '@lingui/core/macro';
-import { type InputHTMLAttributes } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import type { InputHTMLAttributes } from 'react';
 import {
   font,
   fontColor,

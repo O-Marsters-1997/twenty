@@ -1,10 +1,7 @@
-import { InformationBannerComponentInstanceContext } from '@/information-banner/states/contexts/InformationBannerComponentInstanceContext';
-import { informationBannerIsOpenComponentState } from '@/information-banner/states/informationBannerIsOpenComponentState';
-import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { IconButton } from 'twenty-ui/components/input';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { type IconComponent, IconX } from 'twenty-ui/icon';
 import {
   Banner,
@@ -12,8 +9,11 @@ import {
   type BannerStatus,
   type BannerVariant,
 } from 'twenty-ui/primitives/feedback';
-import * as stylex from '@stylexjs/stylex';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { InformationBannerComponentInstanceContext } from '@/information-banner/states/contexts/InformationBannerComponentInstanceContext';
+import { informationBannerIsOpenComponentState } from '@/information-banner/states/informationBannerIsOpenComponentState';
+import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 
 const styles = stylex.create({
   text: {

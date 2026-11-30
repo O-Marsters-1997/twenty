@@ -1,10 +1,9 @@
 import { useContext } from 'react';
-
-import { type FieldJsonValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 
 import { useFormattedJsonFieldValue } from '@/object-record/record-field/ui/meta-types/hooks/useFormattedJsonFieldValue';
+import type { FieldJsonValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { useRecordFieldValue } from '@/object-record/record-store/hooks/useRecordFieldValue';
-import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 
 export const useJsonFieldDisplay = () => {
   const { recordId, fieldDefinition, maxWidth, isRecordFieldReadOnly } =

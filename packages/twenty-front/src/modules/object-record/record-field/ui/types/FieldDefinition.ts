@@ -1,7 +1,6 @@
-import { type FieldMetadataType } from '~/generated-metadata/graphql';
-
-import { type IconComponent } from 'twenty-ui/icon';
-import { type FieldMetadata } from './FieldMetadata';
+import type { IconComponent } from 'twenty-ui/icon';
+import type { FieldMetadataType } from '~/generated-metadata/graphql';
+import type { FieldMetadata } from './FieldMetadata';
 
 export type FieldDefinition<T extends FieldMetadata> = {
   fieldMetadataId: string;

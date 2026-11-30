@@ -1,7 +1,3 @@
-import { useCallback, useEffect } from 'react';
-
-import { checkIfItsAViteStaleChunkLazyLoadingError } from '@/error-handler/utils/checkIfItsAViteStaleChunkLazyLoadingError';
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import {
   CombinedGraphQLErrors,
   CombinedProtocolErrors,
@@ -11,7 +7,10 @@ import {
   ServerParseError,
   UnconventionalError,
 } from '@apollo/client/errors';
+import { useCallback, useEffect } from 'react';
 import { useToast } from 'twenty-ui/components/feedback';
+import { checkIfItsAViteStaleChunkLazyLoadingError } from '@/error-handler/utils/checkIfItsAViteStaleChunkLazyLoadingError';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 
 const isApolloError = (error: unknown): boolean =>
   CombinedGraphQLErrors.is(error) ||

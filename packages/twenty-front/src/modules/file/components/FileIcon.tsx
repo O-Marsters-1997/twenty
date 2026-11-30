@@ -1,14 +1,14 @@
-import { type AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
-import { useFileIconColors } from '@/file/hooks/useFileIconColors';
-import { IconMapping } from '@/file/utils/fileIconMappings';
-import { AvatarOrIcon } from '@/ui/field/display/components/internal/AvatarOrIcon/AvatarOrIcon';
-import * as stylex from '@stylexjs/stylex';
 import { isNonEmptyString } from '@sniptt/guards';
-import { borderRadius, grayScale } from 'twenty-ui/theme/tokens.stylex';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { FILE_CATEGORIES, type FileCategory } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { useTheme } from 'twenty-ui/theme';
+import { borderRadius, grayScale } from 'twenty-ui/theme/tokens.stylex';
+import type { AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
+import { useFileIconColors } from '@/file/hooks/useFileIconColors';
+import { IconMapping } from '@/file/utils/fileIconMappings';
+import { AvatarOrIcon } from '@/ui/field/display/components/internal/AvatarOrIcon/AvatarOrIcon';
 
 type FileIconSize = 'small' | 'medium';
 

@@ -3,9 +3,9 @@ import * as stylex from '@stylexjs/stylex';
 
 import { inputStyles } from '@ui/primitives/input/Input/Input.stylex';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
-import { type NumberFieldInputProps } from '../types/NumberFieldInputProps';
+import type { NumberFieldInputProps } from '../types/NumberFieldInputProps';
 
 export const NumberFieldInput = ({
   className,

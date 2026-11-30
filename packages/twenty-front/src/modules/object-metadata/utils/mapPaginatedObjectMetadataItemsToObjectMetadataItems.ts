@@ -1,9 +1,9 @@
-import { type IndexFieldMetadataItem } from '@/object-metadata/types/IndexFieldMetadataItem';
-import { type IndexMetadataItem } from '@/object-metadata/types/IndexMetadataItem';
-import { type SearchFieldMetadataItem } from '@/object-metadata/types/SearchFieldMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { IndexFieldMetadataItem } from '@/object-metadata/types/IndexFieldMetadataItem';
+import type { IndexMetadataItem } from '@/object-metadata/types/IndexMetadataItem';
+import type { SearchFieldMetadataItem } from '@/object-metadata/types/SearchFieldMetadataItem';
 import { objectMetadataItemSchema } from '@/object-metadata/validation-schemas/objectMetadataItemSchema';
-import { type ObjectMetadataItemsQuery } from '~/generated-metadata/graphql';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ObjectMetadataItemsQuery } from '~/generated-metadata/graphql';
 
 type mapPaginatedObjectMetadataItemsToObjectMetadataItemsArgs = {
   pagedObjectMetadataItems: ObjectMetadataItemsQuery | undefined;

@@ -1,4 +1,4 @@
-import { type CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
+import type { CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
 
 // A letter runs the button it labels; symbols such as / and @ open the
 // command menu from anywhere, and key sequences belong to it too

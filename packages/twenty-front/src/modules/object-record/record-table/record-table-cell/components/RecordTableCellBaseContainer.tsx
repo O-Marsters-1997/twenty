@@ -1,6 +1,11 @@
 import * as stylex from '@stylexjs/stylex';
-import { useContext, type ReactNode } from 'react';
-
+import { type ReactNode, useContext } from 'react';
+import { media } from 'twenty-ui/theme/constants.stylex';
+import {
+  background,
+  borderColor,
+  fontColor,
+} from 'twenty-ui/theme/tokens.stylex';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { isFieldIdentifierDisplay } from '@/object-record/record-field/ui/meta-types/display/utils/isFieldIdentifierDisplay';
 import { RECORD_CHIP_CLICK_OUTSIDE_ID } from '@/object-record/record-table/constants/RecordChipClickOutsideId';
@@ -10,12 +15,6 @@ import { useRecordTableContextOrThrow } from '@/object-record/record-table/conte
 import { useOpenRecordTableCellFromCell } from '@/object-record/record-table/record-table-cell/hooks/useOpenRecordTableCellFromCell';
 import { getRecordTableCellId } from '@/object-record/record-table/utils/getRecordTableCellId';
 import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import { media } from 'twenty-ui/theme/constants.stylex';
-import {
-  background,
-  borderColor,
-  fontColor,
-} from 'twenty-ui/theme/tokens.stylex';
 import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 import './RecordTableCellBaseContainer.css';

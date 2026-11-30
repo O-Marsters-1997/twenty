@@ -1,15 +1,14 @@
+import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { useMutation } from '@apollo/client/react';
-import { DeleteOneObjectMetadataItemDocument } from '~/generated-metadata/graphql';
-
+import { t } from '@lingui/core/macro';
+import { CrudOperationType } from 'twenty-shared/types';
+import { useToast } from 'twenty-ui/components/feedback';
 import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
 import { useCleanMorphRelationsTargetingObjectMetadataId } from '@/metadata-store/hooks/useCleanMorphRelationsTargetingObjectMetadataId';
 import { useInvalidateMetadataStore } from '@/metadata-store/hooks/useInvalidateMetadataStore';
 import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
-import { CombinedGraphQLErrors } from '@apollo/client/errors';
-import { t } from '@lingui/core/macro';
-import { CrudOperationType } from 'twenty-shared/types';
-import { useToast } from 'twenty-ui/components/feedback';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import { DeleteOneObjectMetadataItemDocument } from '~/generated-metadata/graphql';
 
 export const useDeleteOneObjectMetadataItem = () => {
   const [deleteOneObjectMetadataItemMutation] = useMutation(

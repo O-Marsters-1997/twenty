@@ -1,23 +1,23 @@
-import { type NumberField as NumberFieldPrimitive } from '@base-ui/react/number-field';
+import type { NumberField as NumberFieldPrimitive } from '@base-ui/react/number-field';
 import { expectTypeOf, it } from 'vitest';
 
 import { NumberField } from '../NumberField';
-import { type NumberFieldDecrementProps } from '../types/NumberFieldDecrementProps';
-import { type NumberFieldDecrementState } from '../types/NumberFieldDecrementState';
-import { type NumberFieldGroupProps } from '../types/NumberFieldGroupProps';
-import { type NumberFieldGroupState } from '../types/NumberFieldGroupState';
-import { type NumberFieldIncrementProps } from '../types/NumberFieldIncrementProps';
-import { type NumberFieldIncrementState } from '../types/NumberFieldIncrementState';
-import { type NumberFieldInputProps } from '../types/NumberFieldInputProps';
-import { type NumberFieldInputState } from '../types/NumberFieldInputState';
-import { type NumberFieldRootChangeEventDetails } from '../types/NumberFieldRootChangeEventDetails';
-import { type NumberFieldRootCommitEventDetails } from '../types/NumberFieldRootCommitEventDetails';
-import { type NumberFieldRootProps } from '../types/NumberFieldRootProps';
-import { type NumberFieldRootState } from '../types/NumberFieldRootState';
-import { type NumberFieldScrubAreaCursorProps } from '../types/NumberFieldScrubAreaCursorProps';
-import { type NumberFieldScrubAreaCursorState } from '../types/NumberFieldScrubAreaCursorState';
-import { type NumberFieldScrubAreaProps } from '../types/NumberFieldScrubAreaProps';
-import { type NumberFieldScrubAreaState } from '../types/NumberFieldScrubAreaState';
+import type { NumberFieldDecrementProps } from '../types/NumberFieldDecrementProps';
+import type { NumberFieldDecrementState } from '../types/NumberFieldDecrementState';
+import type { NumberFieldGroupProps } from '../types/NumberFieldGroupProps';
+import type { NumberFieldGroupState } from '../types/NumberFieldGroupState';
+import type { NumberFieldIncrementProps } from '../types/NumberFieldIncrementProps';
+import type { NumberFieldIncrementState } from '../types/NumberFieldIncrementState';
+import type { NumberFieldInputProps } from '../types/NumberFieldInputProps';
+import type { NumberFieldInputState } from '../types/NumberFieldInputState';
+import type { NumberFieldRootChangeEventDetails } from '../types/NumberFieldRootChangeEventDetails';
+import type { NumberFieldRootCommitEventDetails } from '../types/NumberFieldRootCommitEventDetails';
+import type { NumberFieldRootProps } from '../types/NumberFieldRootProps';
+import type { NumberFieldRootState } from '../types/NumberFieldRootState';
+import type { NumberFieldScrubAreaCursorProps } from '../types/NumberFieldScrubAreaCursorProps';
+import type { NumberFieldScrubAreaCursorState } from '../types/NumberFieldScrubAreaCursorState';
+import type { NumberFieldScrubAreaProps } from '../types/NumberFieldScrubAreaProps';
+import type { NumberFieldScrubAreaState } from '../types/NumberFieldScrubAreaState';
 
 it('retains all upstream part props and states', () => {
   expectTypeOf<NumberFieldRootProps>().toEqualTypeOf<NumberFieldPrimitive.Root.Props>();

@@ -1,14 +1,14 @@
+import type { LineSeries, Point } from '@nivo/line';
+import type { RefObject } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { GraphWidgetFloatingTooltip } from '@/page-layout/widgets/graph/components/GraphWidgetFloatingTooltip';
 import { LINE_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-line-chart/constants/LineChartConstants';
 import { graphWidgetLineTooltipComponentState } from '@/page-layout/widgets/graph/graph-widget-line-chart/states/graphWidgetLineTooltipComponentState';
-import { type LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
+import type { LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
 import { getLineChartTooltipData } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/getLineChartTooltipData';
 import { createVirtualElementFromContainerOffset } from '@/page-layout/widgets/graph/utils/createVirtualElementFromContainerOffset';
-import { type GraphValueFormatOptions } from '@/page-layout/widgets/graph/utils/graphFormatters';
+import type { GraphValueFormatOptions } from '@/page-layout/widgets/graph/utils/graphFormatters';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { type LineSeries, type Point } from '@nivo/line';
-import { type RefObject } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 type GraphLineChartTooltipProps = {
   containerRef: RefObject<HTMLDivElement | null>;

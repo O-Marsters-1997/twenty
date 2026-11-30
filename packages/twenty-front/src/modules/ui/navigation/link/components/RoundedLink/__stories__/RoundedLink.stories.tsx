@@ -1,8 +1,7 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, within } from 'storybook/test';
-
-import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 
 const meta: Meta<typeof RoundedLink> = {
   title: 'UI/Navigation/Link/RoundedLink',

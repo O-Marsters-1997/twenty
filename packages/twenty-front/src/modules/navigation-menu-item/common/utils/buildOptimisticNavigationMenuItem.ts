@@ -1,6 +1,6 @@
-import {
-  type CreateNavigationMenuItemInput,
-  type NavigationMenuItem,
+import type {
+  CreateNavigationMenuItemInput,
+  NavigationMenuItem,
 } from '~/generated-metadata/graphql';
 
 export const buildOptimisticNavigationMenuItem = (

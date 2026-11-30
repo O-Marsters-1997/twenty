@@ -2,7 +2,7 @@ import { isNonEmptyString } from '@sniptt/guards';
 
 import { sidePanelPageInfoSelector } from '@/side-panel/states/sidePanelPageInfoSelector';
 import { sidePanelSubPageStackComponentState } from '@/side-panel/states/sidePanelSubPageStackComponentState';
-import { type SidePanelSubPageEntry } from '@/side-panel/types/SidePanelSubPageEntry';
+import type { SidePanelSubPageEntry } from '@/side-panel/types/SidePanelSubPageEntry';
 import { createAtomSelector } from '@/ui/utilities/state/jotai/utils/createAtomSelector';
 
 export const sidePanelSubPageStackForActiveSidePanelPageSelector =

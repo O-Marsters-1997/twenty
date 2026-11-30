@@ -1,28 +1,27 @@
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { isNonEmptyString } from '@sniptt/guards';
+import { useContext } from 'react';
+import { Temporal } from 'temporal-polyfill';
 import { CalendarStartDay } from 'twenty-shared/constants';
-
+import { type FirstDayOfTheWeek, ViewFilterOperand } from 'twenty-shared/types';
+import {
+  isDefined,
+  type RelativeDateFilter,
+  resolveDateTimeFilter,
+} from 'twenty-shared/utils';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
 import { useApplyObjectFilterDropdownFilterValue } from '@/object-record/object-filter-dropdown/hooks/useApplyObjectFilterDropdownFilterValue';
 import { objectFilterDropdownCurrentRecordFilterComponentState } from '@/object-record/object-filter-dropdown/states/objectFilterDropdownCurrentRecordFilterComponentState';
 import { getRelativeDateDisplayValue } from '@/object-record/object-filter-dropdown/utils/getRelativeDateDisplayValue';
+import { formatDateTimeString } from '@/object-record/record-field/ui/utils/formatDateTimeString';
 import { DateTimePicker } from '@/ui/input/components/internal/date/components/DateTimePicker';
+
+import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { UserContext } from '@/users/contexts/UserContext';
 import { stringifyRelativeDateFilter } from '@/views/view-filter-value/utils/stringifyRelativeDateFilter';
-import { useContext } from 'react';
-import { ViewFilterOperand, type FirstDayOfTheWeek } from 'twenty-shared/types';
-import {
-  isDefined,
-  resolveDateTimeFilter,
-  type RelativeDateFilter,
-} from 'twenty-shared/utils';
-
-import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
-import { isNonEmptyString } from '@sniptt/guards';
-import { Temporal } from 'temporal-polyfill';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
-import { formatDateTimeString } from '@/object-record/record-field/ui/utils/formatDateTimeString';
 
 export const ObjectFilterDropdownDateTimeInput = () => {
   const { dateFormat, timeFormat, timeZone } = useContext(UserContext);

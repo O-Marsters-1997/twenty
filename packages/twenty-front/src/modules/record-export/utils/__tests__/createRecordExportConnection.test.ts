@@ -1,6 +1,6 @@
-import { createRecordExportConnection } from '@/record-export/utils/createRecordExportConnection';
 import { createClient, type ExecutionResult, type Sink } from 'graphql-sse';
-import { type ExportRecordsSubscription } from '~/generated-metadata/graphql';
+import { createRecordExportConnection } from '@/record-export/utils/createRecordExportConnection';
+import type { ExportRecordsSubscription } from '~/generated-metadata/graphql';
 
 let mockSink: Sink<ExecutionResult<ExportRecordsSubscription>>;
 const mockDispose = jest.fn();

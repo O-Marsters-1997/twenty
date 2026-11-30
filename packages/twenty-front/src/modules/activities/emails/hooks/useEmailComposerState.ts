@@ -1,14 +1,13 @@
 import { useCallback, useMemo, useState } from 'react';
 import { MAX_EMAIL_RECIPIENTS } from 'twenty-shared/constants';
-import { type EmailAttachment } from 'twenty-shared/types';
-
+import type { EmailAttachment } from 'twenty-shared/types';
+import type { ConnectedAccountSender } from '@/accounts/types/ConnectedAccountSender';
 import { useSendEmail } from '@/activities/emails/hooks/useSendEmail';
-import { type EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
+import type { EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
 import { isValidEmailRecipientAddress } from '@/activities/emails/recipients/utils/isValidEmailRecipientAddress';
 import { parseEmailRecipients } from '@/activities/emails/recipients/utils/parseEmailRecipients';
 import { serializeEmailRecipients } from '@/activities/emails/recipients/utils/serializeEmailRecipients';
-import { type ConnectedAccountSender } from '@/accounts/types/ConnectedAccountSender';
-import { type EmailDraftPrefill } from '@/activities/emails/types/EmailDraftPrefill';
+import type { EmailDraftPrefill } from '@/activities/emails/types/EmailDraftPrefill';
 
 type UseEmailComposerStateArgs = {
   connectedAccountId: string;

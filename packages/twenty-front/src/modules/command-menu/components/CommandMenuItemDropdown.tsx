@@ -1,5 +1,5 @@
 import { CommandMenuItem } from '@/command-menu/components/CommandMenuItem';
-import { type CommandMenuItemProps } from '@/command-menu/types/CommandMenuItemProps';
+import type { CommandMenuItemProps } from '@/command-menu/types/CommandMenuItemProps';
 import { SIDE_PANEL_SELECTABLE_LIST_ID } from '@/side-panel/constants/SidePanelSelectableListId';
 import { hasUserSelectedSidePanelListItemState } from '@/side-panel/states/hasUserSelectedSidePanelListItemState';
 import {

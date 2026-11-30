@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type StackIcon } from '../src/components/data-display/StackIcon/StackIcon';
+import type { StackIcon } from '../src/components/data-display/StackIcon/StackIcon';
 
 export const STACK_ICON_PROP_DESCRIPTIONS = {
   icon: 'Main icon content. The caller controls its dimensions and stroke.',

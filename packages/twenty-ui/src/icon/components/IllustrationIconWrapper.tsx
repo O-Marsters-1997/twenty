@@ -1,8 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
-import { forwardRef } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
+import { forwardRef } from 'react';
 
 import {
   background,

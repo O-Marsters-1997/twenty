@@ -1,9 +1,9 @@
-import { getConnectedAccountSettingsChannels } from '@/settings/app-preferences/utils/getConnectedAccountSettingsChannels';
 import {
   CalendarChannelSyncStage,
   MessageChannelSyncStage,
   MessageChannelType,
 } from 'twenty-shared/types';
+import { getConnectedAccountSettingsChannels } from '@/settings/app-preferences/utils/getConnectedAccountSettingsChannels';
 
 describe('getConnectedAccountSettingsChannels', () => {
   it('returns the mailbox and the calendar of the account', () => {

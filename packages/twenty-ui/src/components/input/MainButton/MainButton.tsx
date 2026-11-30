@@ -1,9 +1,8 @@
 import * as stylex from '@stylexjs/stylex';
-import { useContext } from 'react';
-
 import { Button } from '@ui/primitives/input/Button/Button';
-import { type ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
+import type { ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
 import { ButtonGroupContext } from '@ui/primitives/input/ButtonGroup/internal/ButtonGroupContext';
+import { useContext } from 'react';
 
 import { fontWeight, spacing } from '../../../theme/tokens.stylex';
 

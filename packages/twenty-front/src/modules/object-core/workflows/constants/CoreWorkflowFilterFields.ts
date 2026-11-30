@@ -1,12 +1,12 @@
-import { type MessageDescriptor } from '@lingui/core';
+import type { MessageDescriptor } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
 import {
   IconCalendarTime,
+  type IconComponent,
   IconStatusChange,
   IconTextSize,
-  type IconComponent,
 } from 'twenty-ui/icon';
-import { type ThemeColor } from 'twenty-ui/theme';
+import type { ThemeColor } from 'twenty-ui/theme';
 
 import { CORE_WORKFLOW_STATUS_FILTER_OPTIONS } from '@/object-core/workflows/constants/CoreWorkflowStatusFilterOptions';
 import { CoreWorkflowFilterFieldKey } from '~/generated/graphql';

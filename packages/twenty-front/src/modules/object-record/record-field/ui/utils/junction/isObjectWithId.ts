@@ -1,5 +1,5 @@
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { isDefined } from 'twenty-shared/utils';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const isObjectWithId = (value: unknown): value is ObjectRecord =>
   isDefined(value) &&

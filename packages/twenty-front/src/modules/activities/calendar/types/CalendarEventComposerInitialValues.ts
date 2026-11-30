@@ -1,4 +1,4 @@
-import { type EmailComposerContextRecord } from '@/activities/emails/recipients/types/EmailComposerContextRecord';
+import type { EmailComposerContextRecord } from '@/activities/emails/recipients/types/EmailComposerContextRecord';
 
 export type CalendarEventComposerInitialValues = {
   connectedAccountId: string;

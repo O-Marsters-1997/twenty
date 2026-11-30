@@ -1,3 +1,7 @@
+import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import type { IconComponent } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import {
   StyledSettingsCardContent,
   StyledSettingsCardDescription,
@@ -6,10 +10,6 @@ import {
   StyledSettingsCardTitle,
 } from '@/settings/components/SettingsOptions/SettingsCardContentBase';
 import { SettingsOptionIconCustomizer } from '@/settings/components/SettingsOptions/SettingsOptionIconCustomizer';
-import { isDefined } from 'twenty-shared/utils';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { type IconComponent } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
 
 type SettingsOptionCardContentButtonProps = {
   Icon?: IconComponent;

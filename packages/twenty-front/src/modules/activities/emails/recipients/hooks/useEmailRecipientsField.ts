@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 
-import { type EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
+import type { EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
 import { formatEmailRecipient } from '@/activities/emails/recipients/utils/formatEmailRecipient';
 import { getEmailRecipientKey } from '@/activities/emails/recipients/utils/getEmailRecipientKey';
 import { mergeEmailRecipients } from '@/activities/emails/recipients/utils/mergeEmailRecipients';

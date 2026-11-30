@@ -1,4 +1,4 @@
-import { type CommandMenuItemSection } from '@/command-menu-item/types/CommandMenuItemSection';
+import type { CommandMenuItemSection } from '@/command-menu-item/types/CommandMenuItemSection';
 
 export const COMMAND_MENU_ITEM_SECTIONS_IN_DISPLAY_ORDER = [
   'SELECTION',

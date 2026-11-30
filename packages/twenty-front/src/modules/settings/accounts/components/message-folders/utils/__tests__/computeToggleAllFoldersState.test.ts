@@ -1,6 +1,6 @@
-import { type MessageFolder } from '@/accounts/types/MessageFolder';
-import { computeToggleAllFoldersState } from '@/settings/accounts/components/message-folders/utils/computeToggleAllFoldersState';
 import { MessageFolderPendingSyncAction } from 'twenty-shared/types';
+import type { MessageFolder } from '@/accounts/types/MessageFolder';
+import { computeToggleAllFoldersState } from '@/settings/accounts/components/message-folders/utils/computeToggleAllFoldersState';
 
 const createFolder = (id: string, isSynced: boolean): MessageFolder => ({
   __typename: 'MessageFolder',

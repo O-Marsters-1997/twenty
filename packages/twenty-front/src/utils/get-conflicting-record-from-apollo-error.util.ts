@@ -1,4 +1,4 @@
-import { type ErrorLike } from '@apollo/client';
+import type { ErrorLike } from '@apollo/client';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { isDefined } from 'twenty-shared/utils';
 

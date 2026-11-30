@@ -1,4 +1,4 @@
-import { type LogConsoleTimeRangePreset } from '@/log-console/types/LogConsoleTimeRangePreset';
+import type { LogConsoleTimeRangePreset } from '@/log-console/types/LogConsoleTimeRangePreset';
 
 export type LogConsoleTimeRange =
   | LogConsoleTimeRangePreset

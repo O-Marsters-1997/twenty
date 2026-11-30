@@ -1,6 +1,6 @@
-import {
-  type FilterableAndTSVectorFieldType,
-  type ViewFilterOperand as RecordFilterOperand,
+import type {
+  FilterableAndTSVectorFieldType,
+  ViewFilterOperand as RecordFilterOperand,
 } from 'twenty-shared/types';
 import { getFilterOperandsForFilterableFieldType } from 'twenty-shared/utils';
 

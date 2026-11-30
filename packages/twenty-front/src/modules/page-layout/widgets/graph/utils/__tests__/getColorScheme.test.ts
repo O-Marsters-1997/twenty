@@ -1,4 +1,4 @@
-import { type GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
+import type { GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
 import { getColorScheme } from '@/page-layout/widgets/graph/utils/getColorScheme';
 
 describe('getColorScheme', () => {

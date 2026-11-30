@@ -1,9 +1,9 @@
-import { type MessageChannel } from '@/accounts/types/MessageChannel';
+import { useEffect } from 'react';
+import type { MessageChannel } from '@/accounts/types/MessageChannel';
 import { SETTINGS_ACCOUNT_MESSAGE_CHANNELS_TAB_LIST_COMPONENT_ID } from '@/settings/accounts/constants/SettingsAccountMessageChannelsTabListComponentId';
 import { settingsAccountsSelectedMessageChannelState } from '@/settings/accounts/states/settingsAccountsSelectedMessageChannelState';
 import { useSettingsActiveTabId } from '@/settings/components/layout/useSettingsActiveTabId';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { useEffect } from 'react';
 
 type SettingsAccountsSelectedMessageChannelEffectProps = {
   messageChannels: MessageChannel[];

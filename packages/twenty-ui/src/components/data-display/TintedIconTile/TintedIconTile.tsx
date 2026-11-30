@@ -4,10 +4,10 @@ import * as stylex from '@stylexjs/stylex';
 import { getIconTileColorShades } from '@ui/components/data-display/TintedIconTile/utils/getIconTileColorShades';
 import { DEFAULT_THEME_COLOR_FALLBACK } from '@ui/theme';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { borderRadius, spacing } from '../../../theme/tokens.stylex';
-import { type TintedIconTileProps } from './types/TintedIconTileProps';
+import type { TintedIconTileProps } from './types/TintedIconTileProps';
 
 export const TintedIconTile = ({
   icon,

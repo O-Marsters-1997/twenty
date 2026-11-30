@@ -1,15 +1,14 @@
 import { useLingui } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
 import { useCallback } from 'react';
+import { Checkbox } from 'twenty-ui/primitives/input';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
-
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
+import { useToggleRecordSelection } from '@/object-record/record-selection/hooks/useToggleRecordSelection';
 import { RECORD_TABLE_COLUMN_CHECKBOX_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnCheckboxWidthClassName';
 import { useRecordTableRowContextOrThrow } from '@/object-record/record-table/contexts/RecordTableRowContext';
 import { useRecordTableRowDraggableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableRowDraggableContext';
-import { useToggleRecordSelection } from '@/object-record/record-selection/hooks/useToggleRecordSelection';
 import { RecordTableCellStyleWrapper } from '@/object-record/record-table/record-table-cell/components/RecordTableCellStyleWrapper';
-import { Checkbox } from 'twenty-ui/primitives/input';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 export const RecordTableCellCheckbox = () => {
   const { t } = useLingui();

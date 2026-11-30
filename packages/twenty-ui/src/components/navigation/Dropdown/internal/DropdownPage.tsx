@@ -1,10 +1,9 @@
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from '@ui/utilities/utils/isDefined';
 import { useCallback } from 'react';
 
-import { isDefined } from '@ui/utilities/utils/isDefined';
-
 import { dropdownStyles } from '../Dropdown.stylex';
-import { type DropdownPageProps } from '../types/DropdownPageProps';
+import type { DropdownPageProps } from '../types/DropdownPageProps';
 import { DropdownContext } from './DropdownContext';
 import { useDropdownContext } from './useDropdownContext';
 

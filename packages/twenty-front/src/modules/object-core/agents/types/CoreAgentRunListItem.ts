@@ -1,4 +1,4 @@
-import { type CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
+import type { CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
 
 export type CoreAgentRunListItem<
   TRun extends Pick<CoreAgentRun, 'threadId' | 'threadTitle'> = CoreAgentRun,

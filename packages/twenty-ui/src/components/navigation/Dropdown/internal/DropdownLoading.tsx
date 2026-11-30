@@ -1,8 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ComponentPropsWithRef } from 'react';
-
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import type { ComponentPropsWithRef } from 'react';
 
 import { dropdownStyles } from '../Dropdown.stylex';
 

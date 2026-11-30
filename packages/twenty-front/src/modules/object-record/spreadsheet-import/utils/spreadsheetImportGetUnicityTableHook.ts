@@ -1,21 +1,21 @@
-import { getLinksVariant } from '@/object-record/spreadsheet-import/utils/getLinksVariant';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
-import { getCompositeSubFieldKey } from '@/object-record/spreadsheet-import/utils/spreadsheetImportGetCompositeSubFieldKey';
-import { COMPOSITE_FIELD_SUB_FIELD_LABELS } from 'twenty-shared/constants';
-import { SETTINGS_COMPOSITE_FIELD_TYPE_CONFIGS } from '@/settings/data-model/constants/SettingsCompositeFieldTypeConfigs';
-import {
-  type ImportedStructuredRow,
-  type SpreadsheetImportTableHook,
-} from '@/spreadsheet-import/types';
 import { isNonEmptyString } from '@sniptt/guards';
+import { COMPOSITE_FIELD_SUB_FIELD_LABELS } from 'twenty-shared/constants';
 import { type FieldLinksVariant, FieldMetadataType } from 'twenty-shared/types';
 import {
+  getLinkUrlNormalizer,
   getUniqueConstraintsFields,
   isDefined,
-  getLinkUrlNormalizer,
 } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
+import { getLinksVariant } from '@/object-record/spreadsheet-import/utils/getLinksVariant';
+import { getCompositeSubFieldKey } from '@/object-record/spreadsheet-import/utils/spreadsheetImportGetCompositeSubFieldKey';
+import { SETTINGS_COMPOSITE_FIELD_TYPE_CONFIGS } from '@/settings/data-model/constants/SettingsCompositeFieldTypeConfigs';
+import type {
+  ImportedStructuredRow,
+  SpreadsheetImportTableHook,
+} from '@/spreadsheet-import/types';
 
 type Column = {
   columnName: string;

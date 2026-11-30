@@ -1,4 +1,4 @@
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 
 type GetChartInnerDimensionsParams = {
   chartWidth: number;

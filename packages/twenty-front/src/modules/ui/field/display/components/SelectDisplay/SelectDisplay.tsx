@@ -1,8 +1,8 @@
 import * as stylex from '@stylexjs/stylex';
-import { type IconComponent } from 'twenty-ui/icon';
-import { Tag } from 'twenty-ui/primitives/data-display';
-import { type ThemeColor } from 'twenty-ui/theme';
 import { isDefined } from 'twenty-shared/utils';
+import type { IconComponent } from 'twenty-ui/icon';
+import { Tag } from 'twenty-ui/primitives/data-display';
+import type { ThemeColor } from 'twenty-ui/theme';
 
 type SelectDisplayProps = {
   color: ThemeColor | 'transparent';

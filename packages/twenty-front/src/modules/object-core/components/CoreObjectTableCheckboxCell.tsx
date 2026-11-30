@@ -1,6 +1,6 @@
-import { type MouseEvent } from 'react';
-import { Checkbox } from 'twenty-ui/primitives/input';
 import * as stylex from '@stylexjs/stylex';
+import type { MouseEvent } from 'react';
+import { Checkbox } from 'twenty-ui/primitives/input';
 
 const styles = stylex.create({
   container: {

@@ -1,9 +1,9 @@
+import { Trans } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
 import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
-import { Trans } from '@lingui/react/macro';
-import { spacing, background } from 'twenty-ui/theme/tokens.stylex';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import * as stylex from '@stylexjs/stylex';
 
 export const StandaloneWidgetPlaceholder = () => {
   return (

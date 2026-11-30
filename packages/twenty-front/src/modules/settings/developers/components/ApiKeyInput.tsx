@@ -1,10 +1,10 @@
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { IconCopy } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
 
 const styles = stylex.create({
   container: {

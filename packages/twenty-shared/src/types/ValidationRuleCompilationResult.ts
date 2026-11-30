@@ -1,4 +1,4 @@
-import { type ValidationRuleBindings } from './ValidationRuleBindings';
+import type { ValidationRuleBindings } from './ValidationRuleBindings';
 
 export type ValidationRuleCompilationResult =
   | { isValid: true; bindings: ValidationRuleBindings }

@@ -1,9 +1,8 @@
-import { type ReactNode } from 'react';
-
-import { NavigationDrawerSection } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerSection';
 import * as stylex from '@stylexjs/stylex';
-import { useIsMobile } from 'twenty-ui/utilities';
+import type { ReactNode } from 'react';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { NavigationDrawerSection } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerSection';
 
 const styles = stylex.create({
   fixedContainer: {

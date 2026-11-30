@@ -1,11 +1,10 @@
-import { Dialog } from 'twenty-ui/primitives/surfaces';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, boxShadow, spacing } from 'twenty-ui/theme/tokens.stylex';
-import { MainButton } from 'twenty-ui/components/input';
-
 import { t } from '@lingui/core/macro';
-import { Loader } from 'twenty-ui/primitives/feedback';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
+import { MainButton } from 'twenty-ui/components/input';
+import { Loader } from 'twenty-ui/primitives/feedback';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
+import { borderColor, boxShadow, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type StepNavigationButtonProps = {
   onContinue?: () => void;

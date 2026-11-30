@@ -1,7 +1,7 @@
 import { computeBandScale } from '@/page-layout/widgets/graph/chart-core/utils/computeBandScale';
 import { computeValueScale } from '@/page-layout/widgets/graph/chart-core/utils/computeValueScale';
 import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
-import { type BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
+import type { BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
 import {
   type BarChartLayout,
   BarChartLayout as BarChartLayoutEnum,

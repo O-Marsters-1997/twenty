@@ -1,5 +1,5 @@
-import { groupConnectedAccountsByNativeAccount } from '@/settings/app-preferences/utils/groupConnectedAccountsByNativeAccount';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
+import { groupConnectedAccountsByNativeAccount } from '@/settings/app-preferences/utils/groupConnectedAccountsByNativeAccount';
 
 describe('groupConnectedAccountsByNativeAccount', () => {
   it('attaches app connections to the native account with the same email, ignoring case and spaces', () => {

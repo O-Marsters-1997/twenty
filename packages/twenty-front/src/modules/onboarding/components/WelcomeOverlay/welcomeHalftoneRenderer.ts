@@ -2,7 +2,7 @@ import { isDefined } from 'twenty-shared/utils';
 
 import { buildWelcomeHalftoneParticles } from '@/onboarding/components/WelcomeOverlay/buildWelcomeHalftoneParticles';
 import { createWelcomeHalftoneAnimationFrameLoop } from '@/onboarding/components/WelcomeOverlay/createWelcomeHalftoneAnimationFrameLoop';
-import { type WelcomeHalftoneParticle } from '@/onboarding/components/WelcomeOverlay/welcomeHalftoneParticle.type';
+import type { WelcomeHalftoneParticle } from '@/onboarding/components/WelcomeOverlay/welcomeHalftoneParticle.type';
 
 const DASH_ASSEMBLE_DURATION_SECONDS = 0.9;
 const DASH_STRETCH_START_ASSEMBLE_PROGRESS = 0.35;
@@ -13,7 +13,7 @@ const MINIMUM_VISIBLE_OPACITY = 0.01;
 const clampToUnitRange = (value: number) => Math.max(0, Math.min(1, value));
 const interpolate = (from: number, to: number, ratio: number) =>
   from + (to - from) * ratio;
-const easeOutCubic = (ratio: number) => 1 - Math.pow(1 - ratio, 3);
+const easeOutCubic = (ratio: number) => 1 - (1 - ratio) ** 3;
 const smootherStep = (ratio: number) => ratio * ratio * (3 - 2 * ratio);
 
 type WelcomeHalftoneRendererOptions = {

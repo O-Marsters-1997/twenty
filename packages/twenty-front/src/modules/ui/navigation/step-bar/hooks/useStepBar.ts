@@ -47,7 +47,6 @@ export const useStepBar = ({ initialStep }: StepsOptions) => {
       setStep(initialStep);
     }
     // We only want this to happen on mount
-    // oxlint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return {

@@ -1,11 +1,11 @@
-import { draggedRecordIdsComponentState } from '@/object-record/record-drag/states/draggedRecordIdsComponentState';
-import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import * as stylex from '@stylexjs/stylex';
 import {
   accent,
   borderColor,
   borderRadius,
 } from 'twenty-ui/theme/tokens.stylex';
+import { draggedRecordIdsComponentState } from '@/object-record/record-drag/states/draggedRecordIdsComponentState';
+import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 
 const MAX_STACK_CARDS = 5;
 

@@ -1,7 +1,7 @@
-import { type TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
-import { type TimelineActivityRenderer } from '@/activities/timeline-activities/rows/components/TimelineActivityRenderer';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type TimelineActivityAction } from 'twenty-shared/timeline';
+import type { TimelineActivityAction } from 'twenty-shared/timeline';
+import type { TimelineActivityRenderer } from '@/activities/timeline-activities/rows/components/TimelineActivityRenderer';
+import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 export type EventRowNativeComponentProps = {
   labelIdentifierValue: string;

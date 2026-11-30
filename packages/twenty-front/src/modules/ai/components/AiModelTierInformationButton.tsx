@@ -1,7 +1,9 @@
 import { FloatingPortal } from '@floating-ui/react';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isAiModelEffort } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
+import { MetricRow } from 'twenty-ui/components/data-display';
 import {
   IconBrain,
   IconChartBar,
@@ -11,16 +13,7 @@ import {
   IconInfoCircle,
 } from 'twenty-ui/icon';
 import { Separator } from 'twenty-ui/primitives/layout';
-import { MetricRow } from 'twenty-ui/components/data-display';
 import { useTheme, useThemeContainer } from 'twenty-ui/theme';
-
-import { useAiChatHoverCard } from '@/ai/hooks/useAiChatHoverCard';
-import { type ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
-import { getAiModelEffortLabel } from '@/ai/utils/getAiModelEffortLabel';
-import { getAiModelModeDescription } from '@/ai/utils/getAiModelModeDescription';
-import { StyledInformationCard } from '@/ui/layout/information-card/components/StyledInformationCard';
-import { formatNumber } from '@/localization/utils/formatNumber';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderRadius,
   color,
@@ -29,6 +22,12 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useAiChatHoverCard } from '@/ai/hooks/useAiChatHoverCard';
+import type { ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
+import { getAiModelEffortLabel } from '@/ai/utils/getAiModelEffortLabel';
+import { getAiModelModeDescription } from '@/ai/utils/getAiModelModeDescription';
+import { formatNumber } from '@/localization/utils/formatNumber';
+import { StyledInformationCard } from '@/ui/layout/information-card/components/StyledInformationCard';
 
 const styles = stylex.create({
   trigger: {
@@ -140,7 +139,6 @@ export const AiModelTierInformationButton = ({
         ref={refs.setReference}
         type="button"
         aria-label={t`Model information`}
-        // oxlint-disable-next-line react/jsx-props-no-spreading
         {...getReferenceProps()}
         {...stylex.props(styles.trigger)}
       >
@@ -151,7 +149,6 @@ export const AiModelTierInformationButton = ({
           <StyledInformationCard
             ref={refs.setFloating}
             style={floatingStyles}
-            // oxlint-disable-next-line react/jsx-props-no-spreading
             {...getFloatingProps()}
           >
             {rows.map(({ label, Icon, value }) => (

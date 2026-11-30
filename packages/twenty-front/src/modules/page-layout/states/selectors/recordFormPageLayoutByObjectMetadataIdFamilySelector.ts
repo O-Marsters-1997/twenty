@@ -1,8 +1,8 @@
+import { isDefined } from 'twenty-shared/utils';
 import { pageLayoutsWithRelationsSelector } from '@/page-layout/states/pageLayoutsWithRelationsSelector';
 import { pageLayoutWidgetsByTabIdSelector } from '@/page-layout/states/selectors/pageLayoutWidgetsByTabIdSelector';
-import { type PageLayout } from '@/page-layout/types/PageLayout';
+import type { PageLayout } from '@/page-layout/types/PageLayout';
 import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
-import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 export const recordFormPageLayoutByObjectMetadataIdFamilySelector =

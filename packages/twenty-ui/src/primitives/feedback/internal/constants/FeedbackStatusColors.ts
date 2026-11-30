@@ -1,5 +1,5 @@
-import { type BannerColor } from '@ui/primitives/feedback/Banner/types/BannerColor';
-import { type BannerStatus } from '@ui/primitives/feedback/Banner/types/BannerStatus';
+import type { BannerColor } from '@ui/primitives/feedback/Banner/types/BannerColor';
+import type { BannerStatus } from '@ui/primitives/feedback/Banner/types/BannerStatus';
 
 export const FEEDBACK_STATUS_COLORS = {
   neutral: 'gray',

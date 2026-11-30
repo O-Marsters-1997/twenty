@@ -2,7 +2,7 @@ import { msg } from '@lingui/core/macro';
 import { IconUsers } from 'twenty-ui/icon';
 import { Avatar } from 'twenty-ui/primitives/data-display';
 
-import { type LogConsoleFilterField } from '@/log-console/types/LogConsoleFilterField';
+import type { LogConsoleFilterField } from '@/log-console/types/LogConsoleFilterField';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 export const LOG_CONSOLE_ACTOR_FILTER_FIELD: LogConsoleFilterField = {

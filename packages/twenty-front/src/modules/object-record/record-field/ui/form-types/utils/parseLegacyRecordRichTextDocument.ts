@@ -1,6 +1,6 @@
-import { getInitialEditorContent } from '@/advanced-text-editor/utils/getInitialEditorContent';
-import { type Content } from '@tiptap/core';
+import type { Content } from '@tiptap/core';
 import { isTipTapNode, type TipTapNode } from 'twenty-shared/utils';
+import { getInitialEditorContent } from '@/advanced-text-editor/utils/getInitialEditorContent';
 
 const normalizeLegacyBlockContent = (value: unknown): unknown => {
   if (Array.isArray(value)) {

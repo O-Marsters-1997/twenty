@@ -1,7 +1,7 @@
-import { type InputSchema, type FunctionInput } from '@/workflow';
-import { type InputJsonSchema } from '@/logic-function';
+import type { InputJsonSchema } from '@/logic-function';
 import { isRecordObjectSchema } from '@/logic-function/is-record-object-schema';
 import { isDefined } from '@/utils';
+import type { FunctionInput, InputSchema } from '@/workflow';
 
 export const getFunctionInputFromInputSchema = (
   inputSchema: InputSchema | InputJsonSchema[],

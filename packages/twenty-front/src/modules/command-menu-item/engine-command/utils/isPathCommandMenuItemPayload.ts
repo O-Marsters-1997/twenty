@@ -1,6 +1,6 @@
 import { isNonEmptyString } from '@sniptt/guards';
 
-import { type PathCommandMenuItemPayload } from '~/generated-metadata/graphql';
+import type { PathCommandMenuItemPayload } from '~/generated-metadata/graphql';
 
 export const isPathCommandMenuItemPayload = (payload: {
   __typename?: string;

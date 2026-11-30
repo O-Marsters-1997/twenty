@@ -1,4 +1,4 @@
-import { type getDefaultStore } from 'jotai';
+import type { getDefaultStore } from 'jotai';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 

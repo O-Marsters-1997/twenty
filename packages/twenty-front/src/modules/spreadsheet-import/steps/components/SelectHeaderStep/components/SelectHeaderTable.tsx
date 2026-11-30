@@ -1,8 +1,8 @@
-import { useCallback, useMemo } from 'react';
 import { t } from '@lingui/core/macro';
+import { useCallback, useMemo } from 'react';
 
 import { SpreadsheetImportSingleSelectTable } from '@/spreadsheet-import/components/SpreadsheetImportSingleSelectTable';
-import { type ImportedRow } from '@/spreadsheet-import/types';
+import type { ImportedRow } from '@/spreadsheet-import/types';
 
 type SelectHeaderTableProps = {
   importedRows: ImportedRow[];

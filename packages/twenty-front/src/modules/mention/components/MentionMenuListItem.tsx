@@ -1,9 +1,8 @@
-import { type MouseEvent } from 'react';
-
-import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { getAvatarShape } from '@/object-metadata/utils/getAvatarShape';
+import type { MouseEvent } from 'react';
 import { MenuItemSuggestion } from 'twenty-ui/components/navigation';
 import { Avatar } from 'twenty-ui/primitives/data-display';
+import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
+import { getAvatarShape } from '@/object-metadata/utils/getAvatarShape';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 type MentionMenuListItemProps = {

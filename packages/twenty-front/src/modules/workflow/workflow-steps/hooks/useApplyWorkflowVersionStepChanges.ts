@@ -1,7 +1,7 @@
+import { applyDiff, isDefined } from 'twenty-shared/utils';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
 import { flowComponentState } from '@/workflow/states/flowComponentState';
-import { applyDiff, isDefined } from 'twenty-shared/utils';
-import { type WorkflowVersionStepChanges } from '~/generated/graphql';
+import type { WorkflowVersionStepChanges } from '~/generated/graphql';
 
 export const useApplyWorkflowVersionStepChanges = (instanceId?: string) => {
   const setFlow = useSetAtomComponentState(flowComponentState, instanceId);

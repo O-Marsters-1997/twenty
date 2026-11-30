@@ -1,6 +1,6 @@
-import {
-  type ApplicationVariableOption,
-  type ApplicationVariableType,
+import type {
+  ApplicationVariableOption,
+  ApplicationVariableType,
 } from '@/application/applicationVariablesType';
 
 type ServerVariableSchema = {

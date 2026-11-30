@@ -1,6 +1,6 @@
-import { type BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
 import { SuggestionMenu } from '@blocknote/core/extensions';
 import { useBlockNoteEditor, useComponentsContext } from '@blocknote/react';
+import type { BLOCK_SCHEMA } from '@/blocknote-editor/blocks/Schema';
 
 type CustomAddBlockItemProps = {
   editor: typeof BLOCK_SCHEMA.BlockNoteEditor;

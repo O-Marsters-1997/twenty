@@ -1,4 +1,3 @@
-/* oxlint-disable */
 // @ts-nocheck
 import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 

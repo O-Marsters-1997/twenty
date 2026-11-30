@@ -1,4 +1,3 @@
-/* oxlint-disable */
 // @ts-nocheck
 import { type NavigationMenuItem } from '~/generated-metadata/graphql';
 

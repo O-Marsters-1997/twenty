@@ -1,5 +1,5 @@
 import { getLogConsoleRecordChangeFieldDiffs } from '@/log-console/utils/getLogConsoleRecordChangeFieldDiffs';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
 const COMPANY = {

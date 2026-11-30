@@ -1,5 +1,5 @@
-import { useCallback } from 'react';
 import { t } from '@lingui/core/macro';
+import { useCallback } from 'react';
 import { SidePanelPages } from 'twenty-shared/types';
 import { IconAdjustments } from 'twenty-ui/icon';
 import { v4 } from 'uuid';

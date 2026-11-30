@@ -1,18 +1,18 @@
+import { useLingui } from '@lingui/react/macro';
+import { useCallback } from 'react';
+import { SidePanelPages } from 'twenty-shared/types';
+import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
 import { Dropdown } from 'twenty-ui/components/navigation';
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
+import { IconPlus, useIcons } from 'twenty-ui/icon';
 import { useCurrentPageLayoutOrThrow } from '@/page-layout/hooks/useCurrentPageLayoutOrThrow';
 import { useUpdatePageLayoutTab } from '@/page-layout/hooks/useUpdatePageLayoutTab';
 import { pageLayoutTabSettingsOpenTabIdComponentState } from '@/page-layout/states/pageLayoutTabSettingsOpenTabIdComponentState';
 import { isReactivatableTab } from '@/page-layout/utils/isReactivatableTab';
 import { sortTabsByPosition } from '@/page-layout/utils/sortTabsByPosition';
 import { useNavigatePageLayoutSidePanel } from '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { useLingui } from '@lingui/react/macro';
-import { useCallback } from 'react';
-import { SidePanelPages } from 'twenty-shared/types';
-import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
-import { IconPlus, useIcons } from 'twenty-ui/icon';
 
 type PageLayoutTabListNewTabDropdownContentProps = {
   onCreate: () => void;

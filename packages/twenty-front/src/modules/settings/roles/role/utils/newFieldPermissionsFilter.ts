@@ -1,4 +1,4 @@
-import { type FieldPermission } from '~/generated-metadata/graphql';
+import type { FieldPermission } from '~/generated-metadata/graphql';
 
 export const newFieldPermissionsFilter = (
   dirtyFieldPermission: FieldPermission,

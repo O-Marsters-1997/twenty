@@ -1,3 +1,4 @@
+import { IconAxisX, IconAxisY } from 'twenty-ui/icon';
 import { CHART_SETTINGS_HEADINGS } from '@/side-panel/pages/page-layout/constants/ChartSettingsHeadings';
 import { AXIS_NAME_SETTING } from '@/side-panel/pages/page-layout/constants/settings/AxisNameSetting';
 import { CHART_DATA_SOURCE_SETTING } from '@/side-panel/pages/page-layout/constants/settings/ChartDataSourceSetting';
@@ -20,8 +21,7 @@ import { SORT_BY_GROUP_BY_FIELD_SETTING } from '@/side-panel/pages/page-layout/c
 import { SPLIT_MULTI_VALUE_FIELDS_X_SETTING } from '@/side-panel/pages/page-layout/constants/settings/SplitMultiValueFieldsXSetting';
 import { SPLIT_MULTI_VALUE_FIELDS_Y_SETTING } from '@/side-panel/pages/page-layout/constants/settings/SplitMultiValueFieldsYSetting';
 import { STACKED_BARS_SETTING } from '@/side-panel/pages/page-layout/constants/settings/StackedBarsSetting';
-import { type ChartSettingsGroup } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
-import { IconAxisX, IconAxisY } from 'twenty-ui/icon';
+import type { ChartSettingsGroup } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
 import { BarChartLayout } from '~/generated-metadata/graphql';
 
 export const getBarChartSettings = (

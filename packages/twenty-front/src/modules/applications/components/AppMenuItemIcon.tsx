@@ -1,13 +1,13 @@
-import { AppChip } from '@/applications/components/AppChip';
-import { ApplicationStackIcon } from '@/applications/components/ApplicationStackIcon';
-import { isDefined } from 'twenty-shared/utils';
-import { type IconComponent } from 'twenty-ui/icon';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import type { IconComponent } from 'twenty-ui/icon';
 import {
   backgroundTransparent,
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AppChip } from '@/applications/components/AppChip';
+import { ApplicationStackIcon } from '@/applications/components/ApplicationStackIcon';
 
 const styles = stylex.create({
   appIconContainer: {

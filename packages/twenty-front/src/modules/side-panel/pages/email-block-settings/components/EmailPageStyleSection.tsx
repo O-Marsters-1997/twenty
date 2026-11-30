@@ -1,27 +1,26 @@
 import { useLingui } from '@lingui/react/macro';
-import { type Editor } from '@tiptap/core';
+import * as stylex from '@stylexjs/stylex';
+import type { Editor } from '@tiptap/core';
 import {
   type CanvasTheme,
   isDefined,
   resolveCanvasTheme,
 } from 'twenty-shared/utils';
-
-import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
-import { EmailBlockSettingsFieldInput } from '@/side-panel/pages/email-block-settings/components/EmailBlockSettingsFieldInput';
-import {
-  EmailBoxSidesInput,
-  type CssBoxSides,
-} from '@/side-panel/pages/email-block-settings/components/EmailBoxSidesInput';
-import { EMAIL_BODY_THEME_FIELDS } from '@/side-panel/pages/email-block-settings/constants/EmailBodyThemeFields';
-import { EMAIL_PAGE_THEME_FIELDS } from '@/side-panel/pages/email-block-settings/constants/EmailPageThemeFields';
-import { type EmailThemeField } from '@/side-panel/pages/email-block-settings/types/EmailThemeField';
-import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
+import { EmailBlockSettingsFieldInput } from '@/side-panel/pages/email-block-settings/components/EmailBlockSettingsFieldInput';
+import {
+  type CssBoxSides,
+  EmailBoxSidesInput,
+} from '@/side-panel/pages/email-block-settings/components/EmailBoxSidesInput';
+import { EMAIL_BODY_THEME_FIELDS } from '@/side-panel/pages/email-block-settings/constants/EmailBodyThemeFields';
+import { EMAIL_PAGE_THEME_FIELDS } from '@/side-panel/pages/email-block-settings/constants/EmailPageThemeFields';
+import type { EmailThemeField } from '@/side-panel/pages/email-block-settings/types/EmailThemeField';
 
 const styles = stylex.create({
   container: {

@@ -1,8 +1,8 @@
+import { msg } from '@lingui/core/macro';
+import { MessageFolderImportPolicy } from 'twenty-shared/types';
 import { SettingsAccountsMessageFoldersCard } from '@/settings/accounts/components/message-folders/SettingsAccountsMessageFoldersCard';
 import { SettingsAccountsMessageFolderIcon } from '@/settings/accounts/components/SettingsAccountsMessageFolderIcon';
 import { SettingsRadioSettingsCard } from '@/settings/components/SettingsRadioSettingsCard';
-import { msg } from '@lingui/core/macro';
-import { MessageFolderImportPolicy } from 'twenty-shared/types';
 
 type SettingsAccountsMessageFolderCardProps = {
   onChange: (nextValue: MessageFolderImportPolicy) => void;

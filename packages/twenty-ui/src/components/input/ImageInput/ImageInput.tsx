@@ -2,12 +2,11 @@ import { useRender } from '@base-ui/react/use-render';
 import { useMergedRefs } from '@base-ui/utils/useMergedRefs';
 import { isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { type ChangeEvent, useId, useRef } from 'react';
-
 import { IconTrash, IconUpload, IconX } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { type ChangeEvent, useId, useRef } from 'react';
 
 import { focusStyles } from '../../../styles/focus.stylex';
 import { media } from '../../../theme/constants.stylex';
@@ -22,7 +21,7 @@ import {
 } from '../../../theme/tokens.stylex';
 import { imageInputPreviewMarker } from './ImageInput.stylex';
 import { ImageInputPreview } from './internal/ImageInputPreview';
-import { type ImageInputProps } from './types/ImageInputProps';
+import type { ImageInputProps } from './types/ImageInputProps';
 
 const DEFAULT_IMAGE_ACCEPT = 'image/*';
 

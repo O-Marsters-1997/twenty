@@ -1,10 +1,10 @@
+import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { type ReactNode, useContext, useId } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { FieldDescriptionTooltipContext } from '@/object-record/record-field/ui/contexts/FieldDescriptionTooltipContext';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import { isNonEmptyString } from '@sniptt/guards';
-import { type ReactNode, useContext, useId } from 'react';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   label: {

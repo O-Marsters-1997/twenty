@@ -1,12 +1,12 @@
+import { isNonEmptyString } from '@sniptt/guards';
 import {
-  ViewFilterOperand as RecordFilterOperand,
   type CompositeFieldSubFieldName,
   type LinksFilter,
   type PartialFieldMetadataItem,
+  ViewFilterOperand as RecordFilterOperand,
 } from '@/types';
 import { CustomError } from '@/utils/errors';
-import { type RecordFilter } from '@/utils/filter/turnRecordFilterGroupIntoGqlOperationFilter';
-import { isNonEmptyString } from '@sniptt/guards';
+import type { RecordFilter } from '@/utils/filter/turnRecordFilterGroupIntoGqlOperationFilter';
 
 export const computeGqlOperationFilterForLinks = ({
   recordFilter,
@@ -90,7 +90,8 @@ export const computeGqlOperationFilterForLinks = ({
         }
       }
       default: {
-        throw new Error( // TODO
+        throw new Error(
+          // TODO
           `Unknown subfield name ${subFieldName}`,
         );
       }

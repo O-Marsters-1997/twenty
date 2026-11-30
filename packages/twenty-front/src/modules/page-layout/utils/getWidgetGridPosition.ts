@@ -1,4 +1,4 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 
 export const getWidgetGridPosition = (widget: PageLayoutWidget) =>
   widget.position?.__typename === 'PageLayoutWidgetGridPosition'

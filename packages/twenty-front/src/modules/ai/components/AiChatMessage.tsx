@@ -1,34 +1,9 @@
 import { useLingui } from '@lingui/react/macro';
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { currentWorkspaceMembersState } from '@/auth/states/currentWorkspaceMembersState';
-import { useAiChatSentMessageHandOff } from '@/ai/hooks/useAiChatSentMessageHandOff';
-import { type ReactNode } from 'react';
-
-import { AgentChatFilePreview } from '@/ai/components/internal/AgentChatFilePreview';
-import { AGENT_MESSAGE_ROLE } from '@/ai/constants/AgentMessageRole';
-
-import { AiChatAssistantMessageRenderer } from '@/ai/components/AiChatAssistantMessageRenderer';
-import { AiChatErrorRenderer } from '@/ai/components/AiChatErrorRenderer';
-import { agentChatFirstUnreadMessageIdSelector } from '@/ai/states/selectors/agentChatFirstUnreadMessageIdSelector';
-import { agentChatIsMessageBeforeFirstUserMessageFamilySelector } from '@/ai/states/selectors/agentChatIsMessageBeforeFirstUserMessageFamilySelector';
-import { agentChatMessageFamilySelector } from '@/ai/states/selectors/agentChatMessageFamilySelector';
-import { getAgentChatSenderLabel } from '@/ai/utils/getAgentChatSenderLabel';
-import { getAgentChatMessageWorkDurationMs } from '@/ai/utils/getAgentChatMessageWorkDurationMs';
-import { type AiChatError } from '@/ai/types/AiChatError';
-import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { isExtendedFileUIPart } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { themeCssVariables } from 'twenty-ui/theme';
-import { LabeledDivider } from '@/ui/layout/line/components/LabeledDivider';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
-import { beautifyPastDateRelativeToNow } from '~/utils/date-utils';
-import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
-import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
-import { FeatureFlagKey } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
-import { bubbleMarker } from './AiChatMessage.stylex';
 import {
   animationDuration,
   background,
@@ -37,6 +12,29 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+
+import { AiChatAssistantMessageRenderer } from '@/ai/components/AiChatAssistantMessageRenderer';
+import { AiChatErrorRenderer } from '@/ai/components/AiChatErrorRenderer';
+import { AgentChatFilePreview } from '@/ai/components/internal/AgentChatFilePreview';
+import { AGENT_MESSAGE_ROLE } from '@/ai/constants/AgentMessageRole';
+import { useAiChatSentMessageHandOff } from '@/ai/hooks/useAiChatSentMessageHandOff';
+import { agentChatFirstUnreadMessageIdSelector } from '@/ai/states/selectors/agentChatFirstUnreadMessageIdSelector';
+import { agentChatIsMessageBeforeFirstUserMessageFamilySelector } from '@/ai/states/selectors/agentChatIsMessageBeforeFirstUserMessageFamilySelector';
+import { agentChatMessageFamilySelector } from '@/ai/states/selectors/agentChatMessageFamilySelector';
+import type { AiChatError } from '@/ai/types/AiChatError';
+import { getAgentChatMessageWorkDurationMs } from '@/ai/utils/getAgentChatMessageWorkDurationMs';
+import { getAgentChatSenderLabel } from '@/ai/utils/getAgentChatSenderLabel';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { currentWorkspaceMembersState } from '@/auth/states/currentWorkspaceMembersState';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
+import { LabeledDivider } from '@/ui/layout/line/components/LabeledDivider';
+import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
+import { FeatureFlagKey } from '~/generated-metadata/graphql';
+import { beautifyPastDateRelativeToNow } from '~/utils/date-utils';
+import { bubbleMarker } from './AiChatMessage.stylex';
 import '~/third-party-styles/ai-chat-content.css';
 
 const styles = stylex.create({

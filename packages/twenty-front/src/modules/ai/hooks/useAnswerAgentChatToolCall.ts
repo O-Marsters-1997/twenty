@@ -1,19 +1,18 @@
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-
+import { useToast } from 'twenty-ui/components/feedback';
 import { AGENT_CHAT_REFETCH_MESSAGES_EVENT_NAME } from '@/ai/constants/AgentChatRefetchMessagesEventName';
 import { useAgentChatModelId } from '@/ai/hooks/useAgentChatModelId';
 import { agentChatDisplayedThreadState } from '@/ai/states/agentChatDisplayedThreadState';
-import { AiChatErrorCode } from '@/ai/utils/aiChatErrorCode';
-import { findToolPartOutput } from '@/ai/utils/findToolPartOutput';
 import { agentChatIsAwaitingFirstChunkFamilyState } from '@/ai/states/agentChatIsAwaitingFirstChunkFamilyState';
 import { agentChatMessagesFamilyState } from '@/ai/states/agentChatMessagesFamilyState';
+import { AiChatErrorCode } from '@/ai/utils/aiChatErrorCode';
+import { findToolPartOutput } from '@/ai/utils/findToolPartOutput';
 import { updateToolPartOutput } from '@/ai/utils/updateToolPartOutput';
 import { dispatchBrowserEvent } from '@/browser-event/utils/dispatchBrowserEvent';
 import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
-import { useToast } from 'twenty-ui/components/feedback';
 import { AnswerToolCallDocument } from '~/generated/graphql';
 import { isGraphqlErrorOfType } from '~/utils/is-graphql-error-of-type.util';
 

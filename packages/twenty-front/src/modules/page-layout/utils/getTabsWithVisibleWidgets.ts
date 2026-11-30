@@ -1,5 +1,5 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
-import { type WidgetVisibilityContext } from '@/page-layout/types/WidgetVisibilityContext';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { WidgetVisibilityContext } from '@/page-layout/types/WidgetVisibilityContext';
 import { filterVisibleWidgets } from '@/page-layout/utils/filterVisibleWidgets';
 
 type GetTabsWithVisibleWidgetsParams = {

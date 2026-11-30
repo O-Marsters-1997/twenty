@@ -1,7 +1,7 @@
-import { invalidateCoreWorkflowVersions } from '@/object-core/workflows/versions/utils/invalidateCoreWorkflowVersions';
-import { DuplicateCoreWorkflowDocument } from '~/generated/graphql';
-import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useMutation } from '@apollo/client/react';
+import { invalidateCoreWorkflowVersions } from '@/object-core/workflows/versions/utils/invalidateCoreWorkflowVersions';
+import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
+import { DuplicateCoreWorkflowDocument } from '~/generated/graphql';
 
 export const useDuplicateWorkflow = () => {
   const apolloCoreClient = useApolloCoreClient();

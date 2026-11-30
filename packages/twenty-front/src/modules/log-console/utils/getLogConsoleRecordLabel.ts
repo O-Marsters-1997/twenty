@@ -1,7 +1,7 @@
 import { isDefined } from 'twenty-shared/utils';
 
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 
 const RECORD_ID_DISPLAYED_LENGTH = 8;
 

@@ -1,6 +1,6 @@
 import { createContext } from 'react';
-import { type SpreadsheetImportDialogOptions } from '@/spreadsheet-import/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { SpreadsheetImportDialogOptions } from '@/spreadsheet-import/types';
 
 export const RsiContext = createContext({} as any);
 

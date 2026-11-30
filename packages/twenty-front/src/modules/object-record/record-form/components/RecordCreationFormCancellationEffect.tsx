@@ -1,7 +1,7 @@
+import { useEffect } from 'react';
 import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
 import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useEffect } from 'react';
 
 type RecordCreationFormCancellationEffectProps = {
   requestId: string;

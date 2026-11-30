@@ -1,12 +1,12 @@
+import { useApolloClient } from '@apollo/client/react';
 import {
   GET_AUTOCOMPLETE_QUERY,
   GET_PLACE_DETAILS_QUERY,
 } from '@/geo-map/graphql-query/geo-map-appolo.api';
-import {
-  type PlaceAutocompleteResult,
-  type PlaceDetailsResult,
+import type {
+  PlaceAutocompleteResult,
+  PlaceDetailsResult,
 } from '@/geo-map/types/PlaceApi';
-import { useApolloClient } from '@apollo/client/react';
 
 export const useGetPlaceApiData = () => {
   const apolloClient = useApolloClient();

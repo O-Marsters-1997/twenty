@@ -1,16 +1,16 @@
+import { t } from '@lingui/core/macro';
+import { useEffect, useState } from 'react';
+import { IconCalendar, IconHourglassHigh } from 'twenty-ui/icon';
+import type { SelectOption } from 'twenty-ui/primitives/input';
+import { Separator } from 'twenty-ui/primitives/layout';
 import { FormDateTimeFieldInput } from '@/object-record/record-field/ui/form-types/components/FormDateTimeFieldInput';
 import { FormNumberFieldInput } from '@/object-record/record-field/ui/form-types/components/FormNumberFieldInput';
 import { Select } from '@/ui/input/components/Select';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { type WorkflowDelayAction } from '@/workflow/types/Workflow';
+import type { WorkflowDelayAction } from '@/workflow/types/Workflow';
 import { WorkflowStepBody } from '@/workflow/workflow-steps/components/WorkflowStepBody';
 import { WorkflowStepFooter } from '@/workflow/workflow-steps/components/WorkflowStepFooter';
 import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
-import { t } from '@lingui/core/macro';
-import { useEffect, useState } from 'react';
-import { IconCalendar, IconHourglassHigh } from 'twenty-ui/icon';
-import { Separator } from 'twenty-ui/primitives/layout';
-import { type SelectOption } from 'twenty-ui/primitives/input';
 
 type WorkflowEditActionDelayProps = {
   action: WorkflowDelayAction;

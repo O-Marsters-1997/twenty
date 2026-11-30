@@ -1,18 +1,18 @@
+import type { Decorator } from '@storybook/react-vite';
+import { useAtomValue, useStore } from 'jotai';
+import { type ReactNode, useEffect, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { ToastProvider } from 'twenty-ui/components/feedback';
 import { sidePanelWorkflowIdComponentState } from '@/side-panel/pages/workflow/states/sidePanelWorkflowIdComponentState';
 import { SidePanelPageComponentInstanceContext } from '@/side-panel/states/contexts/SidePanelPageComponentInstanceContext';
 import { flowComponentState } from '@/workflow/states/flowComponentState';
 import { workflowVisualizerWorkflowIdComponentState } from '@/workflow/states/workflowVisualizerWorkflowIdComponentState';
 import { workflowVisualizerWorkflowRunIdComponentState } from '@/workflow/states/workflowVisualizerWorkflowRunIdComponentState';
 import { workflowVisualizerWorkflowVersionIdComponentState } from '@/workflow/states/workflowVisualizerWorkflowVersionIdComponentState';
-import { type WorkflowVersion } from '@/workflow/types/Workflow';
+import type { WorkflowVersion } from '@/workflow/types/Workflow';
 import { WorkflowVisualizerComponentInstanceContext } from '@/workflow/workflow-diagram/states/contexts/WorkflowVisualizerComponentInstanceContext';
 import { workflowSelectedNodeComponentState } from '@/workflow/workflow-diagram/states/workflowSelectedNodeComponentState';
 import { useStepsOutputSchema } from '@/workflow/workflow-variables/hooks/useStepsOutputSchema';
-import { type Decorator } from '@storybook/react-vite';
-import { useAtomValue, useStore } from 'jotai';
-import { useEffect, useState, type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { ToastProvider } from 'twenty-ui/components/feedback';
 import { useLoadMockedMetadata } from '~/testing/hooks/useLoadMockedMetadata';
 import {
   mockedWorkflow,

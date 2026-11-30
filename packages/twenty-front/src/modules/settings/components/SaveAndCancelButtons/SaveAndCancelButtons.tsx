@@ -1,9 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
 import type { IconComponent } from 'twenty-ui/icon';
-
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { CancelButton } from './CancelButton';
 import { SaveButton } from './SaveButton';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

@@ -1,5 +1,5 @@
-import { CustomError } from '@/utils/errors/CustomError';
 import escapeRegExp from 'lodash.escaperegexp';
+import { CustomError } from '@/utils/errors/CustomError';
 
 export const convertLikePatternToRegexOrThrow = ({
   pattern,

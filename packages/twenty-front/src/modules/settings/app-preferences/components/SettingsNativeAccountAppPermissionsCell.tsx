@@ -1,8 +1,8 @@
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
-import { type NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
-import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { useLingui } from '@lingui/react/macro';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
+import type { NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
+import { TableCell } from '@/ui/layout/table/components/TableCell';
 
 type SettingsNativeAccountAppPermissionsCellProps = {
   nativeAccountApp: NativeAccountApp;

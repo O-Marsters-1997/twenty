@@ -1,10 +1,9 @@
 import { isNonEmptyString } from '@sniptt/guards';
-
-import { formatEmailRecipient } from '@/activities/emails/recipients/utils/formatEmailRecipient';
-import { type EmailDraftPrefill } from '@/activities/emails/types/EmailDraftPrefill';
-import { type EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
-import { serializePlainTextAsAdvancedTextEditorDocument } from '@/advanced-text-editor/utils/serializePlainTextAsAdvancedTextEditorDocument';
 import { MessageParticipantRole } from 'twenty-shared/types';
+import { formatEmailRecipient } from '@/activities/emails/recipients/utils/formatEmailRecipient';
+import type { EmailDraftPrefill } from '@/activities/emails/types/EmailDraftPrefill';
+import type { EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
+import { serializePlainTextAsAdvancedTextEditorDocument } from '@/advanced-text-editor/utils/serializePlainTextAsAdvancedTextEditorDocument';
 
 export const getEmailDraftPrefillFromMessage = (
   message: EmailThreadMessageWithSender,

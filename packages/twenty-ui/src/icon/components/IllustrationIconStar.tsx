@@ -1,6 +1,6 @@
 import IllustrationIconStarRaw from '@assets/icons/illustration-star.svg?react';
 import { IllustrationIconWrapper } from '@ui/icon/components/IllustrationIconWrapper';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IllustrationIconStarProps = Pick<IconComponentProps, 'size'>;

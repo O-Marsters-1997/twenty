@@ -1,7 +1,7 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type RecordFormField } from '@/object-record/record-form/types/RecordFormField';
-import { type PageLayoutWidgetIsActiveUpdate } from '@/page-layout/hooks/useUpdatePageLayoutWidgetsIsActive';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { RecordFormField } from '@/object-record/record-form/types/RecordFormField';
+import type { PageLayoutWidgetIsActiveUpdate } from '@/page-layout/hooks/useUpdatePageLayoutWidgetsIsActive';
 
 export const computePageLayoutWidgetIsActiveUpdates = ({
   recordFormFields,

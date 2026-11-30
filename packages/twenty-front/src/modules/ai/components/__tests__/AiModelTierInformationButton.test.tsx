@@ -1,11 +1,11 @@
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
-import { type ReactNode } from 'react';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import type { ReactNode } from 'react';
 
 import { AiModelTierInformationButton } from '@/ai/components/AiModelTierInformationButton';
-import { type ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
+import type { ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
 
 const resolvedTier: ResolvedAiModelTier = {
   tier: 'smart',

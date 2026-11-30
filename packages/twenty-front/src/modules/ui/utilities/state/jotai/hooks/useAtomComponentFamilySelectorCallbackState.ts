@@ -2,7 +2,7 @@ import { useCallback } from 'react';
 
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { globalComponentInstanceContextMap } from '@/ui/utilities/state/component-state/utils/globalComponentInstanceContextMap';
-import { type ComponentFamilySelector } from '@/ui/utilities/state/jotai/types/ComponentFamilySelector';
+import type { ComponentFamilySelector } from '@/ui/utilities/state/jotai/types/ComponentFamilySelector';
 
 export const useAtomComponentFamilySelectorCallbackState = <
   StateType,

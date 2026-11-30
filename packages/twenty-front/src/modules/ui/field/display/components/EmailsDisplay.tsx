@@ -1,11 +1,11 @@
 import { useLingui } from '@lingui/react/macro';
-import React, { useMemo } from 'react';
-
-import { type FieldEmailsValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { OverflowingList } from 'twenty-ui/components/layout';
-import { isDefined } from 'twenty-shared/utils';
-import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 import * as stylex from '@stylexjs/stylex';
+import type React from 'react';
+import { useMemo } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { OverflowingList } from 'twenty-ui/components/layout';
+import type { FieldEmailsValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 
 type EmailsDisplayProps = {
   value?: FieldEmailsValue;

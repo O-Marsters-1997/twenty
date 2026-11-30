@@ -1,7 +1,7 @@
-import { type Expression } from 'expr-eval-fork';
+import type { Expression } from 'expr-eval-fork';
 
-import { type ValidationRuleEvaluationResult } from '@/types/ValidationRuleEvaluationResult';
-import { type ValidationRuleFieldDescriptor } from '@/types/ValidationRuleFieldDescriptor';
+import type { ValidationRuleEvaluationResult } from '@/types/ValidationRuleEvaluationResult';
+import type { ValidationRuleFieldDescriptor } from '@/types/ValidationRuleFieldDescriptor';
 import { buildValidationRuleEvaluationContext } from '@/utils/validation-rule/buildValidationRuleEvaluationContext';
 import { parseValidationRuleExpression } from '@/utils/validation-rule/parseValidationRuleExpression';
 

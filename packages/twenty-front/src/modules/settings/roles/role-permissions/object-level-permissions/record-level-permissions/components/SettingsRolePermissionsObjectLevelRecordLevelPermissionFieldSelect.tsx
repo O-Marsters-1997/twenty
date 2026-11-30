@@ -1,8 +1,8 @@
 /* @license Enterprise */
 
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { Dropdown } from 'twenty-ui/components/navigation';
-
 import { AdvancedFilterFieldSelectDropdownButtonClickableSelect } from '@/object-record/advanced-filter/components/AdvancedFilterFieldSelectDropdownButtonClickableSelect';
 import { DEFAULT_ADVANCED_FILTER_DROPDOWN_SIDE_OFFSET } from '@/object-record/advanced-filter/constants/DefaultAdvancedFilterDropdownSideOffset';
 import { useAdvancedFilterFieldSelectDropdown } from '@/object-record/advanced-filter/hooks/useAdvancedFilterFieldSelectDropdown';
@@ -10,7 +10,6 @@ import { SettingsRolePermissionsObjectLevelRecordLevelPermissionFieldSelectDropd
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   container: {

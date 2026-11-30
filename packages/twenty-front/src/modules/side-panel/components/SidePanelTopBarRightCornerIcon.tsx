@@ -1,16 +1,16 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { SidePanelPages } from 'twenty-shared/types';
+import { IconButton } from 'twenty-ui/components/input';
+import { IconEdit } from 'twenty-ui/icon';
+import { fontColor } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
 import { useSwitchToNewAiChat } from '@/ai/hooks/useSwitchToNewAiChat';
 import { SidePanelObjectFilterDropdown } from '@/side-panel/components/SidePanelObjectFilterDropdown';
 import { sidePanelPageInfoSelector } from '@/side-panel/states/sidePanelPageInfoSelector';
 import { sidePanelSearchObjectFilterState } from '@/side-panel/states/sidePanelSearchObjectFilterState';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { t } from '@lingui/core/macro';
-import { SidePanelPages } from 'twenty-shared/types';
-import { IconEdit } from 'twenty-ui/icon';
-import { IconButton } from 'twenty-ui/components/input';
-import { useIsMobile } from 'twenty-ui/utilities';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   iconButtonContainer: {

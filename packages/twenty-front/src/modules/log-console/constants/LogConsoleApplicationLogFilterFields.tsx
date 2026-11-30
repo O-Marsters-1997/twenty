@@ -4,7 +4,7 @@ import { IconAlertTriangle, IconApps } from 'twenty-ui/icon';
 import { Tag } from 'twenty-ui/primitives/data-display';
 
 import { LOG_CONSOLE_LEVELS } from '@/log-console/constants/LogConsoleLevels';
-import { type LogConsoleFilterField } from '@/log-console/types/LogConsoleFilterField';
+import type { LogConsoleFilterField } from '@/log-console/types/LogConsoleFilterField';
 
 export const LOG_CONSOLE_APPLICATION_LOG_FILTER_FIELDS: LogConsoleFilterField[] =
   [

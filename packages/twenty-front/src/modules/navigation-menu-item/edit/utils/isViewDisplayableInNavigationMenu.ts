@@ -1,6 +1,6 @@
 import { isWidgetViewType } from 'twenty-shared/utils';
 
-import { type View } from '@/views/types/View';
+import type { View } from '@/views/types/View';
 import { ViewVisibility } from '~/generated-metadata/graphql';
 
 export const isViewDisplayableInNavigationMenu = (view: View): boolean =>

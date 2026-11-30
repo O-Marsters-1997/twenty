@@ -1,7 +1,7 @@
-import * as stylex from '@stylexjs/stylex';
 import { pointerIntersection } from '@dnd-kit/collision';
 import { useDroppable } from '@dnd-kit/react';
-import { type ReactNode } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 import type { DroppableData } from '@/navigation-menu-item/common/types/NavigationMenuItemDndKitDroppableData';

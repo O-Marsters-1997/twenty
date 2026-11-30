@@ -1,9 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ColorSample } from '@ui/primitives/data-display/ColorSample/ColorSample';
 import { Text } from '@ui/primitives/typography';
 import { ComponentDecorator } from '@ui/testing';
+import { expect } from 'storybook/test';
 
 const meta: Meta<typeof ColorSample> = {
   title: 'UI/Data Display/ColorSample',

@@ -1,4 +1,4 @@
-import { type PartialBlock } from '@blocknote/core';
+import type { PartialBlock } from '@blocknote/core';
 
 import { filterBlocksSupportedBySchema } from '@/blocknote-editor/utils/filterBlocksSupportedBySchema';
 import { DASHBOARD_BLOCK_SCHEMA } from '@/page-layout/widgets/standalone-rich-text/constants/DashboardBlockSchema';

@@ -1,6 +1,6 @@
 import { isNonEmptyString } from '@sniptt/guards';
 
-import { type LogConsoleMember } from '@/log-console/types/LogConsoleMember';
+import type { LogConsoleMember } from '@/log-console/types/LogConsoleMember';
 import { AvatarOrIcon } from '@/ui/field/display/components/internal/AvatarOrIcon/AvatarOrIcon';
 import { getActorSourceIcon } from '@/ui/field/display/utils/getActorSourceIcon';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';

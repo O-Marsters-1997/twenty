@@ -1,4 +1,4 @@
-import { type CountryChoice } from '../types/CountryChoice';
+import type { CountryChoice } from '../types/CountryChoice';
 
 export const COUNTRY_CHOICES = [
   { value: 'France', label: 'France', flag: '🇫🇷' },

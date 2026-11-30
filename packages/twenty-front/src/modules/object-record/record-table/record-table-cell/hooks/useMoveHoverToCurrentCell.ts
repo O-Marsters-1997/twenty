@@ -1,13 +1,12 @@
-import { useCallback } from 'react';
-
-import { type TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
 import { useStore } from 'jotai';
+import { useCallback } from 'react';
+import { useIsTouchDevice } from 'twenty-ui/utilities';
 
 import { recordTableHoverPositionComponentState } from '@/object-record/record-table/states/recordTableHoverPositionComponentState';
 import { isSomeCellInEditModeComponentSelector } from '@/object-record/record-table/states/selectors/isSomeCellInEditModeComponentSelector';
+import type { TableCellPosition } from '@/object-record/record-table/types/TableCellPosition';
 import { useAtomComponentSelectorCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorCallbackState';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
-import { useIsTouchDevice } from 'twenty-ui/utilities';
 
 export const useMoveHoverToCurrentCell = (recordTableId: string) => {
   const recordTableHoverPosition = useAtomComponentStateCallbackState(

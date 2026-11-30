@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 import { CountrySelect } from '../CountrySelect';
-import { type CountrySelectProps } from '../types/CountrySelectProps';
+import type { CountrySelectProps } from '../types/CountrySelectProps';
 import { COUNTRY_CHOICES } from './COUNTRY_CHOICES';
 
 const StatefulCountrySelectExample = ({

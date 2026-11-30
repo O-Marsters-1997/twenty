@@ -1,4 +1,4 @@
-import { type ValidJunctionConfig } from '@/object-record/record-field/ui/utils/junction/types/ValidJunctionConfig';
+import type { ValidJunctionConfig } from '@/object-record/record-field/ui/utils/junction/types/ValidJunctionConfig';
 
 type InvalidJunctionConfig = Pick<
   ValidJunctionConfig,

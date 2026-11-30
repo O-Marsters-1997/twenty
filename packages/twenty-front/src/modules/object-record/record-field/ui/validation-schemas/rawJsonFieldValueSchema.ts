@@ -1,8 +1,8 @@
 import { z } from 'zod';
 
-import {
-  type FieldJsonValue,
-  type Json,
+import type {
+  FieldJsonValue,
+  Json,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 // See https://zod.dev/?id=json-type

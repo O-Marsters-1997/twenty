@@ -1,4 +1,4 @@
-import { type PageLayout } from '@/page-layout/types/PageLayout';
+import type { PageLayout } from '@/page-layout/types/PageLayout';
 import { isPageLayoutEmpty } from '@/page-layout/utils/isPageLayoutEmpty';
 
 const createMockLayout = (tabWidgetCounts: number[]): PageLayout =>

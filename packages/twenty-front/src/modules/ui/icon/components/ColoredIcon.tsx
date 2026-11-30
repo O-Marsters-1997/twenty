@@ -1,7 +1,7 @@
-import { getIconTileColorShades } from 'twenty-ui/components/data-display';
-import { type IconComponent } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import { getIconTileColorShades } from 'twenty-ui/components/data-display';
+import type { IconComponent } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
 
 const styles = stylex.create({
   iconClassName: {

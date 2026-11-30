@@ -1,6 +1,6 @@
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
 import { type IconComponent, IconGoogle, IconMail } from 'twenty-ui/icon';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 
 const getIconForProvider = (account: ConnectedAccount): IconComponent => {
   switch (account.provider) {

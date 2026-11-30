@@ -1,3 +1,8 @@
+import { render, screen } from '@testing-library/react';
+import { createStore } from 'jotai';
+import type { ReactNode } from 'react';
+import type * as TwentyIcons from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 import {
   PAGE_LAYOUT_TEST_INSTANCE_ID,
   PageLayoutTestWrapper,
@@ -10,11 +15,6 @@ import {
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
 import { SidePanelPageLayoutRecordPageWidgetTypeSelect } from '@/side-panel/pages/page-layout/components/SidePanelPageLayoutRecordPageWidgetTypeSelect';
 import { PageLayoutSidePanelTargetContext } from '@/side-panel/pages/page-layout/contexts/PageLayoutSidePanelTargetContext';
-import { render, screen } from '@testing-library/react';
-import { createStore } from 'jotai';
-import { type ReactNode } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
-import type * as TwentyIcons from 'twenty-ui/icon';
 
 const mockNavigatePageLayoutSidePanel = jest.fn();
 

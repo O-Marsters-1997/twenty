@@ -1,12 +1,11 @@
 import { isDefined } from 'twenty-shared/utils';
-import {
-  type NavigationMenuItem,
-  type UpdateOneNavigationMenuItemInput,
-} from '~/generated-metadata/graphql';
-
 import { getLinkNavigationMenuItemComputedLink } from '@/navigation-menu-item/common/utils/getLinkNavigationMenuItemComputedLink';
 import { isNavigationMenuItemFolder } from '@/navigation-menu-item/common/utils/isNavigationMenuItemFolder';
 import { isNavigationMenuItemLink } from '@/navigation-menu-item/common/utils/isNavigationMenuItemLink';
+import type {
+  NavigationMenuItem,
+  UpdateOneNavigationMenuItemInput,
+} from '~/generated-metadata/graphql';
 
 export const buildUpdateInputsFromDraft = ({
   draft,

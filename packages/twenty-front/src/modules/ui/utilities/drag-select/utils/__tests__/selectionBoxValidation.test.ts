@@ -1,4 +1,4 @@
-import { type SelectionBox } from '@/ui/utilities/drag-select/types/SelectionBox';
+import type { SelectionBox } from '@/ui/utilities/drag-select/types/SelectionBox';
 import { isValidSelectionStart } from '@/ui/utilities/drag-select/utils/selectionBoxValidation';
 
 describe('selectionBoxValidation', () => {

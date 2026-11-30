@@ -1,5 +1,5 @@
-import { type ViewFilter } from '@/views/types/ViewFilter';
 import { isDefined } from 'twenty-shared/utils';
+import type { ViewFilter } from '@/views/types/ViewFilter';
 import { compareStrictlyExceptForNullAndUndefined } from '~/utils/compareStrictlyExceptForNullAndUndefined';
 
 export const getViewFiltersToCreate = (

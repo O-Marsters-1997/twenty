@@ -1,4 +1,4 @@
-import { type DateFilter } from '@/types';
+import type { DateFilter } from '@/types';
 import { isMatchingDateFilter } from '@/utils/filter/utils/isMatchingDateFilter';
 
 describe('isMatchingDateFilter', () => {

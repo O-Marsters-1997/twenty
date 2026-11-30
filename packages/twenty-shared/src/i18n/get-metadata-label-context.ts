@@ -1,6 +1,6 @@
-import {
-  type TranslatableMetadataName,
-  type TranslatablePropertyName,
+import type {
+  TranslatableMetadataName,
+  TranslatablePropertyName,
 } from './translatable-properties-by-metadata-name';
 
 // Keyed per role since many languages word the same English label differently ('Company' as object vs field).

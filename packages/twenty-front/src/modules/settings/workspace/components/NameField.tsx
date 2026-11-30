@@ -1,16 +1,15 @@
+import { useMutation } from '@apollo/client/react';
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import isEmpty from 'lodash.isempty';
 import { useCallback, useEffect, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useDebouncedCallback } from 'use-debounce';
-
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { useLingui } from '@lingui/react/macro';
-import isEmpty from 'lodash.isempty';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
-import { useMutation } from '@apollo/client/react';
 import { UpdateWorkspaceDocument } from '~/generated-metadata/graphql';
 import { logError } from '~/utils/logError';
 
@@ -42,7 +41,6 @@ export const NameField = ({
   const [updateWorkspace] = useMutation(UpdateWorkspaceDocument);
 
   // TODO: Enhance this with react-web-hook-form (https://www.react-hook-form.com)
-  // oxlint-disable-next-line react-hooks/exhaustive-deps
   const debouncedUpdate = useCallback(
     useDebouncedCallback(async (name: string) => {
       if (isEmpty(name)) return;

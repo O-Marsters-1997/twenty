@@ -1,7 +1,7 @@
-import { recordDetailRecordsListItemMarker } from '@/object-record/record-field-list/record-detail-section/components/RecordDetailRecordsListItemContainer.stylex';
-import { useLayoutRenderingContext } from '@/ui/layout/contexts/LayoutRenderingContext';
 import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { recordDetailRecordsListItemMarker } from '@/object-record/record-field-list/record-detail-section/components/RecordDetailRecordsListItemContainer.stylex';
+import { useLayoutRenderingContext } from '@/ui/layout/contexts/LayoutRenderingContext';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({

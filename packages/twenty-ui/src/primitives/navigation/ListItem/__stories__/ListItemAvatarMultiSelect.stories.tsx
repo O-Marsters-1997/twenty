@@ -1,12 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, within } from 'storybook/test';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Avatar } from '@ui/primitives/data-display';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
-  ComponentDecorator,
   type CatalogStory,
+  ComponentDecorator,
 } from '@ui/testing';
+import { expect, fn, userEvent, within } from 'storybook/test';
 import { ListItem } from '../ListItem';
 
 const meta: Meta<typeof ListItem> = {

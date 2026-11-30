@@ -1,4 +1,4 @@
-import { type RoleManifest } from '@/application/roleManifestType';
+import type { RoleManifest } from '@/application/roleManifestType';
 import { getRoleManifestGrantsNotCoveredBy } from '@/application/utils/getRoleManifestGrantsNotCoveredBy';
 import { SystemPermissionFlag } from '@/constants';
 import {

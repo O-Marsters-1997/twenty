@@ -6,7 +6,7 @@ import { themeCssVariables, useTheme } from 'twenty-ui/theme';
 import { CoreAgentRunRow } from '@/object-core/agents/components/CoreAgentRunRow';
 import { CoreAgentRunStatus } from '@/object-core/agents/components/CoreAgentRunStatus';
 import { CORE_AGENT_RUNS_GRID_TEMPLATE_COLUMNS } from '@/object-core/agents/constants/CoreAgentRunsGridTemplateColumns';
-import { type CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
+import type { CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
 import { handleCoreAgentRunToggleKeyDown } from '@/object-core/agents/utils/handleCoreAgentRunToggleKeyDown';
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TableRow } from '@/ui/layout/table/components/TableRow';

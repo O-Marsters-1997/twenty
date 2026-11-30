@@ -1,4 +1,9 @@
+import { t } from '@lingui/core/macro';
+import { useContext, useMemo } from 'react';
+import { FIELD_FOR_TOTAL_COUNT_AGGREGATE_OPERATION } from 'twenty-shared/constants';
+import { findById, isDefined } from 'twenty-shared/utils';
 import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import { useObjectMetadataItemById } from '@/object-metadata/hooks/useObjectMetadataItemById';
 import { useAggregateRecords } from '@/object-record/hooks/useAggregateRecords';
 import { transformAggregateRawValueIntoAggregateDisplayValue } from '@/object-record/record-aggregate/utils/transformAggregateRawValueIntoAggregateDisplayValue';
@@ -9,12 +14,7 @@ import { CHART_NUMBER_FORMAT_DEFAULT } from '@/page-layout/widgets/graph/constan
 import { useGraphWidgetQueryCommon } from '@/page-layout/widgets/graph/hooks/useGraphWidgetQueryCommon';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { UserContext } from '@/users/contexts/UserContext';
-import { t } from '@lingui/core/macro';
-import { useContext, useMemo } from 'react';
-import { FIELD_FOR_TOTAL_COUNT_AGGREGATE_OPERATION } from 'twenty-shared/constants';
-import { findById, isDefined } from 'twenty-shared/utils';
-import { type PieChartConfiguration } from '~/generated-metadata/graphql';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import type { PieChartConfiguration } from '~/generated-metadata/graphql';
 
 type UsePieChartCenterMetricDataProps = {
   objectMetadataItemId: string;

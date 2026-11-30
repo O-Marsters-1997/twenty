@@ -1,10 +1,10 @@
 import { useLingui } from '@lingui/react/macro';
 
-import { type AdvancedTextEditorBlockSetting } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
+import type { AdvancedTextEditorBlockSetting } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 import { EmailAlignmentInput } from '@/side-panel/pages/email-block-settings/components/EmailAlignmentInput';
 import { EmailColorInput } from '@/side-panel/pages/email-block-settings/components/EmailColorInput';
-import { EmailSizeInput } from '@/side-panel/pages/email-block-settings/components/EmailSizeInput';
 import { EmailFieldLabel } from '@/side-panel/pages/email-block-settings/components/EmailFieldLabel';
+import { EmailSizeInput } from '@/side-panel/pages/email-block-settings/components/EmailSizeInput';
 import { TextArea } from '@/ui/input/components/TextArea';
 import { TextInput } from '@/ui/input/components/TextInput';
 

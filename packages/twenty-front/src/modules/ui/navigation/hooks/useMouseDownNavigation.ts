@@ -1,8 +1,8 @@
-import { isNavigationModifierPressed } from '@/ui/navigation/utils/isNavigationModifierPressed';
-import { type TriggerEventType } from '@/ui/navigation/types/TriggerEventType';
-import { type MouseEvent } from 'react';
+import type { MouseEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { isDefined } from 'twenty-shared/utils';
+import type { TriggerEventType } from '@/ui/navigation/types/TriggerEventType';
+import { isNavigationModifierPressed } from '@/ui/navigation/utils/isNavigationModifierPressed';
 
 type UseMouseDownNavigationProps = {
   to?: string;

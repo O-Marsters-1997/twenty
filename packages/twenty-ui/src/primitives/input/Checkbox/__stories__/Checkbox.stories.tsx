@@ -1,18 +1,17 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
-import { Checkbox } from '@ui/primitives/input/Checkbox/Checkbox';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
-import { type CheckboxColor } from '@ui/primitives/input/Checkbox/types/CheckboxColor';
-import { type CheckboxProps } from '@ui/primitives/input/Checkbox/types/CheckboxProps';
-import { type CheckboxSize } from '@ui/primitives/input/Checkbox/types/CheckboxSize';
+import { Checkbox } from '@ui/primitives/input/Checkbox/Checkbox';
+import type { CheckboxColor } from '@ui/primitives/input/Checkbox/types/CheckboxColor';
+import type { CheckboxProps } from '@ui/primitives/input/Checkbox/types/CheckboxProps';
+import type { CheckboxSize } from '@ui/primitives/input/Checkbox/types/CheckboxSize';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 const meta: Meta<typeof Checkbox> = {
   title: 'UI/Input/Checkbox/Checkbox',

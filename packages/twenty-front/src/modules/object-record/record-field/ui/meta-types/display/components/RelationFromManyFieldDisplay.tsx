@@ -1,6 +1,8 @@
 import { useLingui } from '@lingui/react/macro';
+import { isArray } from '@sniptt/guards';
 import { useContext } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
+import { OverflowingList } from 'twenty-ui/components/layout';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
 import { RecordChip } from '@/object-record/components/RecordChip';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
@@ -10,10 +12,6 @@ import { useRelationFromManyFieldDisplay } from '@/object-record/record-field/ui
 import { extractTargetRecordsFromJunction } from '@/object-record/record-field/ui/utils/junction/extractTargetRecordsFromJunction';
 import { isUsableJunctionConfig } from '@/object-record/record-field/ui/utils/junction/isUsableJunctionConfig';
 import { resolveJunctionConfig } from '@/object-record/record-field/ui/utils/junction/resolveJunctionConfig';
-
-import { OverflowingList } from 'twenty-ui/components/layout';
-import { isArray } from '@sniptt/guards';
-import { isDefined } from 'twenty-shared/utils';
 
 export const RelationFromManyFieldDisplay = () => {
   const { t } = useLingui();

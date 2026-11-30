@@ -1,9 +1,9 @@
-import { useUpdateOneObjectMetadataItem } from '@/object-metadata/hooks/useUpdateOneObjectMetadataItem';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { SettingsRadioSettingsCard } from '@/settings/components/SettingsRadioSettingsCard';
-import { OpenRecordInCardMedia } from '@/settings/experience/components/OpenRecordInCardMedia';
 import { msg } from '@lingui/core/macro';
 import { ObjectOpenRecordIn } from 'twenty-shared/types';
+import { useUpdateOneObjectMetadataItem } from '@/object-metadata/hooks/useUpdateOneObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { SettingsRadioSettingsCard } from '@/settings/components/SettingsRadioSettingsCard';
+import { OpenRecordInCardMedia } from '@/settings/experience/components/OpenRecordInCardMedia';
 
 type ObjectOpenRecordInPickerProps = {
   objectMetadataItem: EnrichedObjectMetadataItem;

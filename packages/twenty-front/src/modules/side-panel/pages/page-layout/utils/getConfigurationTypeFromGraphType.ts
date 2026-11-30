@@ -1,5 +1,5 @@
-import { GraphType } from '@/side-panel/pages/page-layout/types/GraphType';
 import { assertUnreachable } from 'twenty-shared/utils';
+import { GraphType } from '@/side-panel/pages/page-layout/types/GraphType';
 import { WidgetConfigurationType } from '~/generated-metadata/graphql';
 
 export const getConfigurationTypeFromGraphType = (

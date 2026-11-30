@@ -4,7 +4,7 @@ import { IconVersions } from 'twenty-ui/icon';
 import { CommandMenuItem } from '@/command-menu/components/CommandMenuItem';
 import { CORE_WORKFLOW_VERSION_STATUS_LABELS } from '@/object-core/workflows/versions/constants/CoreWorkflowVersionStatusLabels';
 import { SelectableListItem } from '@/ui/layout/selectable-list/components/SelectableListItem';
-import { type CoreWorkflowVersionStatus } from '~/generated/graphql';
+import type { CoreWorkflowVersionStatus } from '~/generated/graphql';
 
 type CoreWorkflowVersionsListItemProps = {
   id: string;

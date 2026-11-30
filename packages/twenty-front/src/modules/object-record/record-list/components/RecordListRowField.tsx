@@ -1,14 +1,14 @@
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
+import * as stylex from '@stylexjs/stylex';
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 import { FieldDisplay } from '@/object-record/record-field/ui/components/FieldDisplay';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { RECORD_LIST_ROW_INPUT_ID_PREFIX } from '@/object-record/record-list/constants/RecordListRowInputIdPrefix';
-import { type ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
+import type { ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
 import { getRecordFieldInputInstanceId } from '@/object-record/utils/getRecordFieldInputId';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import * as stylex from '@stylexjs/stylex';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
 
 const styles = stylex.create({
   fieldContainer: {

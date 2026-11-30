@@ -1,9 +1,8 @@
 import { useDirection } from '@base-ui/react/direction-provider';
-import { useState, type KeyboardEvent } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { type KeyboardEvent, useState } from 'react';
 
-import { type DropdownType } from '../types/DropdownType';
+import type { DropdownType } from '../types/DropdownType';
 import { getDropdownItemLabel } from './getDropdownItemLabel';
 import { getDropdownItems } from './getDropdownItems';
 import { getDropdownSearchTarget } from './getDropdownSearchTarget';

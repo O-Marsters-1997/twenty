@@ -1,10 +1,10 @@
-import { useGenerateDepthRecordGqlFieldsFromObject } from '@/object-record/graphql/record-gql-fields/hooks/useGenerateDepthRecordGqlFieldsFromObject';
-import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
-import { type WorkflowRun } from '@/workflow/types/Workflow';
 import { useMemo } from 'react';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { workflowRunSchema } from 'twenty-shared/workflow';
+import { useGenerateDepthRecordGqlFieldsFromObject } from '@/object-record/graphql/record-gql-fields/hooks/useGenerateDepthRecordGqlFieldsFromObject';
+import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
+import type { WorkflowRun } from '@/workflow/types/Workflow';
 
 export const useWorkflowRun = ({
   workflowRunId,

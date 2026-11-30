@@ -1,6 +1,6 @@
 import {
-  ContextStorePageType,
   type CommandMenuContextApi,
+  ContextStorePageType,
 } from 'twenty-shared/types';
 
 export const EMPTY_COMMAND_MENU_CONTEXT_API: CommandMenuContextApi = {

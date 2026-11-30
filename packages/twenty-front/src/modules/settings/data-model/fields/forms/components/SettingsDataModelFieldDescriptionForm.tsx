@@ -1,11 +1,9 @@
-import { Controller, useFormContext } from 'react-hook-form';
-import { type z } from 'zod';
-
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { fieldMetadataItemSchema } from '@/object-metadata/validation-schemas/fieldMetadataItemSchema';
-
-import { TextArea } from '@/ui/input/components/TextArea';
 import { t } from '@lingui/core/macro';
+import { Controller, useFormContext } from 'react-hook-form';
+import type { z } from 'zod';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { fieldMetadataItemSchema } from '@/object-metadata/validation-schemas/fieldMetadataItemSchema';
+import { TextArea } from '@/ui/input/components/TextArea';
 
 export const settingsDataModelFieldDescriptionFormSchema = () => {
   return fieldMetadataItemSchema([]).pick({

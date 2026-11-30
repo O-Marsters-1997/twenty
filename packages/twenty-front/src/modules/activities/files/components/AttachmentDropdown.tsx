@@ -1,15 +1,15 @@
 import { useLingui } from '@lingui/react/macro';
+import { LightIconButton } from 'twenty-ui/components/input';
+import { Dropdown } from 'twenty-ui/components/navigation';
 import {
   IconDotsVertical,
   IconDownload,
   IconPencil,
   IconTrash,
 } from 'twenty-ui/icon';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { LightIconButton } from 'twenty-ui/components/input';
-import { Dropdown } from 'twenty-ui/components/navigation';
 
 type AttachmentDropdownProps = {
   attachmentId: string;

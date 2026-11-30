@@ -1,7 +1,7 @@
-import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
-import { useCallback } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
 import { useStore } from 'jotai';
+import { useCallback } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
+import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
 
 export const useUpdateSidePanelPageInfo = () => {
   const store = useStore();

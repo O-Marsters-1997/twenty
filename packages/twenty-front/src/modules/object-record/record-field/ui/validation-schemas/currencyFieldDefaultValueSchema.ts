@@ -1,7 +1,6 @@
+import type { CurrencyCode } from 'twenty-shared/constants';
 import { z } from 'zod';
-
 import { currencyCodeSchema } from '@/object-record/record-field/ui/validation-schemas/currencyCodeSchema';
-import { type CurrencyCode } from 'twenty-shared/constants';
 import { stripSimpleQuotesFromString } from '~/utils/string/stripSimpleQuotesFromString';
 import { simpleQuotesStringSchema } from '~/utils/validation-schemas/simpleQuotesStringSchema';
 

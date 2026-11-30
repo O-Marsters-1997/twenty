@@ -1,5 +1,5 @@
+import type { Temporal } from 'temporal-polyfill';
 import { assertUnreachable, type DateTimePeriod } from '@/utils';
-import { type Temporal } from 'temporal-polyfill';
 
 export const addUnitToZonedDateTime = (
   zonedDateTime: Temporal.ZonedDateTime,

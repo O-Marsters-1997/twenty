@@ -1,5 +1,6 @@
-import { type DateFormat } from '@/localization/constants/DateFormat';
-import { type TimeFormat } from '@/localization/constants/TimeFormat';
+import type { Locale } from 'date-fns';
+import type { DateFormat } from '@/localization/constants/DateFormat';
+import type { TimeFormat } from '@/localization/constants/TimeFormat';
 import { formatDateISOStringToCustomUnicodeFormat } from '@/localization/utils/formatDateISOStringToCustomUnicodeFormat';
 import { formatDateISOStringToDateTime } from '@/localization/utils/formatDateISOStringToDateTime';
 import { formatDateISOStringToRelativeDate } from '@/localization/utils/formatDateISOStringToRelativeDate';
@@ -7,7 +8,6 @@ import {
   FieldDateDisplayFormat,
   type FieldDateMetadataSettings,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type Locale } from 'date-fns';
 
 export const formatDateTimeString = ({
   value,

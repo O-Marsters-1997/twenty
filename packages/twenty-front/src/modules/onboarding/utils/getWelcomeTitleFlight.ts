@@ -1,4 +1,4 @@
-import { type WelcomeTitleFlight } from '@/onboarding/types/WelcomeTitleFlight';
+import type { WelcomeTitleFlight } from '@/onboarding/types/WelcomeTitleFlight';
 
 type GetWelcomeTitleFlightArgs = {
   sourceRect: DOMRect;

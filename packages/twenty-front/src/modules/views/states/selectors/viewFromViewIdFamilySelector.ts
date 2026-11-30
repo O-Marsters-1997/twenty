@@ -1,6 +1,6 @@
 import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
 import { viewsByIdMapSelector } from '@/views/states/selectors/viewsByIdMapSelector';
-import { type View } from '@/views/types/View';
+import type { View } from '@/views/types/View';
 
 export const viewFromViewIdFamilySelector = createAtomFamilySelector<
   View | undefined,

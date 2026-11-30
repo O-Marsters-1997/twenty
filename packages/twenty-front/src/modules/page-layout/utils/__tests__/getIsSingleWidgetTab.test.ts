@@ -1,6 +1,6 @@
 import { makeWidget } from '@/page-layout/testing/pageLayoutDraftFixtures';
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { getIsSingleWidgetTab } from '@/page-layout/utils/getIsSingleWidgetTab';
 import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';
 

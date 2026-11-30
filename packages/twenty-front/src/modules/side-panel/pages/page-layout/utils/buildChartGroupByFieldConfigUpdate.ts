@@ -1,10 +1,10 @@
-import { type ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
+import { ObjectRecordGroupByDateGranularity } from 'twenty-shared/types';
+import { isDefined, isFieldMetadataArrayKind } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
 import { getChartDefaultOrderByForFieldType } from '@/side-panel/pages/page-layout/utils/getChartDefaultOrderByForFieldType';
 import { isFieldOrRelationNestedFieldDateKind } from '@/side-panel/pages/page-layout/utils/isFieldOrNestedFieldDateKind';
 import { isWidgetConfigurationOfType } from '@/side-panel/pages/page-layout/utils/isWidgetConfigurationOfType';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { ObjectRecordGroupByDateGranularity } from 'twenty-shared/types';
-import { isDefined, isFieldMetadataArrayKind } from 'twenty-shared/utils';
 import { BarChartGroupMode, GraphOrderBy } from '~/generated-metadata/graphql';
 
 type BuildChartGroupByFieldConfigUpdateArgs<T extends ChartConfiguration> = {

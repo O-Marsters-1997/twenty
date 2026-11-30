@@ -1,4 +1,4 @@
-import { type CurrencyPickerOption } from '../types/CurrencyPickerOption';
+import type { CurrencyPickerOption } from '../types/CurrencyPickerOption';
 
 export const CURRENCY_PICKER_STORY_OPTIONS = [
   { code: 'AUD', name: 'Australian Dollar' },

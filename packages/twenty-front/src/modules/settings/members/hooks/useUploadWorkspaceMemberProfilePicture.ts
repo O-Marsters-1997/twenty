@@ -1,7 +1,7 @@
-import { useDirectFileUpload } from '@/file/hooks/useDirectFileUpload';
-import { t } from '@lingui/core/macro';
 import { useMutation } from '@apollo/client/react';
+import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
+import { useDirectFileUpload } from '@/file/hooks/useDirectFileUpload';
 import {
   CompleteWorkspaceMemberProfilePictureUploadDocument,
   FileFolder,

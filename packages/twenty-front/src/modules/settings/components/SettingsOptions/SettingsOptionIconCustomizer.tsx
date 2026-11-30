@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
 
 type SettingsOptionIconCustomizerProps = {

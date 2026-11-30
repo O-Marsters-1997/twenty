@@ -1,4 +1,4 @@
-import { type WorkflowCronTrigger } from '@/workflow/types/Workflow';
+import type { WorkflowCronTrigger } from '@/workflow/types/Workflow';
 
 export const convertScheduleToCronExpression = (
   trigger: WorkflowCronTrigger,

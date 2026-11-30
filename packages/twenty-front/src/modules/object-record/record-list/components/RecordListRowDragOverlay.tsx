@@ -1,15 +1,14 @@
-import { type Draggable } from '@dnd-kit/dom';
-import { isDefined } from 'twenty-shared/utils';
-
-import { RecordDragMultiDragCounterChip } from '@/object-record/record-drag/components/RecordDragMultiDragCounterChip';
-import { type RecordDragData } from '@/object-record/record-drag/types/RecordDragData';
-import { RecordListRow } from '@/object-record/record-list/components/RecordListRow';
+import type { Draggable } from '@dnd-kit/dom';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 import {
   background,
   borderColor,
   borderRadius,
 } from 'twenty-ui/theme/tokens.stylex';
+import { RecordDragMultiDragCounterChip } from '@/object-record/record-drag/components/RecordDragMultiDragCounterChip';
+import type { RecordDragData } from '@/object-record/record-drag/types/RecordDragData';
+import { RecordListRow } from '@/object-record/record-list/components/RecordListRow';
 
 const styles = stylex.create({
   rowDragOverlay: {

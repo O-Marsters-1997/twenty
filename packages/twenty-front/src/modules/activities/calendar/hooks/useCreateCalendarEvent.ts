@@ -1,13 +1,13 @@
-import { CREATE_CALENDAR_EVENT } from '@/activities/calendar/graphql/mutations/createCalendarEvent';
-import { useRefetchTimelineCalendarEvents } from '@/activities/calendar/hooks/useRefetchTimelineCalendarEvents';
 import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { useCallback } from 'react';
 import { useToast } from 'twenty-ui/components/feedback';
-import {
-  type CreateCalendarEventInput,
-  type CreateCalendarEventOutput,
-  type MutationCreateCalendarEventArgs,
+import { CREATE_CALENDAR_EVENT } from '@/activities/calendar/graphql/mutations/createCalendarEvent';
+import { useRefetchTimelineCalendarEvents } from '@/activities/calendar/hooks/useRefetchTimelineCalendarEvents';
+import type {
+  CreateCalendarEventInput,
+  CreateCalendarEventOutput,
+  MutationCreateCalendarEventArgs,
 } from '~/generated-metadata/graphql';
 
 export const useCreateCalendarEvent = () => {

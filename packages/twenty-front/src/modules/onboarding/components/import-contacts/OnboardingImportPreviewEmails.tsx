@@ -1,11 +1,3 @@
-import {
-  type ImportContactsPreviewCalendarEvent,
-  IMPORT_CONTACTS_PREVIEW_CALENDAR_EVENTS,
-} from '@/onboarding/constants/ImportContactsPreviewCalendarEvents';
-import {
-  type ImportContactsPreviewEmail,
-  IMPORT_CONTACTS_PREVIEW_EMAILS,
-} from '@/onboarding/constants/ImportContactsPreviewEmails';
 import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { media } from 'twenty-ui/theme/constants.stylex';
@@ -20,6 +12,14 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import {
+  IMPORT_CONTACTS_PREVIEW_CALENDAR_EVENTS,
+  type ImportContactsPreviewCalendarEvent,
+} from '@/onboarding/constants/ImportContactsPreviewCalendarEvents';
+import {
+  IMPORT_CONTACTS_PREVIEW_EMAILS,
+  type ImportContactsPreviewEmail,
+} from '@/onboarding/constants/ImportContactsPreviewEmails';
 
 const EVENT_CARD_WIDTH = 160;
 

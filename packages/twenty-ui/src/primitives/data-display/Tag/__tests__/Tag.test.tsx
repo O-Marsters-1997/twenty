@@ -1,10 +1,9 @@
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { ThemeProvider } from '@ui/theme/ThemeProvider';
 import { createRef } from 'react';
 import { expect, expectTypeOf, it, vi } from 'vitest';
-
-import { ThemeProvider } from '@ui/theme/ThemeProvider';
 
 import { Tag } from '../Tag';
 

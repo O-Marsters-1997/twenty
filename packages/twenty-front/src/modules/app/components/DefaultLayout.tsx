@@ -1,21 +1,21 @@
-import { AppErrorBoundary } from '@/error-handler/components/AppErrorBoundary';
-import { AppFullScreenErrorFallback } from '@/error-handler/components/AppFullScreenErrorFallback';
-import { AppPageErrorFallback } from '@/error-handler/components/AppPageErrorFallback';
-import { DefaultLayoutNavigationDrawer } from '@/app/components/DefaultLayoutNavigationDrawer';
-import { FileUploadProvider } from '@/file-upload/components/FileUploadProvider';
-import { KeyboardShortcutMenu } from '@/keyboard-shortcut-menu/components/KeyboardShortcutMenu';
-import { LayoutCustomizationBar } from '@/layout-customization/components/LayoutCustomizationBar';
-import { MobileNavigationBar } from '@/navigation/components/MobileNavigationBar';
-import { PageDragDropProvider } from '@/navigation-menu-item/display/dnd/providers/PageDragDropProvider';
-import { useIsMobile } from 'twenty-ui/utilities';
-import { Outlet } from 'react-router-dom';
 import * as stylex from '@stylexjs/stylex';
+import { Outlet } from 'react-router-dom';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   background,
   borderColor,
   grayScale,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { DefaultLayoutNavigationDrawer } from '@/app/components/DefaultLayoutNavigationDrawer';
+import { AppErrorBoundary } from '@/error-handler/components/AppErrorBoundary';
+import { AppFullScreenErrorFallback } from '@/error-handler/components/AppFullScreenErrorFallback';
+import { AppPageErrorFallback } from '@/error-handler/components/AppPageErrorFallback';
+import { FileUploadProvider } from '@/file-upload/components/FileUploadProvider';
+import { KeyboardShortcutMenu } from '@/keyboard-shortcut-menu/components/KeyboardShortcutMenu';
+import { LayoutCustomizationBar } from '@/layout-customization/components/LayoutCustomizationBar';
+import { MobileNavigationBar } from '@/navigation/components/MobileNavigationBar';
+import { PageDragDropProvider } from '@/navigation-menu-item/display/dnd/providers/PageDragDropProvider';
 
 const styles = stylex.create({
   layout: {

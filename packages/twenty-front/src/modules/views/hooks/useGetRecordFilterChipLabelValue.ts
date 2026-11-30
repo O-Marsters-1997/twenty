@@ -1,8 +1,8 @@
+import { isEmptinessOperand } from 'twenty-shared/utils';
 import { getOperandLabelShort } from '@/object-record/object-filter-dropdown/utils/getOperandLabel';
 import { useGetRecordFilterDisplayValue } from '@/object-record/record-filter/hooks/useGetRecordFilterDisplayValue';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 import { isRecordFilterConsideredEmpty } from '@/object-record/record-filter/utils/isRecordFilterConsideredEmpty';
-import { isEmptinessOperand } from 'twenty-shared/utils';
 
 export const useGetRecordFilterChipLabelValue = () => {
   const { getRecordFilterDisplayValue } = useGetRecordFilterDisplayValue();

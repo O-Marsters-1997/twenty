@@ -1,12 +1,11 @@
-import { t } from '@lingui/core/macro';
-import { useCallback, useEffect } from 'react';
-import { useDebouncedCallback } from 'use-debounce';
-
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useMutation } from '@apollo/client/react';
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useCallback, useEffect } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useDebouncedCallback } from 'use-debounce';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 import { UpdateApiKeyDocument } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
@@ -33,7 +32,6 @@ export const ApiKeyNameInput = ({
   const [updateApiKey] = useMutation(UpdateApiKeyDocument);
 
   // TODO: Enhance this with react-web-hook-form (https://www.react-hook-form.com)
-  // oxlint-disable-next-line react-hooks/exhaustive-deps
   const debouncedUpdate = useCallback(
     useDebouncedCallback(async (name: string) => {
       if (isDefined(onNameUpdate)) {

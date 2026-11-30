@@ -1,5 +1,5 @@
+import type { RecordGqlOperationOrderBy } from 'twenty-shared/types';
 import { computeCursorArgFilter } from '@/object-record/graphql/utils/computeCursorArgFilter';
-import { type RecordGqlOperationOrderBy } from 'twenty-shared/types';
 
 describe('computeCursorArgFilter', () => {
   it('should append an id tie-breaker when ordering does not include id', () => {

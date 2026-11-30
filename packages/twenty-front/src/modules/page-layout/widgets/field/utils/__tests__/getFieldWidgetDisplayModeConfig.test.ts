@@ -1,11 +1,10 @@
 import { FieldMetadataType } from 'twenty-shared/types';
-import { FieldDisplayMode } from '~/generated-metadata/graphql';
-
 import {
   getFieldWidgetAvailableDisplayModes,
   getFieldWidgetDefaultDisplayMode,
   isDisplayModeValidForFieldType,
 } from '@/page-layout/widgets/field/utils/getFieldWidgetDisplayModeConfig';
+import { FieldDisplayMode } from '~/generated-metadata/graphql';
 
 describe('getFieldWidgetDisplayModeConfig', () => {
   it('allows text fields to use field or editor display modes', () => {

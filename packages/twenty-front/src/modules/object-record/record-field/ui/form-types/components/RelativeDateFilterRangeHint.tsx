@@ -1,6 +1,3 @@
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { InputHint } from '@/ui/input/components/internal/InputHint/InputHint';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { Temporal } from 'temporal-polyfill';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
 import {
@@ -9,6 +6,9 @@ import {
   resolveRelativeDateFilterStringified,
   resolveRelativeDateTimeFilterStringified,
 } from 'twenty-shared/utils';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { InputHint } from '@/ui/input/components/internal/InputHint/InputHint';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 type RelativeDateFilterRangeHintProps = {
   relativeDateFilterValue?: string | null;

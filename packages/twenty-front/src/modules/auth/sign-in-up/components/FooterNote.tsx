@@ -1,10 +1,9 @@
 import { Trans, useLingui } from '@lingui/react/macro';
-
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { getTwentyWebsiteUrl } from '@/auth/utils/getTwentyWebsiteUrl';
 import { useIsCurrentLocationOnAWorkspace } from '@/domain-manager/hooks/useIsCurrentLocationOnAWorkspace';
-import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
-import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 import { onboardingLayout } from '../../../onboarding/constants/onboardingLayout.stylex';
 

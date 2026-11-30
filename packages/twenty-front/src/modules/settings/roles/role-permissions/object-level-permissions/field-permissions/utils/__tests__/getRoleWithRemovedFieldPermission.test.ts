@@ -1,5 +1,5 @@
-import { type FieldPermission, type Role } from '~/generated-metadata/graphql';
 import { getRoleWithRemovedFieldPermission } from '@/settings/roles/role-permissions/object-level-permissions/field-permissions/utils/getRoleWithRemovedFieldPermission';
+import type { FieldPermission, Role } from '~/generated-metadata/graphql';
 
 const BASE_FIELD_PERMISSION: FieldPermission = {
   id: 'field-permission-1',

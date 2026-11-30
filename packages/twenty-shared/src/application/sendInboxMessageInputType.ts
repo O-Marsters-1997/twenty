@@ -1,4 +1,4 @@
-import { type SendInboxMessageToolCall } from '@/application/sendInboxMessageToolCallType';
+import type { SendInboxMessageToolCall } from '@/application/sendInboxMessageToolCallType';
 
 export type SendInboxMessageInput = {
   workspaceMemberIds: string[];

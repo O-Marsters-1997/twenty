@@ -11,7 +11,7 @@ import {
   fontWeight,
   spacing,
 } from '../../../theme/tokens.stylex';
-import { type CodeEditorHeaderProps } from './types/CodeEditorHeaderProps';
+import type { CodeEditorHeaderProps } from './types/CodeEditorHeaderProps';
 
 export const CodeEditorHeader = ({
   title,

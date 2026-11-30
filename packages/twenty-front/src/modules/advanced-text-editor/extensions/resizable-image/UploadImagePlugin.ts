@@ -1,7 +1,7 @@
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 import { Plugin, PluginKey } from '@tiptap/pm/state';
 
-import { type UploadedImage } from '@/advanced-text-editor/types/UploadedImage';
+import type { UploadedImage } from '@/advanced-text-editor/types/UploadedImage';
 import { insertUploadingImage } from '@/advanced-text-editor/utils/insertUploadingImage';
 
 export type UploadImagePluginProps = {

@@ -1,18 +1,17 @@
+import * as stylex from '@stylexjs/stylex';
+import { useContext, useState } from 'react';
+import { IconChevronDown } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
+import { background, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { hasRecordGroupsComponentSelector } from '@/object-record/record-group/states/selectors/hasRecordGroupsComponentSelector';
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
-
 import { RecordTableColumnAggregateFooterCellContext } from '@/object-record/record-table/record-table-footer/components/RecordTableColumnAggregateFooterCellContext';
 import { RecordTableColumnAggregateFooterValue } from '@/object-record/record-table/record-table-footer/components/RecordTableColumnAggregateFooterValue';
 import { hasAggregateOperationForViewFieldFamilySelector } from '@/object-record/record-table/record-table-footer/states/hasAggregateOperationForViewFieldFamilySelector';
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
-import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
 import { useAtomComponentSelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorValue';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { useContext, useState } from 'react';
-import { IconChevronDown } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
-import { background, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 const styles = stylex.create({
   cell: {

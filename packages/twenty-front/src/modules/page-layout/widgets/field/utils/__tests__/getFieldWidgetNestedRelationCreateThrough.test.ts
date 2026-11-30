@@ -1,4 +1,4 @@
-import { type FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { getFieldWidgetNestedRelationCreateThrough } from '@/page-layout/widgets/field/utils/getFieldWidgetNestedRelationCreateThrough';
 import { RelationType } from '~/generated-metadata/graphql';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';

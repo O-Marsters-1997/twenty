@@ -1,7 +1,7 @@
-import { type AdvancedTextEditorLegacyDocumentParser } from '@/advanced-text-editor/types/AdvancedTextEditorLegacyDocumentParser';
-import { getInitialEditorContent } from '@/advanced-text-editor/utils/getInitialEditorContent';
-import { type Content } from '@tiptap/core';
+import type { Content } from '@tiptap/core';
 import { parseCanonicalTipTapJsonDocument } from 'twenty-shared/utils';
+import type { AdvancedTextEditorLegacyDocumentParser } from '@/advanced-text-editor/types/AdvancedTextEditorLegacyDocumentParser';
+import { getInitialEditorContent } from '@/advanced-text-editor/utils/getInitialEditorContent';
 
 export const deserializeAdvancedTextEditorDocument = ({
   serializedDocument,

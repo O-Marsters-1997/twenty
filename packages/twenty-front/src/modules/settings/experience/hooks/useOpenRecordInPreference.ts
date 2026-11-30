@@ -1,9 +1,9 @@
+import { useCallback } from 'react';
+import type { OpenRecordIn } from 'twenty-shared/types';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { DEFAULT_OPEN_RECORD_IN_PREFERENCE } from '@/object-record/record-index/constants/DefaultOpenRecordInPreference';
-import { useUpdateWorkspaceMemberSettings } from '@/workspace-member/hooks/useUpdateWorkspaceMemberSettings';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useCallback } from 'react';
-import { type OpenRecordIn } from 'twenty-shared/types';
+import { useUpdateWorkspaceMemberSettings } from '@/workspace-member/hooks/useUpdateWorkspaceMemberSettings';
 
 export const useOpenRecordInPreference = () => {
   const currentWorkspaceMember = useAtomStateValue(currentWorkspaceMemberState);

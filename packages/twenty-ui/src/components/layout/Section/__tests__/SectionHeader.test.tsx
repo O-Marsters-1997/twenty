@@ -1,9 +1,8 @@
-import { Section } from '@ui/components/layout/Section/Section';
-import { render, screen } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
-import userEvent from '@testing-library/user-event';
-
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
+import { render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import { Section } from '@ui/components/layout/Section/Section';
+import { describe, expect, it } from 'vitest';
 
 runComponentConformance({
   name: 'Section.Header',

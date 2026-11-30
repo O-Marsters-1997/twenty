@@ -1,15 +1,15 @@
-import { downloadFile } from '@/activities/files/utils/downloadFile';
 import { Trans, useLingui } from '@lingui/react/macro';
-import { type ReactNode } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { IconDownload } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { downloadFile } from '@/activities/files/utils/downloadFile';
 
 const styles = stylex.create({
   container: {

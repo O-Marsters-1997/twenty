@@ -1,4 +1,4 @@
-import { type LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
+import type { LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
 import { createAreaFillDef } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/createAreaFillDef';
 
 type LineAreaGradientDefsProps = {

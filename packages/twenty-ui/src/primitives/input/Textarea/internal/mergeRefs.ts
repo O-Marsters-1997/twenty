@@ -1,7 +1,6 @@
 import { isFunction } from '@sniptt/guards';
-import { type Ref, type RefCallback } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { Ref, RefCallback } from 'react';
 
 const assignRef = <TElement>(
   ref: Ref<TElement> | undefined,

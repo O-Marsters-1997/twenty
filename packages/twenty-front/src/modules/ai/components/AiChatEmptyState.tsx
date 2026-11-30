@@ -1,9 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
 import { MarkdownRenderer } from '@/ai/components/MarkdownRenderer';
 import { aiChatContentContainerStyles } from '@/ai/components/StyledAiChatContentContainer';
-
 import { AiChatSuggestedPrompts } from '@/ai/components/suggested-prompts/AiChatSuggestedPrompts';
 import { useShouldShowAiChatEmptyState } from '@/ai/hooks/useShouldShowAiChatEmptyState';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   root: {

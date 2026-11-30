@@ -1,4 +1,4 @@
-import { type CurrencyFilter } from '@/types';
+import type { CurrencyFilter } from '@/types';
 import { isMatchingCurrencyFilter } from '@/utils/filter/utils/isMatchingCurrencyFilter';
 
 describe('isMatchingCurrencyFilter', () => {

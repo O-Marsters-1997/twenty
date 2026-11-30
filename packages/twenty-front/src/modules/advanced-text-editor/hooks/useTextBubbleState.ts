@@ -1,5 +1,5 @@
+import type { Editor } from '@tiptap/core';
 import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
-import { type Editor } from '@tiptap/core';
 
 export const useTextBubbleState = (editor: Editor) => {
   const state = useLiveEditorState(editor, (currentEditor) => {

@@ -1,10 +1,9 @@
-import { NodeViewWrapper, type NodeViewProps } from '@tiptap/react';
+import * as stylex from '@stylexjs/stylex';
+import { type NodeViewProps, NodeViewWrapper } from '@tiptap/react';
 import { isDefined } from 'twenty-shared/utils';
-
+import { borderColor, borderRadius } from 'twenty-ui/theme/tokens.stylex';
 import { HtmlNodeInlineEditor } from '@/advanced-text-editor/extensions/blocks/HtmlNodeInlineEditor';
 import { sanitizeHtmlPreview } from '@/advanced-text-editor/utils/sanitizeHtmlPreview';
-import * as stylex from '@stylexjs/stylex';
-import { borderColor, borderRadius } from 'twenty-ui/theme/tokens.stylex';
 
 type HtmlNodeViewProps = Pick<
   NodeViewProps,

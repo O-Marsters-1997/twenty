@@ -1,8 +1,8 @@
+import type { Node as ProseMirrorNode } from '@tiptap/pm/model';
+import { isDefined, TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
 import { ADVANCED_TEXT_EDITOR_BLOCK_CATALOG } from '@/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog';
 import { ADVANCED_TEXT_EDITOR_TEXT_INSERTION_ITEMS } from '@/advanced-text-editor/constants/AdvancedTextEditorTextInsertionItems';
 import { isAdvancedTextEditorBlockNodeType } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
-import { type Node as ProseMirrorNode } from '@tiptap/pm/model';
-import { isDefined, TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
 
 export const getAdvancedTextEditorBlockDisplay = (
   doc: ProseMirrorNode,

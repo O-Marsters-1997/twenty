@@ -1,18 +1,17 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, userEvent, within } from 'storybook/test';
-
-import {
-  PageDecorator,
-  type PageDecoratorArgs,
-} from '~/testing/decorators/PageDecorator';
-
-import { SettingsAccountDetail } from '~/pages/settings/accounts/SettingsAccountDetail';
 import {
   ACCOUNT_GROUPS_GRAPHQL_HANDLERS,
   FATHOM_ONLY_ACCOUNT_ID,
   GOOGLE_ACCOUNT_ID,
   seedAccountGroupsStory,
 } from '~/pages/settings/accounts/__stories__/mockedAccountGroups';
+
+import { SettingsAccountDetail } from '~/pages/settings/accounts/SettingsAccountDetail';
+import {
+  PageDecorator,
+  type PageDecoratorArgs,
+} from '~/testing/decorators/PageDecorator';
 
 const meta: Meta<PageDecoratorArgs> = {
   title: 'Pages/Settings/Accounts/SettingsAccountDetail',

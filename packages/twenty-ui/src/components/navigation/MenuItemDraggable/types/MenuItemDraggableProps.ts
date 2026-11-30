@@ -1,7 +1,7 @@
-import { type MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
-import { type MenuItemDraggableGripMode } from '@ui/components/navigation/MenuItem/types/MenuItemDraggableGripMode';
-import { type IconComponent } from '@ui/icon';
-import { type ReactNode } from 'react';
+import type { MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
+import type { MenuItemDraggableGripMode } from '@ui/components/navigation/MenuItem/types/MenuItemDraggableGripMode';
+import type { IconComponent } from '@ui/icon';
+import type { ReactNode } from 'react';
 
 export type MenuItemDraggableProps = {
   LeftIcon?: IconComponent | undefined;

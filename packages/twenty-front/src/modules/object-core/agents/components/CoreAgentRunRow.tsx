@@ -2,18 +2,17 @@ import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { themeCssVariables } from 'twenty-ui/theme';
-
+import { formatNumber } from '@/localization/utils/formatNumber';
 import { CoreAgentRunDetails } from '@/object-core/agents/components/CoreAgentRunDetails';
 import { CoreAgentRunSource } from '@/object-core/agents/components/CoreAgentRunSource';
 import { CoreAgentRunStatus } from '@/object-core/agents/components/CoreAgentRunStatus';
 import { CORE_AGENT_RUNS_GRID_TEMPLATE_COLUMNS } from '@/object-core/agents/constants/CoreAgentRunsGridTemplateColumns';
-import { type CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
+import type { CoreAgentRun } from '@/object-core/agents/types/CoreAgentRun';
 import { handleCoreAgentRunToggleKeyDown } from '@/object-core/agents/utils/handleCoreAgentRunToggleKeyDown';
 import { TableCell } from '@/ui/layout/table/components/TableCell';
 import { TableRow } from '@/ui/layout/table/components/TableRow';
-import { formatDuration } from '~/utils/format/formatDuration';
 import { beautifyPastDateRelativeToNow } from '~/utils/date-utils';
-import { formatNumber } from '@/localization/utils/formatNumber';
+import { formatDuration } from '~/utils/format/formatDuration';
 
 type CoreAgentRunRowProps = {
   run: CoreAgentRun;

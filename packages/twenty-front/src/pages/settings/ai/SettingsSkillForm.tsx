@@ -5,9 +5,8 @@ import { isDefined } from 'twenty-shared/utils';
 import { Section } from 'twenty-ui/components/layout';
 import { useIcons } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-
-import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
 import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
+import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
 import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import { LEGACY_SKELETON_COLORS } from '@/ui/feedback/skeleton/constants/LEGACY_SKELETON_COLORS';
 import { FindOneSkillDocument } from '~/generated-metadata/graphql';

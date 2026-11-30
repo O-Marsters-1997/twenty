@@ -1,11 +1,10 @@
 import { useCallback } from 'react';
-
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { useUpdateWorkspaceMemberSettings } from '@/workspace-member/hooks/useUpdateWorkspaceMemberSettings';
-import { persistedUiScaleStepState } from '@/ui/theme/states/persistedUiScaleStepState';
-import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { isDefined } from 'twenty-shared/utils';
-import { type UiScale } from '@/ui/theme/types/UiScale';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { persistedUiScaleStepState } from '@/ui/theme/states/persistedUiScaleStepState';
+import type { UiScale } from '@/ui/theme/types/UiScale';
+import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
+import { useUpdateWorkspaceMemberSettings } from '@/workspace-member/hooks/useUpdateWorkspaceMemberSettings';
 
 export const useUiScale = () => {
   const [currentWorkspaceMember, setCurrentWorkspaceMember] = useAtomState(

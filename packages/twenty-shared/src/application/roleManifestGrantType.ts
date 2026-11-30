@@ -1,4 +1,4 @@
-import { type ObjectPermissionAction } from '@/application/objectPermissionActionType';
+import type { ObjectPermissionAction } from '@/application/objectPermissionActionType';
 
 export type RoleManifestGrant =
   | {

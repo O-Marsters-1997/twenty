@@ -1,14 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Textarea } from '@ui/primitives/input/Textarea/Textarea';
+import type { InputSize } from '@ui/primitives/input/types/InputSize';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
-
-import { Textarea } from '@ui/primitives/input/Textarea/Textarea';
-import { type InputSize } from '@ui/primitives/input/types/InputSize';
 
 const meta: Meta<typeof Textarea> = {
   title: 'UI/Input/Textarea',

@@ -1,5 +1,5 @@
-import { getCalendarEventComposerDefaultDates } from '@/activities/calendar/utils/getCalendarEventComposerDefaultDates';
 import { Temporal } from 'temporal-polyfill';
+import { getCalendarEventComposerDefaultDates } from '@/activities/calendar/utils/getCalendarEventComposerDefaultDates';
 
 describe('getCalendarEventComposerDefaultDates', () => {
   it('starts at the next half-hour and lasts one hour', () => {

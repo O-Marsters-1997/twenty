@@ -1,7 +1,7 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { RelationType } from 'twenty-shared/types';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { getFieldMetadataFromGqlField } from '@/object-record/cache/utils/getFieldMetadataFromGqlField';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 const objectMetadataItemGenerator = (relationType: RelationType) => {
   return {

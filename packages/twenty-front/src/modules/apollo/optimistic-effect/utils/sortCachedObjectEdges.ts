@@ -1,16 +1,12 @@
-import { type Reference, type StoreObject } from '@apollo/client';
-import { type FieldFunctionOptions } from '@apollo/client/cache';
+import type { Reference, StoreObject } from '@apollo/client';
+import type { FieldFunctionOptions } from '@apollo/client/cache';
 
 type ReadFieldFunction = FieldFunctionOptions['readField'];
+
 import { isNonEmptyString } from '@sniptt/guards';
-
-import { type RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
-
-import {
-  type OrderBy,
-  type RecordGqlOperationOrderBy,
-} from 'twenty-shared/types';
+import type { OrderBy, RecordGqlOperationOrderBy } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
 import { sortAsc, sortDesc, sortNullsFirst, sortNullsLast } from '~/utils/sort';
 
 // Extracts the OrderBy direction from a nested orderBy structure

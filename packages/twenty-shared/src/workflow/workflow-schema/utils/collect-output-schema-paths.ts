@@ -1,6 +1,6 @@
 import { isObject } from '@sniptt/guards';
 
-import { type BaseOutputSchemaV2 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
+import type { BaseOutputSchemaV2 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
 
 export const collectOutputSchemaPaths = (
   schema: BaseOutputSchemaV2,

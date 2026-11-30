@@ -1,6 +1,6 @@
+import { isDefined } from 'twenty-shared/utils';
 import { RecordChip } from '@/object-record/components/RecordChip';
 import { useChipFieldDisplay } from '@/object-record/record-field/ui/meta-types/hooks/useChipFieldDisplay';
-import { isDefined } from 'twenty-shared/utils';
 
 export const ChipFieldDisplay = () => {
   const {

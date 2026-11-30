@@ -1,13 +1,12 @@
+import { t } from '@lingui/core/macro';
 import { Controller, useFormContext } from 'react-hook-form';
-
+import type { FieldMetadataType } from 'twenty-shared/types';
+import { IconKey } from 'twenty-ui/icon';
+import { Switch } from 'twenty-ui/primitives/input';
 import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { SettingsOptionCardContentSelect } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSelect';
 import { canBeUnique } from '@/settings/data-model/fields/forms/utils/canBeUnique';
-import { t } from '@lingui/core/macro';
-import { type FieldMetadataType } from 'twenty-shared/types';
-import { IconKey } from 'twenty-ui/icon';
-import { Switch } from 'twenty-ui/primitives/input';
 
 type SettingsDataModelFieldIsUniqueFormValues = {
   isUnique: boolean;

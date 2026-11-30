@@ -20,7 +20,7 @@ import { SORT_BY_GROUP_BY_FIELD_SETTING } from '@/side-panel/pages/page-layout/c
 import { SPLIT_MULTI_VALUE_FIELDS_X_SETTING } from '@/side-panel/pages/page-layout/constants/settings/SplitMultiValueFieldsXSetting';
 import { SPLIT_MULTI_VALUE_FIELDS_Y_SETTING } from '@/side-panel/pages/page-layout/constants/settings/SplitMultiValueFieldsYSetting';
 import { STACKED_LINES_SETTING } from '@/side-panel/pages/page-layout/constants/settings/StackedLineSettings';
-import { type ChartSettingsGroup } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
+import type { ChartSettingsGroup } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
 
 export const LINE_CHART_SETTINGS: ChartSettingsGroup[] = [
   {

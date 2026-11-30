@@ -1,5 +1,5 @@
 import { format, type Locale } from 'date-fns';
-import { type Temporal } from 'temporal-polyfill';
+import type { Temporal } from 'temporal-polyfill';
 import { turnPlainDateToShiftedDateInSystemTimeZone } from 'twenty-shared/utils';
 
 type FormatRecordCalendarWeekRangeArgs = {

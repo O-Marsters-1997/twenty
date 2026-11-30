@@ -1,11 +1,11 @@
-import { DeveloperModeSwitch } from '@/navigation/components/DeveloperModeSwitch';
-import { DEVELOPER_MODE_PHRASES } from '@/navigation/constants/DeveloperModePhrases';
 import { i18n } from '@lingui/core';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { ComponentDecorator } from 'twenty-ui/testing';
-import * as stylex from '@stylexjs/stylex';
+import { DeveloperModeSwitch } from '@/navigation/components/DeveloperModeSwitch';
+import { DEVELOPER_MODE_PHRASES } from '@/navigation/constants/DeveloperModePhrases';
 
 const styles = stylex.create({
   sidebarFooter: {

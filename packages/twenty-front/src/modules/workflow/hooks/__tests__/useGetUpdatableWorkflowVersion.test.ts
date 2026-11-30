@@ -1,6 +1,6 @@
-import { useGetUpdatableWorkflowVersionOrThrow } from '@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow';
-import { type WorkflowWithCurrentVersion } from '@/workflow/types/Workflow';
 import { renderHook } from '@testing-library/react';
+import { useGetUpdatableWorkflowVersionOrThrow } from '@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow';
+import type { WorkflowWithCurrentVersion } from '@/workflow/types/Workflow';
 
 const mockCreateDraftFromWorkflowVersion = jest.fn().mockResolvedValue('457');
 const mockWorkflowId = '123';

@@ -1,9 +1,9 @@
 import { settingsDraftRoleFamilyState } from '@/settings/roles/states/settingsDraftRoleFamilyState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import {
-  type FieldPermission,
-  type ObjectPermission,
-  type Role,
+import type {
+  FieldPermission,
+  ObjectPermission,
+  Role,
 } from '~/generated-metadata/graphql';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 

@@ -1,5 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { type AiModelEffort } from 'twenty-shared/ai';
+import type { AiModelEffort } from 'twenty-shared/ai';
 
 export const getAiModelEffortLabel = (effort: AiModelEffort): string => {
   const labels: Record<AiModelEffort, string> = {

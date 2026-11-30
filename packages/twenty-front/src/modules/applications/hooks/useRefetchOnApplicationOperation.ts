@@ -1,8 +1,8 @@
-import { useListenToMetadataOperationBrowserEvent } from '@/browser-event/hooks/useListenToMetadataOperationBrowserEvent';
-import { type MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
-import { type FlatApplication } from '@/metadata-store/types/FlatApplication';
 import { useCallback } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { useListenToMetadataOperationBrowserEvent } from '@/browser-event/hooks/useListenToMetadataOperationBrowserEvent';
+import type { MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
+import type { FlatApplication } from '@/metadata-store/types/FlatApplication';
 
 const REFETCH_TRIGGERING_APPLICATION_FIELDS = ['logo', 'version'];
 

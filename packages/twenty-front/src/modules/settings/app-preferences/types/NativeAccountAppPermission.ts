@@ -1,4 +1,4 @@
-import { type MessageDescriptor } from '@lingui/core';
+import type { MessageDescriptor } from '@lingui/core';
 
 export type NativeAccountAppPermission = {
   label: MessageDescriptor;

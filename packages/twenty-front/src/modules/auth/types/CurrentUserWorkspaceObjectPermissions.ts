@@ -1,4 +1,4 @@
-import { type ObjectPermissions } from 'twenty-shared/types';
+import type { ObjectPermissions } from 'twenty-shared/types';
 
 // Mirrors the GraphQL ObjectPermission, whose fields are all nullable
 export type CurrentUserWorkspaceObjectPermissions = {

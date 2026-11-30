@@ -9,23 +9,22 @@ import {
   useLocation,
   useParams,
 } from 'react-router-dom';
-
-import {
-  type WorkspaceRouteHandle,
-  type WorkspaceRouteObject,
+import { SettingsPath } from 'twenty-shared/types';
+import { getSettingsPath, isDefined } from 'twenty-shared/utils';
+import type {
+  WorkspaceRouteHandle,
+  WorkspaceRouteObject,
 } from '@/app/routing/types/WorkspaceRouteObject';
 import { SettingsProtectedRouteWrapper } from '@/settings/components/SettingsProtectedRouteWrapper';
 import { SettingsSkeletonLoader } from '@/settings/components/SettingsSkeletonLoader';
-import { SettingsPath } from 'twenty-shared/types';
-import { getSettingsPath, isDefined } from 'twenty-shared/utils';
 import { PermissionFlagType } from '~/generated-metadata/graphql';
 
 const SettingsGraphQLPlayground = lazy(() =>
-  import('~/pages/settings/developers/playground/SettingsGraphQLPlayground').then(
-    (module) => ({
-      default: module.SettingsGraphQLPlayground,
-    }),
-  ),
+  import(
+    '~/pages/settings/developers/playground/SettingsGraphQLPlayground'
+  ).then((module) => ({
+    default: module.SettingsGraphQLPlayground,
+  })),
 );
 
 // TODO: remove these legacy /api-webhooks redirects after 2026-08-04.
@@ -130,19 +129,19 @@ const SettingsObjectOverview = lazy(() =>
 );
 
 const SettingsDevelopersApiKeyDetail = lazy(() =>
-  import('~/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail').then(
-    (module) => ({
-      default: module.SettingsDevelopersApiKeyDetail,
-    }),
-  ),
+  import(
+    '~/pages/settings/developers/api-keys/SettingsDevelopersApiKeyDetail'
+  ).then((module) => ({
+    default: module.SettingsDevelopersApiKeyDetail,
+  })),
 );
 
 const SettingsDevelopersApiKeysNew = lazy(() =>
-  import('~/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew').then(
-    (module) => ({
-      default: module.SettingsDevelopersApiKeysNew,
-    }),
-  ),
+  import(
+    '~/pages/settings/developers/api-keys/SettingsDevelopersApiKeysNew'
+  ).then((module) => ({
+    default: module.SettingsDevelopersApiKeysNew,
+  })),
 );
 
 const SettingsGeneral = lazy(() =>
@@ -152,35 +151,35 @@ const SettingsGeneral = lazy(() =>
 );
 
 const SettingsWorkspaceCommunications = lazy(() =>
-  import('~/pages/settings/communications/SettingsWorkspaceCommunications').then(
-    (module) => ({
-      default: module.SettingsWorkspaceCommunications,
-    }),
-  ),
+  import(
+    '~/pages/settings/communications/SettingsWorkspaceCommunications'
+  ).then((module) => ({
+    default: module.SettingsWorkspaceCommunications,
+  })),
 );
 
 const SettingsWorkspaceCommunicationGroupChannelDetail = lazy(() =>
-  import('~/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail').then(
-    (module) => ({
-      default: module.SettingsWorkspaceCommunicationGroupChannelDetail,
-    }),
-  ),
+  import(
+    '~/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail'
+  ).then((module) => ({
+    default: module.SettingsWorkspaceCommunicationGroupChannelDetail,
+  })),
 );
 
 const SettingsWorkspaceNewUnsubscribeTopic = lazy(() =>
-  import('~/pages/settings/communications/SettingsWorkspaceNewUnsubscribeTopic').then(
-    (module) => ({
-      default: module.SettingsWorkspaceNewUnsubscribeTopic,
-    }),
-  ),
+  import(
+    '~/pages/settings/communications/SettingsWorkspaceNewUnsubscribeTopic'
+  ).then((module) => ({
+    default: module.SettingsWorkspaceNewUnsubscribeTopic,
+  })),
 );
 
 const SettingsWorkspaceUnsubscribeTopicDetail = lazy(() =>
-  import('~/pages/settings/communications/SettingsWorkspaceUnsubscribeTopicDetail').then(
-    (module) => ({
-      default: module.SettingsWorkspaceUnsubscribeTopicDetail,
-    }),
-  ),
+  import(
+    '~/pages/settings/communications/SettingsWorkspaceUnsubscribeTopicDetail'
+  ).then((module) => ({
+    default: module.SettingsWorkspaceUnsubscribeTopicDetail,
+  })),
 );
 
 const SettingsWorkspaceUnsubscribe = lazy(() =>
@@ -258,11 +257,11 @@ const SettingsTwoFactorAuthenticationMethod = lazy(() =>
 );
 
 const SettingsExperience = lazy(() =>
-  import('~/pages/settings/profile/appearance/components/SettingsExperience').then(
-    (module) => ({
-      default: module.SettingsExperience,
-    }),
-  ),
+  import(
+    '~/pages/settings/profile/appearance/components/SettingsExperience'
+  ).then((module) => ({
+    default: module.SettingsExperience,
+  })),
 );
 
 const SettingsAccounts = lazy(() =>
@@ -306,19 +305,19 @@ const SettingsObjects = lazy(() =>
 );
 
 const SettingsDevelopersWebhookNew = lazy(() =>
-  import('~/pages/settings/developers/webhooks/components/SettingsDevelopersWebhookNew').then(
-    (module) => ({
-      default: module.SettingsDevelopersWebhookNew,
-    }),
-  ),
+  import(
+    '~/pages/settings/developers/webhooks/components/SettingsDevelopersWebhookNew'
+  ).then((module) => ({
+    default: module.SettingsDevelopersWebhookNew,
+  })),
 );
 
 const SettingsDevelopersWebhookDetail = lazy(() =>
-  import('~/pages/settings/developers/webhooks/components/SettingsDevelopersWebhookDetail').then(
-    (module) => ({
-      default: module.SettingsDevelopersWebhookDetail,
-    }),
-  ),
+  import(
+    '~/pages/settings/developers/webhooks/components/SettingsDevelopersWebhookDetail'
+  ).then((module) => ({
+    default: module.SettingsDevelopersWebhookDetail,
+  })),
 );
 
 const SettingsSecurityApprovedAccessDomain = lazy(() =>

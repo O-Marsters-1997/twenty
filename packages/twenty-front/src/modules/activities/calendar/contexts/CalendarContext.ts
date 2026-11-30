@@ -1,6 +1,6 @@
 import { createContext } from 'react';
 
-import { type TimelineCalendarEvent } from '~/generated/graphql';
+import type { TimelineCalendarEvent } from '~/generated/graphql';
 
 type CalendarContextValue = {
   calendarEventsByDayTime: Record<number, TimelineCalendarEvent[] | undefined>;

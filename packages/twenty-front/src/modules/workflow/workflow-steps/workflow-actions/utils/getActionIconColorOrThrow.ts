@@ -1,6 +1,6 @@
-import { type WorkflowActionType } from '@/workflow/types/Workflow';
 import { assertUnreachable } from 'twenty-shared/utils';
 import { themeCssVariables } from 'twenty-ui/theme';
+import type { WorkflowActionType } from '@/workflow/types/Workflow';
 
 export const getActionIconColorOrThrow = (
   actionType: WorkflowActionType,

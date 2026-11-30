@@ -3,8 +3,6 @@ import { I18nProvider } from '@lingui/react';
 import { act, renderHook, waitFor } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
-import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
-
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { useInviteTeam } from '@/onboarding/hooks/useInviteTeam';
 import { onboardingInviteTeamEmailsDraftState } from '@/onboarding/states/onboardingInviteTeamEmailsDraftState';
@@ -13,6 +11,7 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 import { mockCurrentWorkspace } from '~/testing/mock-data/users';
+import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
 const mockSendInvitation = jest.fn();
 const mockSetNextOnboardingStatus = jest.fn();

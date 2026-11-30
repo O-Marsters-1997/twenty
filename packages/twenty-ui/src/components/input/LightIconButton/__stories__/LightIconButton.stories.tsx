@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconButton } from '@ui/components/input/IconButton/IconButton';
 import { IconSearch } from '@ui/icon';
 import { ButtonGroup } from '@ui/primitives/input/ButtonGroup/ButtonGroup';
@@ -10,7 +10,7 @@ import {
 } from '@ui/testing';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { LightIconButton } from '../LightIconButton';
-import { type LightIconButtonProps } from '../types/LightIconButtonProps';
+import type { LightIconButtonProps } from '../types/LightIconButtonProps';
 
 const meta: Meta<typeof LightIconButton> = {
   id: 'ui-input-button-lighticonbutton',

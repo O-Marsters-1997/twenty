@@ -1,12 +1,12 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
-import { type SpreadsheetImportFields } from '@/spreadsheet-import/types/SpreadsheetImportFields';
-import { type SpreadsheetImportImportValidationResult } from '@/spreadsheet-import/types/SpreadsheetImportImportValidationResult';
-import { type ImportedRow } from '@/spreadsheet-import/types/SpreadsheetImportImportedRow';
-import { type ImportedStructuredRow } from '@/spreadsheet-import/types/SpreadsheetImportImportedStructuredRow';
-import { type SpreadsheetImportRowHook } from '@/spreadsheet-import/types/SpreadsheetImportRowHook';
-import { type SpreadsheetImportTableHook } from '@/spreadsheet-import/types/SpreadsheetImportTableHook';
-import { type SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
+import type { SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
+import type { SpreadsheetImportFields } from '@/spreadsheet-import/types/SpreadsheetImportFields';
+import type { ImportedRow } from '@/spreadsheet-import/types/SpreadsheetImportImportedRow';
+import type { ImportedStructuredRow } from '@/spreadsheet-import/types/SpreadsheetImportImportedStructuredRow';
+import type { SpreadsheetImportImportValidationResult } from '@/spreadsheet-import/types/SpreadsheetImportImportValidationResult';
+import type { SpreadsheetImportRowHook } from '@/spreadsheet-import/types/SpreadsheetImportRowHook';
+import type { SpreadsheetImportTableHook } from '@/spreadsheet-import/types/SpreadsheetImportTableHook';
 
 export type SpreadsheetImportDialogOptions = {
   onClose: () => void;

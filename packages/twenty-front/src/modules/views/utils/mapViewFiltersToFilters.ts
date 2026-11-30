@@ -1,12 +1,11 @@
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-
-import { getRecordFilterTypeAndLabelFromFieldMetadata } from '@/object-record/record-filter/utils/getRecordFilterTypeAndLabelFromFieldMetadata';
-import { type CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
 import { convertViewFilterValueToString, isDefined } from 'twenty-shared/utils';
-import { type ViewFilter as GqlViewFilter } from '~/generated-metadata/graphql';
-import { type ViewFilter } from '@/views/types/ViewFilter';
+
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import { getRecordFilterTypeAndLabelFromFieldMetadata } from '@/object-record/record-filter/utils/getRecordFilterTypeAndLabelFromFieldMetadata';
+import type { CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
+import type { ViewFilter } from '@/views/types/ViewFilter';
+import type { ViewFilter as GqlViewFilter } from '~/generated-metadata/graphql';
 
 export const mapViewFiltersToFilters = (
   viewFilters: ViewFilter[] | GqlViewFilter[],

@@ -1,7 +1,7 @@
 import { MenuItem } from '@ui/components/navigation/MenuItem/MenuItem';
 import { Avatar } from '@ui/primitives/data-display/Avatar/Avatar';
 import { isDefined } from '@ui/utilities/utils/isDefined';
-import { type MenuItemAvatarProps } from './types/MenuItemAvatarProps';
+import type { MenuItemAvatarProps } from './types/MenuItemAvatarProps';
 
 export const MenuItemAvatar = ({
   accent = 'default',

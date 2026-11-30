@@ -1,10 +1,8 @@
-import { getAvatarButtonRender } from '@/ui/field/display/utils/getAvatarButtonRender';
-import { StyledHeaderIdentifierLabel } from '@/ui/layout/page/components/StyledHeaderIdentifierLabel';
-import { type MouseEventHandler, type ReactNode } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { Avatar, type AvatarProps } from 'twenty-ui/primitives/data-display';
 import * as stylex from '@stylexjs/stylex';
+import type { MouseEventHandler, ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { Avatar, type AvatarProps } from 'twenty-ui/primitives/data-display';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import {
   backgroundTransparent,
   borderRadius,
@@ -13,6 +11,8 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { getAvatarButtonRender } from '@/ui/field/display/utils/getAvatarButtonRender';
+import { StyledHeaderIdentifierLabel } from '@/ui/layout/page/components/StyledHeaderIdentifierLabel';
 
 const HEADER_IDENTIFIER_TILE_SIZE = '24px';
 

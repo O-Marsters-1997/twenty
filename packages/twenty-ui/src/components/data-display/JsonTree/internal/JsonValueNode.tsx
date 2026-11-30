@@ -1,8 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
 import { JsonNodeLabel } from '@ui/components/data-display/JsonTree/internal/JsonNodeLabel';
 import { JsonNodeValue } from '@ui/components/data-display/JsonTree/internal/JsonNodeValue';
-import { type JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
-import { type IconComponent } from '@ui/icon';
-import * as stylex from '@stylexjs/stylex';
+import type { JsonNodeHighlighting } from '@ui/components/data-display/JsonTree/types/JsonNodeHighlighting';
+import type { IconComponent } from '@ui/icon';
 
 import { spacing } from '../../../../theme/tokens.stylex';
 

@@ -1,7 +1,7 @@
-import { putFileToUploadTarget } from '@/file/utils/putFileToUploadTarget';
-import { t } from '@lingui/core/macro';
 import { useMutation } from '@apollo/client/react';
+import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
+import { putFileToUploadTarget } from '@/file/utils/putFileToUploadTarget';
 import {
   CompleteNewWorkspaceLogoUploadDocument,
   CreateNewWorkspaceLogoUploadDocument,

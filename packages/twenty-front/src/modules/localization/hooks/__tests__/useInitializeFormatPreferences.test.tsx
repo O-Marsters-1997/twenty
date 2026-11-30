@@ -1,6 +1,6 @@
 import { act, renderHook } from '@testing-library/react';
 
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
 import { useInitializeFormatPreferences } from '@/localization/hooks/useInitializeFormatPreferences';
 import { getFormatPreferencesFromWorkspaceMember } from '@/localization/utils/format-preferences/getFormatPreferencesFromWorkspaceMember';
 

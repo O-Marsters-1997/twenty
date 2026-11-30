@@ -1,13 +1,8 @@
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
-import { AdvancedSettingsWrapper } from '@/settings/components/AdvancedSettingsWrapper';
-import { OPTION_VALUE_MAXIMUM_LENGTH } from '@/settings/data-model/constants/OptionValueMaximumLength';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { LightIconButton } from 'twenty-ui/components/input';
-import { Dropdown, type ColorLabels } from 'twenty-ui/components/navigation';
+import { type ColorLabels, Dropdown } from 'twenty-ui/components/navigation';
 import {
   IconCheck,
   IconDotsVertical,
@@ -17,10 +12,14 @@ import {
 } from 'twenty-ui/icon';
 import { ColorSample } from 'twenty-ui/primitives/data-display';
 import { MAIN_COLOR_NAMES, useTheme } from 'twenty-ui/theme';
-
-import { computeOptionValueFromLabel } from '@/object-metadata/utils/computeOptionValueFromLabel';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
+import { computeOptionValueFromLabel } from '@/object-metadata/utils/computeOptionValueFromLabel';
+import { AdvancedSettingsWrapper } from '@/settings/components/AdvancedSettingsWrapper';
+import { OPTION_VALUE_MAXIMUM_LENGTH } from '@/settings/data-model/constants/OptionValueMaximumLength';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 
 const useColorLabels = (): ColorLabels => ({
   gray: t`Gray`,

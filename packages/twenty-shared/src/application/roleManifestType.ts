@@ -1,8 +1,8 @@
-import { type SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
-import {
-  type RowLevelPermissionPredicateGroupLogicalOperator,
-  type RowLevelPermissionPredicateOperand,
-  type RowLevelPermissionPredicateValue,
+import type { SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
+import type {
+  RowLevelPermissionPredicateGroupLogicalOperator,
+  RowLevelPermissionPredicateOperand,
+  RowLevelPermissionPredicateValue,
 } from '@/types';
 
 export type ObjectPermissionManifest = Partial<SyncableEntityOptions> & {

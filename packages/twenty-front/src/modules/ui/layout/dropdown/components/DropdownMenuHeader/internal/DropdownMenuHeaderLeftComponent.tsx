@@ -1,13 +1,10 @@
 import { t } from '@lingui/core/macro';
-import { type MouseEvent, type ReactElement } from 'react';
-import { LightIconButton } from 'twenty-ui/components/input';
-import { type IconComponent } from 'twenty-ui/icon';
-import {
-  type Avatar,
-  type AvatarProps,
-} from 'twenty-ui/primitives/data-display';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import type { MouseEvent, ReactElement } from 'react';
+import { LightIconButton } from 'twenty-ui/components/input';
+import type { IconComponent } from 'twenty-ui/icon';
+import type { Avatar, AvatarProps } from 'twenty-ui/primitives/data-display';
+import { useTheme } from 'twenty-ui/theme';
 import { font, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

@@ -1,13 +1,13 @@
-import { type CommandMenuItemProps } from '@/command-menu/types/CommandMenuItemProps';
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString } from '@sniptt/guards';
+import { isDefined } from 'twenty-shared/utils';
 import { MenuItem } from 'twenty-ui/components/navigation';
 import { IconArrowUpRight } from 'twenty-ui/icon';
 
 import { useCommandMenuOnItemClick } from '@/command-menu/hooks/useCommandMenuOnItemClick';
+import type { CommandMenuItemProps } from '@/command-menu/types/CommandMenuItemProps';
 import { isSelectedItemIdComponentFamilyState } from '@/ui/layout/selectable-list/states/isSelectedItemIdComponentFamilyState';
 import { useAtomComponentFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateValue';
-import { isDefined } from 'twenty-shared/utils';
 
 export const CommandMenuItem = ({
   label,

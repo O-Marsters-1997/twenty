@@ -1,8 +1,8 @@
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
-import { type MouseEventHandler } from 'react';
+import type { MouseEventHandler } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-import { type AvatarProps } from 'twenty-ui/primitives/data-display';
+import type { AvatarProps } from 'twenty-ui/primitives/data-display';
 
 export const getAvatarButtonRender = ({
   name,

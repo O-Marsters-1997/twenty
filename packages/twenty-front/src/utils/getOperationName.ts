@@ -1,4 +1,4 @@
-import { type DocumentNode } from 'graphql';
+import type { DocumentNode } from 'graphql';
 
 // Replaces getOperationName from @apollo/client/utilities (removed in Apollo v4)
 export const getOperationName = (

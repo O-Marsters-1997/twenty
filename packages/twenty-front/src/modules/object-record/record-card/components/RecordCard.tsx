@@ -1,6 +1,5 @@
-import { recordCardMarker } from '@/object-record/record-card/components/RecordCardMarker.stylex';
 import * as stylex from '@stylexjs/stylex';
-import { type ComponentPropsWithoutRef } from 'react';
+import type { ComponentPropsWithoutRef } from 'react';
 import {
   accent,
   background,
@@ -9,6 +8,7 @@ import {
   color,
   fontColor,
 } from 'twenty-ui/theme/tokens.stylex';
+import { recordCardMarker } from '@/object-record/record-card/components/RecordCardMarker.stylex';
 
 const styles = stylex.create({
   card: {

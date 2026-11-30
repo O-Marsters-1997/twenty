@@ -1,11 +1,10 @@
-import { useState } from 'react';
-
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Text } from '@ui/primitives/typography/Text/Text';
+import { useState } from 'react';
 
 import { RESIZE_HANDLE_DEFAULTS } from '../internal/ResizeHandleDefaults.constant';
 import { ResizeHandle } from '../ResizeHandle';
-import { type ResizeHandleProps } from '../types/ResizeHandleProps';
+import type { ResizeHandleProps } from '../types/ResizeHandleProps';
 
 export const ControlledResizeHandlePanel = ({
   onValueChange,

@@ -1,15 +1,15 @@
+import { useCallback, useEffect } from 'react';
+import type {
+  MetadataGqlOperationSignature,
+  RecordGqlOperationSignature,
+} from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { useDebouncedCallback } from 'use-debounce';
 import { useListenToBrowserEvent } from '@/browser-event/hooks/useListenToBrowserEvent';
 import { SSE_CLIENT_RECONNECTED_EVENT_NAME } from '@/sse-db-event/constants/SseClientReconnectedEventName';
 import { SSE_RESYNC_DEBOUNCE_TIME_IN_MS } from '@/sse-db-event/constants/SseResyncDebounceTimeInMs';
 import { useChangeQueryListenState } from '@/sse-db-event/hooks/useChangeQueryListenState';
 import { logError } from '~/utils/logError';
-import { useCallback, useEffect } from 'react';
-import {
-  type MetadataGqlOperationSignature,
-  type RecordGqlOperationSignature,
-} from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import { useDebouncedCallback } from 'use-debounce';
 
 export const useListenToEventsForQuery = ({
   queryId,

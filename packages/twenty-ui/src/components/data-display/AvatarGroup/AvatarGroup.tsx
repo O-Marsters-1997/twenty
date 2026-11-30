@@ -1,11 +1,10 @@
 import { useRender } from '@base-ui/react/use-render';
 import { isNonEmptyArray } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { Children, isValidElement } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { Children, isValidElement } from 'react';
 
 import {
   background,
@@ -16,7 +15,7 @@ import {
   spacing,
   textLineHeight,
 } from '../../../theme/tokens.stylex';
-import { type AvatarGroupProps } from './types/AvatarGroupProps';
+import type { AvatarGroupProps } from './types/AvatarGroupProps';
 
 const DEFAULT_MAX_VISIBLE_AVATARS = 4;
 

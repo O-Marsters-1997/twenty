@@ -1,15 +1,14 @@
 import { renderHook } from '@testing-library/react';
-import { type ReactNode } from 'react';
-
+import type { ReactNode } from 'react';
+import { IconPencil } from 'twenty-ui/icon';
 import {
   phonesFieldDefinition,
   relationFieldDefinition,
 } from '@/object-record/record-field/ui/__mocks__/fieldDefinitions';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { useGetButtonIcon } from '@/object-record/record-field/ui/hooks/useGetButtonIcon';
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { IconPencil } from 'twenty-ui/icon';
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 const recordId = 'recordId';
 

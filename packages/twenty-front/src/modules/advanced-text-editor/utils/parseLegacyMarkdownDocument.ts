@@ -1,4 +1,4 @@
-import { type Content } from '@tiptap/core';
+import type { Content } from '@tiptap/core';
 import { marked } from 'marked';
 
 export const parseLegacyMarkdownDocument = (

@@ -1,4 +1,3 @@
-/* oxlint-disable twenty/no-hardcoded-colors */
 import { pixelBasedPreset, type TailwindConfig } from 'react-email';
 
 export const EMAIL_TAILWIND_CONFIG: TailwindConfig = {

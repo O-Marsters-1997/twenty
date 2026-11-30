@@ -1,9 +1,9 @@
-import { useCreateActivityForTargetRecord } from '@/activities/hooks/useCreateActivityForTargetRecord';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
-import { type RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
 import { t } from '@lingui/core/macro';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { IconCheckbox, IconNotes } from 'twenty-ui/icon';
+import { useCreateActivityForTargetRecord } from '@/activities/hooks/useCreateActivityForTargetRecord';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
 
 type UseCreateActivityRelatedRecordActionParams = {
   targetRecord: ActivityTargetableObject;

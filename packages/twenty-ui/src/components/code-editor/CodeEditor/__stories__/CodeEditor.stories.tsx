@@ -1,16 +1,15 @@
-import {
-  type BeforeMount,
-  type OnChange,
-  type OnMount,
-  type OnValidate,
+import type {
+  BeforeMount,
+  OnChange,
+  OnMount,
+  OnValidate,
 } from '@monaco-editor/react';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { CodeEditorHeader } from '@ui/components/code-editor/CodeEditorHeader/CodeEditorHeader';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { CodeEditor } from '../CodeEditor';
 import { ControlledCodeEditor } from './ControlledCodeEditor';
@@ -212,7 +211,7 @@ export const BoundedResizable: Story = {
   play: async ({ canvasElement }) => {
     await waitForCodeEditorContent({
       canvasElement,
-      expectedContent: '\"name\": \"Acme\"',
+      expectedContent: '"name": "Acme"',
     });
     const handle = within(canvasElement).getByRole('separator', {
       name: 'Resize code sample',

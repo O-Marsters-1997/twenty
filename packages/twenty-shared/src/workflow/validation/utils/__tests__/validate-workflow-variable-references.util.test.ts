@@ -1,7 +1,7 @@
-import {
-  type ValidatableWorkflow,
-  type ValidatableWorkflowStep,
-  type WorkflowValidationIssueCode,
+import type {
+  ValidatableWorkflow,
+  ValidatableWorkflowStep,
+  WorkflowValidationIssueCode,
 } from '@/workflow/validation/types/WorkflowValidation';
 import { buildWorkflowGraph } from '../build-workflow-graph.util';
 import { validateWorkflowVariableReferences } from '../validate-workflow-variable-references.util';

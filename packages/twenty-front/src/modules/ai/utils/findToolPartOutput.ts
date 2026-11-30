@@ -1,5 +1,5 @@
 import { isToolUIPart } from 'ai';
-import { type ExtendedUIMessage } from 'twenty-shared/ai';
+import type { ExtendedUIMessage } from 'twenty-shared/ai';
 
 export const findToolPartOutput = ({
   messages,

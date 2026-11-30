@@ -1,6 +1,6 @@
 import { plural, t } from '@lingui/core/macro';
 
-import { type CampaignAudiencePreviewDto } from '~/generated-metadata/graphql';
+import type { CampaignAudiencePreviewDto } from '~/generated-metadata/graphql';
 
 type ExcludedRecipientCounts = Pick<
   CampaignAudiencePreviewDto,

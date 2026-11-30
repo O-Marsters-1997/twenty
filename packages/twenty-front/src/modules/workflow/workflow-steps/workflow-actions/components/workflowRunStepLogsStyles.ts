@@ -1,13 +1,13 @@
 import * as stylex from '@stylexjs/stylex';
 import {
-  spacing,
   backgroundTransparent,
   borderColor,
   borderRadius,
+  color,
   fontColor,
   fontSize,
   fontWeight,
-  color,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
 
 import { monospaceFont } from '@/ui/theme/constants/MonospaceFontFamily.stylex';

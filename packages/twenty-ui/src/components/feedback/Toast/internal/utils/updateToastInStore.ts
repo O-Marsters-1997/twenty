@@ -2,8 +2,8 @@ import { isNonEmptyArray } from '@sniptt/guards';
 
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
-import { type ToastUpdate } from '../../types/ToastUpdate';
-import { type createToastStore } from '../stores/createToastStore';
+import type { ToastUpdate } from '../../types/ToastUpdate';
+import type { createToastStore } from '../stores/createToastStore';
 import { isToastVisible } from './isToastVisible';
 
 export const updateToastInStore = ({

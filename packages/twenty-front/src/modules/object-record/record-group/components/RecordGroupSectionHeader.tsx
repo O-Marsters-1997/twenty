@@ -1,11 +1,11 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { RecordGroupChip } from '@/object-record/record-group/components/RecordGroupChip';
-import { type RecordGroupDefinition } from '@/object-record/record-group/types/RecordGroupDefinition';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { IconChevronDown } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { RecordGroupChip } from '@/object-record/record-group/components/RecordGroupChip';
+import type { RecordGroupDefinition } from '@/object-record/record-group/types/RecordGroupDefinition';
 
 const styles = stylex.create({
   sectionToggle: {

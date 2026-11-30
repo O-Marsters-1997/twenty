@@ -1,15 +1,15 @@
-import { type HealthCheckLogicFunctionApplicationManifest } from '@/application/healthCheckLogicFunctionApplicationType';
-import { type PostInstallLogicFunctionApplicationManifest } from '@/application/postInstallLogicFunctionApplicationType';
-import { type PreInstallLogicFunctionApplicationManifest } from '@/application/preInstallLogicFunctionApplicationType';
-import { type SettingsFrontComponentApplicationManifest } from '@/application/settingsFrontComponentApplicationType';
-import { type UninstallLogicFunctionApplicationManifest } from '@/application/uninstallLogicFunctionApplicationType';
-import { type FrontComponentSharedDependenciesManifest } from '@/application/frontComponentSharedDependenciesManifestType';
-import { type ApplicationCapability } from '@/application/applicationCapabilityType';
-import { type ApplicationBilling } from './applicationBillingType';
-import { type ApplicationCategory } from './applicationCategoryType';
-import { type ApplicationVariables } from './applicationVariablesType';
-import { type ServerVariables } from './server-variables.type';
-import { type SyncableEntityOptions } from './syncableEntityOptionsType';
+import type { ApplicationCapability } from '@/application/applicationCapabilityType';
+import type { FrontComponentSharedDependenciesManifest } from '@/application/frontComponentSharedDependenciesManifestType';
+import type { HealthCheckLogicFunctionApplicationManifest } from '@/application/healthCheckLogicFunctionApplicationType';
+import type { PostInstallLogicFunctionApplicationManifest } from '@/application/postInstallLogicFunctionApplicationType';
+import type { PreInstallLogicFunctionApplicationManifest } from '@/application/preInstallLogicFunctionApplicationType';
+import type { SettingsFrontComponentApplicationManifest } from '@/application/settingsFrontComponentApplicationType';
+import type { UninstallLogicFunctionApplicationManifest } from '@/application/uninstallLogicFunctionApplicationType';
+import type { ApplicationBilling } from './applicationBillingType';
+import type { ApplicationCategory } from './applicationCategoryType';
+import type { ApplicationVariables } from './applicationVariablesType';
+import type { ServerVariables } from './server-variables.type';
+import type { SyncableEntityOptions } from './syncableEntityOptionsType';
 
 export type ApplicationManifest = SyncableEntityOptions & {
   defaultRoleUniversalIdentifier: string;

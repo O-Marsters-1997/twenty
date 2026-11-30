@@ -1,6 +1,6 @@
+import { isDefined } from 'twenty-shared/utils';
 import { pageLayoutDraftComponentState } from '@/page-layout/states/pageLayoutDraftComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { isDefined } from 'twenty-shared/utils';
 import {
   type FieldsConfiguration,
   WidgetConfigurationType,

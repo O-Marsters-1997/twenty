@@ -1,7 +1,7 @@
-import { type RefCallback } from 'react';
-import { type TabsTabProps } from 'twenty-ui/primitives/navigation';
+import type { RefCallback } from 'react';
+import type { TabsTabProps } from 'twenty-ui/primitives/navigation';
 
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 
 export type TabListItemProps = Pick<
   TabsTabProps,

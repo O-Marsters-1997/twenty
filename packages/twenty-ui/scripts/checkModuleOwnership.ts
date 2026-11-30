@@ -1,14 +1,13 @@
-import { isNonEmptyArray } from '@sniptt/guards';
-import { globSync } from 'glob';
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isNonEmptyArray } from '@sniptt/guards';
+import { globSync } from 'glob';
 import ts from 'typescript';
-import { isDefined } from '../src/utilities/utils/isDefined';
-
 import ownership from '../docs/module-ownership.json';
 import publicExports from '../docs/public-exports.json';
 import packageJson from '../package.json';
+import { isDefined } from '../src/utilities/utils/isDefined';
 import { getPublicExportErrors } from './utils/getPublicExportErrors';
 import { getPublicExportInventory } from './utils/getPublicExportInventory';
 

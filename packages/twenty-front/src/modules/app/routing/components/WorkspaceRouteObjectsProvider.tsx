@@ -1,6 +1,6 @@
-import { type WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
 import { createContext, useContext } from 'react';
 import { Outlet } from 'react-router-dom';
+import type { WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
 
 export const WorkspaceRouteObjectsContext = createContext<
   WorkspaceRouteObject[]

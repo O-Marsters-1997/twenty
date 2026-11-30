@@ -1,5 +1,5 @@
-import { type ProposeToolCallToolStatus } from '@/ai/types/ProposeToolCallToolStatus';
-import { type ProposedToolCall } from '@/ai/types/ProposedToolCall';
+import type { ProposedToolCall } from '@/ai/types/ProposedToolCall';
+import type { ProposeToolCallToolStatus } from '@/ai/types/ProposeToolCallToolStatus';
 
 export type ProposeToolCallToolResult = {
   status: ProposeToolCallToolStatus;

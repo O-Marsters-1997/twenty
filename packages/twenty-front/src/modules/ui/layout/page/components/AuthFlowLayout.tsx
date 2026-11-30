@@ -1,5 +1,5 @@
-import { Outlet } from 'react-router-dom';
 import * as stylex from '@stylexjs/stylex';
+import { Outlet } from 'react-router-dom';
 import { background } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

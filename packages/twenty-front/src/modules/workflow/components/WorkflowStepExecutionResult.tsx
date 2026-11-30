@@ -1,6 +1,5 @@
-import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
-import { AnimatedCircleLoading } from '@/workflow/components/internal/AnimatedCircleLoading/AnimatedCircleLoading';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { CodeEditor, CodeEditorHeader } from 'twenty-ui/components/code-editor';
 import {
   IconLoader,
@@ -8,13 +7,15 @@ import {
   IconSquareRoundedX,
 } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
-  spacing,
+  color,
   fontColor,
   fontSize,
-  color,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
+import { AnimatedCircleLoading } from '@/workflow/components/internal/AnimatedCircleLoading/AnimatedCircleLoading';
+
 const styles = stylex.create({
   output: {
     gap: spacing['--t-spacing-1'],

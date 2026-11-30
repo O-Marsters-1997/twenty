@@ -1,8 +1,5 @@
 import { isNonEmptyString } from '@sniptt/guards';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input';
 import { Popover } from '@ui/primitives/surfaces';
 import {
@@ -14,6 +11,8 @@ import {
   useThemeColorScheme,
   useThemeContainer,
 } from '@ui/theme';
+import { useState } from 'react';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 const ThemeTokens = () => {
   const theme = useTheme();

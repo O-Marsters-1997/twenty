@@ -1,4 +1,4 @@
-import { type SerializableTree } from '../types/SerializableTree';
+import type { SerializableTree } from '../types/SerializableTree';
 import { referenceKey } from './referenceKey';
 
 export const serializeTree = ({

@@ -1,3 +1,14 @@
+import * as stylex from '@stylexjs/stylex';
+import { useId } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
+import { Switch } from 'twenty-ui/primitives/input';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import {
+  background,
+  backgroundTransparent,
+  color,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { Separator } from '@/settings/components/Separator';
 import {
   StyledSettingsCardDescription,
@@ -6,17 +17,6 @@ import {
   StyledSettingsCardTitle,
 } from '@/settings/components/SettingsOptions/SettingsCardContentBase';
 import { SettingsOptionIconCustomizer } from '@/settings/components/SettingsOptions/SettingsOptionIconCustomizer';
-import { useId } from 'react';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { type IconComponent } from 'twenty-ui/icon';
-import { Switch } from 'twenty-ui/primitives/input';
-import {
-  background,
-  backgroundTransparent,
-  color,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
 
 type SettingsOptionCardContentSwitchProps = {
   Icon?: IconComponent;

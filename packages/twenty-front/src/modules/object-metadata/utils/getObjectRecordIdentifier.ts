@@ -1,8 +1,8 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getImageIdentifierFieldMetadataItem } from '@/object-metadata/utils/getImageIdentifierFieldMetadataItem';
 import { getLabelIdentifierFieldMetadataItem } from '@/object-metadata/utils/getLabelIdentifierFieldMetadataItem';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type ObjectRecordIdentifier } from '@/object-record/types/ObjectRecordIdentifier';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { ObjectRecordIdentifier } from '@/object-record/types/ObjectRecordIdentifier';
 
 import { getAvatarShape } from './getAvatarShape';
 import { getAvatarUrl } from './getAvatarUrl';

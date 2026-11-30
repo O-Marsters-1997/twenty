@@ -1,13 +1,11 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '@ui/primitives/input/Button/Button';
+import { ComponentDecorator } from '@ui/testing';
 import { expect, fn, userEvent, within } from 'storybook/test';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-
-import { ComponentDecorator } from '@ui/testing';
-
 import { Tabs } from '../Tabs';
-import { type TabsListProps } from '../types/TabsListProps';
-import { type TabsRootProps } from '../types/TabsRootProps';
+import type { TabsListProps } from '../types/TabsListProps';
+import type { TabsRootProps } from '../types/TabsRootProps';
 
 type TabsKeyboardExampleProps = TabsListProps & {
   onValueChange?: TabsRootProps['onValueChange'];

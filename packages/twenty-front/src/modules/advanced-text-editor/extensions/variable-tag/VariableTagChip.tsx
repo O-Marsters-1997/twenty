@@ -1,6 +1,6 @@
-import { VariableChip } from '@/advanced-text-editor/extensions/variable-tag/VariableChip';
-import { type NodeViewProps } from '@tiptap/react';
+import type { NodeViewProps } from '@tiptap/react';
 import { extractRawVariableNamePart } from 'twenty-shared/workflow';
+import { VariableChip } from '@/advanced-text-editor/extensions/variable-tag/VariableChip';
 
 type VariableTagChipProps = NodeViewProps;
 

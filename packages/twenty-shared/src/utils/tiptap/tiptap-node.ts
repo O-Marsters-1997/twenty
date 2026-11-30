@@ -1,4 +1,4 @@
-import { type TipTapMark } from './tiptap-mark-types';
+import type { TipTapMark } from './tiptap-mark-types';
 
 export type TipTapNode = {
   type: string;

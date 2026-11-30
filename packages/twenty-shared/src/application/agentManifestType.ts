@@ -1,6 +1,6 @@
-import { type AgentResponseFormat } from '@/ai/types/AgentResponseFormat';
-import { type AgentTriggerManifest } from '@/application/agentTriggerType';
-import { type SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
+import type { AgentResponseFormat } from '@/ai/types/AgentResponseFormat';
+import type { AgentTriggerManifest } from '@/application/agentTriggerType';
+import type { SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
 
 export type AgentManifest = SyncableEntityOptions & {
   name: string;

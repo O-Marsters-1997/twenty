@@ -1,15 +1,14 @@
 import { isNumber, isString } from '@sniptt/guards';
-import { type Decorator } from '@storybook/react-vite';
+import type { Decorator } from '@storybook/react-vite';
 import * as stylex from '@stylexjs/stylex';
-import { type ComponentProps, type JSX } from 'react';
-
-import { mergeStylexProps } from '../../utilities/internal/mergeStylexProps';
+import type { ComponentProps, JSX } from 'react';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from '../../theme/tokens.stylex';
+import { mergeStylexProps } from '../../utilities/internal/mergeStylexProps';
 
 const emptyDimension = {
   name: '',

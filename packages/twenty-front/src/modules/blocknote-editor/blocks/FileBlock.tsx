@@ -1,15 +1,14 @@
 import { createReactBlockSpec } from '@blocknote/react';
-import { isNonEmptyString } from '@sniptt/guards';
-import { type ChangeEvent, useRef } from 'react';
-
-import { type AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
-import { getFileType } from '@/activities/files/utils/getFileType';
-import { FileIcon } from '@/file/components/FileIcon';
 import { t } from '@lingui/core/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { type ChangeEvent, useRef } from 'react';
 import { getSafeUrl, isDefined } from 'twenty-shared/utils';
 import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
+import { getFileType } from '@/activities/files/utils/getFileType';
+import { FileIcon } from '@/file/components/FileIcon';
 
 const styles = stylex.create({
   link: {
@@ -54,7 +53,6 @@ export const FileBlock = createReactBlockSpec(
   },
   {
     render: ({ block, editor }) => {
-      // oxlint-disable-next-line react-hooks/rules-of-hooks
       const inputFileRef = useRef<HTMLInputElement>(null);
 
       const handleUploadAttachment = async (file: File) => {

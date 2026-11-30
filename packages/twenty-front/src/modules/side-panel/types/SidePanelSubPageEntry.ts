@@ -1,4 +1,4 @@
-import { type SidePanelSubPages } from '@/side-panel/types/SidePanelSubPages';
+import type { SidePanelSubPages } from '@/side-panel/types/SidePanelSubPages';
 
 export type SidePanelSubPageEntry = {
   id: string;

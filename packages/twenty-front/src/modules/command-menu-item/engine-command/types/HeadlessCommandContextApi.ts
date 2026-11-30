@@ -1,15 +1,12 @@
-import { type ContextStoreTargetedRecordsRule } from '@/context-store/states/contextStoreTargetedRecordsRuleComponentState';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type WorkflowTrigger } from '@/workflow/types/Workflow';
-import {
-  type Nullable,
-  type RecordGqlOperationFilter,
-} from 'twenty-shared/types';
-import {
-  type CommandMenuItemAvailabilityType,
-  type EngineComponentKey,
-  type CommandMenuItemPayload,
+import type { Nullable, RecordGqlOperationFilter } from 'twenty-shared/types';
+import type { ContextStoreTargetedRecordsRule } from '@/context-store/states/contextStoreTargetedRecordsRuleComponentState';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { WorkflowTrigger } from '@/workflow/types/Workflow';
+import type {
+  CommandMenuItemAvailabilityType,
+  CommandMenuItemPayload,
+  EngineComponentKey,
 } from '~/generated-metadata/graphql';
 
 export type HeadlessEngineCommandContextApi = {

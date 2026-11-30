@@ -1,8 +1,7 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
 import { headlessCommandContextApisState } from '@/command-menu-item/engine-command/states/headlessCommandContextApisState';
 import { commandMenuItemProgressFamilyState } from '@/command-menu-item/states/commandMenuItemProgressFamilyState';
-import { useStore } from 'jotai';
 
 export const useUnmountCommand = () => {
   const store = useStore();

@@ -1,9 +1,9 @@
-import { type MessageDescriptor } from '@lingui/core';
+import type { MessageDescriptor } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
-import { type ThemeColor } from 'twenty-ui/theme';
+import type { ThemeColor } from 'twenty-ui/theme';
 
-import { type LogConsoleSeverity } from '@/log-console/types/LogConsoleSeverity';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { LogConsoleSeverity } from '@/log-console/types/LogConsoleSeverity';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 
 export const getLogConsoleSecurityEvent = (
   entry: EventLogRecord,

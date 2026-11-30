@@ -1,16 +1,15 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import * as stylex from '@stylexjs/stylex';
 import { Section } from '@ui/components/layout/Section/Section';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
 
 import * as publicIconExports from '@ui/icon';
 import {
   TWENTY_ICON_DICTIONARY,
   TWENTY_ICON_DICTIONARY_CATEGORIES,
 } from '@ui/icon/constants/TwentyIconDictionary';
-import { type IconComponent } from '@ui/icon/types/IconComponent';
-import { ComponentDecorator } from '@ui/testing/decorators/ComponentDecorator';
-
+import type { IconComponent } from '@ui/icon/types/IconComponent';
 import { Text } from '@ui/primitives/typography/Text/Text';
+import { ComponentDecorator } from '@ui/testing/decorators/ComponentDecorator';
 
 import {
   background,

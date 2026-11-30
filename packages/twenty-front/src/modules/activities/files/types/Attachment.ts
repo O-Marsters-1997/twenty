@@ -1,6 +1,6 @@
-import { type FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
-import { type AttachmentFileCategory } from './AttachmentFileCategory';
+import type { AttachmentFileCategory } from './AttachmentFileCategory';
 
 export type { AttachmentFileCategory };
 

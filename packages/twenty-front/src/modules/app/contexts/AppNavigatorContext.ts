@@ -1,5 +1,5 @@
 import { createContext } from 'react';
-import { type Navigator } from 'react-router-dom';
+import type { Navigator } from 'react-router-dom';
 
 export type AppNavigator = Pick<Navigator, 'push' | 'replace'>;
 

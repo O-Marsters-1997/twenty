@@ -1,3 +1,9 @@
+import { isNonEmptyArray } from '@sniptt/guards';
+import { createClient } from 'graphql-sse';
+import { useStore } from 'jotai';
+import { useCallback, useEffect } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { useDebouncedCallback } from 'use-debounce';
 import { useIsLogged } from '@/auth/hooks/useIsLogged';
 import { useListenToBrowserEvent } from '@/browser-event/hooks/useListenToBrowserEvent';
 import { dispatchBrowserEvent } from '@/browser-event/utils/dispatchBrowserEvent';
@@ -8,13 +14,7 @@ import { useHandleSseClientConnectionRetry } from '@/sse-db-event/hooks/useHandl
 import { activeQueryListenersState } from '@/sse-db-event/states/activeQueryListenersState';
 import { sseClientState } from '@/sse-db-event/states/sseClientState';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { isNonEmptyArray } from '@sniptt/guards';
-import { createClient } from 'graphql-sse';
-import { useCallback, useEffect } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { useDebouncedCallback } from 'use-debounce';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
-import { useStore } from 'jotai';
 
 export const SSEClientEffect = () => {
   const store = useStore();

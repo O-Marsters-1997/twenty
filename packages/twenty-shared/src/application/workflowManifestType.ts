@@ -1,12 +1,10 @@
 import { z } from 'zod';
-
-import { validateWorkflowVariableReferences } from '@/workflow/validation/utils/validate-workflow-variable-references.util';
-
 import { workflowStepManifestSchema } from '@/application/workflowStepManifestType';
 import { workflowTriggerManifestSchema } from '@/application/workflowTriggerManifestType';
 import { buildWorkflowGraph } from '@/workflow/validation/utils/build-workflow-graph.util';
 import { validateWorkflowExecutionPaths } from '@/workflow/validation/utils/validate-workflow-execution-paths.util';
 import { validateWorkflowGraph } from '@/workflow/validation/utils/validate-workflow-graph.util';
+import { validateWorkflowVariableReferences } from '@/workflow/validation/utils/validate-workflow-variable-references.util';
 
 export const workflowManifestSchema = z
   .strictObject({

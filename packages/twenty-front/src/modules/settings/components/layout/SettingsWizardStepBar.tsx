@@ -1,8 +1,8 @@
 import { t } from '@lingui/core/macro';
-import { type ReactNode } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconChevronLeft } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
   fontSize,

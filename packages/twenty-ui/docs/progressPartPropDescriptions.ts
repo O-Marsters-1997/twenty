@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type Progress } from '../src/primitives/feedback/Progress/Progress';
+import type { Progress } from '../src/primitives/feedback/Progress/Progress';
 
 const PROGRESS_COMMON_PROP_DESCRIPTIONS = {
   className:

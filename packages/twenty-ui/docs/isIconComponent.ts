@@ -1,4 +1,4 @@
-import { type IconComponentProps } from '../src/icon/types/IconComponent';
+import type { IconComponentProps } from '../src/icon/types/IconComponent';
 
 const ICON_COMPONENT_PROP_NAMES = new Set(
   Object.keys({

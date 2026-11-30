@@ -1,5 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { type ThemeColor } from 'twenty-ui/theme';
+import type { ThemeColor } from 'twenty-ui/theme';
 
 import { EmailingDomainStatus } from '~/generated-metadata/graphql';
 

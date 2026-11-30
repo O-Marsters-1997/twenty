@@ -1,4 +1,4 @@
-import { type ExtendedUIMessage } from 'twenty-shared/ai';
+import type { ExtendedUIMessage } from 'twenty-shared/ai';
 
 import { upsertAgentChatMessage } from '@/ai/utils/upsertAgentChatMessage';
 

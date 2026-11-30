@@ -1,11 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Input } from '@ui/primitives/input/Input/Input';
 import { RadioGroup } from '@ui/primitives/input/RadioGroup/RadioGroup';
-import { type RadioGroupProps } from '@ui/primitives/input/RadioGroup/types/RadioGroupProps';
+import type { RadioGroupProps } from '@ui/primitives/input/RadioGroup/types/RadioGroupProps';
 import { ComponentDecorator } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 import { Radio } from '../Radio';
 

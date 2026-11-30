@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-import { type NumberFieldRootProps } from '../types/NumberFieldRootProps';
+import type { NumberFieldRootProps } from '../types/NumberFieldRootProps';
 import { NumberFieldInteractionExample } from './NumberFieldInteractionExample';
 
 export const ControlledNumberFieldInteractionExample = ({

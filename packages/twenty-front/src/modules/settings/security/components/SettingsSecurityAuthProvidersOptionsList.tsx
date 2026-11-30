@@ -1,3 +1,12 @@
+import { useMutation } from '@apollo/client/react';
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { ConnectedAccountProvider } from 'twenty-shared/types';
+import { capitalize } from 'twenty-shared/utils';
+import { useToast } from 'twenty-ui/components/feedback';
+import { IconGoogle, IconLink, IconList, IconPassword } from 'twenty-ui/icon';
+import { Card } from 'twenty-ui/primitives/surfaces';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { authProvidersState } from '@/client-config/states/authProvidersState';
 import { isMultiWorkspaceEnabledState } from '@/client-config/states/isMultiWorkspaceEnabledState';
@@ -7,23 +16,13 @@ import { SettingsOptionCardContentSelect } from '@/settings/components/SettingsO
 import { SettingsOptionCardContentSwitch } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSwitch';
 import { Select } from '@/ui/input/components/Select';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { useMutation } from '@apollo/client/react';
-import { useLingui } from '@lingui/react/macro';
-import { ConnectedAccountProvider } from 'twenty-shared/types';
-import { capitalize } from 'twenty-shared/utils';
-import { useToast } from 'twenty-ui/components/feedback';
-import { IconGoogle, IconLink, IconList, IconPassword } from 'twenty-ui/icon';
-import { Card } from 'twenty-ui/primitives/surfaces';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import {
   type AuthProviders,
   UpdateWorkspaceDocument,
   WorkspaceDiscoverability,
 } from '~/generated-metadata/graphql';
-
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { TwoFactorAuthenticationSwitch } from './TwoFactorAuthenticationSwitch';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   settingsSecurityOptionsList: {

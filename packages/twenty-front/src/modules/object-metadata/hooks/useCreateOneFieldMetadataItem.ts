@@ -1,18 +1,17 @@
-import { useMutation } from '@apollo/client/react';
-import {
-  type CreateFieldInput,
-  CreateOneFieldMetadataItemDocument,
-} from '~/generated-metadata/graphql';
-
-import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
-import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { type FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
-import { type MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
+import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { CrudOperationType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { useToast } from 'twenty-ui/components/feedback';
+import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
+import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
+import type { FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
+import type { MetadataRequestResult } from '@/object-metadata/types/MetadataRequestResult';
+import {
+  type CreateFieldInput,
+  CreateOneFieldMetadataItemDocument,
+} from '~/generated-metadata/graphql';
 
 export const useCreateOneFieldMetadataItem = () => {
   const [createOneFieldMetadataItemMutation] = useMutation(

@@ -1,9 +1,9 @@
 import * as stylex from '@stylexjs/stylex';
 
 import { IconChartBar } from '@ui/icon/components/TablerIcons';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 type IconChartBarHorizontalProps = WithXstyle<
   Pick<IconComponentProps, 'size' | 'stroke' | 'color'>

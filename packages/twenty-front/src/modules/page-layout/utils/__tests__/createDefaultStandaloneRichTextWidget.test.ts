@@ -1,8 +1,8 @@
+import { createDefaultStandaloneRichTextWidget } from '@/page-layout/utils/createDefaultStandaloneRichTextWidget';
 import {
   PageLayoutTabLayoutMode,
   WidgetType,
 } from '~/generated-metadata/graphql';
-import { createDefaultStandaloneRichTextWidget } from '@/page-layout/utils/createDefaultStandaloneRichTextWidget';
 
 describe('createDefaultStandaloneRichTextWidget', () => {
   it('should create a standalone rich text widget with correct structure', () => {

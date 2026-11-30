@@ -1,6 +1,6 @@
-import { RecordGroupContext } from '@/object-record/record-group/states/context/RecordGroupContext';
 import { useContext } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { RecordGroupContext } from '@/object-record/record-group/states/context/RecordGroupContext';
 
 export const useCurrentRecordGroupId = (): string => {
   const context = useContext(RecordGroupContext);

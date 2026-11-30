@@ -1,4 +1,4 @@
-import { type NormalizationRule } from '../types/normalization-rule.type';
+import type { NormalizationRule } from '../types/normalization-rule.type';
 
 const ARGUMENT_NAME_REGEX = /^\{\s*([A-Za-z0-9_]+)\s*[,}]/;
 

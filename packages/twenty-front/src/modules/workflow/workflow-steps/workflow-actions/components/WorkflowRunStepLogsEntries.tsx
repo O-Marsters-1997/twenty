@@ -1,21 +1,20 @@
 import { useLingui } from '@lingui/react/macro';
-import { monospaceFont } from '@/ui/theme/constants/MonospaceFontFamily.stylex';
-import { type WorkflowRunStepLog } from 'twenty-shared/workflow';
-import { themeCssVariables } from 'twenty-ui/theme';
-
-import { MONOSPACE_FONT_FAMILY } from '@/ui/theme/constants/MonospaceFontFamily';
-import { logStyles } from '@/workflow/workflow-steps/workflow-actions/components/workflowRunStepLogsStyles';
 import * as stylex from '@stylexjs/stylex';
+import type { WorkflowRunStepLog } from 'twenty-shared/workflow';
+import { themeCssVariables } from 'twenty-ui/theme';
 import {
-  spacing,
   background,
   backgroundTransparent,
   borderRadius,
+  color,
   fontColor,
   fontSize,
   fontWeight,
-  color,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { MONOSPACE_FONT_FAMILY } from '@/ui/theme/constants/MonospaceFontFamily';
+import { monospaceFont } from '@/ui/theme/constants/MonospaceFontFamily.stylex';
+import { logStyles } from '@/workflow/workflow-steps/workflow-actions/components/workflowRunStepLogsStyles';
 
 const styles = stylex.create({
   entriesList: {

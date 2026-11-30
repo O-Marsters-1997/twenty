@@ -1,25 +1,25 @@
+import { t } from '@lingui/core/macro';
+import { isString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useId } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { Field } from 'twenty-ui/primitives/input';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { JsonValue } from 'type-fest';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { type FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
+import type { FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
 import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
 import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
 import { FormFieldPlaceholder } from '@/object-record/record-field/ui/form-types/components/FormFieldPlaceholder';
 import { FormSingleRecordPicker } from '@/object-record/record-field/ui/form-types/components/FormSingleRecordPicker';
-import {
-  type RecordId,
-  type Variable,
+import type {
+  RecordId,
+  Variable,
 } from '@/object-record/record-field/ui/form-types/types/RecordPickerValue';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 import { ForbiddenFieldDisplay } from '@/object-record/record-field/ui/meta-types/display/components/ForbiddenFieldDisplay';
-import { Field } from 'twenty-ui/primitives/input';
-import { t } from '@lingui/core/macro';
-import { isString } from '@sniptt/guards';
-import { useId } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { type JsonValue } from 'type-fest';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 
 const styles = stylex.create({
   readonlyContainer: {

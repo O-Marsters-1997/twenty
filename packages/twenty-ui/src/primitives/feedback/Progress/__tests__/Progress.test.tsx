@@ -1,14 +1,13 @@
-import { type Progress as BaseProgress } from '@base-ui/react/progress';
+import type { Progress as BaseProgress } from '@base-ui/react/progress';
 import { render, screen } from '@testing-library/react';
-import { createRef } from 'react';
-import { describe, expect, expectTypeOf, it, vi } from 'vitest';
-
 import {
   Progress,
   ProgressBar,
   ProgressRing,
   type ProgressRootProps,
 } from '@ui/primitives/feedback';
+import { createRef } from 'react';
+import { describe, expect, expectTypeOf, it, vi } from 'vitest';
 
 const getRingPercentage = (root: HTMLElement) => {
   const circle = root.querySelector('circle:last-child');

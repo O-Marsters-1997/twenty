@@ -1,10 +1,10 @@
-import { BaseChip } from '@/ui/input/components/BaseChip';
-import { useSearchVariable } from '@/workflow/workflow-variables/hooks/useSearchVariable';
 import { useLingui } from '@lingui/react/macro';
 import { isDefined } from 'twenty-shared/utils';
 import { extractRawVariableNamePart } from 'twenty-shared/workflow';
 import { IconAlertTriangle } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
+import { BaseChip } from '@/ui/input/components/BaseChip';
+import { useSearchVariable } from '@/workflow/workflow-variables/hooks/useSearchVariable';
 
 type VariableChipProps = {
   rawVariableName: string;

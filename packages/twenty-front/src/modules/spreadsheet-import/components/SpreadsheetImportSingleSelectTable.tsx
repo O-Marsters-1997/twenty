@@ -1,11 +1,11 @@
-import { SpreadsheetImportTable } from '@/spreadsheet-import/components/SpreadsheetImportTable';
-import { getSpreadsheetImportSingleSelectColumn } from '@/spreadsheet-import/components/internal/getSpreadsheetImportSingleSelectColumn';
-import { type SpreadsheetImportSingleSelectTableProps } from '@/spreadsheet-import/types/SpreadsheetImportSingleSelectTableProps';
+import * as stylex from '@stylexjs/stylex';
 import { type Key, useMemo } from 'react';
-import { type DataGridProps } from 'react-data-grid';
+import type { DataGridProps } from 'react-data-grid';
 import { isDefined } from 'twenty-shared/utils';
 import { RadioGroup, type RadioGroupProps } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
+import { getSpreadsheetImportSingleSelectColumn } from '@/spreadsheet-import/components/internal/getSpreadsheetImportSingleSelectColumn';
+import { SpreadsheetImportTable } from '@/spreadsheet-import/components/SpreadsheetImportTable';
+import type { SpreadsheetImportSingleSelectTableProps } from '@/spreadsheet-import/types/SpreadsheetImportSingleSelectTableProps';
 
 // The grid owns keyboard navigation, including rows outside the viewport.
 const preventRadioGroupNavigation: RadioGroupProps['onKeyDown'] = (event) => {

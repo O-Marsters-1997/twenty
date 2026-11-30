@@ -1,6 +1,6 @@
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 import { Dropdown } from 'twenty-ui/components/navigation';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 
 type RecordGroupAggregateDropdownMenuItemProps = {
   onClick: () => void;

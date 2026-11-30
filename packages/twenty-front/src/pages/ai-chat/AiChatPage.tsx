@@ -1,7 +1,7 @@
+import * as stylex from '@stylexjs/stylex';
 import { useParams } from 'react-router-dom';
 import { isDefined } from 'twenty-shared/utils';
 import { useIsMobile } from 'twenty-ui/utilities';
-
 import { AiChatCloseButton } from '@/ai/components/AiChatCloseButton';
 import { AiChatPageHeader } from '@/ai/components/AiChatPageHeader';
 import { AiChatTab } from '@/ai/components/AiChatTab';
@@ -14,7 +14,6 @@ import { PageCardLayout } from '@/ui/layout/page/components/PageCardLayout';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { AiChatPageEffects } from '~/pages/ai-chat/AiChatPageEffects';
 import { AiChatThreadPageContent } from '~/pages/ai-chat/AiChatThreadPageContent';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   chatContainer: {

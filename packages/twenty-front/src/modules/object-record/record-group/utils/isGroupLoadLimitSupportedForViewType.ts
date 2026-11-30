@@ -1,5 +1,5 @@
-import { ViewType } from '@/views/types/ViewType';
 import { getViewLayoutFromViewType } from 'twenty-shared/utils';
+import { ViewType } from '@/views/types/ViewType';
 
 type ViewTypeValue = `${ViewType}`;
 

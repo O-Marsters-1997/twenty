@@ -4,7 +4,7 @@ import { LightIconButton } from '@ui/components/input/LightIconButton/LightIconB
 import { IconX } from '@ui/icon';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
-import { type DropdownCloseProps } from '../types/DropdownCloseProps';
+import type { DropdownCloseProps } from '../types/DropdownCloseProps';
 
 export const DropdownClose = ({
   render,

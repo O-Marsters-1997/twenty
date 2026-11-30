@@ -1,11 +1,10 @@
-import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
-import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
-import { isDefined } from 'twenty-shared/utils';
-
-import { type AnimatedPlaceholderType } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/types/AnimatedPlaceholderType';
-import { type IconComponent } from 'twenty-ui/icon';
-import { Button } from 'twenty-ui/primitives/input';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import type { IconComponent } from 'twenty-ui/icon';
+import { Button } from 'twenty-ui/primitives/input';
+import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
+import type { AnimatedPlaceholderType } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/types/AnimatedPlaceholderType';
+import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
 
 const styles = stylex.create({
   emptyStateContainer: {

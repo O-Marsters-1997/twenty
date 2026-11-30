@@ -1,6 +1,6 @@
-import { type Messages } from '@lingui/core';
+import type { Messages } from '@lingui/core';
 import { createI18nInstanceFactory } from 'twenty-shared/i18n';
-import { type APP_LOCALES } from 'twenty-shared/translations';
+import type { APP_LOCALES } from 'twenty-shared/translations';
 import { messages as afMessages } from '@/locales/generated/af-ZA';
 import { messages as arMessages } from '@/locales/generated/ar-SA';
 import { messages as caMessages } from '@/locales/generated/ca-ES';

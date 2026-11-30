@@ -1,4 +1,4 @@
-import { type TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
+import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
 import { groupEventsByMonth } from '@/activities/timeline-activities/utils/groupEventsByMonth';
 import { mockedTimelineActivityRecords } from '~/testing/mock-data/generated/data/timelineActivities/mock-timelineActivities-data';
 

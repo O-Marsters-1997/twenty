@@ -1,6 +1,6 @@
-import { useTabListMeasurements } from '@/ui/layout/tab-list/hooks/useTabListMeasurements';
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 import { act, renderHook } from '@testing-library/react';
+import { useTabListMeasurements } from '@/ui/layout/tab-list/hooks/useTabListMeasurements';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 
 const VISIBLE_TABS = [
   { id: 'first-tab', title: 'First tab' },

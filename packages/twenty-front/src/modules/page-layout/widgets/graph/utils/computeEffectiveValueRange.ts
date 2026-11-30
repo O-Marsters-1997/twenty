@@ -1,5 +1,5 @@
-import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 import { isDefined } from 'twenty-shared/utils';
+import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 
 type ComputeEffectiveValueRangeParams = {
   calculatedMinimum: number;
@@ -42,7 +42,7 @@ export const computeEffectiveValueRange = ({
           COMMON_CHART_CONSTANTS.MINIMUM_POSITIVE_RANGE_PADDING,
         );
 
-  let effectiveMinimumValue = baseMinimumValue;
+  const effectiveMinimumValue = baseMinimumValue;
   let effectiveMaximumValue = paddedMaximumForNonNegative;
 
   if (!isDefined(rangeMax) && !isDefined(rangeMin)) {

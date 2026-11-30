@@ -1,9 +1,8 @@
-import { useCallback, useContext } from 'react';
 import { useStore } from 'jotai';
-
-import { recordStoreFamilySelector } from '@/object-record/record-store/states/selectors/recordStoreFamilySelector';
+import { useCallback, useContext } from 'react';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { isFieldBoolean } from '@/object-record/record-field/ui/types/guards/isFieldBoolean';
+import { recordStoreFamilySelector } from '@/object-record/record-store/states/selectors/recordStoreFamilySelector';
 
 export const useToggleEditOnlyInput = () => {
   const store = useStore();

@@ -1,13 +1,13 @@
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
+import { saveAs } from 'file-saver';
 import { CSV_INJECTION_PREVENTION_ZWJ } from 'twenty-shared/constants';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 import {
   csvDownloader,
   displayedExportProgress,
   generateCsv,
 } from '@/object-record/record-index/export/hooks/useRecordIndexExportRecords';
-import { saveAs } from 'file-saver';
+import type { ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
 import { FieldMetadataType, RelationType } from '~/generated-metadata/graphql';
 
 jest.mock('file-saver', () => ({
@@ -68,8 +68,9 @@ describe('generateCsv', () => {
       },
     ];
     const csv = generateCsv({ columns, rows });
-    expect(csv)
-      .toEqual(`\uFEFFId,Foo,Empty,Nested link field / Link URL,Nested link field / Secondary Links,Relation
+    expect(
+      csv,
+    ).toEqual(`\uFEFFId,Foo,Empty,Nested link field / Link URL,Nested link field / Secondary Links,Relation
 1,some field,,https://www.test.com,"[{""label"":""secondary link 1"",""url"":""https://www.test.com""},{""label"":""secondary link 2"",""url"":""https://www.test.com""}]",a relation`);
   });
 

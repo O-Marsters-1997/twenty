@@ -1,8 +1,8 @@
-import { type FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
 import {
   IconApi,
   IconCalendar,
+  type IconComponent,
   IconGmail,
   IconGoogleCalendar,
   IconMail,
@@ -11,8 +11,8 @@ import {
   IconSettingsAutomation,
   IconUpload,
   IconWebhook,
-  type IconComponent,
 } from 'twenty-ui/icon';
+import type { FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 const PROVIDERS_ICON_MAPPING = {
   EMAIL: {

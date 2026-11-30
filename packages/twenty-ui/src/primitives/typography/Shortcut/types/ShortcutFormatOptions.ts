@@ -1,4 +1,4 @@
-import { type ShortcutDefinition } from './ShortcutDefinition';
+import type { ShortcutDefinition } from './ShortcutDefinition';
 
 export type ShortcutFormatOptions = {
   shortcut: ShortcutDefinition;

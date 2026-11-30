@@ -1,8 +1,8 @@
 import { isDefined } from 'twenty-shared/utils';
 
 import { buildWorkflowRecordFromCoreWorkflow } from '@/object-core/workflows/utils/buildWorkflowRecordFromCoreWorkflow';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type GetCoreWorkflowQuery } from '~/generated/graphql';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { GetCoreWorkflowQuery } from '~/generated/graphql';
 
 export const buildWorkflowShowPageRecordFromCoreWorkflow = (
   coreWorkflow: GetCoreWorkflowQuery['coreWorkflow'] | undefined,

@@ -1,3 +1,5 @@
+import { i18n } from '@lingui/core';
+import { plural, t } from '@lingui/core/macro';
 import { isDate, isNumber, isString } from '@sniptt/guards';
 import {
   differenceInCalendarDays,
@@ -8,16 +10,12 @@ import {
   formatDistanceToNow,
   isToday,
   isValid,
-  parseISO,
   type Locale,
+  parseISO,
 } from 'date-fns';
-
+import { CustomError, isDefined } from 'twenty-shared/utils';
 import { DateFormat } from '@/localization/constants/DateFormat';
 import { TimeFormat } from '@/localization/constants/TimeFormat';
-import { CustomError, isDefined } from 'twenty-shared/utils';
-
-import { i18n } from '@lingui/core';
-import { plural, t } from '@lingui/core/macro';
 import { logError } from './logError';
 
 // TODO: review all of this with Temporal

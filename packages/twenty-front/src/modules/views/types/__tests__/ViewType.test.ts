@@ -1,16 +1,15 @@
 import {
-  ViewType,
-  viewTypeIconKeyMapping,
-  viewTypeIconMapping,
-} from '@/views/types/ViewType';
-
-import {
   IconCalendar,
   IconLayoutKanban,
   IconList,
   IconListDetails,
   IconTable,
 } from 'twenty-ui/icon';
+import {
+  ViewType,
+  viewTypeIconKeyMapping,
+  viewTypeIconMapping,
+} from '@/views/types/ViewType';
 
 describe('view type icon mapping', () => {
   it.each([

@@ -1,8 +1,7 @@
-import { type StoreValue } from '@apollo/client';
-import { z } from 'zod';
-
-import { type RecordGqlConnection } from '@/object-record/graphql/types/RecordGqlConnection';
+import type { StoreValue } from '@apollo/client';
 import { capitalize, getConnectionTypename } from 'twenty-shared/utils';
+import { z } from 'zod';
+import type { RecordGqlConnection } from '@/object-record/graphql/types/RecordGqlConnection';
 
 export const isObjectRecordConnection = (
   objectNameSingular: string,

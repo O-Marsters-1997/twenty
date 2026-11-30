@@ -1,8 +1,8 @@
+import { useCallback } from 'react';
+import { SidePanelPages } from 'twenty-shared/types';
 import { pageLayoutTabSettingsOpenTabIdComponentState } from '@/page-layout/states/pageLayoutTabSettingsOpenTabIdComponentState';
 import { useNavigatePageLayoutSidePanel } from '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { useCallback } from 'react';
-import { SidePanelPages } from 'twenty-shared/types';
 
 export const useOpenPageLayoutTabSettings = (
   pageLayoutIdFromProps?: string,

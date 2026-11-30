@@ -1,6 +1,6 @@
-import { type WorkflowClassifyAction } from '@/workflow/types/Workflow';
 import { useEffect, useState } from 'react';
 import { useDebouncedCallback } from 'use-debounce';
+import type { WorkflowClassifyAction } from '@/workflow/types/Workflow';
 
 export type WorkflowClassifyInput = WorkflowClassifyAction['settings']['input'];
 

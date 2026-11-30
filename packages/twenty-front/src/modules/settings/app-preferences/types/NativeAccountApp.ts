@@ -1,7 +1,7 @@
-import { type NativeAccountAppPermission } from '@/settings/app-preferences/types/NativeAccountAppPermission';
-import { type MessageDescriptor } from '@lingui/core';
-import { type ConnectedAccountProvider } from 'twenty-shared/types';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { MessageDescriptor } from '@lingui/core';
+import type { ConnectedAccountProvider } from 'twenty-shared/types';
+import type { IconComponent } from 'twenty-ui/icon';
+import type { NativeAccountAppPermission } from '@/settings/app-preferences/types/NativeAccountAppPermission';
 
 export type NativeAccountApp = {
   id: 'gmail' | 'google-calendar';

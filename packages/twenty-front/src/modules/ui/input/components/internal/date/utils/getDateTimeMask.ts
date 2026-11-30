@@ -1,5 +1,5 @@
-import { type DateFormat } from '@/localization/constants/DateFormat';
-import { type TimeFormat } from '@/localization/constants/TimeFormat';
+import type { DateFormat } from '@/localization/constants/DateFormat';
+import type { TimeFormat } from '@/localization/constants/TimeFormat';
 import { getDateMask } from './getDateMask';
 import { getTimeMask } from './getTimeMask';
 

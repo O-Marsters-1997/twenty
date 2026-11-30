@@ -1,20 +1,20 @@
-import {
-  type CurrentWorkspace,
-  currentWorkspaceState,
-} from '@/auth/states/currentWorkspaceState';
-import { SettingsOptionCardContentSelect } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSelect';
-import { type RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
-import { Select } from '@/ui/input/components/Select';
-import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
+import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
 import { Section } from 'twenty-ui/components/layout';
 import { IconUserPin, useIcons } from 'twenty-ui/icon';
 import { Card } from 'twenty-ui/primitives/surfaces';
-import { useMutation } from '@apollo/client/react';
 import {
-  type UpdateWorkspaceMutation,
+  type CurrentWorkspace,
+  currentWorkspaceState,
+} from '@/auth/states/currentWorkspaceState';
+import { SettingsOptionCardContentSelect } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSelect';
+import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
+import { Select } from '@/ui/input/components/Select';
+import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
+import {
   UpdateWorkspaceDocument,
+  type UpdateWorkspaceMutation,
 } from '~/generated-metadata/graphql';
 
 type SettingsRoleDefaultRoleProps = {

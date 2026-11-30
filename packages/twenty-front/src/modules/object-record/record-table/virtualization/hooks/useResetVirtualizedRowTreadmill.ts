@@ -1,10 +1,9 @@
-import { useCallback } from 'react';
 import { useStore } from 'jotai';
-
+import { useCallback } from 'react';
+import { getContiguousIncrementalValues } from 'twenty-shared/utils';
 import { NUMBER_OF_VIRTUALIZED_ROWS } from '@/object-record/record-table/virtualization/constants/NumberOfVirtualizedRows';
 import { realIndexByVirtualIndexComponentFamilyState } from '@/object-record/record-table/virtualization/states/realIndexByVirtualIndexComponentFamilyState';
 import { useAtomComponentFamilyStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentFamilyStateCallbackState';
-import { getContiguousIncrementalValues } from 'twenty-shared/utils';
 
 export const useResetVirtualizedRowTreadmill = () => {
   const realIndexByVirtualIndexCallbackState =

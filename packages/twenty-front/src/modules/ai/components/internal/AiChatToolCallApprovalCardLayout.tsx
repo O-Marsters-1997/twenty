@@ -1,13 +1,7 @@
 import { useLingui } from '@lingui/react/macro';
-import { type ReactNode } from 'react';
-import { LightButton } from 'twenty-ui/components/input';
-
-import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
-import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
-import { AiChatToolCallApprovalFeedbackInput } from '@/ai/components/internal/AiChatToolCallApprovalFeedbackInput';
-import { useAiChatAskCardFieldFocus } from '@/ai/hooks/useAiChatAskCardFieldFocus';
-import { type useAnswerToolCallApproval } from '@/ai/hooks/useAnswerToolCallApproval';
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { LightButton } from 'twenty-ui/components/input';
 import {
   borderColor,
   fontColor,
@@ -15,6 +9,11 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
+import { AiChatToolCallApprovalFeedbackInput } from '@/ai/components/internal/AiChatToolCallApprovalFeedbackInput';
+import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
+import { useAiChatAskCardFieldFocus } from '@/ai/hooks/useAiChatAskCardFieldFocus';
+import type { useAnswerToolCallApproval } from '@/ai/hooks/useAnswerToolCallApproval';
 
 const styles = stylex.create({
   header: {

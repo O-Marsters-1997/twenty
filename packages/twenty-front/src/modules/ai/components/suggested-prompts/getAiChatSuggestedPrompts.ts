@@ -6,8 +6,8 @@ import {
   RECORD_PAGE_SUGGESTED_PROMPTS_BY_OBJECT_NAME_SINGULAR,
 } from '@/ai/components/suggested-prompts/contextual-suggested-prompts';
 import { DEFAULT_SUGGESTED_PROMPTS } from '@/ai/components/suggested-prompts/default-suggested-prompts';
-import { type AiChatSuggestedPromptsContext } from '@/ai/types/AiChatSuggestedPromptsContext';
-import { type SuggestedPrompt } from '@/ai/types/SuggestedPrompt';
+import type { AiChatSuggestedPromptsContext } from '@/ai/types/AiChatSuggestedPromptsContext';
+import type { SuggestedPrompt } from '@/ai/types/SuggestedPrompt';
 
 export const getAiChatSuggestedPrompts = (
   aiChatSuggestedPromptsContext: AiChatSuggestedPromptsContext | null,

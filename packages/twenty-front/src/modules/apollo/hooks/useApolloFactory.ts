@@ -1,7 +1,9 @@
 import { InMemoryCache } from '@apollo/client';
 import { useMemo, useRef } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-
+import { AppPath } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { useToast } from 'twenty-ui/components/feedback';
 import { ApolloFactory, type Options } from '@/apollo/services/ApolloFactory';
 import { ONGOING_USER_CREATION_PATHS } from '@/auth/constants/OngoingUserCreationPaths';
 import { currentUserState } from '@/auth/states/currentUserState';
@@ -16,15 +18,11 @@ import { appVersionState } from '@/client-config/states/appVersionState';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { AppPath } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import { useToast } from 'twenty-ui/components/feedback';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
 import { useUpdateEffect } from '~/hooks/useUpdateEffect';
 import { isMatchingLocation } from '~/utils/isMatchingLocation';
 
 export const useApolloFactory = (options: Partial<Options> = {}) => {
-  // oxlint-disable-next-line twenty/no-state-useref
   const apolloRef = useRef<ApolloFactory | null>(null);
 
   const navigate = useNavigate();
@@ -41,7 +39,6 @@ export const useApolloFactory = (options: Partial<Options> = {}) => {
 
   const setReturnToPath = useSetAtomState(returnToPathState);
   const location = useLocation();
-  // oxlint-disable-next-line twenty/no-state-useref
   const locationRef = useRef(location);
   locationRef.current = location;
 
@@ -107,7 +104,6 @@ export const useApolloFactory = (options: Partial<Options> = {}) => {
     });
 
     return apolloRef.current.getClient();
-    // oxlint-disable-next-line react-hooks/exhaustive-deps
   }, [
     setCurrentUser,
     setCurrentWorkspaceMember,

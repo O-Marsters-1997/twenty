@@ -1,8 +1,8 @@
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
-import { type ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
+import { isDefined } from 'twenty-shared/utils';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
 import { dropChartRecordFiltersWithDeletedFields } from '@/side-panel/pages/page-layout/utils/dropChartRecordFiltersWithDeletedFields';
 import { isWidgetConfigurationOfTypeGraph } from '@/side-panel/pages/page-layout/utils/isWidgetConfigurationOfTypeGraph';
-import { isDefined } from 'twenty-shared/utils';
 
 export const sanitizeChartFiltersInPageLayoutDraft = ({
   pageLayoutDraft,

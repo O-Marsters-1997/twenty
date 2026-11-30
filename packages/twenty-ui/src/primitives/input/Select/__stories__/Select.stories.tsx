@@ -1,17 +1,16 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useId, useState } from 'react';
-import { expect, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import { useId, useState } from 'react';
+import { expect, userEvent, waitFor, within } from 'storybook/test';
 
 import { Select } from '../Select';
 import { SelectExample } from './SelectExample';
-import { type SelectExampleProps } from './SelectExampleProps';
+import type { SelectExampleProps } from './SelectExampleProps';
 import { SELECT_ITEMS } from './selectItems';
 import { waitForSelectPopup } from './waitForSelectPopup';
 

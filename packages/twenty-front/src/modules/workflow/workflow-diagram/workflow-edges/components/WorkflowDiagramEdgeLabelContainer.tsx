@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
 import { Position } from '@xyflow/react';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 const styles = stylex.create({

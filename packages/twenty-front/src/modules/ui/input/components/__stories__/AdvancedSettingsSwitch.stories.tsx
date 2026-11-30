@@ -1,9 +1,9 @@
-import { AdvancedSettingsSwitch } from '@/ui/input/components/AdvancedSettingsSwitch';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { type ComponentProps, useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { ComponentDecorator } from 'twenty-ui/testing';
 import { ThemeProvider } from 'twenty-ui/theme';
+import { AdvancedSettingsSwitch } from '@/ui/input/components/AdvancedSettingsSwitch';
 
 type ControlledAdvancedSettingsSwitchProps = ComponentProps<
   typeof AdvancedSettingsSwitch

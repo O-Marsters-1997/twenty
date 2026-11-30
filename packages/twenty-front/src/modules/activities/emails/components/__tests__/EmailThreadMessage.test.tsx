@@ -2,8 +2,8 @@ import { render, screen } from '@testing-library/react';
 import { MessageParticipantRole } from 'twenty-shared/types';
 
 import { EmailThreadMessage } from '@/activities/emails/components/EmailThreadMessage';
-import { type EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
-import { type EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
+import type { EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
+import type { EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
 
 const SENDER = {
   id: 'sender-id',

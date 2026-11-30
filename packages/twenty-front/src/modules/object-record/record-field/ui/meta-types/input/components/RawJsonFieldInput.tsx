@@ -1,20 +1,20 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useContext, useRef, useState } from 'react';
+import { Key } from 'ts-key-enum';
+import { isDefined } from 'twenty-shared/utils';
+import { CodeEditor } from 'twenty-ui/components/code-editor';
+import { JsonTree } from 'twenty-ui/components/data-display';
+import { IconButton } from 'twenty-ui/components/input';
+import { IconPencil } from 'twenty-ui/icon';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
 import { useJsonField } from '@/object-record/record-field/ui/meta-types/hooks/useJsonField';
 import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
 import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
-import { useLingui } from '@lingui/react/macro';
-import { useContext, useRef, useState } from 'react';
-import { Key } from 'ts-key-enum';
-import { isDefined } from 'twenty-shared/utils';
-import { JsonTree } from 'twenty-ui/components/data-display';
-import { IconButton } from 'twenty-ui/components/input';
-import { CodeEditor } from 'twenty-ui/components/code-editor';
-import { IconPencil } from 'twenty-ui/icon';
 import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const CONTAINER_HEIGHT = 300;
 

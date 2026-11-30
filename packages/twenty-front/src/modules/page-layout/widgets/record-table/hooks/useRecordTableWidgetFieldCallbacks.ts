@@ -1,9 +1,9 @@
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
+import { useStore } from 'jotai';
+import { isDefined } from 'twenty-shared/utils';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 import { recordTableWidgetViewDraftComponentState } from '@/page-layout/states/recordTableWidgetViewDraftComponentState';
 import { useRecordTableWidgetFieldUpdate } from '@/page-layout/widgets/record-table/hooks/useRecordTableWidgetFieldUpdate';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
-import { useStore } from 'jotai';
-import { isDefined } from 'twenty-shared/utils';
 
 type UseRecordTableWidgetFieldCallbacksParams = {
   pageLayoutId: string;

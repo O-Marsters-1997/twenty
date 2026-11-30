@@ -1,5 +1,5 @@
 import { isDefined } from 'twenty-shared/utils';
-import { type StepIfElseBranch } from 'twenty-shared/workflow';
+import type { StepIfElseBranch } from 'twenty-shared/workflow';
 import { calculateElseIfBranchPosition } from './calculateElseIfBranchPosition';
 
 export const calculateExistingBranchPositions = ({

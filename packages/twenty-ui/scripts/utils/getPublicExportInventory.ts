@@ -1,10 +1,10 @@
-import { isNonEmptyArray, isNonEmptyString } from '@sniptt/guards';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
+import { isNonEmptyArray, isNonEmptyString } from '@sniptt/guards';
 import ts from 'typescript';
 
 import { isDefined } from '../../src/utilities/utils/isDefined';
-import { type PublicExportInventory } from '../types/PublicExportInventory';
+import type { PublicExportInventory } from '../types/PublicExportInventory';
 
 const PRIVATE_SOURCE_PATTERN =
   /\/(internal|internals|parts|__tests__|__stories__|__mocks__)\//;

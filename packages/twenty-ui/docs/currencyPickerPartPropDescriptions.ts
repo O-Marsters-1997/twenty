@@ -1,5 +1,5 @@
-import { type CurrencyPickerOptionsProps } from '../src/components/input/CurrencyPicker/types/CurrencyPickerOptionsProps';
-import { type CurrencyPickerTriggerProps } from '../src/components/input/CurrencyPicker/types/CurrencyPickerTriggerProps';
+import type { CurrencyPickerOptionsProps } from '../src/components/input/CurrencyPicker/types/CurrencyPickerOptionsProps';
+import type { CurrencyPickerTriggerProps } from '../src/components/input/CurrencyPicker/types/CurrencyPickerTriggerProps';
 
 export const CURRENCY_PICKER_PART_PROP_DESCRIPTIONS = {
   Trigger: {

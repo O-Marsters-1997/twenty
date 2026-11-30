@@ -1,13 +1,13 @@
-import { type AppErrorDisplayProps } from '@/error-handler/types/AppErrorDisplayProps';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { IconReload } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderRadius,
   grayScale,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { AppErrorDisplayProps } from '@/error-handler/types/AppErrorDisplayProps';
 
 type AppRootErrorFallbackProps = AppErrorDisplayProps;
 

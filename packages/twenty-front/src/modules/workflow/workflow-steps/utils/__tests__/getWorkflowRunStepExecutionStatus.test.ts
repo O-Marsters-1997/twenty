@@ -1,5 +1,5 @@
-import { getWorkflowRunStepExecutionStatus } from '@/workflow/workflow-steps/utils/getWorkflowRunStepExecutionStatus';
 import { StepStatus } from 'twenty-shared/workflow';
+import { getWorkflowRunStepExecutionStatus } from '@/workflow/workflow-steps/utils/getWorkflowRunStepExecutionStatus';
 
 describe('getWorkflowRunStepExecutionStatus', () => {
   const stepId = '453e0084-aca2-45b9-8d1c-458a2b8ac70a';

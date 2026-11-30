@@ -1,7 +1,6 @@
 import { formatISO, parseISO, subDays, subHours } from 'date-fns';
-
-import { type BlocklistItem } from '@/accounts/types/BlocklistItem';
 import { BlocklistScope } from 'twenty-shared/types';
+import type { BlocklistItem } from '@/accounts/types/BlocklistItem';
 
 export const mockedBlocklist: BlocklistItem[] = [
   {

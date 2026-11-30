@@ -19,7 +19,7 @@ import WindsurfLogo from '@/settings/mcp-and-apis/assets/mcp-clients/windsurf.sv
 import ZedLogo from '@/settings/mcp-and-apis/assets/mcp-clients/zed.svg';
 import { McpClientLogo } from '@/settings/mcp-and-apis/components/McpClientLogo';
 import { MCP_SETUP } from '@/settings/mcp-and-apis/constants/McpSetup';
-import { type McpSetupCategory } from '@/settings/mcp-and-apis/types/McpSetup';
+import type { McpSetupCategory } from '@/settings/mcp-and-apis/types/McpSetup';
 import {
   buildClaudeInstallLink,
   buildCursorInstallLink,

@@ -1,5 +1,5 @@
-import { parseLegacyWorkflowEmailBodyDocument } from '@/workflow/workflow-steps/workflow-actions/utils/parseLegacyWorkflowEmailBodyDocument';
 import { TIPTAP_DOCUMENT_SCHEMA_VERSION } from 'twenty-shared/utils';
+import { parseLegacyWorkflowEmailBodyDocument } from '@/workflow/workflow-steps/workflow-actions/utils/parseLegacyWorkflowEmailBodyDocument';
 
 describe('parseLegacyWorkflowEmailBodyDocument', () => {
   it('stamps versionless TipTap documents stored by workflow email actions', () => {

@@ -1,7 +1,8 @@
-import { type BlockNoteColor } from '@/page-layout/widgets/standalone-rich-text/types/BlockNoteColor';
+import * as stylex from '@stylexjs/stylex';
 import { useTheme } from 'twenty-ui/theme';
 import { borderRadius, fontWeight } from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
+import type { BlockNoteColor } from '@/page-layout/widgets/standalone-rich-text/types/BlockNoteColor';
+
 type DashboardColorIconProps = {
   textColor?: BlockNoteColor;
   backgroundColor?: BlockNoteColor;

@@ -1,11 +1,10 @@
+import { useEffect, useRef } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { useClientConfig } from '@/client-config/hooks/useClientConfig';
 import { clientConfigApiStatusState } from '@/client-config/states/clientConfigApiStatusState';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { useEffect, useRef } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 export const ClientConfigProviderEffect = () => {
-  // oxlint-disable-next-line twenty/no-state-useref
   const isInitializationStarted = useRef(false);
   const [clientConfigApiStatus, setClientConfigApiStatus] = useAtomState(
     clientConfigApiStatusState,

@@ -1,4 +1,4 @@
-import { type DialogPortalProps } from '../src/primitives/surfaces/Dialog/types/DialogPortalProps';
+import type { DialogPortalProps } from '../src/primitives/surfaces/Dialog/types/DialogPortalProps';
 
 export const DIALOG_PORTAL_PROP_DESCRIPTIONS = {
   container:

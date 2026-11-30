@@ -1,8 +1,8 @@
-import { type ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
-import { convertAggregateOperationForDateField } from '@/side-panel/pages/page-layout/utils/convertAggregateOperationForDateField';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
+import type { ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
+import { convertAggregateOperationForDateField } from '@/side-panel/pages/page-layout/utils/convertAggregateOperationForDateField';
 import { TEST_BAR_CHART_CONFIGURATION } from '~/testing/mock-data/widget-configurations';
 
 const createMockObjectMetadataItem = (

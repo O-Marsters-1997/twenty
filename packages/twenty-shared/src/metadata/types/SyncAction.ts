@@ -1,4 +1,4 @@
-import { type AllMetadataName } from '@/metadata/types/AllMetadataName';
+import type { AllMetadataName } from '@/metadata/types/AllMetadataName';
 
 type SyncActionFlatEntity = {
   name?: string | null;

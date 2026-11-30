@@ -1,6 +1,6 @@
-import { type RecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
+import type { RecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
 import { getRecordTableWidgetDraftViewFieldClientId } from '@/page-layout/widgets/record-table/utils/getRecordTableWidgetDraftViewFieldClientId';
-import { type View } from '@/views/types/View';
+import type { View } from '@/views/types/View';
 
 export const constructViewFromRecordTableWidgetViewSnapshot = (
   snapshot: RecordTableWidgetViewSnapshot,

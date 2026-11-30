@@ -1,10 +1,9 @@
 import { atom } from 'jotai';
 import { selectAtom } from 'jotai/utils';
-
-import { type SelectorGetter } from '@/ui/utilities/state/jotai/types/SelectorCallbacks';
-import { type Selector } from '@/ui/utilities/state/jotai/types/Selector';
-import { buildGetHelper } from '@/ui/utilities/state/jotai/utils/buildGetHelper';
 import { isDefined } from 'twenty-shared/utils';
+import type { Selector } from '@/ui/utilities/state/jotai/types/Selector';
+import type { SelectorGetter } from '@/ui/utilities/state/jotai/types/SelectorCallbacks';
+import { buildGetHelper } from '@/ui/utilities/state/jotai/utils/buildGetHelper';
 
 export const createAtomSelector = <ValueType>({
   key,

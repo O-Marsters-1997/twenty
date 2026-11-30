@@ -1,4 +1,4 @@
-import { type IconComponent, type IconComponentProps } from 'twenty-ui/icon';
+import type { IconComponent, IconComponentProps } from 'twenty-ui/icon';
 
 import { ModelsDevProviderLogo } from '@/ai/components/ModelsDevProviderLogo';
 

@@ -1,8 +1,8 @@
+import { useLingui } from '@lingui/react/macro';
+import type React from 'react';
+import { FieldMetadataSettingsOnClickAction } from 'twenty-shared/types';
 import { useLinksFieldDisplay } from '@/object-record/record-field/ui/meta-types/hooks/useLinksFieldDisplay';
 import { LinksDisplay } from '@/ui/field/display/components/LinksDisplay';
-import { useLingui } from '@lingui/react/macro';
-import React from 'react';
-import { FieldMetadataSettingsOnClickAction } from 'twenty-shared/types';
 
 import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
 

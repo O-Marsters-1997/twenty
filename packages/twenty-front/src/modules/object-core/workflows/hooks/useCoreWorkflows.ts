@@ -1,19 +1,17 @@
-import { useCallback, useMemo, useState } from 'react';
-
 import { useQuery } from '@apollo/client/react';
+import { useCallback, useMemo, useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-
+import { useToast } from 'twenty-ui/components/feedback';
 import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { coreWorkflowsFilterSettingsState } from '@/object-core/workflows/states/coreWorkflowsFilterSettingsState';
 import { buildCoreWorkflowFilterInput } from '@/object-core/workflows/utils/buildCoreWorkflowFilterInput';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
 import { sortedFieldByTableFamilyState } from '@/ui/layout/table/states/sortedFieldByTableFamilyState';
-import { type TableSortValue } from '@/ui/layout/table/types/TableSortValue';
+import type { TableSortValue } from '@/ui/layout/table/types/TableSortValue';
 import { isAdvancedModeEnabledState } from '@/ui/navigation/navigation-drawer/states/isAdvancedModeEnabledState';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useToast } from 'twenty-ui/components/feedback';
 import {
   CoreWorkflowOrderByDirection,
   CoreWorkflowOrderByField,

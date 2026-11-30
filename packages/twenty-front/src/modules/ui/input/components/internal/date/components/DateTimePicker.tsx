@@ -1,33 +1,27 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
+import { t } from '@lingui/core/macro';
+import { type ComponentType, lazy, Suspense } from 'react';
+import type { DatePickerProps as ReactDatePickerLibProps } from 'react-datepicker';
 import {
   convertFirstDayOfTheWeekToCalendarStartDayNumber,
   isDefined,
   isSubDayRelativeDateFilterUnit,
   type RelativeDateFilter,
 } from 'twenty-shared/utils';
-
+import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import { DateTimePickerHeader } from '@/ui/input/components/internal/date/components/DateTimePickerHeader';
 import { RelativeDatePickerHeader } from '@/ui/input/components/internal/date/components/RelativeDatePickerHeader';
 import { RelativeDateTimeRangeText } from '@/ui/input/components/internal/date/components/RelativeDateTimeRangeText';
 import { StyledDatePickerContainer } from '@/ui/input/components/internal/date/components/StyledDatePickerContainer';
 import { getRelativeDatePickerCalendarRange } from '@/ui/input/components/internal/date/utils/getRelativeDatePickerCalendarRange';
-import { t } from '@lingui/core/macro';
-import { Suspense, lazy, type ComponentType } from 'react';
-import type { DatePickerProps as ReactDatePickerLibProps } from 'react-datepicker';
-import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
 
 import '~/third-party-styles/react-datepicker.css';
 
+import * as stylex from '@stylexjs/stylex';
+import { Temporal } from 'temporal-polyfill';
 import { IconCalendarX } from 'twenty-ui/icon';
 import { Text } from 'twenty-ui/primitives/typography';
-
-import { useGetShiftedDateToSystemTimeZone } from '@/ui/input/components/internal/date/hooks/useGetShiftedDateToSystemTimeZone';
-import { useUserFirstDayOfTheWeek } from '@/ui/input/components/internal/date/hooks/useUserFirstDayOfTheWeek';
-import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
-import { Temporal } from 'temporal-polyfill';
-
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   backgroundTransparent,
@@ -36,6 +30,9 @@ import {
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useGetShiftedDateToSystemTimeZone } from '@/ui/input/components/internal/date/hooks/useGetShiftedDateToSystemTimeZone';
+import { useUserFirstDayOfTheWeek } from '@/ui/input/components/internal/date/hooks/useUserFirstDayOfTheWeek';
+import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
 
 const styles = stylex.create({
   outerWrapper: {

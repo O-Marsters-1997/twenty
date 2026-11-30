@@ -1,5 +1,5 @@
-import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
 import { isNonEmptyString } from '@sniptt/guards';
+import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
 
 export const getWorkspaceSurfaceScopedComponentInstanceId = ({
   componentInstanceId,

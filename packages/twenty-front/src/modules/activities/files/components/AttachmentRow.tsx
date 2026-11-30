@@ -1,6 +1,16 @@
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { getSafeUrl, isDefined } from 'twenty-shared/utils';
+import { IconCalendar } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { useTheme } from 'twenty-ui/theme';
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { ActivityRow } from '@/activities/components/ActivityRow';
 import { AttachmentDropdown } from '@/activities/files/components/AttachmentDropdown';
 import { downloadFile } from '@/activities/files/utils/downloadFile';
+import type { AttachmentWithFile } from '@/activities/files/utils/filterAttachmentsWithFile';
+import { FileIcon } from '@/file/components/FileIcon';
 import { useDestroyOneRecord } from '@/object-record/hooks/useDestroyOneRecord';
 import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
 import {
@@ -8,24 +18,13 @@ import {
   type GenericFieldContextType,
 } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { getFileCategoryFromExtension } from '@/object-record/record-field/ui/utils/getFileCategoryFromExtension';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { useState } from 'react';
-import { getSafeUrl, isDefined } from 'twenty-shared/utils';
-
-import { type AttachmentWithFile } from '@/activities/files/utils/filterAttachmentsWithFile';
-import { FileIcon } from '@/file/components/FileIcon';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 import { isNavigationModifierPressed } from '@/ui/navigation/utils/isNavigationModifierPressed';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { IconCalendar } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 import { PermissionFlagType } from '~/generated-metadata/graphql';
 import { formatToHumanReadableDate } from '~/utils/date-utils';
 import { getFileNameAndExtension } from '~/utils/file/getFileNameAndExtension';
 import { openUrlInNewTab } from '~/utils/openUrlInNewTab';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   link: {

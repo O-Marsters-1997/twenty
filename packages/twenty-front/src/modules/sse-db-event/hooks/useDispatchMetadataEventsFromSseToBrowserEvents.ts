@@ -1,8 +1,8 @@
-import { type BroadcastEntityName } from '@/browser-event/types/BroadcastEntityName';
+import { useCallback } from 'react';
+import type { BroadcastEntityName } from '@/browser-event/types/BroadcastEntityName';
 import { dispatchMetadataOperationBrowserEvent } from '@/browser-event/utils/dispatchMetadataOperationBrowserEvent';
 import { turnSseMetadataEventsToMetadataOperationBrowserEvents } from '@/sse-db-event/utils/turnSseMetadataEventsToMetadataOperationBrowserEvents';
-import { useCallback } from 'react';
-import { type MetadataEvent } from '~/generated-metadata/graphql';
+import type { MetadataEvent } from '~/generated-metadata/graphql';
 
 const groupSseMetadataEventsByEntityName = (
   sseMetadataEvents: MetadataEvent[],

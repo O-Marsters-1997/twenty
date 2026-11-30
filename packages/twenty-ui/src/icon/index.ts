@@ -160,9 +160,8 @@ export {
   IconColumnInsertRight,
   IconColumns,
   IconCommand,
-  IconCompass,
-  IconMessageCircle,
   IconComment,
+  IconCompass,
   IconCopy,
   IconCopyPlus,
   IconCpu,
@@ -346,6 +345,7 @@ export {
   IconMathXy,
   IconMaximize,
   IconMessage,
+  IconMessageCircle,
   IconMessageCirclePlus,
   IconMicrophone,
   IconMinimize,
@@ -359,8 +359,8 @@ export {
   IconNoteOff,
   IconNotes,
   IconNumber,
-  IconNumber123,
   IconNumber9,
+  IconNumber123,
   IconNumbers,
   IconPaint,
   IconPaperclip,
@@ -488,9 +488,9 @@ export {
   IconUnlink,
   IconUpload,
   IconUser,
-  IconUserOff,
   IconUserCircle,
   IconUserCog,
+  IconUserOff,
   IconUserPin,
   IconUserPlus,
   IconUsers,
@@ -514,10 +514,10 @@ export type {
   TwentyIconDictionaryEntry,
 } from './constants/TwentyIconDictionary';
 export {
-  TWENTY_ICON_DICTIONARY_FIGMA_URL,
-  TWENTY_ICON_DICTIONARY_CATEGORIES,
   TWENTY_ICON_DICTIONARY,
+  TWENTY_ICON_DICTIONARY_CATEGORIES,
+  TWENTY_ICON_DICTIONARY_FIGMA_URL,
 } from './constants/TwentyIconDictionary';
 export { useIcons } from './hooks/useIcons';
 export { IconsProvider } from './providers/IconsProvider';
-export type { IconComponentProps, IconComponent } from './types/IconComponent';
+export type { IconComponent, IconComponentProps } from './types/IconComponent';

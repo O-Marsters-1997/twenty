@@ -1,8 +1,8 @@
-import {
-  type CronTriggerSettings,
-  type DatabaseEventTriggerSettings,
+import type { AGENT_TRIGGER_TYPES } from '@/application/constants/AgentTriggerTypes';
+import type {
+  CronTriggerSettings,
+  DatabaseEventTriggerSettings,
 } from '@/application/logicFunctionManifestType';
-import { type AGENT_TRIGGER_TYPES } from '@/application/constants/AgentTriggerTypes';
 
 export type AgentTriggerType = (typeof AGENT_TRIGGER_TYPES)[number];
 

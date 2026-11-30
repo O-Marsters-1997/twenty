@@ -1,10 +1,10 @@
+import { Trans, useLingui } from '@lingui/react/macro';
+import { lazy, Suspense } from 'react';
+import { AppPath } from 'twenty-shared/types';
 import { backgroundTransparent, blur } from 'twenty-ui/theme/tokens.stylex';
 import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
 import { ErrorState } from '@/ui/feedback/empty-state/components/ErrorState';
 import { NavigationButton } from '@/ui/input/components/NavigationButton';
-import { Trans, useLingui } from '@lingui/react/macro';
-import { Suspense, lazy } from 'react';
-import { AppPath } from 'twenty-shared/types';
 
 const BackgroundMockPage = lazy(() =>
   import('@/sign-in-background-mock/components/BackgroundMockPage').then(
@@ -12,11 +12,11 @@ const BackgroundMockPage = lazy(() =>
   ),
 );
 
-import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
-import { rootStackingContextZIndices } from '../../modules/ui/layout/constants/rootStackingContextZIndices.stylex';
-import { PageTitle } from '@/ui/utilities/page-title/components/PageTitle';
-import { MainButton } from 'twenty-ui/components/input';
 import * as stylex from '@stylexjs/stylex';
+import { MainButton } from 'twenty-ui/components/input';
+import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
+import { PageTitle } from '@/ui/utilities/page-title/components/PageTitle';
+import { rootStackingContextZIndices } from '../../modules/ui/layout/constants/rootStackingContextZIndices.stylex';
 
 const styles = stylex.create({
   backDrop: {

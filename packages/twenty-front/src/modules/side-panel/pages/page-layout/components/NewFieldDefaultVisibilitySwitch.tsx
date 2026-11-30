@@ -1,9 +1,9 @@
+import { useLingui } from '@lingui/react/macro';
+import { IconEye } from 'twenty-ui/icon';
 import { CommandMenuItemSwitch } from '@/command-menu/components/CommandMenuItemSwitch';
 import { useGetNewFieldDefaultVisibility } from '@/page-layout/widgets/fields/hooks/useGetNewFieldDefaultVisibility';
 import { useUpdateNewFieldDefaultVisibility } from '@/page-layout/widgets/fields/hooks/useUpdateNewFieldDefaultVisibility';
 import { SelectableListItem } from '@/ui/layout/selectable-list/components/SelectableListItem';
-import { useLingui } from '@lingui/react/macro';
-import { IconEye } from 'twenty-ui/icon';
 
 export const NewFieldDefaultVisibilitySwitch = ({
   pageLayoutId,

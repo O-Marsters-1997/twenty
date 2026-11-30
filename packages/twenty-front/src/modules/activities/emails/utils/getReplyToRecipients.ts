@@ -1,9 +1,8 @@
 import { isNonEmptyString } from '@sniptt/guards';
-
-import { formatEmailRecipient } from '@/activities/emails/recipients/utils/formatEmailRecipient';
-import { type EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
 import { MessageParticipantRole } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import { formatEmailRecipient } from '@/activities/emails/recipients/utils/formatEmailRecipient';
+import type { EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
 
 export const getReplyToRecipients = ({
   message,

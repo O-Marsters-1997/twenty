@@ -1,8 +1,8 @@
+import { useLingui } from '@lingui/react/macro';
 import { CommandMenuItem } from '@/command-menu/components/CommandMenuItem';
-import { type CommandMenuItemProps } from '@/command-menu/types/CommandMenuItemProps';
+import type { CommandMenuItemProps } from '@/command-menu/types/CommandMenuItemProps';
 import { SidePanelGroup } from '@/side-panel/components/SidePanelGroup';
 import { SelectableListItem } from '@/ui/layout/selectable-list/components/SelectableListItem';
-import { useLingui } from '@lingui/react/macro';
 
 type TabSettingsPlacementSectionProps = {
   items: CommandMenuItemProps[];

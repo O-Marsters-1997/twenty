@@ -1,15 +1,15 @@
+import { type RefObject, useCallback, useEffect, useState } from 'react';
+import { useTheme } from 'twenty-ui/theme';
 import { CHART_CORE_CONSTANTS } from '@/page-layout/widgets/graph/chart-core/constants/ChartCoreConstants';
 import { computeValueScale } from '@/page-layout/widgets/graph/chart-core/utils/computeValueScale';
 import { renderGridLayer } from '@/page-layout/widgets/graph/chart-core/utils/renderGridLayer';
 import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
-import { type BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
+import type { BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
 import { computeBaselineBar } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeBaselineBar';
 import { interpolateBars } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/interpolateBars';
 import { renderBars } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/renderBars';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
-import { type RefObject, useCallback, useEffect, useState } from 'react';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { BarChartLayout } from '~/generated-metadata/graphql';
-import { useTheme } from 'twenty-ui/theme';
 
 type BarChartBaseLayerEffectProps = {
   bars: BarPosition[];

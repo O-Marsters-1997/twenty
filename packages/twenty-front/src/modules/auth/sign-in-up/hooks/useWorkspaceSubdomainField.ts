@@ -1,4 +1,3 @@
-import { getSubdomainValidationSchema } from '@/settings/domains/utils/getSubdomainValidationSchema';
 import { useApolloClient, useLazyQuery } from '@apollo/client/react';
 import { useMemo, useState } from 'react';
 import {
@@ -6,6 +5,7 @@ import {
   isDefined,
 } from 'twenty-shared/utils';
 import { useDebouncedCallback } from 'use-debounce';
+import { getSubdomainValidationSchema } from '@/settings/domains/utils/getSubdomainValidationSchema';
 import {
   CheckWorkspaceSubdomainAvailabilityDocument,
   GetWorkspaceCreationDefaultsDocument,
@@ -23,7 +23,9 @@ const AVAILABILITY_CHECK_DEBOUNCE_MS = 400;
 
 export const useWorkspaceSubdomainField = ({
   isSubdomainEnabled = true,
-}: { isSubdomainEnabled?: boolean } = {}) => {
+}: {
+  isSubdomainEnabled?: boolean;
+} = {}) => {
   const apolloClient = useApolloClient();
   const subdomainSchema = getSubdomainValidationSchema();
 

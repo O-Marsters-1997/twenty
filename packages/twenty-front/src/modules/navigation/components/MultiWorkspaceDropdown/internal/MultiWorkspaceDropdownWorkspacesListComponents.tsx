@@ -1,11 +1,11 @@
-import { availableWorkspacesState } from '@/auth/states/availableWorkspacesState';
-import { WorkspacesForSignIn } from '@/navigation/components/MultiWorkspaceDropdown/internal/components/WorkspacesForSignIn';
-import { WorkspacesForSignUp } from '@/navigation/components/MultiWorkspaceDropdown/internal/components/WorkspacesForSignUp';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useLingui } from '@lingui/react/macro';
 import { useState } from 'react';
 import { isNonEmptyArray } from 'twenty-shared/utils';
 import { Dropdown } from 'twenty-ui/components/navigation';
+import { availableWorkspacesState } from '@/auth/states/availableWorkspacesState';
+import { WorkspacesForSignIn } from '@/navigation/components/MultiWorkspaceDropdown/internal/components/WorkspacesForSignIn';
+import { WorkspacesForSignUp } from '@/navigation/components/MultiWorkspaceDropdown/internal/components/WorkspacesForSignUp';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 export const MultiWorkspaceDropdownWorkspacesListComponents = () => {
   const { t } = useLingui();

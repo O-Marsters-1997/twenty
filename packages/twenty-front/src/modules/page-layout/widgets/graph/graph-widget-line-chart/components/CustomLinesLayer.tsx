@@ -1,14 +1,14 @@
-import { LEGEND_HIGHLIGHT_DIMMED_OPACITY } from '@/page-layout/widgets/graph/constants/LegendHighlightDimmedOpacity';
-import { graphWidgetHighlightedLegendIdComponentState } from '@/page-layout/widgets/graph/states/graphWidgetHighlightedLegendIdComponentState';
-import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useAnimatedPath } from '@nivo/core';
-import {
-  type ComputedSeries,
-  type LineCustomSvgLayerProps,
-  type LineSeries,
+import type {
+  ComputedSeries,
+  LineCustomSvgLayerProps,
+  LineSeries,
 } from '@nivo/line';
 import { animated } from '@react-spring/web';
 import { isDefined } from 'twenty-shared/utils';
+import { LEGEND_HIGHLIGHT_DIMMED_OPACITY } from '@/page-layout/widgets/graph/constants/LegendHighlightDimmedOpacity';
+import { graphWidgetHighlightedLegendIdComponentState } from '@/page-layout/widgets/graph/states/graphWidgetHighlightedLegendIdComponentState';
+import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 
 type CustomLinesLayerProps = {
   series: readonly ComputedSeries<LineSeries>[];

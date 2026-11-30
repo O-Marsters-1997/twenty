@@ -1,7 +1,7 @@
-import { readBlockStyleAttribute } from '@/advanced-text-editor/extensions/blocks/readBlockStyleAttribute';
-import { inlineStyleToCss } from '@/advanced-text-editor/utils/inlineStyleToCss';
 import { Extension } from '@tiptap/core';
 import { isDefined, TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
+import { readBlockStyleAttribute } from '@/advanced-text-editor/extensions/blocks/readBlockStyleAttribute';
+import { inlineStyleToCss } from '@/advanced-text-editor/utils/inlineStyleToCss';
 
 export const TextBlockStyle = Extension.create({
   name: 'textBlockStyle',

@@ -3,10 +3,10 @@ import {
   IconBrandMistral,
   IconBrandTypesafeAi,
   IconBrandXai,
+  type IconComponent,
   IconGoogle,
   IconProviderOpenai,
   IconRobot,
-  type IconComponent,
 } from 'twenty-ui/icon';
 
 export const PROVIDER_ICON_CONFIG: Record<string, { Icon: IconComponent }> = {

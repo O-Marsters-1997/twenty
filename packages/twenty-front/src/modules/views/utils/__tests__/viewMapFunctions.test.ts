@@ -1,11 +1,11 @@
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { type ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
-import { type ViewField } from '@/views/types/ViewField';
-import { type ViewFilter } from '@/views/types/ViewFilter';
+import { ViewFilterOperand } from 'twenty-shared/types';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
+import type { ViewField } from '@/views/types/ViewField';
+import type { ViewFilter } from '@/views/types/ViewFilter';
 import { mapViewFieldsToColumnDefinitions } from '@/views/utils/mapViewFieldsToColumnDefinitions';
 import { mapViewFiltersToFilters } from '@/views/utils/mapViewFiltersToFilters';
-import { ViewFilterOperand } from 'twenty-shared/types';
 
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 

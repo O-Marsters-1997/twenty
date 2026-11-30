@@ -1,12 +1,11 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type CSSProperties } from 'react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { CSSProperties } from 'react';
 import { expect, within } from 'storybook/test';
-
+import { ComponentDecorator } from 'twenty-ui/testing';
 import { PageLayoutTestWrapper } from '@/page-layout/hooks/__tests__/PageLayoutTestWrapper';
 import { WidgetCard } from '@/page-layout/widgets/widget-card/components/WidgetCard';
 import { WidgetCardContent } from '@/page-layout/widgets/widget-card/components/WidgetCardContent';
 import { WidgetCardHeader } from '@/page-layout/widgets/widget-card/components/WidgetCardHeader';
-import { ComponentDecorator } from 'twenty-ui/testing';
 import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
 
 const meta: Meta<typeof WidgetCard> = {
@@ -23,7 +22,6 @@ const meta: Meta<typeof WidgetCard> = {
   },
   render: (args) => (
     <div style={{ height: 160, width: 320 }}>
-      {/* oxlint-disable-next-line react/jsx-props-no-spreading */}
       <WidgetCard {...args}>Widget content</WidgetCard>
     </div>
   ),
@@ -60,7 +58,6 @@ export const Flush: Story = {
         } as CSSProperties
       }
     >
-      {/* oxlint-disable-next-line react/jsx-props-no-spreading */}
       <WidgetCard {...args}>Widget content</WidgetCard>
     </div>
   ),
@@ -101,7 +98,6 @@ export const EmptyFlush: Story = {
   render: (args) => (
     <PageLayoutTestWrapper>
       <div style={{ width: 320, '--widget-height': 'auto' } as CSSProperties}>
-        {/* oxlint-disable-next-line react/jsx-props-no-spreading */}
         <WidgetCard {...args}>
           <WidgetCardHeader
             widgetId="empty-widget-card"

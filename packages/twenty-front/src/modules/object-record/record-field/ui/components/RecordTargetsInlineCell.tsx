@@ -1,3 +1,5 @@
+import { useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { formatFieldMetadataItemAsFieldDefinition } from '@/object-metadata/utils/formatFieldMetadataItemAsFieldDefinition';
 import { FieldContextProvider } from '@/object-record/record-field/ui/components/FieldContextProvider';
@@ -10,8 +12,6 @@ import { RecordInlineCell } from '@/object-record/record-inline-cell/components/
 import { RecordInlineCellAnchoredPortal } from '@/object-record/record-inline-cell/components/RecordInlineCellAnchoredPortal';
 import { RecordInlineCellEditMode } from '@/object-record/record-inline-cell/components/RecordInlineCellEditMode';
 import { getRecordFieldInputInstanceId } from '@/object-record/utils/getRecordFieldInputId';
-import { useState } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 type RecordTargetsInlineCellProps = {
   objectNameSingular: string;

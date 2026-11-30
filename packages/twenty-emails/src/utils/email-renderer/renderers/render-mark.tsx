@@ -1,11 +1,11 @@
-import { type JSONContent } from '@tiptap/core';
-import { type ReactNode } from 'react';
+import type { JSONContent } from '@tiptap/core';
+import type { ReactNode } from 'react';
 import {
   type EmailDocumentMarkType,
   isEmailDocumentMarkType,
-  type TipTapMark,
   TIPTAP_MARK_TYPES,
   TIPTAP_MARKS_RENDER_ORDER,
+  type TipTapMark,
 } from 'twenty-shared/utils';
 import { bold } from '@/utils/email-renderer/marks/bold';
 import { italic } from '@/utils/email-renderer/marks/italic';

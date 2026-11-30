@@ -1,6 +1,6 @@
-import { type Monaco } from '@monaco-editor/react';
+import type { Monaco } from '@monaco-editor/react';
 
-import { type ThemeType } from '@ui/theme';
+import type { ThemeType } from '@ui/theme';
 
 import { BASE_CODE_EDITOR_THEME_ID } from '../constants/BaseCodeEditorThemeId';
 import { getBaseCodeEditorTheme } from './getBaseCodeEditorTheme';

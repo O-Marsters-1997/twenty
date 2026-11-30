@@ -1,4 +1,4 @@
-import { type AiEvaluationQuestionType } from '@/ai/constants/ai-evaluation-question-type.const';
+import type { AiEvaluationQuestionType } from '@/ai/constants/ai-evaluation-question-type.const';
 
 // A `choice` option or one `score` level; score levels are ordered lowest first and their position is the score.
 export type WorkflowClassifyCriterion = {

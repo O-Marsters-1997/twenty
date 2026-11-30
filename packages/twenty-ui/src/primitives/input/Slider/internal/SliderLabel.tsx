@@ -2,10 +2,10 @@ import { Slider as SliderPrimitive } from '@base-ui/react/slider';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { fontColor, fontSize } from '../../../../theme/tokens.stylex';
-import { type SliderLabelProps } from '../types/SliderLabelProps';
+import type { SliderLabelProps } from '../types/SliderLabelProps';
 
 export const SliderLabel = ({
   className,

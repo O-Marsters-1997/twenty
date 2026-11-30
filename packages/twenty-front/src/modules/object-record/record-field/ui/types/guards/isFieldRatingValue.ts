@@ -1,5 +1,5 @@
 import { RATING_VALUES } from 'twenty-shared/constants';
-import { type FieldRatingValue } from 'twenty-shared/types';
+import type { FieldRatingValue } from 'twenty-shared/types';
 
 export const isFieldRatingValue = (
   fieldValue: unknown,

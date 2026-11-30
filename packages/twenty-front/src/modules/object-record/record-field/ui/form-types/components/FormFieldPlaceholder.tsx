@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { fontColor, fontSize, fontWeight } from 'twenty-ui/theme/tokens.stylex';
 
 export const FormFieldPlaceholder = ({

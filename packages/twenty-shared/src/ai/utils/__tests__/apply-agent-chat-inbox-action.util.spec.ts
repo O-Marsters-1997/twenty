@@ -1,5 +1,5 @@
-import { type AgentChatInboxAction } from '@/ai/types/AgentChatInboxAction';
-import { type AgentChatInboxState } from '@/ai/types/AgentChatInboxState';
+import type { AgentChatInboxAction } from '@/ai/types/AgentChatInboxAction';
+import type { AgentChatInboxState } from '@/ai/types/AgentChatInboxState';
 import { applyAgentChatInboxAction } from '@/ai/utils/apply-agent-chat-inbox-action.util';
 
 const NOW = new Date('2026-10-01T10:00:00.000Z');

@@ -1,9 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { JsonTree } from '@ui/components/data-display/JsonTree/JsonTree';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { isTwoFirstDepths } from '@ui/components/data-display/JsonTree/internal/utils/isTwoFirstDepths';
+import { JsonTree } from '@ui/components/data-display/JsonTree/JsonTree';
 import { Button } from '@ui/primitives/input/Button/Button';
-import { type FormEvent } from 'react';
 import { A11Y_DEFER_COLOR_CONTRAST } from '@ui/testing';
+import type { FormEvent } from 'react';
 import {
   expect,
   fn,

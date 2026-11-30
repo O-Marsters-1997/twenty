@@ -1,9 +1,8 @@
 import { useQuery } from '@apollo/client/react';
 import { useMemo } from 'react';
-
-import { type TimelineActivityType } from '@/activities/timeline-activities/types/TimelineActivityType';
-import { type TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
 import { isTimelineActivityAction } from 'twenty-shared/timeline';
+import type { TimelineActivityType } from '@/activities/timeline-activities/types/TimelineActivityType';
+import type { TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
 import { FindManyTimelineActivityTypesDocument } from '~/generated-metadata/graphql';
 
 export const useTimelineActivityTypes = () => {

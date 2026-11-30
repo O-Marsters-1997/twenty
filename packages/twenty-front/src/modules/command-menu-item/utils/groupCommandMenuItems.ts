@@ -1,4 +1,4 @@
-import { type CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
+import type { CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
 
 export const groupCommandMenuItems = (
   items: CommandMenuItemFieldsFragment[],

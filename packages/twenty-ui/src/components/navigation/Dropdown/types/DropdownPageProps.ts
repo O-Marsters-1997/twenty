@@ -1,6 +1,6 @@
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
-import { type DropdownType } from './DropdownType';
+import type { DropdownType } from './DropdownType';
 
 export type DropdownPageProps = {
   id: string;

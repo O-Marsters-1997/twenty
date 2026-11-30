@@ -1,6 +1,6 @@
+import { z } from 'zod';
 import { isValidUuid } from '@/utils/validation/isValidUuid';
 import { isValidVariable } from '@/utils/validation/isValidVariable';
-import { z } from 'zod';
 
 export const strictArrayOfUuidOrVariableSchema = z.preprocess(
   (value) => {

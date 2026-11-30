@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { graphql, HttpResponse } from 'msw';
 import { useState } from 'react';
 import { expect, userEvent, within } from 'storybook/test';
@@ -13,8 +13,8 @@ import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
 import { WorkspaceDecorator } from '~/testing/decorators/WorkspaceDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
 import { oneSucceededWorkflowRunQueryResult } from '~/testing/mock-data/workflow-run';
-import { mockedApolloCoreClient } from '~/testing/mockedApolloCoreClient';
 import { mockedApolloClient } from '~/testing/mockedApolloClient';
+import { mockedApolloCoreClient } from '~/testing/mockedApolloCoreClient';
 
 const WORKFLOW_RUN_ID = oneSucceededWorkflowRunQueryResult.workflowRun.id;
 const STEP_ID = '212a171a-f887-4213-8892-e39c2a3ecc30';

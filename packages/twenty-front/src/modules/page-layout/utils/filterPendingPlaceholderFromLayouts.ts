@@ -1,5 +1,5 @@
+import type { ResponsiveLayouts } from 'react-grid-layout';
 import { PENDING_WIDGET_PLACEHOLDER_LAYOUT_KEY } from '@/page-layout/constants/PendingWidgetPlaceholderLayoutKey';
-import { type ResponsiveLayouts } from 'react-grid-layout';
 
 export const filterPendingPlaceholderFromLayouts = (
   layouts: ResponsiveLayouts,

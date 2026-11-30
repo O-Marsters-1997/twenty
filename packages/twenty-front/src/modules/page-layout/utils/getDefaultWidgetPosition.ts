@@ -1,4 +1,4 @@
-import { type GridBounds } from './calculateGridBoundsFromSelectedCells';
+import type { GridBounds } from './calculateGridBoundsFromSelectedCells';
 
 export const getDefaultWidgetPosition = (
   draggedArea: GridBounds | null,

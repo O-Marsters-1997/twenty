@@ -1,7 +1,7 @@
-import { MentionChip } from '@/mention/components/MentionChip';
 import { Node } from '@tiptap/core';
 import { mergeAttributes, ReactNodeViewRenderer } from '@tiptap/react';
 import { formatRecordReference } from 'twenty-shared/ai';
+import { MentionChip } from '@/mention/components/MentionChip';
 
 export const MentionTag = Node.create({
   name: 'mentionTag',

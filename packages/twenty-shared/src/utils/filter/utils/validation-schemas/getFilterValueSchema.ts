@@ -1,15 +1,15 @@
-import { type z } from 'zod';
+import type { z } from 'zod';
 
-import {
-  type FilterableAndTSVectorFieldType,
-  type ViewFilterOperand,
+import type {
+  FilterableAndTSVectorFieldType,
+  ViewFilterOperand,
 } from '@/types';
 import { isRecordFilterOperandExpectingValue } from '@/utils/filter/isRecordFilterOperandExpectingValue';
-import { isDefined } from '@/utils/validation/isDefined';
 import {
   COMPOSITE_SUB_FIELD_VALUE_SCHEMAS,
   FILTER_VALUE_SCHEMAS_MAP,
 } from '@/utils/filter/utils/validation-schemas/filterValueSchemasMap';
+import { isDefined } from '@/utils/validation/isDefined';
 
 type OperandSchemas = Partial<Record<ViewFilterOperand, z.ZodType>>;
 

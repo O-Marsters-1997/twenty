@@ -1,5 +1,5 @@
-import { type RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
-import { type RoleMaps } from '@/settings/roles/role-assignment/types/RoleMaps';
+import type { RoleMaps } from '@/settings/roles/role-assignment/types/RoleMaps';
+import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 
 export const buildRoleMaps = (roles: RoleWithPartialMembers[]): RoleMaps => {
   const maps: RoleMaps = {

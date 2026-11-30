@@ -1,10 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
 import { OTPInput } from 'input-otp';
 import { Controller, useFormContext } from 'react-hook-form';
-
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { TwoFactorAuthenticationVerificationCodeDash } from '@/settings/two-factor-authentication/components/TwoFactorAuthenticationVerificationCodeDash';
 import { TwoFactorAuthenticationVerificationCodeSlot } from '@/settings/two-factor-authentication/components/TwoFactorAuthenticationVerificationCodeSlot';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type OTPFormValues = {
   otp: string;

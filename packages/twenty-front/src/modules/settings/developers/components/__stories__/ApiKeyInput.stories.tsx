@@ -1,7 +1,6 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { ApiKeyInput } from '@/settings/developers/components/ApiKeyInput';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { ApiKeyInput } from '@/settings/developers/components/ApiKeyInput';
 import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
 
 const meta: Meta<typeof ApiKeyInput> = {

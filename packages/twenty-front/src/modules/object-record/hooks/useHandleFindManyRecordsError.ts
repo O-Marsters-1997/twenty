@@ -1,10 +1,8 @@
-import { type ErrorLike } from '@apollo/client';
-
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ErrorLike } from '@apollo/client';
 import { useCallback } from 'react';
-
 import { useToast } from 'twenty-ui/components/feedback';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { logError } from '~/utils/logError';
 
 export const useHandleFindManyRecordsError = ({

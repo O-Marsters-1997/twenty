@@ -1,5 +1,5 @@
-import { borderRadius } from 'twenty-ui/theme/tokens.stylex';
 import * as stylex from '@stylexjs/stylex';
+import { borderRadius } from 'twenty-ui/theme/tokens.stylex';
 
 type GraphWidgetLegendDotProps = {
   color: string;

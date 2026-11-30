@@ -10,8 +10,8 @@ import {
 import { NAVIGATION_DRAWER_MODE_ORDER } from '@/navigation/constants/NavigationDrawerModeOrder';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
 import {
-  type NavigationDrawerActiveTab,
   NAVIGATION_DRAWER_TABS,
+  type NavigationDrawerActiveTab,
 } from '@/ui/navigation/states/navigationDrawerTabs';
 import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
 import {

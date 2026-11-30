@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { spreadsheetImportFilterImportableFieldMetadataItems } from '@/object-record/spreadsheet-import/utils/spreadsheetImportFilterImportableFieldMetadataItems';
-import { type SpreadsheetImportField } from '@/spreadsheet-import/types';
+import type { SpreadsheetImportField } from '@/spreadsheet-import/types';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 const buildFieldMetadataItem = ({

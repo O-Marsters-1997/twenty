@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { ImageInput } from '../ImageInput';
-import { IMAGE_INPUT_PREVIEW_URL } from './imageInputPreviewUrl';
 import { ImageInputPreviewChangesExample } from './ImageInputPreviewChangesExample';
+import { IMAGE_INPUT_PREVIEW_URL } from './imageInputPreviewUrl';
 
 const getFileInput = (canvasElement: HTMLElement) => {
   const fileInput =

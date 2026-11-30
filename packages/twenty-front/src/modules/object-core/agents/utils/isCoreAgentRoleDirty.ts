@@ -1,5 +1,5 @@
-import { type RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 import { isDefined } from 'twenty-shared/utils';
+import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
 
 // Until the saved role is loaded and copied into the draft, the draft holds

@@ -1,7 +1,7 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { isSystemSearchVectorField } from '@/object-record/utils/isSystemSearchVectorField';
 import { getFilterTypeFromFieldType, isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import { isSystemSearchVectorField } from '@/object-record/utils/isSystemSearchVectorField';
 
 export const getRecordFilterTypeAndLabelFromFieldMetadata = ({
   fieldMetadataId,

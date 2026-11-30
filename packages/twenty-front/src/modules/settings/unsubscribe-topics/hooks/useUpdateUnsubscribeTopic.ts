@@ -2,10 +2,10 @@ import { useMutation } from '@apollo/client/react';
 
 import { UNSUBSCRIBE_TOPICS } from '@/activities/emails/graphql/metadata-queries/unsubscribeTopics';
 import { UPDATE_UNSUBSCRIBE_TOPIC } from '@/settings/unsubscribe-topics/graphql/mutations/updateUnsubscribeTopic';
-import {
-  type UpdateUnsubscribeTopicInput,
-  type UpdateUnsubscribeTopicMutation,
-  type UpdateUnsubscribeTopicMutationVariables,
+import type {
+  UpdateUnsubscribeTopicInput,
+  UpdateUnsubscribeTopicMutation,
+  UpdateUnsubscribeTopicMutationVariables,
 } from '~/generated-metadata/graphql';
 
 export const useUpdateUnsubscribeTopic = () => {

@@ -1,4 +1,4 @@
-import { type AiModelEffort } from '../constants/ai-model-effort.const';
+import type { AiModelEffort } from '../constants/ai-model-effort.const';
 import { isAiModelEffort } from './is-ai-model-effort.util';
 
 const EFFORT_SEPARATOR = '@';

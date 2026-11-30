@@ -1,5 +1,5 @@
 import { LINE_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-line-chart/constants/LineChartConstants';
-import { type GraphColorScheme } from '@/page-layout/widgets/graph/types/GraphColorScheme';
+import type { GraphColorScheme } from '@/page-layout/widgets/graph/types/GraphColorScheme';
 
 export const createAreaFillDef = (
   colorScheme: GraphColorScheme,

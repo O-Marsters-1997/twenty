@@ -1,4 +1,4 @@
-import { type CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
+import type { CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
 import { buildLeafTree } from './buildLeafTree';
 import { GENERATED_TYPESCRIPT_HEADER } from './generatedTypeScriptHeader';
 import { renderStaticTokenValue } from './renderStaticTokenValue';

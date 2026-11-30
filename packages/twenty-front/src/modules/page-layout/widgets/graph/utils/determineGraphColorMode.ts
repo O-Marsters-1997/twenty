@@ -1,6 +1,6 @@
-import { type FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
-import { type GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItemOption } from '@/object-metadata/types/FieldMetadataItem';
+import type { GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
 
 type DetermineGraphColorModeParams = {
   configurationColor: string | null | undefined;

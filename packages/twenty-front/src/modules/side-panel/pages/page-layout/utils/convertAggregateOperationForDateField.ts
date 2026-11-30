@@ -1,7 +1,7 @@
-import { type ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
 import { isDefined, isFieldMetadataDateKind } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
+import type { ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
 
 export const convertAggregateOperationForDateField = (
   configuration: ChartConfiguration,

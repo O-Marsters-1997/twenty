@@ -2,7 +2,7 @@ import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import {
   font,
@@ -11,7 +11,7 @@ import {
   spacing,
 } from '../../../theme/tokens.stylex';
 import { BreadcrumbItemContent } from './internal/BreadcrumbItemContent';
-import { type BreadcrumbProps } from './types/BreadcrumbProps';
+import type { BreadcrumbProps } from './types/BreadcrumbProps';
 
 export const Breadcrumb = ({
   links,

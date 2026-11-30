@@ -1,6 +1,5 @@
-import { CaptchaDriverType } from '~/generated-metadata/graphql';
-
 import { getCaptchaUrlByProvider } from '@/captcha/utils/getCaptchaUrlByProvider';
+import { CaptchaDriverType } from '~/generated-metadata/graphql';
 
 describe('getCaptchaUrlByProvider', () => {
   it('handles GoogleRecaptcha', async () => {

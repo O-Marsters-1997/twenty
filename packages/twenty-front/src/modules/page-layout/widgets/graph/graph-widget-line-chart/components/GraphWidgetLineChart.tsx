@@ -1,8 +1,20 @@
+import {
+  type LineCustomSvgLayerProps,
+  type LineSeries,
+  type Point,
+  ResponsiveLine,
+  type SliceTooltipProps,
+} from '@nivo/line';
+import * as stylex from '@stylexjs/stylex';
+import { useCallback, useRef, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { useTheme } from 'twenty-ui/theme';
+import { useDebouncedCallback } from 'use-debounce';
 import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
-import { CHART_MOTION_CONFIG } from '@/page-layout/widgets/graph/constants/ChartMotionConfig';
 import { GraphWidgetChartContainer } from '@/page-layout/widgets/graph/components/GraphWidgetChartContainer';
 import { GraphWidgetLegend } from '@/page-layout/widgets/graph/components/GraphWidgetLegend';
 import { NoDataLayer } from '@/page-layout/widgets/graph/components/NoDataLayer';
+import { CHART_MOTION_CONFIG } from '@/page-layout/widgets/graph/constants/ChartMotionConfig';
 import {
   CustomCrosshairLayer,
   type SliceHoverData,
@@ -15,10 +27,10 @@ import { useLineChartData } from '@/page-layout/widgets/graph/graph-widget-line-
 import { useLineChartTheme } from '@/page-layout/widgets/graph/graph-widget-line-chart/hooks/useLineChartTheme';
 import { graphWidgetLineCrosshairXComponentState } from '@/page-layout/widgets/graph/graph-widget-line-chart/states/graphWidgetLineCrosshairXComponentState';
 import { graphWidgetLineTooltipComponentState } from '@/page-layout/widgets/graph/graph-widget-line-chart/states/graphWidgetLineTooltipComponentState';
-import { type LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
+import type { LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
 import { calculateValueRangeFromLineChartSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/calculateValueRangeFromLineChartSeries';
 import { getLineChartLayout } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/getLineChartLayout';
-import { type GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
+import type { GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
 import { computeEffectiveValueRange } from '@/page-layout/widgets/graph/utils/computeEffectiveValueRange';
 import { createGraphColorRegistry } from '@/page-layout/widgets/graph/utils/createGraphColorRegistry';
 import {
@@ -27,18 +39,6 @@ import {
 } from '@/page-layout/widgets/graph/utils/graphFormatters';
 import { NodeDimensionEffect } from '@/ui/utilities/dimensions/components/NodeDimensionEffect';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import {
-  ResponsiveLine,
-  type LineCustomSvgLayerProps,
-  type LineSeries,
-  type Point,
-  type SliceTooltipProps,
-} from '@nivo/line';
-import { useCallback, useRef, useState } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { useTheme } from 'twenty-ui/theme';
-import { useDebouncedCallback } from 'use-debounce';
-import * as stylex from '@stylexjs/stylex';
 
 type CrosshairLayerProps = LineCustomSvgLayerProps<LineSeries>;
 type PointLabelsLayerProps = LineCustomSvgLayerProps<LineSeries>;

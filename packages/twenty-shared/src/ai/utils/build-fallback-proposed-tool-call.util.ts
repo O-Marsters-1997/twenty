@@ -1,5 +1,5 @@
-import { type ProposeToolCallToolInput } from '@/ai/types/ProposeToolCallToolInput';
-import { type ProposedToolCall } from '@/ai/types/ProposedToolCall';
+import type { ProposedToolCall } from '@/ai/types/ProposedToolCall';
+import type { ProposeToolCallToolInput } from '@/ai/types/ProposeToolCallToolInput';
 
 // a call whose resolved proposal is missing is shown and answered as a generic one
 export const buildFallbackProposedToolCall = ({

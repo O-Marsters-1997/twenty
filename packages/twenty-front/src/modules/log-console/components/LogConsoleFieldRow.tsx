@@ -1,8 +1,8 @@
-import { type ReactNode } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { useTheme } from 'twenty-ui/theme';
 import {
   fontColor,
   fontSize,

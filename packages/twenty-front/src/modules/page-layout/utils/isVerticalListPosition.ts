@@ -1,7 +1,7 @@
 import {
+  PageLayoutTabLayoutMode,
   type PageLayoutWidgetPosition,
   type PageLayoutWidgetVerticalListPosition,
-  PageLayoutTabLayoutMode,
 } from '~/generated-metadata/graphql';
 
 export const isVerticalListPosition = (

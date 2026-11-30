@@ -1,7 +1,7 @@
-import { type CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
-import { type SettingsAgentToolItem } from '~/pages/settings/ai/types/SettingsAgentToolItem';
 import { TWENTY_STANDARD_APPLICATION_UNIVERSAL_IDENTIFIER } from 'twenty-shared/application';
 import { isDefined } from 'twenty-shared/utils';
+import type { CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
+import type { SettingsAgentToolItem } from '~/pages/settings/ai/types/SettingsAgentToolItem';
 
 export const getToolApplicationId = (
   tool: SettingsAgentToolItem,

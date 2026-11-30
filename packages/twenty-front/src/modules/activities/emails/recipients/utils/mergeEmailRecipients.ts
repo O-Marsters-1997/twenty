@@ -1,6 +1,6 @@
 import { isNonEmptyString } from '@sniptt/guards';
 
-import { type EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
+import type { EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
 import { getEmailRecipientKey } from '@/activities/emails/recipients/utils/getEmailRecipientKey';
 import { toSpliced } from '~/utils/array/toSpliced';
 

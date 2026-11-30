@@ -1,5 +1,5 @@
-import { isStandaloneVariableString } from 'twenty-shared/workflow';
 import type { JSONContent } from '@tiptap/react';
+import { isStandaloneVariableString } from 'twenty-shared/workflow';
 
 export const getMultiItemFieldEditorContent = (
   rawContent: string,

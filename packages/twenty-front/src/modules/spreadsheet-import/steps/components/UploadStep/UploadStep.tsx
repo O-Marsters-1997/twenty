@@ -1,13 +1,13 @@
-import { Dialog } from 'twenty-ui/primitives/surfaces';
 import { t } from '@lingui/core/macro';
-import { useCallback, useState } from 'react';
-import { type WorkBook } from 'xlsx-ugnis';
 import * as stylex from '@stylexjs/stylex';
+import { useCallback, useState } from 'react';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { WorkBook } from 'xlsx-ugnis';
 
 import { useComputeColumnSuggestionsAndAutoMatch } from '@/spreadsheet-import/hooks/useComputeColumnSuggestionsAndAutoMatch';
 import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
-import { type SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
+import type { SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
 import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
 import { exceedsMaxRecords } from '@/spreadsheet-import/utils/exceedsMaxRecords';
 import { mapWorkbook } from '@/spreadsheet-import/utils/mapWorkbook';

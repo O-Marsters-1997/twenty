@@ -1,9 +1,9 @@
-import { type RecordGqlFields } from 'twenty-shared/types';
+import type { RecordGqlFields } from 'twenty-shared/types';
 import {
-  generateDepthRecordGqlFieldsFromObject,
   type GenerateDepthRecordGqlFields,
+  generateDepthRecordGqlFieldsFromObject,
 } from '@/object-record/graphql/record-gql-fields/utils/generateDepthRecordGqlFieldsFromObject';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 type ComputeDepthRecordGqlFieldsFromRecordArgs =
   GenerateDepthRecordGqlFields & {

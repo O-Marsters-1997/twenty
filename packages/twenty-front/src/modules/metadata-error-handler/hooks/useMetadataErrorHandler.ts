@@ -1,14 +1,13 @@
-import { type CombinedGraphQLErrors } from '@apollo/client/errors';
+import type { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { t } from '@lingui/core/macro';
-
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
-import { classifyMetadataError } from '@/metadata-error-handler/utils/classifyMetadataError';
 import {
   type AllMetadataName,
   WorkspaceMigrationV2ExceptionCode,
 } from 'twenty-shared/metadata';
 import { CrudOperationType } from 'twenty-shared/types';
 import { useToast } from 'twenty-ui/components/feedback';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
+import { classifyMetadataError } from '@/metadata-error-handler/utils/classifyMetadataError';
 
 export const useMetadataErrorHandler = () => {
   const { enqueueToast } = useToast();

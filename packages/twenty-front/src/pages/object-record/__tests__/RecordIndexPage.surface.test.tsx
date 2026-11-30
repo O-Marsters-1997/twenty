@@ -1,6 +1,6 @@
+import { render, screen } from '@testing-library/react';
 import { WorkspaceSurfaceContext } from '@/ui/layout/contexts/WorkspaceSurfaceContext';
 import { RecordIndexPage } from '~/pages/object-record/RecordIndexPage';
-import { render, screen } from '@testing-library/react';
 
 let mockObjectNamePlural = 'people';
 let mockCurrentObjectMetadataItemId = 'person-object-metadata-id';

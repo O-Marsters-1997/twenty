@@ -1,6 +1,6 @@
+import type { JSONContent } from '@tiptap/core';
+import type { ReactNode } from 'react';
 import { Button, Column, Row } from 'react-email';
-import { type JSONContent } from '@tiptap/core';
-import { type ReactNode } from 'react';
 import { blockStyle } from 'src/utils/email-renderer/utils/block-style';
 import { safeUrl } from 'src/utils/email-renderer/utils/safe-url';
 

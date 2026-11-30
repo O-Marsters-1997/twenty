@@ -3,7 +3,7 @@ import * as stylex from '@stylexjs/stylex';
 import { Input } from '@ui/primitives/input/Input/Input';
 
 import { dropdownStyles } from '../Dropdown.stylex';
-import { type DropdownSearchProps } from '../types/DropdownSearchProps';
+import type { DropdownSearchProps } from '../types/DropdownSearchProps';
 import { useDropdownContext } from './useDropdownContext';
 
 export const DropdownSearch = ({

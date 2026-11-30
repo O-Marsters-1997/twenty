@@ -1,9 +1,12 @@
+import { useLingui } from '@lingui/react/macro';
 import { useCallback, useState } from 'react';
-import { type SubmitHandler, type UseFormReturn } from 'react-hook-form';
+import type { SubmitHandler, UseFormReturn } from 'react-hook-form';
 import { useLocation, useParams, useSearchParams } from 'react-router-dom';
-
+import { AppPath } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { useToast } from 'twenty-ui/components/feedback';
 import { useAuth } from '@/auth/hooks/useAuth';
-import { type Form } from '@/auth/sign-in-up/hooks/useSignInUpForm';
+import type { Form } from '@/auth/sign-in-up/hooks/useSignInUpForm';
 import { lastAuthenticatedMethodState } from '@/auth/states/lastAuthenticatedMethodState';
 import { signInUpModeState } from '@/auth/states/signInUpModeState';
 import {
@@ -21,11 +24,6 @@ import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsF
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-
-import { useLingui } from '@lingui/react/macro';
-import { AppPath } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import { useToast } from 'twenty-ui/components/feedback';
 import { buildAppPathWithQueryParams } from '~/utils/buildAppPathWithQueryParams';
 import { isMatchingLocation } from '~/utils/isMatchingLocation';
 

@@ -1,6 +1,6 @@
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
-import { type FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isDefined } from 'twenty-shared/utils';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const buildOptimisticActorFieldValueFromCurrentWorkspaceMember = (
   currentWorkspaceMember: CurrentWorkspaceMember | null,

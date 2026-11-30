@@ -1,8 +1,8 @@
-import {
-  type WorkspaceRouteObject,
-  type WorkspaceSurfaceType,
-} from '@/app/routing/types/WorkspaceRouteObject';
 import { type Location, matchRoutes } from 'react-router-dom';
+import type {
+  WorkspaceRouteObject,
+  WorkspaceSurfaceType,
+} from '@/app/routing/types/WorkspaceRouteObject';
 
 export const isWorkspaceLocationAvailableOnSurface = (
   routeObjects: WorkspaceRouteObject[],

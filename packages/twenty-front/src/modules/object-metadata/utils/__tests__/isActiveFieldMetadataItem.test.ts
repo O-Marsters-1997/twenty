@@ -1,5 +1,5 @@
-import { isActiveFieldMetadataItem } from '@/object-metadata/utils/isActiveFieldMetadataItem';
 import { FieldMetadataType } from 'twenty-shared/types';
+import { isActiveFieldMetadataItem } from '@/object-metadata/utils/isActiveFieldMetadataItem';
 
 describe('isActiveFieldMetadataItem', () => {
   it('should return false for inactive fields', () => {

@@ -1,20 +1,18 @@
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import camelCase from 'lodash.camelcase';
 import { type Column, useRowSelection } from 'react-data-grid';
-
-import {
-  type ImportedStructuredRow,
-  type SpreadsheetImportFields,
+import { isDefined } from 'twenty-shared/utils';
+import { Checkbox, Switch } from 'twenty-ui/primitives/input';
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { ImportedStructuredRowMetadata } from '@/spreadsheet-import/steps/components/ValidationStep/types';
+import type {
+  ImportedStructuredRow,
+  SpreadsheetImportFields,
 } from '@/spreadsheet-import/types';
 import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-
-import camelCase from 'lodash.camelcase';
-import { isDefined } from 'twenty-shared/utils';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { Checkbox, Switch } from 'twenty-ui/primitives/input';
-import { type ImportedStructuredRowMetadata } from '@/spreadsheet-import/steps/components/ValidationStep/types';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const SELECT_COLUMN_KEY = 'select-row';
 
@@ -35,7 +33,6 @@ export const generateColumns = (
     sortable: false,
     frozen: true,
     renderCell: (props: any) => {
-      // oxlint-disable-next-line  react-hooks/rules-of-hooks
       const { isRowSelected, onRowSelectionChange } = useRowSelection();
 
       return (

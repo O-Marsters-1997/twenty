@@ -1,8 +1,8 @@
+import type { FilterableFieldType } from 'twenty-shared/types';
 import { RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
 import { getRecordFilterOperands } from '@/object-record/record-filter/utils/getRecordFilterOperands';
-import { type CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
-import { type FieldType } from '@/settings/data-model/types/FieldType';
-import { type FilterableFieldType } from 'twenty-shared/types';
+import type { CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
+import type { FieldType } from '@/settings/data-model/types/FieldType';
 
 describe('getOperandsForFilterType', () => {
   const emptyOperands = [

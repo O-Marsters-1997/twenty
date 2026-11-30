@@ -1,4 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import {
   backgroundTransparent,
   borderColor,
@@ -6,7 +7,6 @@ import {
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { type ReactNode } from 'react';
 
 type SubMatchingSelectControlContainerProps = {
   cursor: 'pointer' | 'default';

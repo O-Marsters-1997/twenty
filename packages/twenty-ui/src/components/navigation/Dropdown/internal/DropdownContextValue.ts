@@ -1,6 +1,6 @@
-import { type DropdownType } from '../types/DropdownType';
-import { type DropdownFocusTarget } from './DropdownFocusTarget';
-import { type DropdownPageFocusRequest } from './DropdownPageFocusRequest';
+import type { DropdownType } from '../types/DropdownType';
+import type { DropdownFocusTarget } from './DropdownFocusTarget';
+import type { DropdownPageFocusRequest } from './DropdownPageFocusRequest';
 
 export type DropdownContextValue = {
   type: DropdownType;

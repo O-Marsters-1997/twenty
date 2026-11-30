@@ -1,4 +1,4 @@
-import { type DeveloperModeTypingSequence } from '@/navigation/types/DeveloperModeTypingSequence';
+import type { DeveloperModeTypingSequence } from '@/navigation/types/DeveloperModeTypingSequence';
 import { getDeveloperModeDisplayedFrame } from '@/navigation/utils/getDeveloperModeDisplayedFrame';
 
 const frame = {

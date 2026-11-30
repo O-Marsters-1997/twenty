@@ -1,4 +1,4 @@
-import { type Location, type NonIndexRouteObject } from 'react-router-dom';
+import type { Location, NonIndexRouteObject } from 'react-router-dom';
 
 export type WorkspaceSurfaceType = 'main' | 'side-panel';
 

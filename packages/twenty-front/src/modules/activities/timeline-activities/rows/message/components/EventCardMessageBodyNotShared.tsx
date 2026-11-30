@@ -1,6 +1,6 @@
 import { Trans } from '@lingui/react/macro';
-import { IconLock } from 'twenty-ui/icon';
 import * as stylex from '@stylexjs/stylex';
+import { IconLock } from 'twenty-ui/icon';
 import {
   backgroundTransparent,
   borderColor,

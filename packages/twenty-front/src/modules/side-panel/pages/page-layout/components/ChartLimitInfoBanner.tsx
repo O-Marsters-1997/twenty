@@ -1,7 +1,7 @@
+import { t } from '@lingui/core/macro';
 import { SidePanelInformationBanner } from '@/side-panel/components/SidePanelInformationBanner/SidePanelInformationBanner';
 import { getChartLimitMessage } from '@/side-panel/pages/page-layout/utils/getChartLimitMessage';
-import { t } from '@lingui/core/macro';
-import { type WidgetConfigurationType } from '~/generated-metadata/graphql';
+import type { WidgetConfigurationType } from '~/generated-metadata/graphql';
 
 type ChartLimitInfoBannerProps = {
   widgetConfigurationType: WidgetConfigurationType;

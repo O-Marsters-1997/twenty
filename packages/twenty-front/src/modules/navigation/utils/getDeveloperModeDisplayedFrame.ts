@@ -1,7 +1,7 @@
-import { type DeveloperModeTypingFrame } from '@/navigation/types/DeveloperModeTypingFrame';
-import { type DeveloperModeTypingSequence } from '@/navigation/types/DeveloperModeTypingSequence';
-import { getDeveloperModeCodeFontFrame } from '@/navigation/utils/getDeveloperModeCodeFontFrame';
 import { isDefined } from 'twenty-shared/utils';
+import type { DeveloperModeTypingFrame } from '@/navigation/types/DeveloperModeTypingFrame';
+import type { DeveloperModeTypingSequence } from '@/navigation/types/DeveloperModeTypingSequence';
+import { getDeveloperModeCodeFontFrame } from '@/navigation/utils/getDeveloperModeCodeFontFrame';
 
 export const getDeveloperModeDisplayedFrame = ({
   isEnabled,

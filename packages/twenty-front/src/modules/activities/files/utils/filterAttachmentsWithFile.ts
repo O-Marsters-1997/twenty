@@ -1,6 +1,6 @@
-import { type Attachment } from '@/activities/files/types/Attachment';
-import { type FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
+import type { Attachment } from '@/activities/files/types/Attachment';
+import type { FieldFilesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export type FieldFilesValueWithUrl = FieldFilesValue & {
   url: string;

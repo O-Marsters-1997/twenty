@@ -1,5 +1,5 @@
-import { type WorkflowDiagram } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 import { isDefined } from 'twenty-shared/utils';
+import type { WorkflowDiagram } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 
 const PARALLEL_EDGE_SPACING = 100;
 

@@ -1,9 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { LightIconButton } from '@ui/components/input/LightIconButton/LightIconButton';
 import { IconCalendar } from '@ui/icon';
 import { ComponentDecorator } from '@ui/testing';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { Dropdown } from '../Dropdown';
 import { DROPDOWN_STORY_A11Y_PARAMETERS } from './dropdownStoryA11yParameters';

@@ -1,16 +1,15 @@
 import { t } from '@lingui/core/macro';
-import { type Editor } from '@tiptap/core';
+import * as stylex from '@stylexjs/stylex';
+import type { Editor } from '@tiptap/core';
 import { useCallback } from 'react';
-
-import { useCampaignBodyState } from '@/activities/emails/hooks/useCampaignBodyState';
 import { EmailEditorCanvas } from '@/activities/emails/editor/components/EmailEditorCanvas';
 import { CAMPAIGN_BODY_EDITOR_PROFILE } from '@/activities/emails/editor/constants/CampaignBodyEditorProfile';
+import { useCampaignBodyState } from '@/activities/emails/hooks/useCampaignBodyState';
 import { useUploadEmailImage } from '@/activities/emails/hooks/useUploadEmailImage';
 import { activeEmailEditorState } from '@/activities/emails/states/activeEmailEditorState';
-import { type MessageCampaign } from '@/activities/emails/types/MessageCampaign';
+import type { MessageCampaign } from '@/activities/emails/types/MessageCampaign';
 import { FormAdvancedTextFieldInput } from '@/advanced-text-editor/components/FormAdvancedTextFieldInput';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   container: {

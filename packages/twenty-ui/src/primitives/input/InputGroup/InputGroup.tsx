@@ -2,7 +2,7 @@ import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import {
   backgroundTransparent,
@@ -14,7 +14,7 @@ import {
 } from '../../../theme/tokens.stylex';
 import { InputGroupContext } from './internal/InputGroupContext';
 import { isRenderableAdornment } from './internal/isRenderableAdornment';
-import { type InputGroupProps } from './types/InputGroupProps';
+import type { InputGroupProps } from './types/InputGroupProps';
 
 export const InputGroup = ({
   size = 'md',

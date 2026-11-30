@@ -1,4 +1,4 @@
-import { type WorkflowRunStepInfo } from 'twenty-shared/workflow';
+import type { WorkflowRunStepInfo } from 'twenty-shared/workflow';
 
 export const getWorkflowRunStepInfoToDisplayAsOutput = ({
   stepInfo,

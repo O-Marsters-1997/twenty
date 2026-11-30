@@ -1,8 +1,8 @@
-import { type DateFormat } from '@/localization/constants/DateFormat';
-import { formatPlainDateISOString } from '@/localization/utils/formatPlainDateISOString';
-import { type Locale } from 'date-fns';
+import type { Locale } from 'date-fns';
 import { formatInTimeZone } from 'date-fns-tz';
 import { isDateWithoutTime } from 'twenty-shared/utils';
+import type { DateFormat } from '@/localization/constants/DateFormat';
+import { formatPlainDateISOString } from '@/localization/utils/formatPlainDateISOString';
 
 export const formatDateISOStringToDate = ({
   date,

@@ -1,15 +1,14 @@
-import { useCallback } from 'react';
-
-import { useGlobalHotkeysCallback } from '@/ui/utilities/hotkey/hooks/useGlobalHotkeysCallback';
-import { pendingHotkeyState } from '@/ui/utilities/hotkey/states/internal/pendingHotkeysState';
 import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { useHotkeys } from 'react-hotkeys-hook';
-import {
-  type HotkeyCallback,
-  type Keys,
-  type Options,
+import type {
+  HotkeyCallback,
+  Keys,
+  Options,
 } from 'react-hotkeys-hook/dist/types';
 import { isDefined } from 'twenty-shared/utils';
+import { useGlobalHotkeysCallback } from '@/ui/utilities/hotkey/hooks/useGlobalHotkeysCallback';
+import { pendingHotkeyState } from '@/ui/utilities/hotkey/states/internal/pendingHotkeysState';
 
 type UseHotkeysOptionsWithoutBuggyOptions = Omit<Options, 'enabled'>;
 

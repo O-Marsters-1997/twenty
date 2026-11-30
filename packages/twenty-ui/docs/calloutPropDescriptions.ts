@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type Callout } from '../src/components/feedback/Callout/Callout';
+import type { Callout } from '../src/components/feedback/Callout/Callout';
 
 export const CALLOUT_PROP_DESCRIPTIONS = {
   status:
