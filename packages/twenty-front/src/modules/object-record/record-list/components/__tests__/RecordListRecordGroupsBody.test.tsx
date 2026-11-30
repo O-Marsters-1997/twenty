@@ -1,6 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 
+import { useCurrentRecordGroupId } from '@/object-record/record-group/hooks/useCurrentRecordGroupId';
 import { recordGroupDefinitionFamilyState } from '@/object-record/record-group/states/recordGroupDefinitionFamilyState';
 import { recordGroupIdsComponentState } from '@/object-record/record-group/states/recordGroupIdsComponentState';
 import { RecordGroupDefinitionType } from '@/object-record/record-group/types/RecordGroupDefinition';
@@ -24,18 +25,12 @@ const secondRecord: ObjectRecord = {
 let mockRecordsByGroupId: Record<string, ObjectRecord[]> = {};
 
 vi.mock('@/object-record/record-index/hooks/useRecordIndexTableQuery', () => ({
-  useRecordIndexTableQuery: async () => {
-    const { useCurrentRecordGroupId } = await vi.importActual<
-      typeof import('@/object-record/record-group/hooks/useCurrentRecordGroupId')
-    >('@/object-record/record-group/hooks/useCurrentRecordGroupId');
-
-    return {
-      records: mockRecordsByGroupId[useCurrentRecordGroupId()] ?? [],
-      loading: false,
-      hasNextPage: false,
-      fetchMoreRecords: vi.fn(),
-    };
-  },
+  useRecordIndexTableQuery: () => ({
+    records: mockRecordsByGroupId[useCurrentRecordGroupId()] ?? [],
+    loading: false,
+    hasNextPage: false,
+    fetchMoreRecords: vi.fn(),
+  }),
 }));
 
 vi.mock('@/object-record/record-index/contexts/RecordIndexContext', () => ({
@@ -47,13 +42,9 @@ vi.mock('@/object-record/record-index/contexts/RecordIndexContext', () => ({
 vi.mock(
   '@/object-record/record-list/components/RecordListRecordGroupSection',
   () => ({
-    RecordListRecordGroupSection: async () => {
-      const { useCurrentRecordGroupId } = await vi.importActual<
-        typeof import('@/object-record/record-group/hooks/useCurrentRecordGroupId')
-      >('@/object-record/record-group/hooks/useCurrentRecordGroupId');
-
-      return <div>{`Group ${useCurrentRecordGroupId()}`}</div>;
-    },
+    RecordListRecordGroupSection: () => (
+      <div>{`Group ${useCurrentRecordGroupId()}`}</div>
+    ),
   }),
 );
 

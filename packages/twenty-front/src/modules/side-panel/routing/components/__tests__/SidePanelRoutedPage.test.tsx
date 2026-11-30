@@ -1,3 +1,4 @@
+import type * as ActualModule0 from 'react-error-boundary';
 import { render, screen } from '@testing-library/react';
 import { type FallbackProps } from 'react-error-boundary';
 import { SidePanelRoutedPage } from '@/side-panel/routing/components/SidePanelRoutedPage';
@@ -49,7 +50,7 @@ vi.mock('@/ui/layout/page/components/WorkspaceRouteUnavailable', () => ({
 
 vi.mock('@/error-handler/components/AppErrorBoundary', async () => {
   const { ErrorBoundary: MockErrorBoundary } = await vi.importActual<
-    typeof import('react-error-boundary')
+    typeof ActualModule0
   >('react-error-boundary');
 
   return {

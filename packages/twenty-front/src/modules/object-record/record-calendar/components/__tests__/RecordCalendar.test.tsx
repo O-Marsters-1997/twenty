@@ -1,3 +1,4 @@
+import type * as ActualModule0 from 'date-fns/locale';
 import type { Mock } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { Temporal } from 'temporal-polyfill';
@@ -76,7 +77,7 @@ vi.mock(
 );
 vi.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', async () => {
   const { enUS } =
-    await vi.importActual<typeof import('date-fns/locale')>('date-fns/locale');
+    await vi.importActual<typeof ActualModule0>('date-fns/locale');
   return {
     useAtomStateValue: () => ({ calendarStartDay: 1, localeCatalog: enUS }),
   };

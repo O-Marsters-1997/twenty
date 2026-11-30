@@ -169,7 +169,6 @@
       "devDependencies": {
         "@argos-ci/storybook": "6.2.3",
         "@babel/core": "^7.14.5",
-        "@babel/plugin-syntax-typescript": "^7.24.6",
         "@babel/preset-typescript": "^7.24.6",
         "@eloqnt/cli": "^0.6.29",
         "@graphql-codegen/cli": "^6.3.1",
@@ -184,10 +183,8 @@
         "@storybook/addon-docs": "^10.4.6",
         "@storybook/addon-links": "^10.4.6",
         "@storybook/react-vite": "^10.4.6",
-        "@stylexjs/babel-plugin": "^0.19.2",
         "@stylexjs/eslint-plugin": "^0.19.2",
         "@stylexjs/unplugin": "^0.19.2",
-        "@swc/core": "^1.15.11",
         "@testing-library/dom": "^10.4.0",
         "@testing-library/jest-dom": "^6.6.3",
         "@testing-library/react": "^16.3.0",

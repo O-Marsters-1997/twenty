@@ -1,3 +1,4 @@
+import { recordIndexCalendarLayoutComponentState } from '@/object-record/record-index/states/recordIndexCalendarLayoutComponentState';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { I18nProvider } from '@lingui/react';
@@ -69,11 +70,7 @@ vi.mock('@/ui/layout/selectable-list/components/SelectableListItem', () => ({
   SelectableListItem: ({ children }: { children: React.ReactNode }) => children,
 }));
 vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
-  useAtomComponentStateValue: async (state: unknown) => {
-    const { recordIndexCalendarLayoutComponentState } = await vi.importActual(
-      '@/object-record/record-index/states/recordIndexCalendarLayoutComponentState',
-    );
-
+  useAtomComponentStateValue: (state: unknown) => {
     return state === recordIndexCalendarLayoutComponentState
       ? mockUseCalendarLayoutValue()
       : null;

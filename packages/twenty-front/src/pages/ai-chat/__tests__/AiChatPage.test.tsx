@@ -1,3 +1,6 @@
+import type * as ActualModule0 from 'react';
+import type * as ActualModule1 from '@/ai/contexts/AiChatSurfaceContext';
+import type * as ActualModule2 from 'twenty-ui/utilities';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render } from '@testing-library/react';
@@ -21,10 +24,10 @@ i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
 vi.mock('@/ai/components/AiChatTab', async () => {
-  const { useContext } = await vi.importActual<typeof import('react')>('react');
-  const { AiChatSurfaceContext } = await vi.importActual<
-    typeof import('@/ai/contexts/AiChatSurfaceContext')
-  >('@/ai/contexts/AiChatSurfaceContext');
+  const { useContext } = await vi.importActual<typeof ActualModule0>('react');
+  const { AiChatSurfaceContext } = await vi.importActual<typeof ActualModule1>(
+    '@/ai/contexts/AiChatSurfaceContext',
+  );
   return {
     AiChatTab: () => (
       <div data-testid="ai-chat-tab">{useContext(AiChatSurfaceContext)}</div>
@@ -47,9 +50,7 @@ vi.mock('@/ai/components/AiChatPageCloseSidePanelChatEffect', () => ({
 let mockIsMobile = false;
 
 vi.mock('twenty-ui/utilities', async () => ({
-  ...(await vi.importActual<typeof import('twenty-ui/utilities')>(
-    'twenty-ui/utilities',
-  )),
+  ...(await vi.importActual<typeof ActualModule2>('twenty-ui/utilities')),
   useIsMobile: () => mockIsMobile,
 }));
 

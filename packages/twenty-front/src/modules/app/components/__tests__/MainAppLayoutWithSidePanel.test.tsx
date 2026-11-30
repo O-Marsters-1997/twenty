@@ -1,3 +1,4 @@
+import type * as ActualModule0 from 'react-router-dom';
 vi.mock(
   '@/onboarding/effect-components/WorkspaceSetupChatSidePanelEffect',
   () => ({
@@ -23,9 +24,7 @@ const mockSeenParams: Record<string, string | undefined>[] = [];
 
 vi.mock('@/context-store/components/RouteContextStoreProvider', async () => {
   const { useParams } =
-    await vi.importActual<typeof import('react-router-dom')>(
-      'react-router-dom',
-    );
+    await vi.importActual<typeof ActualModule0>('react-router-dom');
 
   return {
     RouteContextStoreProvider: () => {

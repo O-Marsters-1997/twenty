@@ -1,3 +1,4 @@
+import type * as ActualModule0 from 'react';
 import { render, screen } from '@testing-library/react';
 import { useContext } from 'react';
 import {
@@ -48,7 +49,7 @@ vi.mock('@/command-menu-item/edit/states/commandMenuItemsDraftState', () => ({
 vi.mock('@/page-layout/states/currentPageLayoutIdState', async () => ({
   currentPageLayoutIdState: {},
   PageLayoutIdContext: (
-    await vi.importActual<typeof import('react')>('react')
+    await vi.importActual<typeof ActualModule0>('react')
   ).createContext(undefined),
 }));
 

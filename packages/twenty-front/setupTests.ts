@@ -32,6 +32,17 @@ if (globalWithWebStreams.WritableStream === undefined) {
   globalWithWebStreams.WritableStream = NodeWritableStream;
 }
 
+const testingLibraryFakeTimerAdapter = {
+  advanceTimersByTime: (milliseconds: number) =>
+    vi.advanceTimersByTime(milliseconds),
+};
+
+globalWithWebStreams.jest = testingLibraryFakeTimerAdapter;
+
+if (typeof window !== 'undefined' && !('AnimationEvent' in window)) {
+  Object.defineProperty(window, 'AnimationEvent', { value: Event });
+}
+
 if (typeof window !== 'undefined') {
   Object.defineProperty(window, 'scrollTo', {
     value: () => {},

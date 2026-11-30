@@ -1,3 +1,5 @@
+import type * as ActualModule0 from 'twenty-shared/types';
+import type * as ActualModule1 from '@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
@@ -31,11 +33,11 @@ import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectM
 
 // The full page configs pull in the BlockNote editor, which the unit environment cannot parse
 vi.mock('@/side-panel/constants/SidePanelPagesConfig', async () => {
-  const { SidePanelPages: Pages } = await vi.importActual<
-    typeof import('twenty-shared/types')
-  >('twenty-shared/types');
+  const { SidePanelPages: Pages } = await vi.importActual<typeof ActualModule0>(
+    'twenty-shared/types',
+  );
   const { SidePanelDashboardRecordTableSettings } = await vi.importActual<
-    typeof import('@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings')
+    typeof ActualModule1
   >(
     '@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings',
   );

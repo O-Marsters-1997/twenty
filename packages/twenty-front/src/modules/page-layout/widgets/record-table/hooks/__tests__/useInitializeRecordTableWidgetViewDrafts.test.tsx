@@ -1,3 +1,4 @@
+import type * as ActualModule0 from 'jotai';
 import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/states/isLayoutCustomizationModeEnabledState';
 import {
   PAGE_LAYOUT_TEST_INSTANCE_ID,
@@ -28,7 +29,7 @@ const view = constructViewFromRecordTableWidgetViewSnapshot(
 );
 
 vi.mock('@/views/states/selectors/viewsSelector', async () => {
-  const { atom } = await vi.importActual<typeof import('jotai')>('jotai');
+  const { atom } = await vi.importActual<typeof ActualModule0>('jotai');
   return {
     viewsSelector: {
       type: 'Selector',

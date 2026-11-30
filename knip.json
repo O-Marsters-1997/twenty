@@ -37,6 +37,7 @@
         "@eloqnt/cli",
         "@graphql-codegen/cli",
         "@lingui/cli",
+        "@lingui/swc-plugin",
         "buffer",
         "dotenv-cli",
         "esbuild",
