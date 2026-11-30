@@ -24,7 +24,6 @@
         "vitest.config.ts",
         "lingui.config.ts",
         "nyc.config.cjs",
-        "jest-failures-only-reporter.cjs",
         "scripts/generate-mock-data.ts"
       ],
       "graphql-codegen": [

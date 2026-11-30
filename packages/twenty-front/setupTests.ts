@@ -1,4 +1,4 @@
-import '@testing-library/jest-dom';
+import '@testing-library/jest-dom/vitest';
 import {
   ReadableStream as NodeReadableStream,
   TransformStream as NodeTransformStream,
@@ -52,13 +52,6 @@ if (globalThis.ResizeObserver === undefined) {
 }
 
 declare global {
-  namespace jest {
-    interface Matchers<R> {
-      toThrowError(error?: string | RegExp | Error): R;
-      toMatchSnapshot(propertyMatchers?: any): R;
-    }
-  }
-
   namespace Vi {
     interface Assertion {
       toMatchSnapshot(propertyMatchers?: any): void;
