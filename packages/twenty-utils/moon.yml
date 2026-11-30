@@ -7,9 +7,14 @@ workspace:
 
 tasks:
   test:
-    command: jest --config jest.config.mjs --silent --coverageReporters=text-summary --cacheDirectory=../../.cache/jest/packages/twenty-utils --passWithNoTests
+    command: vitest run
     inputs:
-      ["**/*.{ts,js,cjs}", "jest.config.mjs", "package.json", "/jest.preset.js"]
+      [
+        "@group(sources)",
+        "@group(tests)",
+        "crowdin-normalizer/**/*",
+        "vitest.config.ts",
+      ]
     options:
       cache: true
 

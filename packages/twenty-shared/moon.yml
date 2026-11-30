@@ -9,7 +9,7 @@ fileGroups:
     - "package.json"
     - "tsconfig*.json"
     - "vite.config*.ts"
-    - "jest.config.mjs"
+    - "vitest.config.ts"
 
 tasks:
   generate-barrels:
@@ -47,8 +47,14 @@ tasks:
       cache: false
 
   test:
-    command: jest --config jest.config.mjs --silent --coverageReporters=text-summary --cacheDirectory=../../.cache/jest/packages/twenty-shared --passWithNoTests
+    command: vitest run
     deps: ["^:build"]
-    inputs: ["@group(sources)", "jest.setup.ts", "/jest.preset.js"]
+    inputs:
+      [
+        "@group(sources)",
+        "@group(tests)",
+        "vitest.config.ts",
+        "vitest.setup.ts",
+      ]
     options:
       cache: true

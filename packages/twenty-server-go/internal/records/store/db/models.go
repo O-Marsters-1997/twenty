@@ -78,6 +78,11 @@ type CoreApprovedAccessDomain struct {
 	WorkspaceId pgtype.UUID
 }
 
+type CoreAuthSessionCache struct {
+	Key       string
+	ExpiresAt pgtype.Timestamptz
+}
+
 type CoreCalendarChannel struct {
 	WorkspaceId                           pgtype.UUID
 	ID                                    pgtype.UUID

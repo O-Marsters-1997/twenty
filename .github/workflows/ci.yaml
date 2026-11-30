@@ -37,6 +37,7 @@ jobs:
         env:
           MOON_BASE: ${{ github.event.pull_request.base.sha }}
         run: |
+          set -o pipefail
           everything=false
           affected=
           if [ "$GITHUB_EVENT_NAME" = push ]; then
@@ -44,7 +45,7 @@ jobs:
           else
             outside_projects='^(\.github|\.moon|scripts)/|^(package\.json|bun\.lock|knip\.json|tsconfig\.base\.json|jest\.preset\.js|biome\.json|bunfig\.toml)$'
             everything=$(npx moon query changed-files | jq --arg pattern "$outside_projects" '[.files[] | select(test($pattern))] | length > 0')
-            affected=$(npx moon query projects --affected --downstream deep --json | jq -r '.projects[].id')
+            affected=$(npx moon query projects --affected --downstream deep | jq -r '.projects[].id')
           fi
           emit() {
             output=$1
@@ -173,6 +174,9 @@ jobs:
           sleep 20
           curl -sf http://localhost:4001/preview/test.email > /dev/null || { kill $SERVER_PID; exit 1; }
           kill $SERVER_PID
+      - name: Emails test
+        if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.emails == 'true' }}
+        run: npx moon run twenty-emails:test
       - name: Utils test
         if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.utils == 'true' }}
         run: npx moon run twenty-utils:test

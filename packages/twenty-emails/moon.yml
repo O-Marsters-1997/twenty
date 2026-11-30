@@ -29,11 +29,10 @@ tasks:
       cache: false
 
   test:
-    command: jest --config=jest.config.mjs
+    command: vitest run
     deps: ["^:build"]
-    env:
-      NODE_OPTIONS: "--experimental-vm-modules"
-    inputs: ["@group(sources)", "jest.config.mjs", "/jest.preset.js"]
+    inputs:
+      ["@group(sources)", "@group(tests)", "vitest.config.ts", "vite.config.ts"]
     options:
       cache: true
 

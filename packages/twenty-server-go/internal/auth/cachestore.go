@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/redis/go-redis/v9"
+	"github.com/jackc/pgx/v5/pgxpool"
 )
 
 type CacheStore interface {
@@ -13,35 +13,34 @@ type CacheStore interface {
 	Delete(ctx context.Context, keys ...string) error
 }
 
-type RedisCache struct {
-	client redis.Cmdable
-	prefix string
+type PGCache struct {
+	pool *pgxpool.Pool
 }
 
-func NewRedisCache(client redis.Cmdable, keyPrefix string) *RedisCache {
-	if keyPrefix != "" {
-		keyPrefix += ":"
+func NewPGCache(pool *pgxpool.Pool) *PGCache {
+	return &PGCache{pool: pool}
+}
+
+func (c *PGCache) SetIfAbsent(ctx context.Context, key string, ttl time.Duration) (bool, error) {
+	now := time.Now()
+	if _, err := c.pool.Exec(ctx, `DELETE FROM core."authSessionCache" WHERE "expiresAt" <= $1`, now); err != nil {
+		return false, fmt.Errorf("sweep cache keys: %w", err)
 	}
-	return &RedisCache{client: client, prefix: keyPrefix + "engine:auth-session:"}
-}
-
-func (c *RedisCache) SetIfAbsent(ctx context.Context, key string, ttl time.Duration) (bool, error) {
-	created, err := c.client.SetNX(ctx, c.prefix+key, "true", ttl).Result()
+	tag, err := c.pool.Exec(ctx, `
+		INSERT INTO core."authSessionCache" (key, "expiresAt") VALUES ($1, $2)
+		ON CONFLICT (key) DO NOTHING`,
+		key, now.Add(ttl))
 	if err != nil {
 		return false, fmt.Errorf("set cache key: %w", err)
 	}
-	return created, nil
+	return tag.RowsAffected() == 1, nil
 }
 
-func (c *RedisCache) Delete(ctx context.Context, keys ...string) error {
+func (c *PGCache) Delete(ctx context.Context, keys ...string) error {
 	if len(keys) == 0 {
 		return nil
 	}
-	prefixed := make([]string, len(keys))
-	for i, key := range keys {
-		prefixed[i] = c.prefix + key
-	}
-	if err := c.client.Del(ctx, prefixed...).Err(); err != nil {
+	if _, err := c.pool.Exec(ctx, `DELETE FROM core."authSessionCache" WHERE key = ANY($1)`, keys); err != nil {
 		return fmt.Errorf("delete cache keys: %w", err)
 	}
 	return nil

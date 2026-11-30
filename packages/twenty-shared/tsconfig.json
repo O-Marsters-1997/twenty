@@ -10,7 +10,7 @@
     "noImplicitAny": true,
     "strictBindCallApply": false,
     "noEmit": true,
-    "types": ["jest", "node"],
+    "types": ["vitest/globals", "node"],
     "paths": {
       "@/*": ["./src/*"]
     }
@@ -19,7 +19,8 @@
     "src/**/*.ts",
     "scripts/**/*.ts",
     "**/__mocks__/**/*",
-    "jest.config.mjs",
+    "vitest.config.ts",
+    "vitest.setup.ts",
     "vite.config.*.ts"
   ],
   "exclude": ["src/individual-entry.ts"]
