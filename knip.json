@@ -24,7 +24,8 @@
         "vitest.config.ts",
         "lingui.config.ts",
         "nyc.config.cjs",
-        "jest-failures-only-reporter.cjs"
+        "jest-failures-only-reporter.cjs",
+        "scripts/generate-mock-data.ts"
       ],
       "graphql-codegen": [
         "codegen.cjs",
@@ -34,14 +35,25 @@
       "ignore": ["src/locales/generated/**", ".eloqnt/config.ts"],
       "ignoreDependencies": [
         "@babel/preset-typescript",
+        "@eloqnt/cli",
+        "@graphql-codegen/cli",
+        "@lingui/cli",
         "buffer",
+        "dotenv-cli",
         "esbuild",
+        "oxlint",
+        "oxlint-tsgolint",
         "playwright",
         "rollup-plugin-node-polyfills"
       ]
     },
     "packages/twenty-ui": {
-      "entry": ["scripts/**/*.ts", "docs/**/*.ts"],
+      "entry": [
+        "scripts/**/*.ts",
+        "docs/**/*.ts",
+        "src/individual-entry.ts",
+        "vite.config.individual.ts"
+      ],
       "ignoreDependencies": ["@swc/core"]
     }
   }
