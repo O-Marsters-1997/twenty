@@ -58,6 +58,12 @@ tasks:
   test:
     command: vitest run
     deps: ['^:build']
-    inputs: ['@group(sources)', '@group(tests)', 'vitest.config.ts', 'vitest.setup.ts']
+    inputs:
+      [
+        '@group(sources)',
+        '@group(tests)',
+        'vitest.config.ts',
+        'vitest.setup.ts',
+      ]
     options:
       cache: true
