@@ -37,7 +37,12 @@ tasks:
   build-individual:
     command: npx vite build -c vite.config.individual.ts
     deps: ['build']
-    inputs: ['src/**/*', '!src/**/*.{spec,test}.{ts,tsx}', 'vite.config.individual.ts']
+    inputs:
+      [
+        'src/**/*',
+        '!src/**/*.{spec,test}.{ts,tsx}',
+        'vite.config.individual.ts',
+      ]
     outputs: ['dist/individual']
     options:
       cache: true
