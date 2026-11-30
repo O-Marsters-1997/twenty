@@ -20,7 +20,8 @@ const Wrapper = ({ children }: { children: ReactNode }) => {
   );
 };
 
-vi.mock('twenty-ui/icon', () => ({
+vi.mock('twenty-ui/icon', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('twenty-ui/icon')>()),
   useIcons: vi.fn(),
 }));
 
