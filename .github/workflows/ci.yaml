@@ -83,7 +83,8 @@ jobs:
       - uses: ./.github/actions/moon-cache
         with:
           key-prefix: moon-go
-      - run: npx moon run twenty-server-go:generated-check twenty-server-go:build twenty-server-go:vet twenty-server-go:test
+      - run: npx moon run twenty-server-go:generated-check
+      - run: npx moon run twenty-server-go:build twenty-server-go:vet twenty-server-go:test
 
   front-static:
     needs: changes
