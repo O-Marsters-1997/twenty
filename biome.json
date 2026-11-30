@@ -9,6 +9,7 @@
     "includes": [
       "packages/**",
       "!packages/twenty-server-go/**",
+      "!packages/twenty-docker/**",
       "!**/generated/**",
       "!**/*.md"
     ]
