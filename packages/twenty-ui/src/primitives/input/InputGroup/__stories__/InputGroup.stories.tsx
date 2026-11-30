@@ -1,17 +1,15 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { IconSearch } from '@ui/icon';
+import { Input } from '@ui/primitives/input/Input/Input';
+import { InputGroup } from '@ui/primitives/input/InputGroup/InputGroup';
+import type { InputSize } from '@ui/primitives/input/types/InputSize';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
-
-import { IconSearch } from '@ui/icon';
-import { Input } from '@ui/primitives/input/Input/Input';
-import { InputGroup } from '@ui/primitives/input/InputGroup/InputGroup';
-import { type InputSize } from '@ui/primitives/input/types/InputSize';
+import { expect, within } from 'storybook/test';
 
 const meta: Meta<typeof InputGroup> = {
   title: 'UI/Input/InputGroup',

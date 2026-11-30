@@ -1,20 +1,20 @@
-import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
-import { WorkflowVariableSearchResultItems } from '@/workflow/workflow-variables/components/WorkflowVariableSearchResultItems';
-import { type StepOutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
-import { type WorkflowVariableSearchResult } from '@/workflow/workflow-variables/types/WorkflowVariableSearchResult';
-import {
-  type WorkflowVariableSelection,
-  type WorkflowVariableStepSelection,
-} from '@/workflow/workflow-variables/types/WorkflowVariableSelection';
-import { getWorkflowVariableSelectionFromSearchResult } from '@/workflow/workflow-variables/utils/getWorkflowVariableSelectionFromSearchResult';
-import { searchWorkflowVariables } from '@/workflow/workflow-variables/utils/searchWorkflowVariables';
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
 import { useState } from 'react';
 import { isNonEmptyArray } from 'twenty-shared/utils';
-import { useIcons } from 'twenty-ui/icon';
 import { Dropdown } from 'twenty-ui/components/navigation';
+import { useIcons } from 'twenty-ui/icon';
+import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
+import { WorkflowVariableSearchResultItems } from '@/workflow/workflow-variables/components/WorkflowVariableSearchResultItems';
+import type { StepOutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
+import type { WorkflowVariableSearchResult } from '@/workflow/workflow-variables/types/WorkflowVariableSearchResult';
+import type {
+  WorkflowVariableSelection,
+  WorkflowVariableStepSelection,
+} from '@/workflow/workflow-variables/types/WorkflowVariableSelection';
+import { getWorkflowVariableSelectionFromSearchResult } from '@/workflow/workflow-variables/utils/getWorkflowVariableSelectionFromSearchResult';
+import { searchWorkflowVariables } from '@/workflow/workflow-variables/utils/searchWorkflowVariables';
 
 type WorkflowVariablesDropdownStepsProps = {
   steps: StepOutputSchemaV2[];

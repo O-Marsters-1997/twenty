@@ -1,11 +1,10 @@
 import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldMetadata,
-  type FieldTextMetadata,
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldMetadata,
+  FieldTextMetadata,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 // TODO: temporary - remove when 'Phone' field in 'Person' object
 // is migrated to use FieldMetadataType.Phone as type.

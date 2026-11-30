@@ -1,15 +1,14 @@
 import { Field as FieldPrimitive } from '@base-ui/react/field';
 import * as stylex from '@stylexjs/stylex';
-import { forwardRef } from 'react';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import { forwardRef } from 'react';
 
 import {
   fontColor,
   fontWeight,
   spacing,
 } from '../../../../theme/tokens.stylex';
-import { type FieldLabelProps } from '../types/FieldLabelProps';
+import type { FieldLabelProps } from '../types/FieldLabelProps';
 
 export const FieldLabel = forwardRef<
   React.ElementRef<typeof FieldPrimitive.Label>,
@@ -17,7 +16,6 @@ export const FieldLabel = forwardRef<
 >(({ className, xstyle, ...props }, ref) => (
   <FieldPrimitive.Label
     ref={ref}
-    // oxlint-disable-next-line react/jsx-props-no-spreading
     {...props}
     {...mergeStylexProps(stylex.props(styles.label, xstyle), className)}
   />

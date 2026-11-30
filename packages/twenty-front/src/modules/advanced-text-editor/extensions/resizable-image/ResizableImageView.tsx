@@ -1,7 +1,8 @@
-import { type NodeViewProps, NodeViewWrapper } from '@tiptap/react';
-import React, { useCallback, useRef, useState } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import { type NodeViewProps, NodeViewWrapper } from '@tiptap/react';
+import type React from 'react';
+import { useCallback, useRef, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import {
   background,
   borderRadius,

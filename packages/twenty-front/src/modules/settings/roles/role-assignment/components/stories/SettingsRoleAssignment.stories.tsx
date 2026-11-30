@@ -1,14 +1,14 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { isDefined } from 'twenty-shared/utils';
+import { ComponentDecorator } from 'twenty-ui/testing';
 import { DateFormat } from '@/localization/constants/DateFormat';
 import { TimeFormat } from '@/localization/constants/TimeFormat';
 import { SettingsRoleAssignment } from '@/settings/roles/role-assignment/components/SettingsRoleAssignment';
 import { settingsDraftRoleFamilyState } from '@/settings/roles/states/settingsDraftRoleFamilyState';
 import { useSetAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomFamilyState';
 import { UserContext } from '@/users/contexts/UserContext';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { isDefined } from 'twenty-shared/utils';
-import { ComponentDecorator } from 'twenty-ui/testing';
-import { mockedRoles } from '~/testing/mock-data/generated/metadata/roles/mock-roles-data';
 import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
+import { mockedRoles } from '~/testing/mock-data/generated/metadata/roles/mock-roles-data';
 
 const SettingsRoleAssignmentWrapper = (
   args: React.ComponentProps<typeof SettingsRoleAssignment>,

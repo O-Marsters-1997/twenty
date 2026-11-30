@@ -1,4 +1,4 @@
-import { type CanvasTheme } from 'twenty-shared/utils';
+import type { CanvasTheme } from 'twenty-shared/utils';
 
 export const getEffectiveSectionStyleValue = (
   property: string,

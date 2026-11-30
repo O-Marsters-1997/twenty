@@ -1,3 +1,5 @@
+import type { ApolloCache } from '@apollo/client';
+import { isDefined } from 'twenty-shared/utils';
 import { triggerCreateRecordsOptimisticEffect } from '@/apollo/optimistic-effect/utils/triggerCreateRecordsOptimisticEffect';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
@@ -6,9 +8,7 @@ import { getObjectTypename } from '@/object-record/cache/utils/getObjectTypename
 import { getRecordNodeFromRecord } from '@/object-record/cache/utils/getRecordNodeFromRecord';
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
 import { useUpsertRecordsInStore } from '@/object-record/record-store/hooks/useUpsertRecordsInStore';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type ApolloCache } from '@apollo/client';
-import { isDefined } from 'twenty-shared/utils';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const useAddDuplicatedRecordToCache = ({
   objectNameSingular,

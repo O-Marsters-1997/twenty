@@ -1,10 +1,5 @@
 import { renderHook } from '@testing-library/react';
 import { act } from 'react';
-
-import { useFieldMetadataItem } from '@/object-metadata/hooks/useFieldMetadataItem';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { FieldMetadataType, RelationType } from '~/generated-metadata/graphql';
-
 import {
   FIELD_METADATA_ID,
   FIELD_RELATION_METADATA_ID,
@@ -13,14 +8,16 @@ import {
   responseData,
   variables,
 } from '@/object-metadata/hooks/__mocks__/useFieldMetadataItem';
-import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
-
 import {
   query as findManyObjectMetadataItemsQuery,
   responseData as findManyObjectMetadataItemsResponseData,
 } from '@/object-metadata/hooks/__mocks__/useFindManyObjectMetadataItems';
 import { jestExpectSuccessfulMetadataRequestResult } from '@/object-metadata/hooks/__tests__/utils/jest-expect-metadata-request-status.util';
+import { useFieldMetadataItem } from '@/object-metadata/hooks/useFieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { GET_CURRENT_USER } from '@/users/graphql/queries/getCurrentUser';
+import { FieldMetadataType, RelationType } from '~/generated-metadata/graphql';
+import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 import { mockedUserData } from '~/testing/mock-data/users';
 
 vi.mock('@/object-metadata/hooks/useUpdateOneFieldMetadataItem', () => ({

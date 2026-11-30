@@ -1,3 +1,9 @@
+import {
+  createStore,
+  type getDefaultStore,
+  Provider as JotaiProvider,
+} from 'jotai';
+import { type ReactNode, useState } from 'react';
 import { PageLayoutEditModeProvider } from '@/page-layout/components/PageLayoutEditModeProvider';
 import { PageLayoutComponentInstanceContext } from '@/page-layout/states/contexts/PageLayoutComponentInstanceContext';
 import { pageLayoutPersistedComponentState } from '@/page-layout/states/pageLayoutPersistedComponentState';
@@ -5,12 +11,6 @@ import { getTabListInstanceIdFromPageLayoutId } from '@/page-layout/utils/getTab
 import { LayoutRenderingProvider } from '@/ui/layout/contexts/LayoutRenderingContext';
 import { TabListComponentInstanceContext } from '@/ui/layout/tab-list/states/contexts/TabListComponentInstanceContext';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import {
-  createStore,
-  type getDefaultStore,
-  Provider as JotaiProvider,
-} from 'jotai';
-import { type ReactNode, useState } from 'react';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 export const PAGE_LAYOUT_TEST_INSTANCE_ID =

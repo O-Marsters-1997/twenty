@@ -1,10 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ColorSample } from '@ui/primitives/data-display';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
-  ComponentDecorator,
   type CatalogStory,
+  ComponentDecorator,
 } from '@ui/testing';
 import { ListItem } from '../ListItem';
 

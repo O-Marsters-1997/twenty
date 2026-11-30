@@ -1,6 +1,6 @@
+import { Key } from 'ts-key-enum';
 import { useRecordBoardCardNavigation } from '@/object-record/record-board/hooks/useRecordBoardCardNavigation';
 import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
-import { Key } from 'ts-key-enum';
 
 export const useRecordBoardArrowKeysEffect = ({
   recordBoardId,

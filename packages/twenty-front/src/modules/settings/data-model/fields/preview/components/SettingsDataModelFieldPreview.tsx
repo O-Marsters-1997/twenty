@@ -1,5 +1,15 @@
+import * as stylex from '@stylexjs/stylex';
+import { useIcons } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
+import {
+  background,
+  borderColor,
+  borderRadius,
+  fontColor,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { useLabelIdentifierFieldMetadataItem } from '@/object-metadata/hooks/useLabelIdentifierFieldMetadataItem';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { FieldDisplay } from '@/object-record/record-field/ui/components/FieldDisplay';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { BooleanFieldInput } from '@/object-record/record-field/ui/meta-types/input/components/BooleanFieldInput';
@@ -9,17 +19,7 @@ import { SettingsDataModelLabelIdentifierPreviewContextWrapper } from '@/setting
 import { SettingsDataModelSetFieldValueEffect } from '@/settings/data-model/fields/preview/components/SettingsDataModelSetFieldValueEffect';
 import { SettingsDataModelSetLabelIdentifierRecordEffect } from '@/settings/data-model/fields/preview/components/SettingsDataModelSetLabelIdentifierRecordEffect';
 import { useFieldPreviewValue } from '@/settings/data-model/fields/preview/hooks/useFieldPreviewValue';
-import { useIcons } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
-import {
-  background,
-  borderColor,
-  borderRadius,
-  fontColor,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
 
 type SettingsDataModelFieldPreviewProps = {
   fieldMetadataItem: Pick<

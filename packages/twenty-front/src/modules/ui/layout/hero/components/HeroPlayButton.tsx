@@ -1,12 +1,12 @@
 import * as stylex from '@stylexjs/stylex';
+import { IconPlayerPlay } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
 import {
   background,
   borderColor,
   boxShadow,
   fontColor,
 } from 'twenty-ui/theme/tokens.stylex';
-import { IconPlayerPlay } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 
 type HeroPlayButtonProps = {
   onClick?: () => void;

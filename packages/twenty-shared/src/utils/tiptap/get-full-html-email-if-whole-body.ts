@@ -1,6 +1,6 @@
 import { isString } from '@sniptt/guards';
 
-import { type EmailDocument } from './email-document-schema';
+import type { EmailDocument } from './email-document-schema';
 import { TIPTAP_NODE_TYPES } from './tiptap-node-types';
 
 export const getFullHtmlEmailIfWholeBody = (

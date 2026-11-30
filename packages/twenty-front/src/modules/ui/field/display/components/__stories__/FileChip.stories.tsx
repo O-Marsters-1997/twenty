@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fireEvent, fn, waitFor, within } from 'storybook/test';
 import { FILE_CATEGORIES } from 'twenty-shared/types';
 import { ComponentDecorator } from 'twenty-ui/testing';

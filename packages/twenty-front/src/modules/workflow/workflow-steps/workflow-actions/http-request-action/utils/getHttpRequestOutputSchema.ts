@@ -1,6 +1,6 @@
-import {
-  type InputSchemaPropertyType,
-  type BaseOutputSchemaV2,
+import type {
+  BaseOutputSchemaV2,
+  InputSchemaPropertyType,
 } from 'twenty-shared/workflow';
 
 const getValueType = (value: unknown): InputSchemaPropertyType => {

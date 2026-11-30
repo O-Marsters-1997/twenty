@@ -1,14 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
-import { MobileNavigationBarScrollEffect } from '@/navigation/components/MobileNavigationBarScrollEffect';
-import { MOBILE_NAVIGATION_BAR_PADDING } from '@/navigation/constants/MobileNavigationBarPadding';
-import { useMobileNavigationBarItems } from '@/navigation/hooks/useMobileNavigationBarItems';
-import { isMobileNavigationBarVisibleState } from '@/navigation/states/isMobileNavigationBarVisibleState';
-import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
-import { RootStackingContextZIndices } from '@/ui/layout/constants/RootStackingContextZIndices';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useLocation } from 'react-router-dom';
 import { IconButton } from 'twenty-ui/components/input';
-import { isAiChatPath } from '~/utils/isAiChatPath';
+import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   animationDuration,
   backgroundTransparent,
@@ -20,7 +13,14 @@ import {
   iconSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
+import { MobileNavigationBarScrollEffect } from '@/navigation/components/MobileNavigationBarScrollEffect';
+import { MOBILE_NAVIGATION_BAR_PADDING } from '@/navigation/constants/MobileNavigationBarPadding';
+import { useMobileNavigationBarItems } from '@/navigation/hooks/useMobileNavigationBarItems';
+import { isMobileNavigationBarVisibleState } from '@/navigation/states/isMobileNavigationBarVisibleState';
+import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
+import { RootStackingContextZIndices } from '@/ui/layout/constants/RootStackingContextZIndices';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { isAiChatPath } from '~/utils/isAiChatPath';
 
 const styles = stylex.create({
   floatingContainer: {

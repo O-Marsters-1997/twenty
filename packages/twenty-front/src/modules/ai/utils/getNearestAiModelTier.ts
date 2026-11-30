@@ -1,8 +1,8 @@
-import { type AiModelTier } from 'twenty-shared/ai';
+import type { AiModelTier } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
-import { type ClientAiModelConfig } from '~/generated-metadata/graphql';
+import type { ResolvedAiModelTier } from '@/ai/types/ResolvedAiModelTier';
+import type { ClientAiModelConfig } from '~/generated-metadata/graphql';
 
 // A pinned model sits on its own tier, else on the tier closest in intelligence.
 export const getNearestAiModelTier = (

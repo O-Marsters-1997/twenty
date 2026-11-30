@@ -1,8 +1,7 @@
 import { render, screen } from '@testing-library/react';
+import { RadioGroup } from '@ui/primitives/input/RadioGroup/RadioGroup';
 import { createRef } from 'react';
 import { describe, expect, it } from 'vitest';
-
-import { RadioGroup } from '@ui/primitives/input/RadioGroup/RadioGroup';
 
 import { Radio } from '../Radio';
 

@@ -1,7 +1,7 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { IconTransform } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

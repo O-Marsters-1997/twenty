@@ -1,13 +1,12 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import * as stylex from '@stylexjs/stylex';
 import { motion } from 'framer-motion';
 import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
-
-import { NAVIGATION_DRAWER_CONSTRAINTS } from '@/ui/navigation/navigation-drawer/constants/NavigationDrawerConstraints';
-import { useIsMobile } from 'twenty-ui/utilities';
-import { MainNavigationDrawerItemsSkeletonLoader } from '~/loading/components/MainNavigationDrawerItemsSkeletonLoader';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
+import { NAVIGATION_DRAWER_CONSTRAINTS } from '@/ui/navigation/navigation-drawer/constants/NavigationDrawerConstraints';
+import { MainNavigationDrawerItemsSkeletonLoader } from '~/loading/components/MainNavigationDrawerItemsSkeletonLoader';
 
 export const LeftPanelSkeletonLoader = () => {
   const theme = useTheme();

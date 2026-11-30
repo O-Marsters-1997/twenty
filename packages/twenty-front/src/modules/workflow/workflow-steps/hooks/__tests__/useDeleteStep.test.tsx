@@ -1,8 +1,7 @@
-import React from 'react';
-
-import { useDeleteStep } from '@/workflow/workflow-steps/hooks/useDeleteStep';
 import { renderHook } from '@testing-library/react';
+import type React from 'react';
 import { WorkflowVisualizerComponentInstanceContext } from '@/workflow/workflow-diagram/states/contexts/WorkflowVisualizerComponentInstanceContext';
+import { useDeleteStep } from '@/workflow/workflow-steps/hooks/useDeleteStep';
 
 const mockDeleteWorkflowVersionStep = vi.fn();
 const mockGetUpdatableWorkflowVersion = vi.fn();

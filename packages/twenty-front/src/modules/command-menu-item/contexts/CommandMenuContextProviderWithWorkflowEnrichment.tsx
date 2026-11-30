@@ -1,11 +1,10 @@
+import type { CommandMenuContextApi } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
 import { isThirdPartyApplication } from '@/applications/utils/isThirdPartyApplication';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { type CommandMenuContextApi } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-
-import { type CommandMenuContextType } from '@/command-menu-item/contexts/CommandMenuContext';
+import type { CommandMenuContextType } from '@/command-menu-item/contexts/CommandMenuContext';
 import { useCoreWorkflowsWithCurrentVersions } from '@/command-menu-item/hooks/useCoreWorkflowsWithCurrentVersions';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 import { CommandMenuContextProviderContent } from './CommandMenuContextProviderContent';
 

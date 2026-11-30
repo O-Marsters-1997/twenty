@@ -7,35 +7,26 @@ import '@fontsource/inter/700.css';
 
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
-import { type Preview } from '@storybook/react-vite';
-import { http, HttpResponse } from 'msw';
+import type { Preview } from '@storybook/react-vite';
+import { HttpResponse, http } from 'msw';
 import { initialize, mswLoader } from 'msw-storybook-addon';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
-
-// oxlint-disable-next-line no-restricted-imports
-import { DateFormat } from '../src/modules/localization/constants/DateFormat';
-// oxlint-disable-next-line no-restricted-imports
-import { TimeFormat } from '../src/modules/localization/constants/TimeFormat';
-// oxlint-disable-next-line no-restricted-imports
 import { FileUploadProvider } from '../src/modules/file-upload/components/FileUploadProvider';
-// oxlint-disable-next-line no-restricted-imports
-import { RootDecorator } from '../src/testing/decorators/RootDecorator';
-// oxlint-disable-next-line no-restricted-imports
+import { DateFormat } from '../src/modules/localization/constants/DateFormat';
+import { TimeFormat } from '../src/modules/localization/constants/TimeFormat';
 import { resetJotaiStore } from '../src/modules/ui/utilities/state/jotai/jotaiStore';
-// oxlint-disable-next-line no-restricted-imports
 import { UserContext } from '../src/modules/users/contexts/UserContext';
+import { RootDecorator } from '../src/testing/decorators/RootDecorator';
 // Monaco's worker factory for CodeEditor / GraphiQL stories, normally set up in src/index.tsx.
-// oxlint-disable-next-line no-restricted-imports
 import '../src/modules/app/utils/setupMonacoEnvironment';
 
 import 'twenty-ui/style.css';
 import { GRAY_SCALE_LIGHT, ThemeProvider } from 'twenty-ui/theme';
-// oxlint-disable-next-line no-restricted-imports
 import { messages as enMessages } from '../src/locales/generated/en';
 
 i18n.load({ [SOURCE_LOCALE]: enMessages });
 i18n.activate(SOURCE_LOCALE);
-// oxlint-disable-next-line no-restricted-imports
+
 import { ClickOutsideListenerContext } from '../src/modules/ui/utilities/pointer-event/contexts/ClickOutsideListenerContext';
 
 const MOCK_IMAGE_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192"><rect width="192" height="192" fill="${GRAY_SCALE_LIGHT.gray6}"/></svg>`;
@@ -73,16 +64,13 @@ initialize(
       try {
         const requestBody = await request.json();
 
-        // oxlint-disable-next-line no-console
         console.warn(`Unhandled ${request.method} request to ${request.url}
         with payload ${JSON.stringify(requestBody)}\n
         This request should be mocked with MSW`);
       } catch (error) {
-        // oxlint-disable-next-line no-console
         console.error(`Cannot parse msw request body : ${error}`);
       }
 
-      // oxlint-disable-next-line no-console
       console.warn(
         `Unhandled ${request.method} request to ${request.url} \n  This request should be mocked with MSW`,
       );

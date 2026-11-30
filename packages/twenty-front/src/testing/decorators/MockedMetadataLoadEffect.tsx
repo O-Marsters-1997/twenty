@@ -1,9 +1,9 @@
-import { useLoadMockedMetadata } from '~/testing/hooks/useLoadMockedMetadata';
+import { useEffect } from 'react';
 import { isMinimalMetadataReadyState } from '@/metadata-store/states/isMinimalMetadataReadyState';
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { useEffect } from 'react';
+import { useLoadMockedMetadata } from '~/testing/hooks/useLoadMockedMetadata';
 
 export const MockedMetadataLoadEffect = () => {
   const { loadMockedMetadataAtomic } = useLoadMockedMetadata();

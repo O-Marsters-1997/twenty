@@ -1,7 +1,7 @@
 import { ListItemButton } from 'twenty-ui/components/navigation';
-import { type SelectableItem } from '@/object-record/select/types/SelectableItem';
-import { DropdownMenuItemsContainer } from '@/ui/layout/dropdown/components/DropdownMenuItemsContainer';
 import { Avatar } from 'twenty-ui/primitives/data-display';
+import type { SelectableItem } from '@/object-record/select/types/SelectableItem';
+import { DropdownMenuItemsContainer } from '@/ui/layout/dropdown/components/DropdownMenuItemsContainer';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 export const ObjectFilterDropdownRecordPinnedItems = (props: {

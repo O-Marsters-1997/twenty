@@ -1,3 +1,3 @@
-import { type CheckboxRootProps } from './CheckboxRootProps';
+import type { CheckboxRootProps } from './CheckboxRootProps';
 
 export type CheckboxProps = CheckboxRootProps;

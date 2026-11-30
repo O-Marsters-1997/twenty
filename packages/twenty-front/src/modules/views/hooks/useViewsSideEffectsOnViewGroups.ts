@@ -1,8 +1,8 @@
-import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
-import { type ViewGroup } from '@/views/types/ViewGroup';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { isDefined } from 'twenty-shared/utils';
 import { v4 } from 'uuid';
+import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import type { ViewGroup } from '@/views/types/ViewGroup';
 
 const useViewsSideEffectsOnViewGroups = () => {
   const objectMetadataItems = useAtomStateValue(objectMetadataItemsSelector);

@@ -1,5 +1,5 @@
-import { getLocaleTextDirection } from '@/translations/utils/getLocaleTextDirection';
 import { APP_LOCALES } from '@/translations/constants/AppLocales';
+import { getLocaleTextDirection } from '@/translations/utils/getLocaleTextDirection';
 
 describe('getLocaleTextDirection', () => {
   it.each([

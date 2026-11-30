@@ -1,7 +1,7 @@
 import { act, renderHook } from '@testing-library/react';
 
 import { useChatThreadsForRecord } from '@/ai/hooks/useChatThreadsForRecord';
-import { type AgentChatThreadTargetRecord } from '@/ai/types/AgentChatThreadTargetRecord';
+import type { AgentChatThreadTargetRecord } from '@/ai/types/AgentChatThreadTargetRecord';
 import { dispatchObjectRecordOperationBrowserEvent } from '@/browser-event/utils/dispatchObjectRecordOperationBrowserEvent';
 import { getMockFieldMetadataItemOrThrow } from '~/testing/utils/getMockFieldMetadataItemOrThrow';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';

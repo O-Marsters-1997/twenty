@@ -1,5 +1,5 @@
-import type { MockInstance } from 'vitest';
 import { render, screen, waitFor } from '@testing-library/react';
+import type { MockInstance } from 'vitest';
 
 import { AppErrorBoundary } from '@/error-handler/components/AppErrorBoundary';
 import { STALE_CHUNK_RELOAD_TIMESTAMP_KEY } from '@/error-handler/constants/StaleChunkReloadTimestampKey';

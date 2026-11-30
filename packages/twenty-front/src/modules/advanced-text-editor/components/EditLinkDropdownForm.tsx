@@ -1,12 +1,12 @@
-import { type EditLinkEditor } from '@/advanced-text-editor/types/EditLinkEditor';
+import { useLingui } from '@lingui/react/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import { type FocusEvent, type FormEvent, useState } from 'react';
+import { getSafeUrl } from 'twenty-shared/utils';
+import type { EditLinkEditor } from '@/advanced-text-editor/types/EditLinkEditor';
 import { TextInput } from '@/ui/input/components/TextInput';
 import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { useLingui } from '@lingui/react/macro';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useState, type FocusEvent, type FormEvent } from 'react';
-import { getSafeUrl } from 'twenty-shared/utils';
 
 type EditLinkDropdownFormProps = {
   defaultValue: string;

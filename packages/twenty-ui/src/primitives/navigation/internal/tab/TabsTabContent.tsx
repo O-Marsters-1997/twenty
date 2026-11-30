@@ -3,7 +3,7 @@ import * as stylex from '@stylexjs/stylex';
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 
-import { type TabsTabProps } from '../../Tabs/types/TabsTabProps';
+import type { TabsTabProps } from '../../Tabs/types/TabsTabProps';
 import { tabStyles } from './TabStyles.stylex';
 
 import './Tab.css';

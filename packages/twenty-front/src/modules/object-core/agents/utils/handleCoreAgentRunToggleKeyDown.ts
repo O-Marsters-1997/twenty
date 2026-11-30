@@ -1,4 +1,4 @@
-import { type KeyboardEvent } from 'react';
+import type { KeyboardEvent } from 'react';
 
 export const handleCoreAgentRunToggleKeyDown =
   (onToggle: () => void) => (event: KeyboardEvent<HTMLDivElement>) => {

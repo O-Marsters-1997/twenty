@@ -1,4 +1,4 @@
-import { type PropsWithChildren } from 'react';
+import type { PropsWithChildren } from 'react';
 
 import { ApolloProvider } from '@/apollo/components/ApolloProvider';
 import { PendingServerSignOutEffect } from '@/auth/effect-components/PendingServerSignOutEffect';

@@ -1,4 +1,4 @@
-import { type ViewSort } from '~/generated-metadata/graphql';
+import type { ViewSort } from '~/generated-metadata/graphql';
 import { compareStrictlyExceptForNullAndUndefined } from '~/utils/compareStrictlyExceptForNullAndUndefined';
 
 type ViewSortComparableFields =

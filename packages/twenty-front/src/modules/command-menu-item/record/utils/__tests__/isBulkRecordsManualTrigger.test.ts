@@ -1,5 +1,5 @@
-import { type WorkflowTrigger } from '@/workflow/types/Workflow';
 import { isBulkRecordsManualTrigger } from '@/command-menu-item/record/utils/isBulkRecordsManualTrigger';
+import type { WorkflowTrigger } from '@/workflow/types/Workflow';
 
 describe('isBulkRecordsManualTrigger', () => {
   it('should return true for a MANUAL trigger with BULK_RECORDS availability', () => {

@@ -1,7 +1,7 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { Icon123, useIcons } from 'twenty-ui/icon';
 import * as stylex from '@stylexjs/stylex';
+import { Icon123, useIcons } from 'twenty-ui/icon';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 
 type EventFieldDiffLabelProps = {
   fieldMetadataItem: FieldMetadataItem;

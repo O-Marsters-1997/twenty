@@ -1,21 +1,20 @@
-import { isDefined } from 'twenty-shared/utils';
 import { t } from '@lingui/core/macro';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 import { LightButton } from 'twenty-ui/components/input';
 import { Button } from 'twenty-ui/primitives/input';
-
-import { serializePlainTextAsAdvancedTextEditorDocument } from '@/advanced-text-editor/utils/serializePlainTextAsAdvancedTextEditorDocument';
-import { getAiChatSuggestedPrompts } from '@/ai/components/suggested-prompts/getAiChatSuggestedPrompts';
-import { useAiChatSuggestedPromptsContext } from '@/ai/hooks/useAiChatSuggestedPromptsContext';
-import { useStageAiChatPreprompt } from '@/ai/hooks/useStageAiChatPreprompt';
-import { type SuggestedPrompt } from '@/ai/types/SuggestedPrompt';
-import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { serializePlainTextAsAdvancedTextEditorDocument } from '@/advanced-text-editor/utils/serializePlainTextAsAdvancedTextEditorDocument';
+import { getAiChatSuggestedPrompts } from '@/ai/components/suggested-prompts/getAiChatSuggestedPrompts';
+import { useAiChatSuggestedPromptsContext } from '@/ai/hooks/useAiChatSuggestedPromptsContext';
+import { useStageAiChatPreprompt } from '@/ai/hooks/useStageAiChatPreprompt';
+import type { SuggestedPrompt } from '@/ai/types/SuggestedPrompt';
 
 const pickRandom = <TItem,>(items: TItem[]): TItem =>
   items[Math.floor(Math.random() * items.length)];

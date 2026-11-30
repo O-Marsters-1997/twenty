@@ -1,16 +1,16 @@
+import { act, renderHook } from '@testing-library/react';
+import { createStore } from 'jotai';
+import type { ReactNode } from 'react';
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { useDuplicatePageLayoutTab } from '@/page-layout/hooks/useDuplicatePageLayoutTab';
 import { pageLayoutCurrentLayoutsComponentState } from '@/page-layout/states/pageLayoutCurrentLayoutsComponentState';
 import { pageLayoutDraftComponentState } from '@/page-layout/states/pageLayoutDraftComponentState';
 import { recordTableWidgetViewDraftComponentState } from '@/page-layout/states/recordTableWidgetViewDraftComponentState';
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { type RecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { getTabListInstanceIdFromPageLayoutId } from '@/page-layout/utils/getTabListInstanceIdFromPageLayoutId';
-import { act, renderHook } from '@testing-library/react';
-import { createStore } from 'jotai';
-import { type ReactNode } from 'react';
+import type { RecordTableWidgetViewSnapshot } from '@/page-layout/widgets/record-table/types/RecordTableWidgetViewSnapshot';
 import {
   PageLayoutTabLayoutMode,
   PageLayoutType,

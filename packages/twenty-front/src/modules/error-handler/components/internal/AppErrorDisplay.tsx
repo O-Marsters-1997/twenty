@@ -1,9 +1,9 @@
-import { type AppErrorDisplayProps } from '@/error-handler/types/AppErrorDisplayProps';
-import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
-import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
 import { t } from '@lingui/core/macro';
 import { IconRefresh } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
+import type { AppErrorDisplayProps } from '@/error-handler/types/AppErrorDisplayProps';
+import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
+import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
 
 export const AppErrorDisplay = ({
   resetErrorBoundary,

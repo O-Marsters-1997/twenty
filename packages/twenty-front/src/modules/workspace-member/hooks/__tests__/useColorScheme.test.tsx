@@ -1,13 +1,13 @@
-import {
-  currentWorkspaceMemberState,
-  type CurrentWorkspaceMember,
-} from '@/auth/states/currentWorkspaceMemberState';
-import { useColorScheme } from '@/workspace-member/hooks/useColorScheme';
-import { persistedColorSchemeState } from '@/ui/theme/states/persistedColorSchemeState';
-import { resetJotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
+import {
+  type CurrentWorkspaceMember,
+  currentWorkspaceMemberState,
+} from '@/auth/states/currentWorkspaceMemberState';
+import { persistedColorSchemeState } from '@/ui/theme/states/persistedColorSchemeState';
+import { resetJotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
+import { useColorScheme } from '@/workspace-member/hooks/useColorScheme';
 
 const mockUpdateWorkspaceMemberSettings = vi.fn();
 

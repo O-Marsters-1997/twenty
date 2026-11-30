@@ -5,7 +5,7 @@ import * as stylex from '@stylexjs/stylex';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 
 import { dropdownStyles } from '../Dropdown.stylex';
-import { type DropdownTitleProps } from '../types/DropdownTitleProps';
+import type { DropdownTitleProps } from '../types/DropdownTitleProps';
 import { useDropdownContext } from './useDropdownContext';
 import { useRegisterDropdownLabelElement } from './useRegisterDropdownLabelElement';
 

@@ -1,12 +1,8 @@
 import { useLingui } from '@lingui/react/macro';
-import { type KeyboardEvent, useId, useRef } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
-
-import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
-import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
-import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
 import * as stylex from '@stylexjs/stylex';
+import { type KeyboardEvent, useId, useRef } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
 import {
   background,
   backgroundTransparent,
@@ -17,6 +13,9 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
+import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
+import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
 
 const styles = stylex.create({
   container: {

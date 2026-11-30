@@ -1,5 +1,5 @@
-import { sanitizeEmailList } from '@/workspace/utils/sanitizeEmailList';
 import { z } from 'zod';
+import { sanitizeEmailList } from '@/workspace/utils/sanitizeEmailList';
 
 export const getValidInviteEmails = (
   emails: (string | undefined)[],

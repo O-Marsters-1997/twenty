@@ -1,9 +1,8 @@
 import { useMutation } from '@apollo/client/react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { HeadlessEngineCommandWrapperEffect } from '@/command-menu-item/engine-command/components/HeadlessEngineCommandWrapperEffect';
 import { useHeadlessCommandContextApi } from '@/command-menu-item/engine-command/hooks/useHeadlessCommandContextApi';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
-import { isDefined } from 'twenty-shared/utils';
 import {
   UpdateCoreWorkflowVisibilityDocument,
   WorkflowVisibility,

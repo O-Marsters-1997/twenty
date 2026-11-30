@@ -1,24 +1,23 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-
-import { type CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
-import { Table } from '@/ui/layout/table/components/Table';
-import { TableHeader } from '@/ui/layout/table/components/TableHeader';
-import { TableRow } from '@/ui/layout/table/components/TableRow';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { IconChevronRight } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
+import { Table } from '@/ui/layout/table/components/Table';
+import { TableHeader } from '@/ui/layout/table/components/TableHeader';
+import { TableRow } from '@/ui/layout/table/components/TableRow';
 import { SettingsToolIcon } from '~/pages/settings/ai/components/SettingsToolIcon';
 import {
   SettingsToolTableRow,
   TOOL_TABLE_ROW_GRID_TEMPLATE_COLUMNS,
 } from '~/pages/settings/ai/components/SettingsToolTableRow';
-import { type SettingsAgentToolApplication } from '~/pages/settings/ai/types/SettingsAgentToolApplication';
-import { type SettingsAgentToolItem } from '~/pages/settings/ai/types/SettingsAgentToolItem';
+import type { SettingsAgentToolApplication } from '~/pages/settings/ai/types/SettingsAgentToolApplication';
+import type { SettingsAgentToolItem } from '~/pages/settings/ai/types/SettingsAgentToolItem';
 import { getToolApplicationId } from '~/pages/settings/ai/utils/getToolApplicationId';
 import { getToolLink } from '~/pages/settings/ai/utils/getToolLink';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type SettingsAgentToolsTableProps = {
   tools: SettingsAgentToolItem[];

@@ -1,6 +1,6 @@
 import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { AI_CHAT_SURFACE } from '@/ai/constants/AiChatSurface';
 import { AiChatSurfaceContext } from '@/ai/contexts/AiChatSurfaceContext';
@@ -10,8 +10,8 @@ import { agentChatMessagesFamilyState } from '@/ai/states/agentChatMessagesFamil
 import { agentChatMessagesLoadingState } from '@/ai/states/agentChatMessagesLoadingState';
 import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
 import { newAiChatThreadIdState } from '@/ai/states/newAiChatThreadIdState';
+import type { AiChatSurface } from '@/ai/types/AiChatSurface';
 import { shouldOpenAiChatAfterOnboardingState } from '@/onboarding/states/shouldOpenAiChatAfterOnboardingState';
-import { type AiChatSurface } from '@/ai/types/AiChatSurface';
 import {
   jotaiStore,
   resetJotaiStore,

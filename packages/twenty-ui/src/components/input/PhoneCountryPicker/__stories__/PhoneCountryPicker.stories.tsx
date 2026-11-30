@@ -1,12 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { ComponentDecorator } from '@ui/testing';
-
-import { PhoneCountryPickerExample } from './PhoneCountryPickerExample';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 import { openPhoneCountryPicker } from './openPhoneCountryPicker';
+import { PhoneCountryPickerExample } from './PhoneCountryPickerExample';
 import { PHONE_COUNTRY_PICKER_STORY_A11Y_PARAMETERS } from './phoneCountryPickerStoryA11yParameters';
 
 const meta: Meta<typeof PhoneCountryPickerExample> = {

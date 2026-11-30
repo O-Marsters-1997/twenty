@@ -2,11 +2,11 @@ import { useRender } from '@base-ui/react/use-render';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { media } from '../../../theme/constants.stylex';
 import { animationDuration, iconSize } from '../../../theme/tokens.stylex';
-import { type AnimatedIconCrossfadeProps } from './types/AnimatedIconCrossfadeProps';
+import type { AnimatedIconCrossfadeProps } from './types/AnimatedIconCrossfadeProps';
 
 export const AnimatedIconCrossfade = ({
   isActive,

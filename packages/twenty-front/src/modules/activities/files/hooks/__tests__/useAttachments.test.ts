@@ -1,5 +1,5 @@
-import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
+import type { Mock } from 'vitest';
 
 import { useAttachments } from '@/activities/files/hooks/useAttachments';
 

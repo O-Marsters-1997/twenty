@@ -1,7 +1,7 @@
+import { isDefined } from 'twenty-shared/utils';
 import { RecordCalendarContainer } from '@/object-record/record-calendar/components/RecordCalendarContainer';
 import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
 import { useGetCurrentViewOnly } from '@/views/hooks/useGetCurrentViewOnly';
-import { isDefined } from 'twenty-shared/utils';
 
 export const RecordIndexCalendarContainer = () => {
   const { objectNameSingular, viewBarInstanceId } =

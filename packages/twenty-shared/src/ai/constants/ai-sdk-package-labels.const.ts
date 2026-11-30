@@ -1,4 +1,4 @@
-import { type AiSdkPackage } from './ai-sdk-packages.const';
+import type { AiSdkPackage } from './ai-sdk-packages.const';
 
 export const AI_SDK_PACKAGE_LABELS: Record<AiSdkPackage, string> = {
   '@ai-sdk/openai': 'OpenAI',

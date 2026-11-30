@@ -1,6 +1,6 @@
-import { type FieldMetadataType } from '@/types/FieldMetadataType';
-import { type IsExactly } from '@/types/IsExactly';
-import { type TagColor } from '@/types/TagColor';
+import type { FieldMetadataType } from '@/types/FieldMetadataType';
+import type { IsExactly } from '@/types/IsExactly';
+import type { TagColor } from '@/types/TagColor';
 
 export class FieldMetadataDefaultOption {
   id?: string;

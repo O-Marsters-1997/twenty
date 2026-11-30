@@ -1,17 +1,16 @@
 import { useLingui } from '@lingui/react/macro';
-import { type ComponentProps } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ComponentProps } from 'react';
 import { isAiModelEffort, parseAiModelVariantId } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { IconWand } from 'twenty-ui/icon';
-
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { AUTOMATIC_MODEL_PIN } from '@/ai/constants/AutomaticModelPin';
+import type { PinnableAiModel } from '@/ai/types/PinnableAiModel';
 import { getAiModelEffortLabel } from '@/ai/utils/getAiModelEffortLabel';
-import { type PinnableAiModel } from '@/ai/types/PinnableAiModel';
 import { getAiModelPinOptions } from '@/ai/utils/getAiModelPinOptions';
 import { Select } from '@/ui/input/components/Select';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   row: {

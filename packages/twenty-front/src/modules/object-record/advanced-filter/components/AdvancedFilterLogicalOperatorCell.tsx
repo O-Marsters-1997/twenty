@@ -1,10 +1,9 @@
-import { AdvancedFilterLogicalOperatorDropdown } from '@/object-record/advanced-filter/components/AdvancedFilterLogicalOperatorDropdown';
-import { type RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
-
 import { t } from '@lingui/core/macro';
-import { capitalize } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import { capitalize } from 'twenty-shared/utils';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { AdvancedFilterLogicalOperatorDropdown } from '@/object-record/advanced-filter/components/AdvancedFilterLogicalOperatorDropdown';
+import type { RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
 
 const styles = stylex.create({
   text: {

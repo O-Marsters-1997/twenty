@@ -1,6 +1,6 @@
-import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
 import { useCallback } from 'react';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
 
 export const useOpenCalendarEventInSidePanel = () => {
   const { openRecordInSidePanel } = useOpenRecordInSidePanel();

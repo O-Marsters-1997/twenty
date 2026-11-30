@@ -1,9 +1,9 @@
-import * as stylex from '@stylexjs/stylex';
-import { borderRadius } from 'twenty-ui/theme/tokens.stylex';
-import { timelineIconSlot } from '../../constants/TimelineIconSlotSize.stylex';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { IconButton } from 'twenty-ui/components/input';
 import { IconChevronDown, IconChevronUp } from 'twenty-ui/icon';
+import { borderRadius } from 'twenty-ui/theme/tokens.stylex';
+import { timelineIconSlot } from '../../constants/TimelineIconSlotSize.stylex';
 
 type EventCardToggleButtonProps = {
   isOpen: boolean;

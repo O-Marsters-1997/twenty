@@ -1,9 +1,8 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { CatalogDecorator } from 'twenty-ui/testing';
 
 import { ActorDisplay } from '@/ui/field/display/components/ActorDisplay';
-import { CatalogDecorator } from 'twenty-ui/testing';
+import { ComponentWithRouterDecorator } from '~/testing/decorators/ComponentWithRouterDecorator';
 
 const meta: Meta = {
   title: 'UI/Display/ActorDisplay',

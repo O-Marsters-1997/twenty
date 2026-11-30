@@ -6,10 +6,10 @@ import { FIELD_RESTRICTED_ADDITIONAL_PERMISSIONS_REQUIRED } from 'twenty-shared/
 import { ThemeProvider } from 'twenty-ui/theme';
 
 import { EventCardCalendarEvent } from '@/activities/timeline-activities/rows/calendar/components/EventCardCalendarEvent';
-import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
-import { UserContext } from '@/users/contexts/UserContext';
 import { DateFormat } from '@/localization/constants/DateFormat';
 import { TimeFormat } from '@/localization/constants/TimeFormat';
+import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
+import { UserContext } from '@/users/contexts/UserContext';
 
 vi.mock('@/object-record/hooks/useFindOneRecord', () => ({
   useFindOneRecord: vi.fn(),

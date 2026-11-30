@@ -1,10 +1,9 @@
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { myConnectedAccountsState } from '@/accounts/states/myConnectedAccountsState';
 import { findFirstConnectedAccountAbleToSendEmail } from '@/accounts/utils/findFirstConnectedAccountAbleToSendEmail';
 import { useOpenComposeEmailInSidePanel } from '@/side-panel/hooks/useOpenComposeEmailInSidePanel';
-import { isDefined } from 'twenty-shared/utils';
 import { openUrlInNewTab } from '~/utils/openUrlInNewTab';
 
 export const useOpenEmailInAppOrFallback = () => {

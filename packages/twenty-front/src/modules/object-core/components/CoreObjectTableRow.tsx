@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 import { borderColor } from 'twenty-ui/theme/tokens.stylex';
 
 import { TableBody } from '@/ui/layout/table/components/TableBody';

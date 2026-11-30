@@ -1,10 +1,9 @@
+import { isNonEmptyString } from '@sniptt/guards';
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
 import { returnToPathState } from '@/auth/states/returnToPathState';
 import { isValidReturnToPath } from '@/auth/utils/isValidReturnToPath';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useStore } from 'jotai';
 
 export const useReturnToPath = () => {
   const store = useStore();

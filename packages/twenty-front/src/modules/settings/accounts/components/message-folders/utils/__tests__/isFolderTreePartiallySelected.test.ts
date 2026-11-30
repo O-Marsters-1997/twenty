@@ -1,7 +1,7 @@
-import { type MessageFolder } from '@/accounts/types/MessageFolder';
-import { type MessageFolderTreeNode } from '@/settings/accounts/components/message-folders/utils/computeMessageFolderTree';
-import { isFolderTreePartiallySelected } from '@/settings/accounts/components/message-folders/utils/isFolderTreePartiallySelected';
 import { MessageFolderPendingSyncAction } from 'twenty-shared/types';
+import type { MessageFolder } from '@/accounts/types/MessageFolder';
+import type { MessageFolderTreeNode } from '@/settings/accounts/components/message-folders/utils/computeMessageFolderTree';
+import { isFolderTreePartiallySelected } from '@/settings/accounts/components/message-folders/utils/isFolderTreePartiallySelected';
 
 const createFolder = (id: string, isSynced: boolean): MessageFolder => ({
   __typename: 'MessageFolder',

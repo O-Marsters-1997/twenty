@@ -1,5 +1,5 @@
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
 import { isDefined, sumByProperty } from 'twenty-shared/utils';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 
 export const computeVisibleRecordFieldsWidthOnTable = ({
   firstColumnWidthOverride,

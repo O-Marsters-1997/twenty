@@ -1,8 +1,8 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { IconRefresh } from 'twenty-ui/icon';
 import { InformationBanner } from '@/information-banner/components/InformationBanner';
 import { useRestoreManyRecords } from '@/object-record/hooks/useRestoreManyRecords';
-import { t } from '@lingui/core/macro';
-import { IconRefresh } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   informationBannerDeletedRecord: {

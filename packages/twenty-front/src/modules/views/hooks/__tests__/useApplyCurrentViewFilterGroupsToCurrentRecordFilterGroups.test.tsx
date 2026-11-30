@@ -1,19 +1,18 @@
 import { renderHook } from '@testing-library/react';
-
+import { act } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { contextStoreCurrentViewIdComponentState } from '@/context-store/states/contextStoreCurrentViewIdComponentState';
 import { currentRecordFilterGroupsComponentState } from '@/object-record/record-filter-group/states/currentRecordFilterGroupsComponentState';
-import { type RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
+import type { RecordFilterGroup } from '@/object-record/record-filter-group/types/RecordFilterGroup';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { resetJotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { useApplyCurrentViewFilterGroupsToCurrentRecordFilterGroups } from '@/views/hooks/useApplyCurrentViewFilterGroupsToCurrentRecordFilterGroups';
-import { type ViewWithRelations } from '@/views/types/ViewWithRelations';
-import { type View } from '@/views/types/View';
-import { type ViewFilterGroup } from '@/views/types/ViewFilterGroup';
+import type { View } from '@/views/types/View';
+import type { ViewFilterGroup } from '@/views/types/ViewFilterGroup';
 import { ViewFilterGroupLogicalOperator } from '@/views/types/ViewFilterGroupLogicalOperator';
+import type { ViewWithRelations } from '@/views/types/ViewWithRelations';
 import { mapViewFilterGroupLogicalOperatorToRecordFilterGroupLogicalOperator } from '@/views/utils/mapViewFilterGroupLogicalOperatorToRecordFilterGroupLogicalOperator';
-import { act } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { type ViewFilterGroup as GqlViewFilterGroup } from '~/generated-metadata/graphql';
+import type { ViewFilterGroup as GqlViewFilterGroup } from '~/generated-metadata/graphql';
 import { getJestMetadataAndApolloMocksAndCommandMenuWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksAndCommandMenuWrapper';
 import { mockedViews } from '~/testing/mock-data/generated/metadata/views/mock-views-data';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';

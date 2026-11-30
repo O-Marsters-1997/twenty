@@ -1,5 +1,5 @@
 import { Kind, print } from 'graphql';
-import { type RecordGqlFields } from 'twenty-shared/types';
+import type { RecordGqlFields } from 'twenty-shared/types';
 
 import { generateRecordCacheFragment } from '@/object-record/cache/utils/generateRecordCacheFragment';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';

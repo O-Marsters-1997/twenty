@@ -1,16 +1,15 @@
-import { ColoredIcon } from '@/ui/icon/components/ColoredIcon';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { getLinkFaviconUrl, isDefined } from 'twenty-shared/utils';
-import { type IconComponent } from 'twenty-ui/icon';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
-
-import { DEFAULT_NAVIGATION_MENU_ITEM_COLOR_LINK } from '@/navigation-menu-item/common/constants/NavigationMenuItemDefaultColorLink';
-import * as stylex from '@stylexjs/stylex';
+import type { IconComponent } from 'twenty-ui/icon';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
 import {
   borderRadius,
   grayScale,
   iconSize,
 } from 'twenty-ui/theme/tokens.stylex';
+import { DEFAULT_NAVIGATION_MENU_ITEM_COLOR_LINK } from '@/navigation-menu-item/common/constants/NavigationMenuItemDefaultColorLink';
+import { ColoredIcon } from '@/ui/icon/components/ColoredIcon';
 
 const failedFaviconUrls = new Set<string>();
 

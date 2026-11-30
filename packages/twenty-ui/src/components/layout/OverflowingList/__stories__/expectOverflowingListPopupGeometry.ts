@@ -1,6 +1,5 @@
-import { expect, waitFor } from 'storybook/test';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { expect, waitFor } from 'storybook/test';
 
 export const expectOverflowingListPopupGeometry = async ({
   trigger,

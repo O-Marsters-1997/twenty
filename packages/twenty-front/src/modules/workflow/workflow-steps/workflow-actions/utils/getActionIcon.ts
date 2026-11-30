@@ -1,4 +1,4 @@
-import { type WorkflowActionType } from '@/workflow/types/Workflow';
+import type { WorkflowActionType } from '@/workflow/types/Workflow';
 import { AI_ACTIONS } from '@/workflow/workflow-steps/workflow-actions/constants/AiActions';
 import { CORE_ACTIONS } from '@/workflow/workflow-steps/workflow-actions/constants/CoreActions';
 import { FLOW_ACTIONS } from '@/workflow/workflow-steps/workflow-actions/constants/FlowActions';

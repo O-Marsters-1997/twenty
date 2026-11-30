@@ -1,7 +1,7 @@
-import { Fragment } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import { Fragment } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
 import {
   background,
   borderColor,

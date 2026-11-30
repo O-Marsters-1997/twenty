@@ -1,9 +1,8 @@
 import { DEFAULT_WIDGET_SIZE } from 'twenty-shared/constants';
-
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { getWidgetGridPosition } from '@/page-layout/utils/getWidgetGridPosition';
 import { isDefined } from 'twenty-shared/utils';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { getWidgetGridPosition } from '@/page-layout/utils/getWidgetGridPosition';
 import {
   PageLayoutTabLayoutMode,
   type UpdatePageLayoutWithTabsInput,

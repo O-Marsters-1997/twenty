@@ -3,10 +3,10 @@ import * as stylex from '@stylexjs/stylex';
 
 import { IconChevronDown } from '@ui/icon';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import '../Select.css';
-import { type SelectIconProps } from '../types/SelectIconProps';
+import type { SelectIconProps } from '../types/SelectIconProps';
 
 export const SelectIcon = ({
   className,

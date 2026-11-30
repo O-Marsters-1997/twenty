@@ -1,12 +1,12 @@
-import type { Mock } from 'vitest';
 import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 import { v4 as uuidv4 } from 'uuid';
+import type { Mock } from 'vitest';
 
 import { DialogComponentInstanceContext } from '@/ui/feedback/dialog-manager/contexts/DialogComponentInstanceContext';
 import { useDialogManager } from '@/ui/feedback/dialog-manager/hooks/useDialogManager';
 import { dialogInternalComponentState } from '@/ui/feedback/dialog-manager/states/dialogInternalComponentState';
-import { type DialogOptions } from '@/ui/feedback/dialog-manager/types/DialogOptions';
+import type { DialogOptions } from '@/ui/feedback/dialog-manager/types/DialogOptions';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import {
   jotaiStore,

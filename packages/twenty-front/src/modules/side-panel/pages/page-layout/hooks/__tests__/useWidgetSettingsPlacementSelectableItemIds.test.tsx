@@ -1,3 +1,6 @@
+import { renderHook } from '@testing-library/react';
+import { createStore } from 'jotai';
+import type { ReactNode } from 'react';
 import {
   PAGE_LAYOUT_TEST_INSTANCE_ID,
   PageLayoutTestWrapper,
@@ -11,9 +14,6 @@ import {
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
 import { WIDGET_SETTINGS_SELECTABLE_ITEM_IDS } from '@/side-panel/pages/page-layout/constants/settings/WidgetSettingsSelectableItemIds';
 import { useWidgetSettingsPlacementSelectableItemIds } from '@/side-panel/pages/page-layout/hooks/useWidgetSettingsPlacementSelectableItemIds';
-import { renderHook } from '@testing-library/react';
-import { createStore } from 'jotai';
-import { type ReactNode } from 'react';
 import {
   PageLayoutTabLayoutMode,
   WidgetType,

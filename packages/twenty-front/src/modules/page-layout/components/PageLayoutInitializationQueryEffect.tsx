@@ -1,18 +1,18 @@
+import { useStore } from 'jotai';
+import { useCallback, useEffect } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { useBasePageLayout } from '@/page-layout/hooks/useBasePageLayout';
 import { useSetIsPageLayoutInEditMode } from '@/page-layout/hooks/useSetIsPageLayoutInEditMode';
 import { pageLayoutCurrentLayoutsComponentState } from '@/page-layout/states/pageLayoutCurrentLayoutsComponentState';
 import { pageLayoutDraftComponentState } from '@/page-layout/states/pageLayoutDraftComponentState';
 import { pageLayoutIsInitializedComponentState } from '@/page-layout/states/pageLayoutIsInitializedComponentState';
 import { pageLayoutPersistedComponentState } from '@/page-layout/states/pageLayoutPersistedComponentState';
-import { type PageLayout } from '@/page-layout/types/PageLayout';
+import type { PageLayout } from '@/page-layout/types/PageLayout';
 import { convertPageLayoutToTabLayouts } from '@/page-layout/utils/convertPageLayoutToTabLayouts';
 import { isPageLayoutEmpty } from '@/page-layout/utils/isPageLayoutEmpty';
 import { toDraftPageLayout } from '@/page-layout/utils/toDraftPageLayout';
 import { useAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentState';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
-import { useStore } from 'jotai';
-import { useCallback, useEffect } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
 
@@ -20,7 +20,6 @@ type PageLayoutInitializationQueryEffectProps = {
   pageLayoutId: string;
 };
 
-// oxlint-disable-next-line twenty/effect-components
 export const PageLayoutInitializationQueryEffect = ({
   pageLayoutId,
 }: PageLayoutInitializationQueryEffectProps) => {

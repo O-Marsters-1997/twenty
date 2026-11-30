@@ -4,9 +4,9 @@ import { isNonEmptyString } from '@sniptt/guards';
 import { isDefined } from 'twenty-shared/utils';
 
 import { PREVIEW_MESSAGE_CAMPAIGN_AUDIENCE } from '@/activities/emails/graphql/metadata-queries/previewMessageCampaignAudience';
-import {
-  type PreviewMessageCampaignAudienceQuery,
-  type PreviewMessageCampaignAudienceQueryVariables,
+import type {
+  PreviewMessageCampaignAudienceQuery,
+  PreviewMessageCampaignAudienceQueryVariables,
 } from '~/generated-metadata/graphql';
 
 type UseCampaignAudiencePreviewArgs = {

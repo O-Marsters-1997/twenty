@@ -1,10 +1,10 @@
-import { filterRecordOnGqlFields } from '@/object-record/cache/utils/filterRecordOnGqlFields';
-import { type RecordGqlFields } from 'twenty-shared/types';
-import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { useCallback } from 'react';
 import { useStore } from 'jotai';
+import { useCallback } from 'react';
+import type { RecordGqlFields } from 'twenty-shared/types';
 import { fastDeepEqual, isDefined } from 'twenty-shared/utils';
+import { filterRecordOnGqlFields } from '@/object-record/cache/utils/filterRecordOnGqlFields';
+import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 type UpsertRecordsInStoreProps = {
   partialRecords: ObjectRecord[];

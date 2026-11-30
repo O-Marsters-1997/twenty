@@ -1,6 +1,6 @@
+import { saveAs } from 'file-saver';
 import type { Mock } from 'vitest';
 import { downloadFile } from '@/activities/files/utils/downloadFile';
-import { saveAs } from 'file-saver';
 
 vi.mock('file-saver', () => ({
   saveAs: vi.fn(),

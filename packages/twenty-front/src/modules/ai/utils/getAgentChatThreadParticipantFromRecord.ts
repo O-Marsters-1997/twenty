@@ -1,5 +1,5 @@
-import { type ObjectRecord } from 'twenty-shared/types';
-import { type AgentChatThreadParticipantFieldsFragment } from '~/generated-metadata/graphql';
+import type { ObjectRecord } from 'twenty-shared/types';
+import type { AgentChatThreadParticipantFieldsFragment } from '~/generated-metadata/graphql';
 
 // Record events carry the whole row, along with fields the inbox has no use for
 export const getAgentChatThreadParticipantFromRecord = (

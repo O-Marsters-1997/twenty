@@ -1,5 +1,5 @@
 import { act, renderHook } from '@testing-library/react';
-import { type ChangeEvent } from 'react';
+import type { ChangeEvent } from 'react';
 
 import { useSingleRecordPickerSearch } from '@/object-record/record-picker/single-record-picker/hooks/useSingleRecordPickerSearch';
 import { SingleRecordPickerComponentInstanceContext } from '@/object-record/record-picker/single-record-picker/states/contexts/SingleRecordPickerComponentInstanceContext';

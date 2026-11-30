@@ -1,9 +1,7 @@
-import * as stylex from '@stylexjs/stylex';
-import { type ComponentPropsWithRef } from 'react';
-
 import { Menu as MenuPrimitive } from '@base-ui/react/menu';
-
+import * as stylex from '@stylexjs/stylex';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import type { ComponentPropsWithRef } from 'react';
 
 import { dropdownStyles } from '../Dropdown.stylex';
 

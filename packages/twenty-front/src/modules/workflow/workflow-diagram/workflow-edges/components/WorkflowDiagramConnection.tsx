@@ -2,8 +2,8 @@ import {
   type ConnectionLineComponentProps,
   getBezierPath,
 } from '@xyflow/react';
-import { EDGE_BRANCH_ARROW_MARKER } from '@/workflow/workflow-diagram/workflow-edges/constants/EdgeBranchArrowMarker';
 import { useTheme } from 'twenty-ui/theme';
+import { EDGE_BRANCH_ARROW_MARKER } from '@/workflow/workflow-diagram/workflow-edges/constants/EdgeBranchArrowMarker';
 
 type WorkflowDiagramConnectionProps = ConnectionLineComponentProps;
 

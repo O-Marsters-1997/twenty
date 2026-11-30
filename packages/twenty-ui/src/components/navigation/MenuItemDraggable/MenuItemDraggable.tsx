@@ -3,7 +3,7 @@ import {
   StyledHoverableMenuItemBase,
   StyledMenuItemHoverableButtons,
 } from '@ui/components/navigation/MenuItem/parts/StyledMenuItemBase';
-import { type MenuItemDraggableProps } from './types/MenuItemDraggableProps';
+import type { MenuItemDraggableProps } from './types/MenuItemDraggableProps';
 
 export const MenuItemDraggable = ({
   LeftIcon,

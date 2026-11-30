@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type ThinkingOrbitLoaderIcon } from '../src/icon/components/ThinkingOrbitLoaderIcon';
+import type { ThinkingOrbitLoaderIcon } from '../src/icon/components/ThinkingOrbitLoaderIcon';
 
 export const THINKING_ORBIT_LOADER_ICON_PROP_DESCRIPTIONS = {
   size: 'Width and height in pixels.',

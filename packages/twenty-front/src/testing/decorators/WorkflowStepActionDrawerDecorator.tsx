@@ -1,4 +1,4 @@
-import { type Decorator } from '@storybook/react-vite';
+import type { Decorator } from '@storybook/react-vite';
 import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({

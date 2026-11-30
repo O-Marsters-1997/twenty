@@ -1,7 +1,7 @@
 import {
+  type StepFilter,
   StepLogicalOperator,
   ViewFilterOperand,
-  type StepFilter,
 } from 'twenty-shared/types';
 
 import { CORE_WORKFLOW_FILTER_FIELDS } from '@/object-core/workflows/constants/CoreWorkflowFilterFields';

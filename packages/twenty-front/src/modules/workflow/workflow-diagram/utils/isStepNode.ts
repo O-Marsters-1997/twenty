@@ -1,6 +1,6 @@
-import {
-  type WorkflowDiagramNode,
-  type WorkflowDiagramStepNode,
+import type {
+  WorkflowDiagramNode,
+  WorkflowDiagramStepNode,
 } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 
 export const isStepNode = (

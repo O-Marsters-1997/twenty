@@ -1,11 +1,11 @@
 import { renderHook } from '@testing-library/react';
+import type { CommandMenuContextApi } from 'twenty-shared/types';
 import { useFilterCommandMenuItemsWithSidePanelSearch } from '@/side-panel/pages/root/hooks/useFilterCommandMenuItemsWithSidePanelSearch';
 import {
   CommandMenuItemAvailabilityType,
-  EngineComponentKey,
   type CommandMenuItemFieldsFragment,
+  EngineComponentKey,
 } from '~/generated-metadata/graphql';
-import { type CommandMenuContextApi } from 'twenty-shared/types';
 
 const MOCK_CONTEXT_API = {
   objectMetadataItem: { id: '', nameSingular: '', namePlural: '' },

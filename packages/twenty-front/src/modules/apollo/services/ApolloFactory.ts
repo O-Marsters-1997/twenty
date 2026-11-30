@@ -7,25 +7,24 @@ import {
 import { setContext } from '@apollo/client/link/context';
 import { ErrorLink } from '@apollo/client/link/error';
 import { RetryLink } from '@apollo/client/link/retry';
-import UploadHttpLink from 'apollo-upload-client/UploadHttpLink.mjs';
-
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
-import { type CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
-import { getSessionGeneration } from '@/auth/utils/getSessionGeneration';
-import { logDebug } from '~/utils/logDebug';
-
-import { type ApolloManager } from '@/apollo/types/ApolloManager';
-import { isUnauthenticatedGraphQLError } from '@/apollo/utils/isUnauthenticatedGraphQLError';
-import { loggerLink } from '@/apollo/utils/loggerLink';
 import { i18n } from '@lingui/core';
 import { t } from '@lingui/core/macro';
-import {
-  type DefinitionNode,
-  type DirectiveNode,
-  type GraphQLFormattedError,
-  type SelectionNode,
+import UploadHttpLink from 'apollo-upload-client/UploadHttpLink.mjs';
+import type {
+  DefinitionNode,
+  DirectiveNode,
+  GraphQLFormattedError,
+  SelectionNode,
 } from 'graphql';
 import { isDefined } from 'twenty-shared/utils';
+
+import type { ApolloManager } from '@/apollo/types/ApolloManager';
+import { isUnauthenticatedGraphQLError } from '@/apollo/utils/isUnauthenticatedGraphQLError';
+import { loggerLink } from '@/apollo/utils/loggerLink';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { CurrentWorkspace } from '@/auth/states/currentWorkspaceState';
+import { getSessionGeneration } from '@/auth/utils/getSessionGeneration';
+import { logDebug } from '~/utils/logDebug';
 
 const logger = loggerLink(() => 'Twenty');
 
@@ -105,7 +104,6 @@ export class ApolloFactory implements ApolloManager {
         attempts: {
           max: 2,
           retryIf: (error, operation) => {
-            // oxlint-disable-next-line no-console
             console.log('retryIf error from retryLink', error);
             // A retry carries whatever cookie exists by then. See PendingServerSignOutEffect.
             if (operation.getContext().skipRetry === true) {

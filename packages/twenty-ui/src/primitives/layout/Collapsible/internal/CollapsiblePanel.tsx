@@ -2,11 +2,11 @@ import { Collapsible as CollapsiblePrimitive } from '@base-ui/react/collapsible'
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { media } from '../../../../theme/constants.stylex';
 import { animationDuration } from '../../../../theme/tokens.stylex';
-import { type CollapsiblePanelProps } from '../types/CollapsiblePanelProps';
+import type { CollapsiblePanelProps } from '../types/CollapsiblePanelProps';
 
 export const CollapsiblePanel = ({
   dimension = 'height',

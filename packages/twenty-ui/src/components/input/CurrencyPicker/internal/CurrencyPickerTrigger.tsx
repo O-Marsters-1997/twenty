@@ -5,7 +5,7 @@ import { IconChevronDown } from '@ui/icon';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 
 import { currencyPickerStyles } from '../CurrencyPicker.stylex';
-import { type CurrencyPickerTriggerProps } from '../types/CurrencyPickerTriggerProps';
+import type { CurrencyPickerTriggerProps } from '../types/CurrencyPickerTriggerProps';
 
 export const CurrencyPickerTrigger = ({
   value,

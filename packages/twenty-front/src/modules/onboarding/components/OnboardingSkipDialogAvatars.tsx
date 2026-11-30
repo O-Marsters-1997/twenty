@@ -1,4 +1,3 @@
-import { OnboardingSkipDialogAvatarItem } from '@/onboarding/components/OnboardingSkipDialogAvatarItem';
 import * as stylex from '@stylexjs/stylex';
 import { AvatarGroup } from 'twenty-ui/components/data-display';
 import { IconPlus } from 'twenty-ui/icon';
@@ -13,6 +12,7 @@ import {
   borderColor,
   fontColor,
 } from 'twenty-ui/theme/tokens.stylex';
+import { OnboardingSkipDialogAvatarItem } from '@/onboarding/components/OnboardingSkipDialogAvatarItem';
 
 const MAX_VISIBLE_AVATARS = 5;
 

@@ -1,11 +1,3 @@
-import { AutocompleteContent } from '@/ui/input/components/AutocompleteContent';
-import { AutocompleteRoot } from '@/ui/input/components/AutocompleteRoot';
-import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
-import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
-import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
-import { focusStackState } from '@/ui/utilities/focus/states/focusStackState';
-import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
-import { ParentClickOutsideIdContext } from '@/ui/utilities/pointer-event/contexts/ParentClickOutsideIdContext';
 import {
   act,
   fireEvent,
@@ -18,6 +10,14 @@ import userEvent from '@testing-library/user-event';
 import { createStore, Provider as JotaiProvider } from 'jotai';
 import { StrictMode, useState } from 'react';
 import { Autocomplete } from 'twenty-ui/primitives/input';
+import { AutocompleteContent } from '@/ui/input/components/AutocompleteContent';
+import { AutocompleteRoot } from '@/ui/input/components/AutocompleteRoot';
+import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
+import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
+import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
+import { focusStackState } from '@/ui/utilities/focus/states/focusStackState';
+import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
+import { ParentClickOutsideIdContext } from '@/ui/utilities/pointer-event/contexts/ParentClickOutsideIdContext';
 
 const OPTIONS = ['Paris', 'London'];
 const DROPDOWN_ID = 'autocomplete';

@@ -1,7 +1,7 @@
-import {
-  type StepFilter,
-  type StepFilterGroup,
-  type StepFilterWithPotentiallyDeprecatedOperand,
+import type {
+  StepFilter,
+  StepFilterGroup,
+  StepFilterWithPotentiallyDeprecatedOperand,
 } from 'twenty-shared/types';
 
 export type FilterSettings = {

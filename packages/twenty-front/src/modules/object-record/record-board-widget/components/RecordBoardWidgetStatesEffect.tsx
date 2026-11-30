@@ -1,7 +1,7 @@
+import { useLayoutEffect } from 'react';
 import { isRecordBoardCellsNonEditableComponentState } from '@/object-record/record-board/states/isRecordBoardCellsNonEditableComponentState';
 import { isRecordBoardViewSettingsReadOnlyComponentState } from '@/object-record/record-board/states/isRecordBoardViewSettingsReadOnlyComponentState';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { useLayoutEffect } from 'react';
 
 type RecordBoardWidgetStatesEffectProps = {
   recordBoardId: string;

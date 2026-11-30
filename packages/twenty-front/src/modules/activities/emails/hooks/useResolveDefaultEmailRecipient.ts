@@ -1,6 +1,6 @@
+import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
 import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
 
 type UseResolveDefaultEmailRecipientParams = {
   objectNameSingular: string | null | undefined;

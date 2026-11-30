@@ -1,5 +1,5 @@
-import { type ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
 import { isDefined } from 'twenty-shared/utils';
+import type { ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
 
 export const getChartFilterRulesCount = (
   filter: ChartFilters | undefined,

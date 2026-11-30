@@ -1,4 +1,4 @@
-import { type RecordGqlOperationVariables } from 'twenty-shared/types';
+import type { RecordGqlOperationVariables } from 'twenty-shared/types';
 
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 

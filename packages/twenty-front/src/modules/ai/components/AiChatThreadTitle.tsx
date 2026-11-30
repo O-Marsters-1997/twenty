@@ -1,11 +1,10 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isNonEmptyString } from 'twenty-shared/utils';
 import { VisuallyHidden } from 'twenty-ui/primitives/accessibility';
-
-import { useIsAgentChatThreadShownAsUnread } from '@/ai/hooks/useIsAgentChatThreadShownAsUnread';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, fontSize, fontWeight } from 'twenty-ui/theme/tokens.stylex';
+import { useIsAgentChatThreadShownAsUnread } from '@/ai/hooks/useIsAgentChatThreadShownAsUnread';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 
 const styles = stylex.create({
   title: {

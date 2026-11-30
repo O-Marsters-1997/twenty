@@ -1,4 +1,4 @@
-import { type AllMetadataName } from '@/metadata/types/AllMetadataName';
+import type { AllMetadataName } from '@/metadata/types/AllMetadataName';
 
 export const TRANSLATABLE_PROPERTIES_BY_METADATA_NAME = {
   objectMetadata: ['labelSingular', 'labelPlural', 'description'],

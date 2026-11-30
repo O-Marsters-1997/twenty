@@ -1,6 +1,6 @@
-import {
-  type ExtendedUIMessage,
-  type ExtendedUIMessagePart,
+import type {
+  ExtendedUIMessage,
+  ExtendedUIMessagePart,
 } from 'twenty-shared/ai';
 
 type ThreadTitleDataPart = Extract<

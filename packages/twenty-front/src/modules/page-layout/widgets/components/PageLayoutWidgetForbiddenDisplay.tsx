@@ -1,9 +1,9 @@
-import { ForbiddenFieldDisplay } from '@/object-record/record-field/ui/meta-types/display/components/ForbiddenFieldDisplay';
-import { type WidgetAccessDenialInfo } from '@/page-layout/widgets/types/WidgetAccessDenialInfo';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { plural, t } from '@lingui/core/macro';
 import { isDefined } from 'twenty-shared/utils';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
+import { ForbiddenFieldDisplay } from '@/object-record/record-field/ui/meta-types/display/components/ForbiddenFieldDisplay';
+import type { WidgetAccessDenialInfo } from '@/page-layout/widgets/types/WidgetAccessDenialInfo';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 
 type PageLayoutWidgetForbiddenDisplayProps = {
   widgetId: string;

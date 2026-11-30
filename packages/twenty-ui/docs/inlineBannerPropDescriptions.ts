@@ -1,5 +1,5 @@
-import { type ComponentProps } from 'react';
-import { type InlineBanner } from '../src/components/feedback/InlineBanner/InlineBanner';
+import type { ComponentProps } from 'react';
+import type { InlineBanner } from '../src/components/feedback/InlineBanner/InlineBanner';
 
 export const INLINE_BANNER_PROP_DESCRIPTIONS = {
   children:

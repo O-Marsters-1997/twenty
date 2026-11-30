@@ -1,4 +1,4 @@
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 import { useEditorState } from '@tiptap/react';
 import {
   CANVAS_THEME_DEFAULTS,

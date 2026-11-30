@@ -1,9 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
+import { useContext } from 'react';
 import { RecordBoardContext } from '@/object-record/record-board/contexts/RecordBoardContext';
 import { RecordBoardColumnDnd } from '@/object-record/record-board/record-board-column/components/RecordBoardColumnDnd';
 import { getRecordBoardHeaderHtmlId } from '@/object-record/record-board/utils/getRecordBoardHeaderHtmlId';
 import { RecordIndexGroupAggregatesDataLoader } from '@/object-record/record-index/components/RecordIndexGroupAggregatesDataLoader';
-import * as stylex from '@stylexjs/stylex';
-import { useContext } from 'react';
 
 const styles = stylex.create({
   headerContainer: {

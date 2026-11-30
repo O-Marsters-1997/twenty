@@ -1,15 +1,14 @@
-import { type FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
-import {
-  type FieldDateMetadataSettings,
-  type FieldRelationMetadataSettings,
-} from '@/object-record/record-field/ui/types/FieldMetadata';
-
-import {
-  type FieldMetadataMultiItemSettings,
-  type PartialFieldMetadataItemOption,
+import type {
+  FieldMetadataMultiItemSettings,
+  PartialFieldMetadataItemOption,
 } from 'twenty-shared/types';
-import { type ThemeColor } from 'twenty-ui/theme';
-import { type Field } from '~/generated-metadata/graphql';
+import type { ThemeColor } from 'twenty-ui/theme';
+import type { FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
+import type {
+  FieldDateMetadataSettings,
+  FieldRelationMetadataSettings,
+} from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { Field } from '~/generated-metadata/graphql';
 
 export type FieldMetadataItemOption = PartialFieldMetadataItemOption & {
   color: ThemeColor;

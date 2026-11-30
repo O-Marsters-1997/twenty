@@ -1,4 +1,4 @@
-import { type StringFilter } from '@/types';
+import type { StringFilter } from '@/types';
 import { convertLikePatternToRegexOrThrow } from '@/utils/filter/utils/convertLikePatternToRegexOrThrow';
 
 export const isMatchingStringFilter = ({

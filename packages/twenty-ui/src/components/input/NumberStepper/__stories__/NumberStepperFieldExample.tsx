@@ -1,10 +1,9 @@
-import { useRef } from 'react';
-
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Field } from '@ui/primitives/input/Field/Field';
+import { useRef } from 'react';
 
 import { NumberStepper } from '../NumberStepper';
-import { type NumberStepperProps } from '../types/NumberStepperProps';
+import type { NumberStepperProps } from '../types/NumberStepperProps';
 
 export const NumberStepperFieldExample = (props: NumberStepperProps) => {
   const inputRef = useRef<HTMLInputElement>(null);

@@ -1,8 +1,8 @@
-import { useUploadAttachmentFiles } from '@/activities/files/hooks/useUploadAttachmentFiles';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
-import { type ChangeEvent, type Ref } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import type { ChangeEvent, Ref } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { useUploadAttachmentFiles } from '@/activities/files/hooks/useUploadAttachmentFiles';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 
 const styles = stylex.create({
   fileInput: {

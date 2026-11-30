@@ -1,5 +1,5 @@
-import { type FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
 import { isDefined } from 'twenty-shared/utils';
+import type { FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
 
 export const cleanMorphRelationsTargetingObjectMetadataId = (
   fieldMetadataItems: FlatFieldMetadataItem[],

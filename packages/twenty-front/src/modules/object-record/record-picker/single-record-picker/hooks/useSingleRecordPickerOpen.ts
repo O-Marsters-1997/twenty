@@ -1,7 +1,7 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { singleRecordPickerShouldShowInitialLoadingComponentState } from '@/object-record/record-picker/single-record-picker/states/singleRecordPickerShouldShowInitialLoadingComponentState';
 import { singleRecordPickerShouldShowSkeletonComponentState } from '@/object-record/record-picker/single-record-picker/states/singleRecordPickerShouldShowSkeletonComponentState';
-import { useCallback } from 'react';
-import { useStore } from 'jotai';
 
 export const useSingleRecordPickerOpen = () => {
   const store = useStore();

@@ -1,12 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
 import { useRef, useState } from 'react';
 import { userEvent, within } from 'storybook/test';
-
-import { DragSelect } from '@/ui/utilities/drag-select/components/DragSelect';
-import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
 import { isDefined } from 'twenty-shared/utils';
 import { ComponentDecorator } from 'twenty-ui/testing';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -14,6 +11,8 @@ import {
   color,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { DragSelect } from '@/ui/utilities/drag-select/components/DragSelect';
+import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
 
 const styles = stylex.create({
   container: {

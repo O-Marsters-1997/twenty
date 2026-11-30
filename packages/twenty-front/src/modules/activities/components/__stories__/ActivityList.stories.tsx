@@ -1,6 +1,6 @@
-import { ActivityList } from '@/activities/components/ActivityList';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect } from 'storybook/test';
+import { ActivityList } from '@/activities/components/ActivityList';
 
 const meta: Meta<typeof ActivityList> = {
   title: 'Modules/Activities/ActivityList',

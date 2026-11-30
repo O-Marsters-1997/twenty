@@ -1,21 +1,20 @@
+import { t } from '@lingui/core/macro';
+import { useContext } from 'react';
+import type { ViewFilterOperand } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { Dropdown } from 'twenty-ui/components/navigation';
 import { DEFAULT_ADVANCED_FILTER_DROPDOWN_SIDE_OFFSET } from '@/object-record/advanced-filter/constants/DefaultAdvancedFilterDropdownSideOffset';
 import { useSetRecordFilterUsedInAdvancedFilterDropdownRow } from '@/object-record/advanced-filter/hooks/useSetRecordFilterUsedInAdvancedFilterDropdownRow';
 import { AdvancedFilterContext } from '@/object-record/advanced-filter/states/context/AdvancedFilterContext';
 import { useApplyObjectFilterDropdownOperand } from '@/object-record/object-filter-dropdown/hooks/useApplyObjectFilterDropdownOperand';
-
 import { getOperandLabel } from '@/object-record/object-filter-dropdown/utils/getOperandLabel';
 import { useTimeZoneAbbreviationForNowInUserTimeZone } from '@/object-record/record-filter/hooks/useTimeZoneAbbreviationForNowInUserTimeZone';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { type RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import type { RecordFilterOperand } from '@/object-record/record-filter/types/RecordFilterOperand';
 import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
 import { SelectControl } from '@/ui/input/components/SelectControl';
-import { Dropdown } from 'twenty-ui/components/navigation';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { t } from '@lingui/core/macro';
-import { useContext } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { type ViewFilterOperand } from 'twenty-shared/types';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 
 type AdvancedFilterRecordFilterOperandSelectContentProps = {
   recordFilterId: string;

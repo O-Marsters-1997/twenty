@@ -1,4 +1,7 @@
 import * as stylex from '@stylexjs/stylex';
+import type { ComponentProps } from 'react';
+import { Link } from 'react-router-dom';
+import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   accent,
   animationDuration,
@@ -6,9 +9,6 @@ import {
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { type ComponentProps } from 'react';
-import { Link } from 'react-router-dom';
-import { media } from 'twenty-ui/theme/constants.stylex';
 
 const styles = stylex.create({
   row: {

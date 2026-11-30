@@ -1,11 +1,11 @@
+import { useStore } from 'jotai';
+import { useCallback, useContext } from 'react';
+import type { StepFilter, StepFilterGroup } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
 import { WorkflowStepFilterContext } from '@/workflow/workflow-steps/filters/states/context/WorkflowStepFilterContext';
 import { currentStepFilterGroupsComponentState } from '@/workflow/workflow-steps/filters/states/currentStepFilterGroupsComponentState';
 import { currentStepFiltersComponentState } from '@/workflow/workflow-steps/filters/states/currentStepFiltersComponentState';
-import { useStore } from 'jotai';
-import { useCallback, useContext } from 'react';
-import { type StepFilter, type StepFilterGroup } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useUpsertStepFilterSettings = () => {
   const currentStepFilterGroups = useAtomComponentStateCallbackState(

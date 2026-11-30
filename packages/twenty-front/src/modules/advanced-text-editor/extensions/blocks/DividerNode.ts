@@ -1,10 +1,7 @@
-/* oxlint-disable twenty/no-hardcoded-colors --
-   default styles are literal inline CSS shipped inside emails, where theme
-   variables do not exist */
 import { mergeAttributes, Node } from '@tiptap/core';
+import { TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
 import { readBlockStyleAttribute } from '@/advanced-text-editor/extensions/blocks/readBlockStyleAttribute';
 import { inlineStyleToCss } from '@/advanced-text-editor/utils/inlineStyleToCss';
-import { TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
 
 export const DividerNode = Node.create({
   name: TIPTAP_NODE_TYPES.DIVIDER,

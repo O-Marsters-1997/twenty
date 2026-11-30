@@ -1,9 +1,8 @@
+import { Button } from '@ui/primitives/input/Button/Button';
 import { useState } from 'react';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-
 import { CodeEditor } from '../CodeEditor';
-import { type CodeEditorProps } from '../types/CodeEditorProps';
+import type { CodeEditorProps } from '../types/CodeEditorProps';
 
 const NOTES_MODEL_PATH = 'file:///code-editor-model-notes.txt';
 const QUERY_MODEL_PATH = 'file:///code-editor-model-query.ts';

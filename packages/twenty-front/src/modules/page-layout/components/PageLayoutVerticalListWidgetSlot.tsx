@@ -1,13 +1,13 @@
+import type { Draggable } from '@dnd-kit/abstract';
+import * as stylex from '@stylexjs/stylex';
+import { borderColor } from 'twenty-ui/theme/tokens.stylex';
 import { PAGE_LAYOUT_WIDGET_DND_TYPE } from '@/page-layout/constants/PageLayoutWidgetDndType';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { type PageLayoutWidgetDragData } from '@/page-layout/types/PageLayoutWidgetDragData';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidgetDragData } from '@/page-layout/types/PageLayoutWidgetDragData';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import { WidgetRenderer } from '@/page-layout/widgets/components/WidgetRenderer';
 import { DragDropItemDropTarget } from '@/ui/utilities/drag-and-drop/components/DragDropItemDropTarget';
 import { DragDropItemSortableCell } from '@/ui/utilities/drag-and-drop/components/DragDropItemSortableCell';
-import { type Draggable } from '@dnd-kit/abstract';
-import { borderColor } from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 
 type PageLayoutVerticalListWidgetSlotProps = {
   canAcceptWidgetDrag: (source: Draggable) => boolean;

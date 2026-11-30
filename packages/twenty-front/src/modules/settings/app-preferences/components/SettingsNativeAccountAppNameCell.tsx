@@ -1,11 +1,11 @@
-import { type NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
-import { UndecoratedLink } from '@/ui/navigation/link/components/UndecoratedLink/UndecoratedLink';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { SettingsPath } from 'twenty-shared/types';
 import { getSettingsPath } from 'twenty-shared/utils';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
+import { UndecoratedLink } from '@/ui/navigation/link/components/UndecoratedLink/UndecoratedLink';
 
 const styles = stylex.create({
   nameCell: {

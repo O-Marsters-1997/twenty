@@ -1,5 +1,5 @@
-import { type ArraySortDirection } from '@/types/ArraySortDirection';
 import { Temporal } from 'temporal-polyfill';
+import type { ArraySortDirection } from '@/types/ArraySortDirection';
 
 export const sortPlainDate =
   (direction: ArraySortDirection) =>

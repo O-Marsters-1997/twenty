@@ -1,5 +1,5 @@
-import { type ReactNode } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 
 // Zero-footprint seam between adjacent sortable cells: 2px of indicator space
 // pulled 1px into each neighbor so the cells keep their layout.

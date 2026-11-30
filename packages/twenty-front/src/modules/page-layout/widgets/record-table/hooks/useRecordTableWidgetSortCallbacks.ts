@@ -1,8 +1,8 @@
+import { useStore } from 'jotai';
+import { isDefined } from 'twenty-shared/utils';
 import { currentRecordSortsComponentState } from '@/object-record/record-sort/states/currentRecordSortsComponentState';
 import { recordTableWidgetViewDraftComponentState } from '@/page-layout/states/recordTableWidgetViewDraftComponentState';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
-import { useStore } from 'jotai';
-import { isDefined } from 'twenty-shared/utils';
 
 type UseRecordTableWidgetSortCallbacksParams = {
   pageLayoutId: string;

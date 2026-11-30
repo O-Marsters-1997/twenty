@@ -1,16 +1,16 @@
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import { type WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
-import { isWidgetCardFlushInViewMode } from '@/page-layout/widgets/utils/isWidgetCardFlushInViewMode';
+import { isDefined } from 'twenty-shared/utils';
 import {
-  spacing,
   background,
   backgroundTransparent,
   borderColor,
   borderRadius,
   color,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import type { WidgetCardVariant } from '@/page-layout/widgets/types/WidgetCardVariant';
+import { isWidgetCardFlushInViewMode } from '@/page-layout/widgets/utils/isWidgetCardFlushInViewMode';
 
 export type WidgetCardProps = {
   variant: WidgetCardVariant;

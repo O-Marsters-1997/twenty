@@ -1,6 +1,6 @@
-import type { SkillSuggestionItem } from '@/skill-suggestion/types/SkillSuggestionItem';
-import { type FindManySkillsForSuggestionQuery } from '~/generated-metadata/graphql';
 import { normalizeSearchText } from 'twenty-ui/utilities';
+import type { SkillSuggestionItem } from '@/skill-suggestion/types/SkillSuggestionItem';
+import type { FindManySkillsForSuggestionQuery } from '~/generated-metadata/graphql';
 
 export const getSkillSuggestionItems = ({
   skills,

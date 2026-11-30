@@ -1,5 +1,5 @@
 import { isNonEmptyString } from '@sniptt/guards';
-import { type ExtendedUIMessage } from 'twenty-shared/ai';
+import type { ExtendedUIMessage } from 'twenty-shared/ai';
 
 const MINIMUM_WORK_DURATION_MS = 1000;
 

@@ -1,10 +1,9 @@
-import type * as ActualModule0 from 'date-fns/locale';
-import type { Mock } from 'vitest';
 import { render, screen } from '@testing-library/react';
+import type * as ActualModule0 from 'date-fns/locale';
 import { Temporal } from 'temporal-polyfill';
-import { recordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/recordCalendarSelectedDateComponentState';
-
+import type { Mock } from 'vitest';
 import { RecordCalendar } from '@/object-record/record-calendar/components/RecordCalendar';
+import { recordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/recordCalendarSelectedDateComponentState';
 import { ViewCalendarLayout } from '~/generated-metadata/graphql';
 
 vi.mock(

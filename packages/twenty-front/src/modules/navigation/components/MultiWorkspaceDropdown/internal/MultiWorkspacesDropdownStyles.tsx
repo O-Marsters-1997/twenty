@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 import { IconChevronDown } from 'twenty-ui/icon';
 import {
   backgroundTransparent,
@@ -124,7 +124,6 @@ export const StyledIconChevronDown = ({
       disabled === true && styles.chevronDisabled,
     )}
   >
-    {/* oxlint-disable-next-line react/jsx-props-no-spreading */}
     <IconChevronDown {...props} />
   </div>
 );

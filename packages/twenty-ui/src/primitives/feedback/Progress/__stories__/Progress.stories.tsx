@@ -1,12 +1,11 @@
 import { isNull } from '@sniptt/guards';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Progress } from '@ui/primitives/feedback/Progress/Progress';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { ComponentDecorator } from '@ui/testing/decorators/ComponentDecorator';
+import { useState } from 'react';
+import { expect, userEvent, within } from 'storybook/test';
 
 const meta = {
   title: 'UI/Feedback/Progress',

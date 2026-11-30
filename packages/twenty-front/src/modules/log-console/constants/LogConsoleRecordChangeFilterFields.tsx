@@ -5,7 +5,7 @@ import { Status } from 'twenty-ui/primitives/data-display';
 
 import { LOG_CONSOLE_ACTOR_FILTER_FIELD } from '@/log-console/constants/LogConsoleActorFilterField';
 import { LOG_CONSOLE_RECORD_ACTIONS } from '@/log-console/constants/LogConsoleRecordActions';
-import { type LogConsoleFilterField } from '@/log-console/types/LogConsoleFilterField';
+import type { LogConsoleFilterField } from '@/log-console/types/LogConsoleFilterField';
 import { ObjectMetadataIcon } from '@/object-metadata/components/ObjectMetadataIcon';
 
 const LOGGED_RECORD_CHANGE_EVENTS = [

@@ -1,4 +1,4 @@
-import { type CoreRecordReferenceField } from '@/object-record/record-field/ui/types/CoreRecordReferenceField';
+import type { CoreRecordReferenceField } from '@/object-record/record-field/ui/types/CoreRecordReferenceField';
 import { getMatchingCoreRecordReferenceFields } from '@/object-record/record-field/ui/utils/getMatchingCoreRecordReferenceFields';
 
 const COMPANY_OWNER_CORE_RECORD_REFERENCE_FIELD: CoreRecordReferenceField = {

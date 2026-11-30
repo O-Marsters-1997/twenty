@@ -1,7 +1,7 @@
-import { type FlatPageLayout } from '@/metadata-store/types/FlatPageLayout';
-import { type FlatPageLayoutTab } from '@/metadata-store/types/FlatPageLayoutTab';
-import { type FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
-import { type PageLayout } from '@/page-layout/types/PageLayout';
+import type { FlatPageLayout } from '@/metadata-store/types/FlatPageLayout';
+import type { FlatPageLayoutTab } from '@/metadata-store/types/FlatPageLayoutTab';
+import type { FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
+import type { PageLayout } from '@/page-layout/types/PageLayout';
 
 type SplitResult = {
   flatPageLayouts: FlatPageLayout[];

@@ -1,17 +1,16 @@
 import * as stylex from '@stylexjs/stylex';
-
+import { background } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { RECORD_TABLE_COLUMN_LAST_EMPTY_COLUMN_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnLastEmptyColumnWidthClassName';
+import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
+import { RecordTableAggregateFooterCell } from '@/object-record/record-table/record-table-footer/components/RecordTableAggregateFooterCell';
+import { RecordTableColumnAggregateFooterCellContext } from '@/object-record/record-table/record-table-footer/components/RecordTableColumnAggregateFooterCellContext';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import {
   recordTableCssVariable,
   recordTableLayout,
   recordTableZIndex,
 } from '../../constants/recordTableLayout.stylex';
-import { RECORD_TABLE_COLUMN_LAST_EMPTY_COLUMN_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnLastEmptyColumnWidthClassName';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
-import { RecordTableAggregateFooterCell } from '@/object-record/record-table/record-table-footer/components/RecordTableAggregateFooterCell';
-import { RecordTableColumnAggregateFooterCellContext } from '@/object-record/record-table/record-table-footer/components/RecordTableColumnAggregateFooterCellContext';
-import { background } from 'twenty-ui/theme/tokens.stylex';
-import { useIsMobile } from 'twenty-ui/utilities';
 
 export const RecordTableAggregateFooter = ({
   currentRecordGroupId,

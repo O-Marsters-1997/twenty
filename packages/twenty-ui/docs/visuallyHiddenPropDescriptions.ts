@@ -1,4 +1,4 @@
-import { type VisuallyHiddenProps } from '../src/primitives/accessibility/types/VisuallyHiddenProps';
+import type { VisuallyHiddenProps } from '../src/primitives/accessibility/types/VisuallyHiddenProps';
 
 export const VISUALLY_HIDDEN_PROP_DESCRIPTIONS = {
   children:

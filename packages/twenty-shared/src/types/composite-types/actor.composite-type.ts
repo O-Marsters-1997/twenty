@@ -1,9 +1,8 @@
 import { v4 } from 'uuid';
-
-import { FieldMetadataType } from '../FieldMetadataType';
-import { type CompositeType } from '../composite-types/composite-type.interface';
 import type { ConnectedAccountProvider } from '../ConnectedAccountProvider';
-import { type FieldMetadataDefaultOption } from '../FieldMetadataOptions';
+import type { CompositeType } from '../composite-types/composite-type.interface';
+import type { FieldMetadataDefaultOption } from '../FieldMetadataOptions';
+import { FieldMetadataType } from '../FieldMetadataType';
 
 export enum FieldActorSource {
   EMAIL = 'EMAIL',

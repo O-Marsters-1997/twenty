@@ -1,7 +1,7 @@
 import { act, renderHook } from '@testing-library/react';
 
 import { useEmailRecipientsField } from '@/activities/emails/recipients/hooks/useEmailRecipientsField';
-import { type EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
+import type { EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
 
 const setup = (initialRecipients: EmailRecipient[] = []) => {
   const onChange = vi.fn();

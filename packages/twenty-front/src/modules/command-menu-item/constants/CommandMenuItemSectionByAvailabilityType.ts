@@ -1,4 +1,4 @@
-import { type CommandMenuItemSection } from '@/command-menu-item/types/CommandMenuItemSection';
+import type { CommandMenuItemSection } from '@/command-menu-item/types/CommandMenuItemSection';
 import { CommandMenuItemAvailabilityType } from '~/generated-metadata/graphql';
 
 export const COMMAND_MENU_ITEM_SECTION_BY_AVAILABILITY_TYPE = {

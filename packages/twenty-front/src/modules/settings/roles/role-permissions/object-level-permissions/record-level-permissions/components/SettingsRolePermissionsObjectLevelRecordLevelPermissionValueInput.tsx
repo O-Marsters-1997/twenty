@@ -1,13 +1,24 @@
 /* @license Enterprise */
 
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useContext, useMemo } from 'react';
-import { FieldMetadataType, CoreObjectNameSingular } from 'twenty-shared/types';
+import { CoreObjectNameSingular, FieldMetadataType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import { IconEraser } from 'twenty-ui/icon';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { type JsonValue } from 'type-fest';
-
+import { useTheme } from 'twenty-ui/theme';
+import {
+  background,
+  backgroundTransparent,
+  borderColor,
+  borderRadius,
+  color,
+  fontColor,
+  fontSize,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
+import type { JsonValue } from 'type-fest';
 import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { formatFieldMetadataItemAsFieldDefinition } from '@/object-metadata/utils/formatFieldMetadataItemAsFieldDefinition';
@@ -21,24 +32,12 @@ import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/uti
 import { FormFieldInput } from '@/object-record/record-field/ui/components/FormFieldInput';
 import { FormMultiSelectFieldInput } from '@/object-record/record-field/ui/form-types/components/FormMultiSelectFieldInput';
 import { currentRecordFiltersComponentState } from '@/object-record/record-filter/states/currentRecordFiltersComponentState';
-import { type RLSDynamicValue } from '@/object-record/record-filter/types/RecordFilter';
+import type { RLSDynamicValue } from '@/object-record/record-filter/types/RecordFilter';
 import { isValidSubFieldName } from '@/settings/data-model/utils/isValidSubFieldName';
 import { SettingsRolePermissionsObjectLevelRecordLevelPermissionVariablePicker } from '@/settings/roles/role-permissions/object-level-permissions/record-level-permissions/components/SettingsRolePermissionsObjectLevelRecordLevelPermissionVariablePicker';
 import { RecordLevelPermissionVariablePickerContext } from '@/settings/roles/role-permissions/object-level-permissions/record-level-permissions/contexts/RecordLevelPermissionVariablePickerContext';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
-import {
-  background,
-  backgroundTransparent,
-  borderColor,
-  borderRadius,
-  color,
-  fontColor,
-  fontSize,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

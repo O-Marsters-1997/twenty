@@ -1,9 +1,7 @@
 import { useEffect } from 'react';
-
-import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
-
-import { useUpsertRecordsInStore } from '@/object-record/record-store/hooks/useUpsertRecordsInStore';
 import { isDefined } from 'twenty-shared/utils';
+import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
+import { useUpsertRecordsInStore } from '@/object-record/record-store/hooks/useUpsertRecordsInStore';
 
 type RecordDetailRelationRecordsListItemEffectProps = {
   relationRecordId: string;

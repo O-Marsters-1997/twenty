@@ -1,6 +1,6 @@
-import { type DateFilter } from '@/types';
-import { isDefined } from '@/utils';
 import { isAfter, isBefore, isEqual, parseISO } from 'date-fns';
+import type { DateFilter } from '@/types';
+import { isDefined } from '@/utils';
 
 export const isMatchingDateFilter = ({
   dateFilter,

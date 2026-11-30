@@ -1,7 +1,6 @@
-import { errors } from '@/object-metadata/utils/metadataLabelErrorMessages';
 import { z } from 'zod';
-
 import { computeMetadataNameFromLabel } from '@/object-metadata/utils/computeMetadataNameFromLabel';
+import { errors } from '@/object-metadata/utils/metadataLabelErrorMessages';
 export const metadataLabelSchema = (existingLabels?: string[]) => {
   return z
     .string()

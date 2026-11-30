@@ -1,10 +1,9 @@
-import { type ReactNode } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { themeCssVariables } from 'twenty-ui/theme';
-
 import { TableCell } from '@/ui/layout/table/components/TableCell';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   startElement: {

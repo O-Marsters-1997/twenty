@@ -1,16 +1,15 @@
 import * as stylex from '@stylexjs/stylex';
-
-import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { SettingsDataModelFieldPreview } from '@/settings/data-model/fields/preview/components/SettingsDataModelFieldPreview';
-import { SettingsDataModelObjectPreview } from '@/settings/data-model/objects/components/SettingsDataModelObjectSummary';
 import { Card } from 'twenty-ui/primitives/surfaces';
 import {
   borderRadius,
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { computeMetadataNameFromLabel } from '@/object-metadata/utils/computeMetadataNameFromLabel';
+import { SettingsDataModelFieldPreview } from '@/settings/data-model/fields/preview/components/SettingsDataModelFieldPreview';
+import { SettingsDataModelObjectPreview } from '@/settings/data-model/objects/components/SettingsDataModelObjectSummary';
 
 type SettingsDataModelFieldPreviewWidgetProps = {
   fieldMetadataItem: Pick<

@@ -1,9 +1,8 @@
-import { type ImportedRow } from '@/spreadsheet-import/types';
-
-import { type SpreadsheetColumn } from '@/spreadsheet-import/types/SpreadsheetColumn';
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 import { fontColor, fontSize, fontWeight } from 'twenty-ui/theme/tokens.stylex';
+import type { ImportedRow } from '@/spreadsheet-import/types';
+import type { SpreadsheetColumn } from '@/spreadsheet-import/types/SpreadsheetColumn';
 
 type UserTableColumnProps = {
   column: SpreadsheetColumn;

@@ -1,7 +1,7 @@
-import { GMAIL_COMPOSE_SCOPE } from '@/accounts/constants/GmailComposeScope';
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
-import { getMissingDraftEmailScopes } from '@/accounts/utils/hasMissingDraftEmailScopes';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
+import { GMAIL_COMPOSE_SCOPE } from '@/accounts/constants/GmailComposeScope';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
+import { getMissingDraftEmailScopes } from '@/accounts/utils/hasMissingDraftEmailScopes';
 
 const buildConnectedAccount = (
   overrides: Partial<ConnectedAccount>,

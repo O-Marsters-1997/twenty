@@ -1,7 +1,7 @@
-import { type TableMetadata } from '@/ui/layout/table/types/TableMetadata';
 import { msg } from '@lingui/core/macro';
+import type { TableMetadata } from '@/ui/layout/table/types/TableMetadata';
 
-import { type SettingsSkillTableItem } from '~/pages/settings/ai/types/SettingsSkillTableItem';
+import type { SettingsSkillTableItem } from '~/pages/settings/ai/types/SettingsSkillTableItem';
 
 export const SETTINGS_SKILL_TABLE_METADATA: TableMetadata<SettingsSkillTableItem> =
   {

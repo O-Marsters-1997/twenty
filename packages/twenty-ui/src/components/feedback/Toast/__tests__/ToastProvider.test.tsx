@@ -1,11 +1,10 @@
 import { act, render, renderHook } from '@testing-library/react';
 import { expect, it, vi } from 'vitest';
-
-import { ToastProvider } from '../ToastProvider';
-import { ToastContext } from '../internal/contexts/ToastContext';
 import { useToast } from '../hooks/useToast';
+import { ToastContext } from '../internal/contexts/ToastContext';
 import { useToastEntries } from '../internal/hooks/useToastEntries';
 import { createToastStore } from '../internal/stores/createToastStore';
+import { ToastProvider } from '../ToastProvider';
 
 it.each([0, -1, 1.5])('rejects an invalid toast limit of %s', (limit) => {
   expect(() => render(<ToastProvider limit={limit} />)).toThrow(

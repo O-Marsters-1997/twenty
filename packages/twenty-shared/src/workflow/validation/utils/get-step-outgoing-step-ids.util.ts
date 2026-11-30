@@ -1,8 +1,8 @@
+import { isObject } from '@sniptt/guards';
 import { isDefined } from '@/utils';
 import { isIfElseStepInput } from '@/workflow/validation/guards/isIfElseStepInput';
 import { isIteratorStepInput } from '@/workflow/validation/guards/isIteratorStepInput';
-import { type ValidatableWorkflowStep } from '@/workflow/validation/types/WorkflowValidation';
-import { isObject } from '@sniptt/guards';
+import type { ValidatableWorkflowStep } from '@/workflow/validation/types/WorkflowValidation';
 
 export const getStepInput = (
   step: ValidatableWorkflowStep,

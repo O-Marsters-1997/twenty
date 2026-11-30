@@ -1,11 +1,8 @@
 import { useState } from 'react';
 import '@/workflow/workflow-steps/workflow-actions/components/workflowActionDescendantOverrides.css';
-import { type AgentRunToolCallLog } from 'twenty-shared/ai';
-
-import { useToolDisplayContext } from '@/ai/hooks/useToolDisplayContext';
-import { getToolIcon } from '@/ai/utils/getToolIcon';
-import { getToolDisplayMessage } from '@/ai/utils/tool-display/getToolDisplayMessage';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import type { AgentRunToolCallLog } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { JsonTree } from 'twenty-ui/components/data-display';
 import {
@@ -15,23 +12,25 @@ import {
   IconCircleX,
 } from 'twenty-ui/icon';
 import { Collapsible } from 'twenty-ui/primitives/layout';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
-import { type JsonValue } from 'type-fest';
-import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
 import {
-  iconSize,
   animationDuration,
-  spacing,
   backgroundTransparent,
   borderColor,
   borderRadius,
+  color,
+  font,
   fontColor,
   fontSize,
   fontWeight,
-  font,
-  color,
+  iconSize,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { JsonValue } from 'type-fest';
+import { useToolDisplayContext } from '@/ai/hooks/useToolDisplayContext';
+import { getToolIcon } from '@/ai/utils/getToolIcon';
+import { getToolDisplayMessage } from '@/ai/utils/tool-display/getToolDisplayMessage';
+import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
 
 const styles = stylex.create({
   toggleButton: {

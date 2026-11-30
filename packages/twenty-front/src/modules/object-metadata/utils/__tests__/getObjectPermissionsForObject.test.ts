@@ -1,4 +1,4 @@
-import { type ObjectPermissions } from 'twenty-shared/types';
+import type { ObjectPermissions } from 'twenty-shared/types';
 
 import { getObjectPermissionsForObject } from '@/object-metadata/utils/getObjectPermissionsForObject';
 

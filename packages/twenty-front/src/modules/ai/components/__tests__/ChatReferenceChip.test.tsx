@@ -1,17 +1,17 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { MemoryRouter, useLocation } from 'react-router-dom';
 import { isDefined } from 'twenty-shared/utils';
 
 import { ChatReferenceChip } from '@/ai/components/ChatReferenceChip';
 import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
 import { ChatReferenceNavigationEnabledContext } from '@/ai/contexts/ChatReferenceNavigationEnabledContext';
-import { type ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
-import { type ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
+import type { ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
+import type { ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
 import { currentUserWorkspaceState } from '@/auth/states/currentUserWorkspaceState';
 import { shouldOpenAiChatAfterOnboardingState } from '@/onboarding/states/shouldOpenAiChatAfterOnboardingState';
-import { type ViewWithRelations } from '@/views/types/ViewWithRelations';
+import type { ViewWithRelations } from '@/views/types/ViewWithRelations';
 import {
   FindManySkillsForSuggestionDocument,
   PermissionFlagType,

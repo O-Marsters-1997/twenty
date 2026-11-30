@@ -1,8 +1,8 @@
 import { useLingui } from '@lingui/react/macro';
-import { monospaceFont } from '@/ui/theme/constants/MonospaceFontFamily.stylex';
+import * as stylex from '@stylexjs/stylex';
 import { Fragment } from 'react';
 import { formatBytes, isDefined } from 'twenty-shared/utils';
-import { type WorkflowRunStepLog } from 'twenty-shared/workflow';
+import type { WorkflowRunStepLog } from 'twenty-shared/workflow';
 import {
   IconAlertTriangle,
   IconArrowDown,
@@ -11,23 +11,22 @@ import {
   IconWorld,
 } from 'twenty-ui/icon';
 import { themeCssVariables } from 'twenty-ui/theme';
-
-import { MONOSPACE_FONT_FAMILY } from '@/ui/theme/constants/MonospaceFontFamily';
-import { formatDuration } from '~/utils/format/formatDuration';
-import { logStyles } from '@/workflow/workflow-steps/workflow-actions/components/workflowRunStepLogsStyles';
-import * as stylex from '@stylexjs/stylex';
 import {
-  spacing,
   background,
   backgroundTransparent,
   borderColor,
   borderRadius,
+  color,
+  font,
   fontColor,
   fontSize,
   fontWeight,
-  font,
-  color,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { MONOSPACE_FONT_FAMILY } from '@/ui/theme/constants/MonospaceFontFamily';
+import { monospaceFont } from '@/ui/theme/constants/MonospaceFontFamily.stylex';
+import { logStyles } from '@/workflow/workflow-steps/workflow-actions/components/workflowRunStepLogsStyles';
+import { formatDuration } from '~/utils/format/formatDuration';
 
 const styles = stylex.create({
   url: {

@@ -1,12 +1,12 @@
+import { useLingui } from '@lingui/react/macro';
+import { useContext } from 'react';
+import { Dropdown } from 'twenty-ui/components/navigation';
+import { IconLayoutSidebarRightExpand } from 'twenty-ui/icon';
 import { CommandMenuDropdownAtCursor } from '@/command-menu-item/components/CommandMenuDropdownAtCursor';
 import { CommandMenuContext } from '@/command-menu-item/contexts/CommandMenuContext';
 import { CommandMenuItemRenderer } from '@/command-menu-item/display/components/CommandMenuItemRenderer';
 import { useSidePanelMenu } from '@/side-panel/hooks/useSidePanelMenu';
 import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
-import { useLingui } from '@lingui/react/macro';
-import { useContext } from 'react';
-import { Dropdown } from 'twenty-ui/components/navigation';
-import { IconLayoutSidebarRightExpand } from 'twenty-ui/icon';
 import { CommandMenuItemAvailabilityType } from '~/generated-metadata/graphql';
 
 export const RecordIndexCommandMenuDropdown = () => {

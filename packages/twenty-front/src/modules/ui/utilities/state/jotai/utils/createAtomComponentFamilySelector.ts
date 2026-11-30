@@ -1,13 +1,12 @@
-import { atom, type Atom } from 'jotai';
+import { type Atom, atom } from 'jotai';
 import { selectAtom } from 'jotai/utils';
-
-import { type ComponentInstanceStateContext } from '@/ui/utilities/state/component-state/types/ComponentInstanceStateContext';
-import { globalComponentInstanceContextMap } from '@/ui/utilities/state/component-state/utils/globalComponentInstanceContextMap';
-import { type ComponentFamilySelector } from '@/ui/utilities/state/jotai/types/ComponentFamilySelector';
-import { type ComponentFamilyStateKey } from '@/ui/utilities/state/jotai/types/ComponentFamilyState';
-import { type SelectorGetter } from '@/ui/utilities/state/jotai/types/SelectorCallbacks';
-import { buildGetHelper } from '@/ui/utilities/state/jotai/utils/buildGetHelper';
 import { isDefined } from 'twenty-shared/utils';
+import type { ComponentInstanceStateContext } from '@/ui/utilities/state/component-state/types/ComponentInstanceStateContext';
+import { globalComponentInstanceContextMap } from '@/ui/utilities/state/component-state/utils/globalComponentInstanceContextMap';
+import type { ComponentFamilySelector } from '@/ui/utilities/state/jotai/types/ComponentFamilySelector';
+import type { ComponentFamilyStateKey } from '@/ui/utilities/state/jotai/types/ComponentFamilyState';
+import type { SelectorGetter } from '@/ui/utilities/state/jotai/types/SelectorCallbacks';
+import { buildGetHelper } from '@/ui/utilities/state/jotai/utils/buildGetHelper';
 
 export const createAtomComponentFamilySelector = <ValueType, FamilyKey>({
   key,

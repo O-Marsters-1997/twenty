@@ -1,11 +1,13 @@
-import { renderHook } from '@testing-library/react';
 import { i18n } from '@lingui/core';
+import { renderHook } from '@testing-library/react';
 import { act } from 'react';
-
+import { AppPath, SidePanelPages } from 'twenty-shared/types';
+import { getAppPath } from 'twenty-shared/utils';
+import { IconDotsVertical } from 'twenty-ui/icon';
 import { ContextStoreViewType } from '@/context-store/types/ContextStoreViewType';
+import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { getLabelIdentifierFieldMetadataItem } from '@/object-metadata/utils/getLabelIdentifierFieldMetadataItem';
 import { newRecordTitleCellToOpenState } from '@/object-record/record-title-cell/states/newRecordTitleCellToOpenState';
-import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { getTabListInstanceIdFromPageLayoutAndRecord } from '@/page-layout/utils/getTabListInstanceIdFromPageLayoutAndRecord';
 import { SIDE_PANEL_COMPONENT_INSTANCE_ID } from '@/side-panel/constants/SidePanelComponentInstanceId';
 import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
@@ -13,9 +15,6 @@ import { sidePanelNavigationMorphItemsByPageState } from '@/side-panel/states/si
 import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
 import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { AppPath, SidePanelPages } from 'twenty-shared/types';
-import { getAppPath } from 'twenty-shared/utils';
-import { IconDotsVertical } from 'twenty-ui/icon';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 import { getJestMetadataAndApolloMocksAndCommandMenuWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksAndCommandMenuWrapper';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';

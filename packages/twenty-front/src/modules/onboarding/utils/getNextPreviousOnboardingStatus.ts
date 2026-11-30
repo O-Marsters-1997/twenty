@@ -1,6 +1,6 @@
-import { type OnboardingStepHistoryEffect } from '@/onboarding/types/OnboardingStepHistoryEffect';
 import { assertUnreachable } from 'twenty-shared/utils';
-import { type OnboardingStatus } from '~/generated-metadata/graphql';
+import type { OnboardingStepHistoryEffect } from '@/onboarding/types/OnboardingStepHistoryEffect';
+import type { OnboardingStatus } from '~/generated-metadata/graphql';
 
 export const getNextPreviousOnboardingStatus = ({
   stepHistoryEffect,

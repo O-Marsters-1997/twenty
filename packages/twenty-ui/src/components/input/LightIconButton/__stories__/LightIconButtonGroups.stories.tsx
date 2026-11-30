@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconPlus, IconTrash } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ButtonGroup } from '@ui/primitives/input/ButtonGroup/ButtonGroup';
 import { ComponentDecorator } from '@ui/testing';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 import { LightIconButton } from '../LightIconButton';
 

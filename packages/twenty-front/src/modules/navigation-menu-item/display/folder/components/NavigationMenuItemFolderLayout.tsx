@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { useDeferredValue, type ReactNode } from 'react';
+import { type ReactNode, useDeferredValue } from 'react';
 import { Collapsible } from 'twenty-ui/primitives/layout';
 
 import { NavigationDrawerItemsCollapsableContainer } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerItemsCollapsableContainer';

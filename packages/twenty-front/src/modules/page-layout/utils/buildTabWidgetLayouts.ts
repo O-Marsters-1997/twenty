@@ -1,9 +1,9 @@
-import { type ResponsiveLayouts } from 'react-grid-layout';
+import type { ResponsiveLayouts } from 'react-grid-layout';
 import { DEFAULT_WIDGET_SIZE } from 'twenty-shared/constants';
 import { isDefined } from 'twenty-shared/utils';
 
 import { WIDGET_SIZES } from '@/page-layout/constants/WidgetSizes';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { getWidgetGridPosition } from '@/page-layout/utils/getWidgetGridPosition';
 import { getWidgetSize } from '@/page-layout/utils/getWidgetSize';
 

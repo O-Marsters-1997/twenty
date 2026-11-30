@@ -1,41 +1,39 @@
-import { Dialog } from 'twenty-ui/primitives/surfaces';
-import { useCallback, useMemo, useState } from 'react';
-
-import { StepNavigationButton } from '@/spreadsheet-import/components/StepNavigationButton';
-import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
-import {
-  type ImportedRow,
-  type ImportedStructuredRow,
-} from '@/spreadsheet-import/types';
-import { findUnmatchedRequiredFields } from '@/spreadsheet-import/utils/findUnmatchedRequiredFields';
-import { normalizeTableData } from '@/spreadsheet-import/utils/normalizeTableData';
-import { setColumn } from '@/spreadsheet-import/utils/setColumn';
-import { setIgnoreColumn } from '@/spreadsheet-import/utils/setIgnoreColumn';
-import { setSubColumn } from '@/spreadsheet-import/utils/setSubColumn';
-import { useDialogManager } from '@/ui/feedback/dialog-manager/hooks/useDialogManager';
-
-import { DO_NOT_IMPORT_OPTION_KEY } from '@/spreadsheet-import/constants/DoNotImportOptionKey';
-import { ColumnGrid } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid';
-import { TemplateColumn } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/TemplateColumn';
-import { UnmatchColumn } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/UnmatchColumn';
-import { UserTableColumn } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/UserTableColumn';
-import { initialComputedColumnsSelector } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/states/initialComputedColumnsState';
-import { type SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
-import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
-import { type SpreadsheetColumn } from '@/spreadsheet-import/types/SpreadsheetColumn';
-import { SpreadsheetColumnType } from '@/spreadsheet-import/types/SpreadsheetColumnType';
-import { type SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
-import { type SpreadsheetImportField } from '@/spreadsheet-import/types/SpreadsheetImportField';
-import { useAtomFamilySelectorState } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorState';
-import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
 import { Trans, useLingui } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
+import { useCallback, useMemo, useState } from 'react';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { StepNavigationButton } from '@/spreadsheet-import/components/StepNavigationButton';
+import { DO_NOT_IMPORT_OPTION_KEY } from '@/spreadsheet-import/constants/DoNotImportOptionKey';
+import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
+import { ColumnGrid } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid';
+import { initialComputedColumnsSelector } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/states/initialComputedColumnsState';
+import { TemplateColumn } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/TemplateColumn';
+import { UnmatchColumn } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/UnmatchColumn';
+import { UserTableColumn } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/UserTableColumn';
+import type { SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
+import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
+import type {
+  ImportedRow,
+  ImportedStructuredRow,
+} from '@/spreadsheet-import/types';
+import type { SpreadsheetColumn } from '@/spreadsheet-import/types/SpreadsheetColumn';
+import type { SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
+import { SpreadsheetColumnType } from '@/spreadsheet-import/types/SpreadsheetColumnType';
+import type { SpreadsheetImportField } from '@/spreadsheet-import/types/SpreadsheetImportField';
+import { findUnmatchedRequiredFields } from '@/spreadsheet-import/utils/findUnmatchedRequiredFields';
+import { normalizeTableData } from '@/spreadsheet-import/utils/normalizeTableData';
+import { setColumn } from '@/spreadsheet-import/utils/setColumn';
+import { setIgnoreColumn } from '@/spreadsheet-import/utils/setIgnoreColumn';
+import { setSubColumn } from '@/spreadsheet-import/utils/setSubColumn';
+import { useDialogManager } from '@/ui/feedback/dialog-manager/hooks/useDialogManager';
+import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
+import { useAtomFamilySelectorState } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorState';
 
 export type MatchColumnsStepProps = {
   data: ImportedRow[];

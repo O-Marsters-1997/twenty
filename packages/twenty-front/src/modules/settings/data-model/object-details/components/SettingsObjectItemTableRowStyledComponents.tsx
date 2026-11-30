@@ -1,9 +1,10 @@
-import { TableCell } from '@/ui/layout/table/components/TableCell';
 import * as stylex from '@stylexjs/stylex';
+import type React from 'react';
+import type { ReactNode } from 'react';
 import { themeCssVariables } from 'twenty-ui/theme';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import { background } from 'twenty-ui/theme/tokens.stylex';
-import React, { type ReactNode } from 'react';
+import { TableCell } from '@/ui/layout/table/components/TableCell';
 
 export const SETTINGS_OBJECT_TABLE_COLUMN_WIDTH = '98.7px';
 
@@ -35,7 +36,6 @@ export const StyledNameTableCell = (
   <TableCell
     color={themeCssVariables.font.color.primary}
     gap={themeCssVariables.spacing[2]}
-    // oxlint-disable-next-line react/jsx-props-no-spreading
     {...props}
   />
 );
@@ -46,7 +46,6 @@ export const StyledActionTableCell = (
   <TableCell
     align="center"
     padding={`0 ${themeCssVariables.spacing[1]} 0 ${themeCssVariables.spacing[2]}`}
-    // oxlint-disable-next-line react/jsx-props-no-spreading
     {...props}
   />
 );

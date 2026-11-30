@@ -19,7 +19,7 @@ import { TAG_TOKENS } from './tag';
 import { TEXT_TOKENS } from './text';
 import { token } from './token';
 import { TOOLTIP_TOKENS } from './tooltip';
-import { type DesignTokenNode } from './types/DesignTokenNode';
+import type { DesignTokenNode } from './types/DesignTokenNode';
 
 export const DESIGN_TOKENS: DesignTokenNode = {
   icon: ICON_TOKENS,

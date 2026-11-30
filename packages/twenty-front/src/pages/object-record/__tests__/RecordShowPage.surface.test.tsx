@@ -1,6 +1,6 @@
+import { render, screen } from '@testing-library/react';
 import { WorkspaceSurfaceContext } from '@/ui/layout/contexts/WorkspaceSurfaceContext';
 import { RecordShowPage } from '~/pages/object-record/RecordShowPage';
-import { render, screen } from '@testing-library/react';
 
 let mockObjectMetadataItems = [{ nameSingular: 'person' }];
 let mockParameters = {

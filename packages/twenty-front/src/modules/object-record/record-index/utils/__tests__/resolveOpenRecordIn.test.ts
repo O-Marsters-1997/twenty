@@ -1,5 +1,5 @@
-import { resolveOpenRecordIn } from '@/object-record/record-index/utils/resolveOpenRecordIn';
 import { ObjectOpenRecordIn, OpenRecordIn } from 'twenty-shared/types';
+import { resolveOpenRecordIn } from '@/object-record/record-index/utils/resolveOpenRecordIn';
 
 const resolve = (
   overrides: Partial<Parameters<typeof resolveOpenRecordIn>[0]>,

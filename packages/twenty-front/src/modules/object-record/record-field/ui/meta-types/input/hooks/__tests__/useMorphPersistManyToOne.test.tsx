@@ -1,9 +1,8 @@
 import { act, renderHook, waitFor } from '@testing-library/react';
-
-import { useMorphPersistManyToOne } from '@/object-record/record-field/ui/meta-types/input/hooks/useMorphPersistManyToOne';
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import { type FieldMorphRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { FieldMetadataType, RelationType } from 'twenty-shared/types';
+import { useMorphPersistManyToOne } from '@/object-record/record-field/ui/meta-types/input/hooks/useMorphPersistManyToOne';
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type { FieldMorphRelationMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 const mockUpdateOneRecord = vi.fn();
 

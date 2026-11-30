@@ -2,7 +2,7 @@ import { msg } from '@lingui/core/macro';
 
 import { LOG_CONSOLE_TIME_COLUMN } from '@/log-console/constants/LogConsoleTimeColumn';
 import { LOG_CONSOLE_WEBHOOK_STATUS_COLUMN } from '@/log-console/constants/LogConsoleWebhookStatusColumn';
-import { type LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
+import type { LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
 import { SettingsTableLinkCell } from '@/settings/components/SettingsTableLinkCell';
 import { SettingsTableTextCell } from '@/settings/components/SettingsTableTextCell';
 

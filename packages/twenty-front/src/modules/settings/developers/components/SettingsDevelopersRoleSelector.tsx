@@ -1,6 +1,6 @@
-import { Select } from '@/ui/input/components/Select';
-import { type Role } from '~/generated-metadata/graphql';
 import { type IconComponent, useIcons } from 'twenty-ui/icon';
+import { Select } from '@/ui/input/components/Select';
+import type { Role } from '~/generated-metadata/graphql';
 
 type ApiKeyAssignableRole = Pick<
   Role,
@@ -31,16 +31,14 @@ export const SettingsDevelopersRoleSelector = ({
   const options = roles.reduce<
     Array<{ label: string; value: string; Icon?: IconComponent }>
   >((acc, role) => {
-    {
-      if (role.canBeAssignedToApiKeys) {
-        acc.push({
-          label: role.label,
-          value: role.id,
-          Icon: getIcon(role.icon) ?? undefined,
-        });
-      }
-      return acc;
+    if (role.canBeAssignedToApiKeys) {
+      acc.push({
+        label: role.label,
+        value: role.id,
+        Icon: getIcon(role.icon) ?? undefined,
+      });
     }
+    return acc;
   }, []);
 
   const selectValue = value || options[0]?.value;

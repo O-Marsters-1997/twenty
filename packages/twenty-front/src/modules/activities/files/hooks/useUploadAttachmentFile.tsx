@@ -1,12 +1,12 @@
-import { type Attachment } from '@/activities/files/types/Attachment';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import { t } from '@lingui/core/macro';
+import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { assertIsDefinedOrThrow, isDefined } from 'twenty-shared/utils';
+import type { Attachment } from '@/activities/files/types/Attachment';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 import { getActivityTargetObjectFieldIdName } from '@/activities/utils/getActivityTargetObjectFieldIdName';
 import { useDirectFileUpload } from '@/file/hooks/useDirectFileUpload';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { useCreateOneRecord } from '@/object-record/hooks/useCreateOneRecord';
-import { t } from '@lingui/core/macro';
-import { assertIsDefinedOrThrow, isDefined } from 'twenty-shared/utils';
 import { FieldMetadataType, FileFolder } from '~/generated-metadata/graphql';
 
 export const useUploadAttachmentFile = () => {

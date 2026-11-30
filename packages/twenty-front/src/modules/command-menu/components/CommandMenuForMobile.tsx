@@ -1,11 +1,10 @@
+import * as stylex from '@stylexjs/stylex';
+import { AnimatePresence } from 'framer-motion';
+import { createPortal } from 'react-dom';
 import { CommandMenuOpenContainer } from '@/command-menu/components/CommandMenuOpenContainer';
 import { SidePanelRouter } from '@/side-panel/components/SidePanelRouter';
 import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-
-import { AnimatePresence } from 'framer-motion';
-import { createPortal } from 'react-dom';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   commandMenuMobileFullScreenContainer: {

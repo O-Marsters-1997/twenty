@@ -1,15 +1,15 @@
+import type { MockedResponse } from '@apollo/client/testing';
+import type { Store } from 'jotai/vanilla/store';
+import type { ReactNode } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { CommandMenuComponentInstanceContext } from '@/command-menu/states/contexts/CommandMenuComponentInstanceContext';
 import { ContextStoreComponentInstanceContext } from '@/context-store/states/contexts/ContextStoreComponentInstanceContext';
-import { type MockedResponse } from '@apollo/client/testing';
-import { type ReactNode } from 'react';
-import type { Store } from 'jotai/vanilla/store';
-import { isDefined } from 'twenty-shared/utils';
+import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 import {
   JestContextStoreSetter,
   type JestContextStoreSetterMocks,
 } from '~/testing/jest/JestContextStoreSetter';
 import { JestRecordIndexContextProviderWrapper } from '~/testing/jest/JestRecordIndexContextProviderWrapper';
-import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
 export type GetJestMetadataAndApolloMocksAndCommandMenuWrapperProps = {

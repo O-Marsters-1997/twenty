@@ -1,3 +1,5 @@
+import * as stylex from '@stylexjs/stylex';
+import { useMemo } from 'react';
 import { PageLayoutGridLayoutDragSelector } from '@/page-layout/components/PageLayoutGridLayoutDragSelector';
 import { PageLayoutGridOverlay } from '@/page-layout/components/PageLayoutGridOverlay';
 import { PageLayoutGridResizeHandle } from '@/page-layout/components/PageLayoutGridResizeHandle';
@@ -28,8 +30,6 @@ import { TabListComponentInstanceContext } from '@/ui/layout/tab-list/states/con
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import * as stylex from '@stylexjs/stylex';
-import { useMemo } from 'react';
 import '~/third-party-styles/react-grid-layout.css';
 import {
   type Layout,

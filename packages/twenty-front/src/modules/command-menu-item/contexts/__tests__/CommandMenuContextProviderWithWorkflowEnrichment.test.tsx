@@ -1,5 +1,5 @@
-import type * as ActualModule0 from 'react';
 import { render, screen } from '@testing-library/react';
+import type * as ActualModule0 from 'react';
 import { useContext } from 'react';
 import {
   ContextStorePageType,
@@ -13,11 +13,11 @@ import { CommandMenuContextProviderWithWorkflowEnrichment } from '@/command-menu
 import { useCoreWorkflowsWithCurrentVersions } from '@/command-menu-item/hooks/useCoreWorkflowsWithCurrentVersions';
 import { commandMenuItemsSelector } from '@/command-menu-item/states/commandMenuItemsSelector';
 import { CommandMenuItemContainerType } from '@/command-menu-item/types/CommandMenuItemContainerType';
-import { type CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
+import type { CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import {
-  EngineComponentKey,
   CommandMenuItemAvailabilityType,
+  EngineComponentKey,
 } from '~/generated-metadata/graphql';
 
 vi.mock(

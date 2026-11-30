@@ -1,9 +1,9 @@
-import { GRAY_SCALE_DARK, GRAY_SCALE_LIGHT } from 'twenty-ui/theme';
-import { type ColorScheme } from '@/ui/theme/types/ColorScheme';
-import { appearanceRadioMarker } from './SettingsAppearanceOption.stylex';
 import * as stylex from '@stylexjs/stylex';
-import { borderRadius, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { GRAY_SCALE_DARK, GRAY_SCALE_LIGHT } from 'twenty-ui/theme';
 import { media } from 'twenty-ui/theme/constants.stylex';
+import { borderRadius, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { ColorScheme } from '@/ui/theme/types/ColorScheme';
+import { appearanceRadioMarker } from './SettingsAppearanceOption.stylex';
 
 const RADIO_HOVER = stylex.when.ancestor(
   ':hover:not(:is([data-disabled]))',

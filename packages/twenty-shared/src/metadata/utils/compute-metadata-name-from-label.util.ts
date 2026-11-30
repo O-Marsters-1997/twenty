@@ -1,6 +1,6 @@
-import { addCustomSuffixIfIsReserved } from '@/metadata/utils/add-custom-suffix-if-reserved.util';
 import camelCase from 'lodash.camelcase';
 import { slugify } from 'transliteration';
+import { addCustomSuffixIfIsReserved } from '@/metadata/utils/add-custom-suffix-if-reserved.util';
 
 export const computeMetadataNameFromLabel = ({
   label,

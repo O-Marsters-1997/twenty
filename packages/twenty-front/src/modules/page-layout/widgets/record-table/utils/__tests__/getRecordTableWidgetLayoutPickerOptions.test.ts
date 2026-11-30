@@ -1,8 +1,8 @@
+import { isDefined } from 'twenty-shared/utils';
 import {
   getRecordTableWidgetLayoutPickerOptions,
   isSelectableLayout,
 } from '@/page-layout/widgets/record-table/utils/getRecordTableWidgetLayoutPickerOptions';
-import { isDefined } from 'twenty-shared/utils';
 import { ViewType } from '~/generated-metadata/graphql';
 
 const ALL_AVAILABLE = {

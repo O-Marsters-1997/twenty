@@ -1,7 +1,6 @@
-import { EventRowDate } from '@/activities/timeline-activities/rows/components/EventRowDate';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { EventRowDate } from '@/activities/timeline-activities/rows/components/EventRowDate';
 
 // stories run with a mocked date of 2024-03-12T09:30:00.000Z
 const meta: Meta<typeof EventRowDate> = {

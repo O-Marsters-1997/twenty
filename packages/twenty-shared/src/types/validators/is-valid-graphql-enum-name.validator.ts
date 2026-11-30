@@ -1,7 +1,7 @@
 import {
+  registerDecorator,
   type ValidationArguments,
   type ValidationOptions,
-  registerDecorator,
 } from 'class-validator';
 
 const graphQLEnumNameRegex = /^[_A-Za-z][_0-9A-Za-z]*$/;

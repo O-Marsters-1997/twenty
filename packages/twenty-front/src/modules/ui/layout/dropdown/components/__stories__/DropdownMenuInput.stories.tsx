@@ -1,7 +1,6 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { DropdownMenuInput } from '@/ui/layout/dropdown/components/DropdownMenuInput';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { DropdownMenuInput } from '@/ui/layout/dropdown/components/DropdownMenuInput';
 
 const meta: Meta<typeof DropdownMenuInput> = {
   title: 'UI/Layout/Dropdown/DropdownMenuInput',

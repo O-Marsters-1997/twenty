@@ -1,6 +1,6 @@
-import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
-import { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { gql } from '@apollo/client';
+import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { mockedPersonRecords } from '~/testing/mock-data/generated/data/people/mock-people-data';
 
 export const query = gql`

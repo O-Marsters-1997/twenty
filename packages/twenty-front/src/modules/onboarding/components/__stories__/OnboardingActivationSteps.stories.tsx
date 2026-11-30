@@ -1,11 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { useState } from 'react';
+import { ComponentDecorator } from 'twenty-ui/testing';
 import { StyledAuthContent } from '@/auth/components/StyledAuthContent';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
 import { OnboardingActivationSteps } from '@/onboarding/components/OnboardingActivationSteps';
 import { OnboardingActivationStepsEffect } from '@/onboarding/components/OnboardingActivationStepsEffect';
 import { ONBOARDING_ACTIVATION_MESSAGES } from '@/onboarding/constants/OnboardingActivationMessages';
-import { useState } from 'react';
-import { ComponentDecorator } from 'twenty-ui/testing';
 
 const RenderWithStyledAuthContent = () => {
   const [messageIndex, setMessageIndex] = useState(0);

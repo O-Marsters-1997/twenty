@@ -1,14 +1,14 @@
-import { type FieldDateMetadataSettings } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useContext } from 'react';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import type { FieldDateMetadataSettings } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { formatDateTimeString } from '@/object-record/record-field/ui/utils/formatDateTimeString';
 import { EllipsisDisplay } from '@/ui/field/display/components/internal/EllipsisDisplay/EllipsisDisplay';
 import { TimeZoneAbbreviation } from '@/ui/input/components/internal/date/components/TimeZoneAbbreviation';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { UserContext } from '@/users/contexts/UserContext';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useContext } from 'react';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
-import { formatDateTimeString } from '@/object-record/record-field/ui/utils/formatDateTimeString';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   timeZoneSpacer: {

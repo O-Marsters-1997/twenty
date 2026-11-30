@@ -1,8 +1,7 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
-
 import * as stylex from '@stylexjs/stylex';
+import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 
 const styles = stylex.create({
   skeletonContainer: {

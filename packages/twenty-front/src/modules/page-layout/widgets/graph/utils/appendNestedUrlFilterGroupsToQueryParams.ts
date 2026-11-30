@@ -1,5 +1,5 @@
 import { isDefined } from 'twenty-shared/utils';
-import { type UrlFilterGroup } from './mapRecordFilterGroupToUrlFilterGroup';
+import type { UrlFilterGroup } from './mapRecordFilterGroupToUrlFilterGroup';
 
 export const appendNestedUrlFilterGroupsToQueryParams = (
   urlFilterGroups: UrlFilterGroup[],

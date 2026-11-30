@@ -1,4 +1,4 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import { buildWidgetVisibilityContext } from '@/page-layout/utils/buildWidgetVisibilityContext';
 import { getTabsWithVisibleWidgets } from '@/page-layout/utils/getTabsWithVisibleWidgets';
 import {

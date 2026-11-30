@@ -1,11 +1,10 @@
-import { type ReactNode } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
 import { ShimmeringText } from '@/ai/components/ShimmeringText';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

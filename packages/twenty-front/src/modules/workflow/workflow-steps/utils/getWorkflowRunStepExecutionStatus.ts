@@ -1,9 +1,9 @@
-import {
-  type WorkflowRunState,
-  type WorkflowRunStepStatus,
-} from '@/workflow/types/Workflow';
 import { isDefined } from 'twenty-shared/utils';
 import { StepStatus } from 'twenty-shared/workflow';
+import type {
+  WorkflowRunState,
+  WorkflowRunStepStatus,
+} from '@/workflow/types/Workflow';
 
 export const getWorkflowRunStepExecutionStatus = ({
   workflowRunState,

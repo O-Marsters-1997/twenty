@@ -1,10 +1,9 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
-import { isDefined } from 'twenty-shared/utils';
-import { useStore } from 'jotai';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 export const useOptimisticRemoveNavigationMenuItemsByViewId = () => {
   const store = useStore();

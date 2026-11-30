@@ -1,11 +1,9 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
 import { createRef, type ReactNode } from 'react';
 import { expect, it, vi } from 'vitest';
-
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
-
-import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
 import { Dialog } from '../Dialog';
 
 const DialogRootWrapper = ({ children }: { children: ReactNode }) => (

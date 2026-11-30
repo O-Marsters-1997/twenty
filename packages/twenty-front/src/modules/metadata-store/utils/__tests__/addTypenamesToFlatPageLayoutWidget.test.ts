@@ -1,4 +1,4 @@
-import { type FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
+import type { FlatPageLayoutWidget } from '@/metadata-store/types/FlatPageLayoutWidget';
 import { addTypenamesToFlatPageLayoutWidget } from '@/metadata-store/utils/addTypenamesToFlatPageLayoutWidget';
 import { isFieldWidget } from '@/page-layout/widgets/field/utils/isFieldWidget';
 import { isWidgetConfigurationOfType } from '@/side-panel/pages/page-layout/utils/isWidgetConfigurationOfType';

@@ -1,40 +1,38 @@
-import {
-  type ApolloClient,
-  type ErrorLike,
-  type ObservableQuery,
-  type OperationVariables,
-  type WatchQueryFetchPolicy,
+import type {
+  ApolloClient,
+  ErrorLike,
+  ObservableQuery,
+  OperationVariables,
+  WatchQueryFetchPolicy,
 } from '@apollo/client';
 import { isNonEmptyString } from '@sniptt/guards';
-import { useCallback, useMemo } from 'react';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type ObjectMetadataItemIdentifier } from '@/object-metadata/types/ObjectMetadataItemIdentifier';
-import { isAggregationEnabled } from '@/object-metadata/utils/isAggregationEnabled';
-import { getRecordsFromRecordConnection } from '@/object-record/cache/utils/getRecordsFromRecordConnection';
-import { type RecordGqlEdge } from '@/object-record/graphql/types/RecordGqlEdge';
-import { type RecordGqlOperationFindManyResult } from '@/object-record/graphql/types/RecordGqlOperationFindManyResult';
-import { useHandleFindManyRecordsError } from '@/object-record/hooks/useHandleFindManyRecordsError';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type OnFindManyRecordsCompleted } from '@/object-record/types/OnFindManyRecordsCompleted';
-import { filterUniqueRecordEdgesByCursor } from '@/object-record/utils/filterUniqueRecordEdgesByCursor';
-import { getQueryIdentifier } from '@/object-record/utils/getQueryIdentifier';
-import {
-  type RecordGqlFields,
-  type RecordGqlOperationVariables,
-} from 'twenty-shared/types';
-
-import { cursorFamilyState } from '@/object-record/states/cursorFamilyState';
-import { hasNextPageFamilyState } from '@/object-record/states/hasNextPageFamilyState';
-import { isFetchingMoreRecordsFamilyState } from '@/object-record/states/isFetchingMoreRecordsFamilyState';
-import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
-import { useSetAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomFamilyState';
 import { useStore } from 'jotai';
+import { useCallback, useMemo } from 'react';
+import type {
+  RecordGqlFields,
+  RecordGqlOperationVariables,
+} from 'twenty-shared/types';
 import {
   getConnectionTypename,
   isDefined,
   isNonEmptyArray,
 } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ObjectMetadataItemIdentifier } from '@/object-metadata/types/ObjectMetadataItemIdentifier';
+import { isAggregationEnabled } from '@/object-metadata/utils/isAggregationEnabled';
+import { getRecordsFromRecordConnection } from '@/object-record/cache/utils/getRecordsFromRecordConnection';
+import type { RecordGqlEdge } from '@/object-record/graphql/types/RecordGqlEdge';
+import type { RecordGqlOperationFindManyResult } from '@/object-record/graphql/types/RecordGqlOperationFindManyResult';
+import { useHandleFindManyRecordsError } from '@/object-record/hooks/useHandleFindManyRecordsError';
+import { cursorFamilyState } from '@/object-record/states/cursorFamilyState';
+import { hasNextPageFamilyState } from '@/object-record/states/hasNextPageFamilyState';
+import { isFetchingMoreRecordsFamilyState } from '@/object-record/states/isFetchingMoreRecordsFamilyState';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { OnFindManyRecordsCompleted } from '@/object-record/types/OnFindManyRecordsCompleted';
+import { filterUniqueRecordEdgesByCursor } from '@/object-record/utils/filterUniqueRecordEdgesByCursor';
+import { getQueryIdentifier } from '@/object-record/utils/getQueryIdentifier';
+import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
+import { useSetAtomFamilyState } from '@/ui/utilities/state/jotai/hooks/useSetAtomFamilyState';
 
 export type UseFindManyRecordsParams<T> = ObjectMetadataItemIdentifier &
   RecordGqlOperationVariables & {

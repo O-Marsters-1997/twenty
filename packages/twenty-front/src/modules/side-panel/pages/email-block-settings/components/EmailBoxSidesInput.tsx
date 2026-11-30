@@ -1,11 +1,8 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconFrame, IconSquare } from 'twenty-ui/icon';
-
-import { EmailFieldLabel } from '@/side-panel/pages/email-block-settings/components/EmailFieldLabel';
-import { TextInput } from '@/ui/input/components/TextInput';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderColor,
   borderRadius,
@@ -13,6 +10,8 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { EmailFieldLabel } from '@/side-panel/pages/email-block-settings/components/EmailFieldLabel';
+import { TextInput } from '@/ui/input/components/TextInput';
 
 const styles = stylex.create({
   row: {

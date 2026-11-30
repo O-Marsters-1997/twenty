@@ -1,6 +1,6 @@
-import { type ComponentPropsWithRef, type InputHTMLAttributes } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
-import { type TextInputSize } from '@/ui/input/types/TextInputSize';
+import type { ComponentPropsWithRef, InputHTMLAttributes } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
+import type { TextInputSize } from '@/ui/input/types/TextInputSize';
 
 export type TextInputComponentProps = Omit<
   InputHTMLAttributes<HTMLInputElement>,

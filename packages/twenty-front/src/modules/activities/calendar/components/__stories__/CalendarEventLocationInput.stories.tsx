@@ -1,9 +1,9 @@
-import { CalendarEventLocationInput } from '@/activities/calendar/components/CalendarEventLocationInput';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { HttpResponse, delay, graphql } from 'msw';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { delay, graphql, HttpResponse } from 'msw';
 import { useState } from 'react';
-import { Button } from 'twenty-ui/primitives/input';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
+import { Button } from 'twenty-ui/primitives/input';
+import { CalendarEventLocationInput } from '@/activities/calendar/components/CalendarEventLocationInput';
 
 const onAutocompleteRequest = fn();
 const onAutocompleteResponse = fn();

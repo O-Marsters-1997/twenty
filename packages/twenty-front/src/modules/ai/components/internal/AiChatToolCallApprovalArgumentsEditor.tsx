@@ -1,9 +1,7 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import TextareaAutosize from 'react-textarea-autosize';
-
-import { parseAndValidateVariableFriendlyStringifiedJson } from '~/utils/parseAndValidateVariableFriendlyStringifiedJson';
-import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
   borderColor,
@@ -14,6 +12,7 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { parseAndValidateVariableFriendlyStringifiedJson } from '~/utils/parseAndValidateVariableFriendlyStringifiedJson';
 
 const styles = stylex.create({
   textarea: {

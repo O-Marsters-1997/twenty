@@ -1,3 +1,10 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import { IconChevronDown, IconList, useIcons } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { useTheme } from 'twenty-ui/theme';
+import { grayScale, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
 import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
 import { Dropdown } from '@/ui/layout/dropdown/components/Dropdown';
@@ -13,13 +20,6 @@ import { ViewPickerListContent } from '@/views/view-picker/components/ViewPicker
 import { useUpdateViewFromCurrentState } from '@/views/view-picker/hooks/useUpdateViewFromCurrentState';
 import { useViewPickerMode } from '@/views/view-picker/hooks/useViewPickerMode';
 import { getViewPickerDropdownId } from '@/views/view-picker/utils/getViewPickerDropdownId';
-import { t } from '@lingui/core/macro';
-import { isDefined } from 'twenty-shared/utils';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { IconChevronDown, IconList, useIcons } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
-import { grayScale, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   iconContainer: {

@@ -1,7 +1,7 @@
-import {
-  type WorkflowIfElseAction,
-  type WorkflowStep,
-  type WorkflowTrigger,
+import type {
+  WorkflowIfElseAction,
+  WorkflowStep,
+  WorkflowTrigger,
 } from '@/workflow/types/Workflow';
 import { generateWorkflowDiagram } from '@/workflow/workflow-diagram/utils/generateWorkflowDiagram';
 
@@ -328,20 +328,22 @@ describe('generateWorkflowDiagram', () => {
         },
       },
     };
-    const targetSteps = ['first', 'second'].map((id): WorkflowStep => ({
-      id,
-      name: id,
-      type: 'HTTP_REQUEST',
-      valid: true,
-      settings: {
-        input: { method: 'GET', url: '', headers: {} },
-        outputSchema: {},
-        errorHandlingOptions: {
-          retryOnFailure: { value: 0 },
-          continueOnFailure: { value: false },
+    const targetSteps = ['first', 'second'].map(
+      (id): WorkflowStep => ({
+        id,
+        name: id,
+        type: 'HTTP_REQUEST',
+        valid: true,
+        settings: {
+          input: { method: 'GET', url: '', headers: {} },
+          outputSchema: {},
+          errorHandlingOptions: {
+            retryOnFailure: { value: 0 },
+            continueOnFailure: { value: false },
+          },
         },
-      },
-    }));
+      }),
+    );
     const generateBranchEdges = (
       workflowContext: 'workflow' | 'workflow-version',
     ) =>

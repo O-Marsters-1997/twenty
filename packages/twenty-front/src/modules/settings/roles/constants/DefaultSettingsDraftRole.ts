@@ -1,4 +1,4 @@
-import { type RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
+import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 
 export const DEFAULT_SETTINGS_DRAFT_ROLE: RoleWithPartialMembers = {
   __typename: 'Role',

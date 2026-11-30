@@ -1,9 +1,9 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { isVerticalListPosition } from '@/page-layout/utils/isVerticalListPosition';
-import {
-  type PageLayoutWidgetGridPosition,
-  type PageLayoutWidgetVerticalListPosition,
-  type WidgetType,
+import type {
+  PageLayoutWidgetGridPosition,
+  PageLayoutWidgetVerticalListPosition,
+  WidgetType,
 } from '~/generated-metadata/graphql';
 
 type BuildDraftPageLayoutWidgetParams = {

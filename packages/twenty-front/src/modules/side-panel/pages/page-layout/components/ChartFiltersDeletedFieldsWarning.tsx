@@ -1,7 +1,8 @@
+import { t } from '@lingui/core/macro';
 import { currentRecordFiltersComponentState } from '@/object-record/record-filter/states/currentRecordFiltersComponentState';
 import { SidePanelInformationBanner } from '@/side-panel/components/SidePanelInformationBanner/SidePanelInformationBanner';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { t } from '@lingui/core/macro';
+
 type ChartFiltersDeletedFieldsWarningProps = {
   validFieldMetadataIds: Set<string>;
 };

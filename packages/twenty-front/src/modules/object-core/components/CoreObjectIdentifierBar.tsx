@@ -1,8 +1,8 @@
 import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { themeCssVariables } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,

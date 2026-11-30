@@ -1,17 +1,10 @@
-import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
-import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { type SettingsCustomizeVideoModalTab } from '@/settings/types/SettingsCustomizeVideoModalTab';
-import { TabListRoot } from '@/ui/layout/tab-list/components/TabListRoot';
-import { Tabs } from 'twenty-ui/primitives/navigation';
 import { t } from '@lingui/core/macro';
-import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
-import { Dialog } from 'twenty-ui/primitives/surfaces';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
-import { TabList } from '@/ui/layout/tab-list/components/TabList';
-import { IconX } from 'twenty-ui/icon';
-import { IconButton } from 'twenty-ui/components/input';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import { IconButton } from 'twenty-ui/components/input';
+import { IconX } from 'twenty-ui/icon';
+import { Tabs } from 'twenty-ui/primitives/navigation';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
+import { useTheme } from 'twenty-ui/theme';
 import {
   borderColor,
   borderRadius,
@@ -20,6 +13,13 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { SettingsCustomizeVideoModalTab } from '@/settings/types/SettingsCustomizeVideoModalTab';
+import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import { TabList } from '@/ui/layout/tab-list/components/TabList';
+import { TabListRoot } from '@/ui/layout/tab-list/components/TabListRoot';
+import { activeTabIdComponentState } from '@/ui/layout/tab-list/states/activeTabIdComponentState';
+import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 
 type SettingsCustomizeVideoModalProps = {
   modalInstanceId: string;

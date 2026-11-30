@@ -1,8 +1,8 @@
-import { type FilterableTimelineActivity } from '@/activities/timeline-activities/types/FilterableTimelineActivity';
-import { type TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
-import { getTimelineActivityType } from '@/activities/timeline-activities/utils/getTimelineActivityType';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { isDefined } from 'twenty-shared/utils';
+import type { FilterableTimelineActivity } from '@/activities/timeline-activities/types/FilterableTimelineActivity';
+import type { TimelineActivityTypeMaps } from '@/activities/timeline-activities/types/TimelineActivityTypeMaps';
+import { getTimelineActivityType } from '@/activities/timeline-activities/utils/getTimelineActivityType';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 export const getTimelineActivityLinkedObjectMetadataItem = ({
   timelineActivity,

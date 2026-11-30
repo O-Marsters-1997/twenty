@@ -3,7 +3,7 @@ import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 
-import { type VisuallyHiddenProps } from '../types/VisuallyHiddenProps';
+import type { VisuallyHiddenProps } from '../types/VisuallyHiddenProps';
 
 export const VisuallyHidden = ({
   render,

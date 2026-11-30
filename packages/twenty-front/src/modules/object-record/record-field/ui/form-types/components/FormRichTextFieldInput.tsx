@@ -1,8 +1,8 @@
 import { FormAdvancedTextFieldInput } from '@/advanced-text-editor/components/FormAdvancedTextFieldInput';
 import { RECORD_RICH_TEXT_EDITOR_PROFILE } from '@/object-record/record-field/ui/form-types/constants/RecordRichTextEditorProfile';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import { type FieldRichTextValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { convertTipTapDocumentToBlockNote } from '@/object-record/record-field/ui/form-types/utils/convertTipTapDocumentToBlockNote';
+import type { FieldRichTextValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 
 type FormRichTextFieldInputProps = {
   label?: string;

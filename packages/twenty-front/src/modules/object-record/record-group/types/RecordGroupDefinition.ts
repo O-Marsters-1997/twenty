@@ -1,5 +1,5 @@
-import { type ThemeColor } from 'twenty-ui/theme';
-export const enum RecordGroupDefinitionType {
+import type { ThemeColor } from 'twenty-ui/theme';
+export enum RecordGroupDefinitionType {
   Value = 'value',
   NoValue = 'no-value',
 }

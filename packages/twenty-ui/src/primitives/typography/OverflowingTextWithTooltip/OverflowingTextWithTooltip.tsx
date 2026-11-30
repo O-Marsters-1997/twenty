@@ -1,17 +1,15 @@
 import { mergeProps } from '@base-ui/react/merge-props';
 import { useMergedRefs } from '@base-ui/utils/useMergedRefs';
-import { memo, useRef, useState, type MouseEvent } from 'react';
-
 import { isNonEmptyString } from '@sniptt/guards';
-import { Tooltip } from '@ui/primitives/surfaces/Tooltip/Tooltip';
 import { TooltipBody } from '@ui/primitives/surfaces/Tooltip/internal/TooltipBody';
+import { Tooltip } from '@ui/primitives/surfaces/Tooltip/Tooltip';
 import { Text } from '@ui/primitives/typography/Text/Text';
-import { type OverflowingTextWithTooltipProps } from './types/OverflowingTextWithTooltipProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
-
+import { type MouseEvent, memo, useRef, useState } from 'react';
 import { focusStyles } from '../../../styles/focus.stylex';
 import { overflowingTextStyles } from './OverflowingTextWithTooltip.stylex';
+import type { OverflowingTextWithTooltipProps } from './types/OverflowingTextWithTooltipProps';
 
 export const OverflowingTextWithTooltip = memo(
   function OverflowingTextWithTooltip({

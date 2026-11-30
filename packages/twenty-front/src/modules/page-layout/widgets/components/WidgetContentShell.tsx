@@ -1,7 +1,7 @@
+import type { ReactNode } from 'react';
 import { StyledWidgetContentContainer } from '@/ui/layout/components/WidgetContentContainer';
 import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
 import { SidePanelProvider } from '@/ui/layout/side-panel/contexts/SidePanelContext';
-import { type ReactNode } from 'react';
 
 type WidgetContentShellProps = {
   children?: ReactNode;

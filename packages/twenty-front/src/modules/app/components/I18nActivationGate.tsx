@@ -1,8 +1,8 @@
-import { isOnOnboardingTransitionPath } from '@/auth/utils/isOnOnboardingTransitionPath';
-import { OnboardingPageLoader } from '@/onboarding/components/OnboardingPageLoader';
 import { i18n } from '@lingui/core';
 import { isNonEmptyString } from '@sniptt/guards';
 import { type ReactNode, useEffect, useState } from 'react';
+import { isOnOnboardingTransitionPath } from '@/auth/utils/isOnOnboardingTransitionPath';
+import { OnboardingPageLoader } from '@/onboarding/components/OnboardingPageLoader';
 
 type I18nActivationGateProps = {
   children: ReactNode;

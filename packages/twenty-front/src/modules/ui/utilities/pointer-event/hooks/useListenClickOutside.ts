@@ -1,10 +1,9 @@
-import { useCallback, useEffect, type RefObject } from 'react';
-
+import { useStore } from 'jotai';
+import { type RefObject, useCallback, useEffect } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { clickOutsideListenerIsActivatedComponentState } from '@/ui/utilities/pointer-event/states/clickOutsideListenerIsActivatedComponentState';
 import { clickOutsideListenerIsMouseDownInsideComponentState } from '@/ui/utilities/pointer-event/states/clickOutsideListenerIsMouseDownInsideComponentState';
 import { clickOutsideListenerMouseDownHappenedComponentState } from '@/ui/utilities/pointer-event/states/clickOutsideListenerMouseDownHappenedComponentState';
-import { useStore } from 'jotai';
-import { isDefined } from 'twenty-shared/utils';
 
 const CLICK_OUTSIDE_DEBUG_MODE = false;
 
@@ -118,7 +117,6 @@ export const useListenClickOutside = <T extends Element>({
         !isClickedOnExcluded;
 
       if (CLICK_OUTSIDE_DEBUG_MODE) {
-        // oxlint-disable-next-line no-console
         console.log('click outside compare ref', {
           listenerId,
           shouldTrigger,

@@ -1,27 +1,26 @@
-import { useFileUpload } from '@/file-upload/hooks/useFileUpload';
-import { AttachmentChip } from '@/file/components/AttachmentChip';
-import { VariableChip } from '@/object-record/record-field/ui/form-types/components/VariableChip';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
-import { useUploadWorkflowFile } from '@/workflow/workflow-steps/workflow-actions/hooks/useUploadWorkflowFile';
-
 import { useLingui } from '@lingui/react/macro';
 import { isString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useId } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-import { type WorkflowEmailFiles } from 'twenty-shared/workflow';
+import type { WorkflowEmailFiles } from 'twenty-shared/workflow';
 import { IconUpload } from 'twenty-ui/icon';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
 import {
-  spacing,
   backgroundTransparent,
   borderColor,
   borderRadius,
   fontColor,
   fontSize,
   fontWeight,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AttachmentChip } from '@/file/components/AttachmentChip';
+import { useFileUpload } from '@/file-upload/hooks/useFileUpload';
+import { VariableChip } from '@/object-record/record-field/ui/form-types/components/VariableChip';
+import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
+import { useUploadWorkflowFile } from '@/workflow/workflow-steps/workflow-actions/hooks/useUploadWorkflowFile';
 
 type WorkflowSendEmailAttachmentsProps = {
   files: WorkflowEmailFiles;

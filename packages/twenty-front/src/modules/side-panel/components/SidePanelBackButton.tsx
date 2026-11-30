@@ -1,3 +1,9 @@
+import { t } from '@lingui/core/macro';
+import { Children, type MouseEvent, useRef } from 'react';
+import { isNonEmptyArray } from 'twenty-shared/utils';
+import { IconButton } from 'twenty-ui/components/input';
+import { Dropdown } from 'twenty-ui/components/navigation';
+import { IconChevronLeft } from 'twenty-ui/icon';
 import { SIDE_PANEL_NAVIGATION_HISTORY_DROPDOWN_ID } from '@/side-panel/constants/SidePanelNavigationHistoryDropdownId';
 import { useSidePanelContextChips } from '@/side-panel/hooks/useSidePanelContextChips';
 import { useSidePanelHistory } from '@/side-panel/hooks/useSidePanelHistory';
@@ -5,12 +11,6 @@ import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent
 import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
 import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
-import { t } from '@lingui/core/macro';
-import { Children, useRef, type MouseEvent } from 'react';
-import { isNonEmptyArray } from 'twenty-shared/utils';
-import { IconButton } from 'twenty-ui/components/input';
-import { Dropdown } from 'twenty-ui/components/navigation';
-import { IconChevronLeft } from 'twenty-ui/icon';
 
 export const SidePanelBackButton = () => {
   const { goBackFromSidePanel } = useSidePanelHistory();

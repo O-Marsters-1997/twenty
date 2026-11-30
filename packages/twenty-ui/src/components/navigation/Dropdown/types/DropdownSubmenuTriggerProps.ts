@@ -1,4 +1,4 @@
-import { type DropdownActionItemProps } from './DropdownActionItemProps';
+import type { DropdownActionItemProps } from './DropdownActionItemProps';
 
 export type DropdownSubmenuTriggerProps = Omit<
   DropdownActionItemProps,

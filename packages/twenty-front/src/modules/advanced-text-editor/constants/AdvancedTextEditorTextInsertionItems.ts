@@ -1,9 +1,3 @@
-import {
-  createHeadingBlockContent,
-  createListBlockContent,
-  createParagraphBlockContent,
-} from '@/advanced-text-editor/constants/AdvancedTextEditorBlockContent';
-import { type AdvancedTextEditorBlockInsertionItem } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 import { msg } from '@lingui/core/macro';
 import { TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
 import {
@@ -14,6 +8,12 @@ import {
   IconListNumbers,
   IconPilcrow,
 } from 'twenty-ui/icon';
+import {
+  createHeadingBlockContent,
+  createListBlockContent,
+  createParagraphBlockContent,
+} from '@/advanced-text-editor/constants/AdvancedTextEditorBlockContent';
+import type { AdvancedTextEditorBlockInsertionItem } from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 
 export const ADVANCED_TEXT_EDITOR_TEXT_INSERTION_ITEMS: Pick<
   AdvancedTextEditorBlockInsertionItem,

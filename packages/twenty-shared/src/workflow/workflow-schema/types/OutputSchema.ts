@@ -1,10 +1,6 @@
-import { type FieldMetadataType } from '@/types/FieldMetadataType';
+import type { FieldMetadataType } from '@/types/FieldMetadataType';
 
-import {
-  type BaseOutputSchemaV2,
-  type Leaf,
-  type Node,
-} from './BaseOutputSchema';
+import type { BaseOutputSchemaV2, Leaf, Node } from './BaseOutputSchema';
 
 export type RecordFieldLeaf = {
   isLeaf: true;

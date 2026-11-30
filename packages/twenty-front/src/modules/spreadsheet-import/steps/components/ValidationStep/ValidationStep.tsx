@@ -1,19 +1,5 @@
-import { Dialog } from 'twenty-ui/primitives/surfaces';
-import { SpreadsheetImportTable } from '@/spreadsheet-import/components/SpreadsheetImportTable';
-import { StepNavigationButton } from '@/spreadsheet-import/components/StepNavigationButton';
-import { useHideStepBar } from '@/spreadsheet-import/hooks/useHideStepBar';
-import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
-import { type SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
-import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
-import {
-  type ImportedStructuredRow,
-  type SpreadsheetImportImportValidationResult,
-} from '@/spreadsheet-import/types';
-import { type SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
-import { SpreadsheetColumnType } from '@/spreadsheet-import/types/SpreadsheetColumnType';
-import { addErrorsAndRunHooks } from '@/spreadsheet-import/utils/dataMutations';
-import { useDialogManager } from '@/ui/feedback/dialog-manager/hooks/useDialogManager';
 import { Trans, useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import {
   type Dispatch,
   type SetStateAction,
@@ -21,13 +7,11 @@ import {
   useMemo,
   useState,
 } from 'react';
-import { type RowsChangeData } from 'react-data-grid';
+import type { RowsChangeData } from 'react-data-grid';
 import { isDefined } from 'twenty-shared/utils';
 import { IconTrash } from 'twenty-ui/icon';
 import { Button, Switch } from 'twenty-ui/primitives/input';
-import { generateColumns } from './components/columns';
-import { type ImportedStructuredRowMetadata } from './types';
-import * as stylex from '@stylexjs/stylex';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
 import {
   background,
   borderColor,
@@ -38,6 +22,22 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { SpreadsheetImportTable } from '@/spreadsheet-import/components/SpreadsheetImportTable';
+import { StepNavigationButton } from '@/spreadsheet-import/components/StepNavigationButton';
+import { useHideStepBar } from '@/spreadsheet-import/hooks/useHideStepBar';
+import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
+import type { SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
+import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
+import type {
+  ImportedStructuredRow,
+  SpreadsheetImportImportValidationResult,
+} from '@/spreadsheet-import/types';
+import type { SpreadsheetColumns } from '@/spreadsheet-import/types/SpreadsheetColumns';
+import { SpreadsheetColumnType } from '@/spreadsheet-import/types/SpreadsheetColumnType';
+import { addErrorsAndRunHooks } from '@/spreadsheet-import/utils/dataMutations';
+import { useDialogManager } from '@/ui/feedback/dialog-manager/hooks/useDialogManager';
+import { generateColumns } from './components/columns';
+import type { ImportedStructuredRowMetadata } from './types';
 
 type ValidationStepProps = {
   initialData: ImportedStructuredRow[];
@@ -69,7 +69,6 @@ export const ValidationStep = ({
   >(
     useMemo(
       () => addErrorsAndRunHooks(initialData, fields, rowHook, tableHook),
-      // oxlint-disable-next-line react-hooks/exhaustive-deps
       [],
     ),
   );

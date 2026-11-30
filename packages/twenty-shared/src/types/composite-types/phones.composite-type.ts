@@ -1,6 +1,6 @@
-import { type CountryCode } from 'libphonenumber-js';
+import type { CountryCode } from 'libphonenumber-js';
+import type { CompositeType } from '../composite-types/composite-type.interface';
 import { FieldMetadataType } from '../FieldMetadataType';
-import { type CompositeType } from '../composite-types/composite-type.interface';
 
 export const phonesCompositeType: CompositeType = {
   type: FieldMetadataType.PHONES,
@@ -44,9 +44,7 @@ export type AdditionalPhoneMetadata = {
 type PrimaryPhoneMetadata<
   T extends AdditionalPhoneMetadata = AdditionalPhoneMetadata,
 > = {
-  [
-    Property in keyof AdditionalPhoneMetadata as `primaryPhone${Capitalize<string & Property>}`
-  ]: T[Property];
+  [Property in keyof AdditionalPhoneMetadata as `primaryPhone${Capitalize<string & Property>}`]: T[Property];
 };
 
 export type PhonesMetadata = PrimaryPhoneMetadata & {

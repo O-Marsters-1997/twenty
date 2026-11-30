@@ -1,19 +1,17 @@
-import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
-import { type ReactElement } from 'react';
-
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactElement } from 'react';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { EventsGroup } from '@/activities/timeline-activities/components/EventsGroup';
 import { useTimelineActivityTypeFilter } from '@/activities/timeline-activities/hooks/useTimelineActivityTypeFilter';
-import { type TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
+import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
 import { filterOutInvalidTimelineActivities } from '@/activities/timeline-activities/utils/filterOutInvalidTimelineActivities';
 import { groupEventsByMonth } from '@/activities/timeline-activities/utils/groupEventsByMonth';
 import { keepTimelineActivitiesOfSelectedTypes } from '@/activities/timeline-activities/utils/keepTimelineActivitiesOfSelectedTypes';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
-import { useLingui } from '@lingui/react/macro';
-
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
 
 type EventListProps = {
   targetableObject: ActivityTargetableObject;

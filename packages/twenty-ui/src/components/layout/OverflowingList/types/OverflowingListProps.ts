@@ -1,4 +1,4 @@
-import { type ComponentPropsWithRef, type ReactElement } from 'react';
+import type { ComponentPropsWithRef, ReactElement } from 'react';
 
 export type OverflowingListProps = Omit<
   ComponentPropsWithRef<'div'>,

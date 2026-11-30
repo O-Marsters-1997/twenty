@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconBuildingSkyscraper, IconFolder, IconLink } from 'twenty-ui/icon';
 import { ComponentDecorator } from 'twenty-ui/testing';
 

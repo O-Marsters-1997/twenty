@@ -1,7 +1,6 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type ReactNode } from 'react';
-
-import { type InputSize } from '@ui/primitives/input/types/InputSize';
+import type { useRender } from '@base-ui/react/use-render';
+import type { InputSize } from '@ui/primitives/input/types/InputSize';
+import type { ReactNode } from 'react';
 
 export type InputGroupProps = useRender.ComponentProps<'div'> & {
   size?: InputSize;

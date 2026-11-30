@@ -1,12 +1,11 @@
 import { Button as ButtonPrimitive } from '@base-ui/react/button';
 import * as stylex from '@stylexjs/stylex';
-import { useContext } from 'react';
-
 import { Loader } from '@ui/primitives/feedback/Loader/Loader';
-import { Shortcut } from '@ui/primitives/typography/Shortcut/Shortcut';
 import { ButtonGroupContext } from '@ui/primitives/input/ButtonGroup/internal/ButtonGroupContext';
+import { Shortcut } from '@ui/primitives/typography/Shortcut/Shortcut';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useContext } from 'react';
 
 import { focusStyles } from '../../../styles/focus.stylex';
 import { media } from '../../../theme/constants.stylex';
@@ -26,7 +25,7 @@ import {
 } from '../../../theme/tokens.stylex';
 import './Button.css';
 import { buttonMarker } from './Button.stylex';
-import { type ButtonProps } from './types/ButtonProps';
+import type { ButtonProps } from './types/ButtonProps';
 
 export const Button = ({
   variant,

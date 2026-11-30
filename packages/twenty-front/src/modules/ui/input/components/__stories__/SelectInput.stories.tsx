@@ -1,11 +1,11 @@
-import { SelectInput } from '@/ui/input/components/SelectInput';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { type ComponentProps, useRef } from 'react';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 import { Dropdown } from 'twenty-ui/components/navigation';
-import { type SelectOption } from 'twenty-ui/primitives/input';
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { SelectInput } from '@/ui/input/components/SelectInput';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 
 const STATUS_OPTIONS: SelectOption[] = [
   { label: 'To do', value: 'TODO', color: 'blue' },

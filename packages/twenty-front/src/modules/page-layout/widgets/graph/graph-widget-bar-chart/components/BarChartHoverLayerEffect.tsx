@@ -1,10 +1,10 @@
-import { CHART_CORE_CONSTANTS } from '@/page-layout/widgets/graph/chart-core/constants/ChartCoreConstants';
-import { type BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
-import { renderSliceHighlight } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/renderSliceHighlight';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { type RefObject, useEffect, useState } from 'react';
-import { BarChartLayout } from '~/generated-metadata/graphql';
 import { useTheme } from 'twenty-ui/theme';
+import { CHART_CORE_CONSTANTS } from '@/page-layout/widgets/graph/chart-core/constants/ChartCoreConstants';
+import type { BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
+import { renderSliceHighlight } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/renderSliceHighlight';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import { BarChartLayout } from '~/generated-metadata/graphql';
 
 type BarChartHoverLayerEffectProps = {
   hoveredSlice: BarChartSlice | null;

@@ -1,7 +1,7 @@
-import { type ReactNode } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
 import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({

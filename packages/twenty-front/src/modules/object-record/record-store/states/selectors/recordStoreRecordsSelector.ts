@@ -1,7 +1,7 @@
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
-import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
 import { isDefined } from 'twenty-shared/utils';
+import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
 
 type RecordStoreRecordsFamilyKey = {
   recordIds: string[];

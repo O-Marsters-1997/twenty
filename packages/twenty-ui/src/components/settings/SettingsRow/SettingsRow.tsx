@@ -1,12 +1,11 @@
-import { useId } from 'react';
-
 import { Switch } from '@ui/primitives/input/Switch/Switch';
 import { ListItem } from '@ui/primitives/navigation/ListItem/ListItem';
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useId } from 'react';
 
 import { SettingsRowLabel } from './internal/SettingsRowLabel';
-import { type SettingsRowProps } from './types/SettingsRowProps';
+import type { SettingsRowProps } from './types/SettingsRowProps';
 
 export const SettingsRow = ({
   children,

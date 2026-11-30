@@ -1,9 +1,9 @@
-import { type FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import {
   ALLOWED_ADDRESS_SUBFIELDS,
   type AllowedAddressSubField,
 } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { joinAddressFieldValues } from '@/object-record/record-field/ui/utils/joinAddressFieldValues';
 
 export const formatAddressDisplay = (

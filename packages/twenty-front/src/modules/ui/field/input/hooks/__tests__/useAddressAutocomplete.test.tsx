@@ -1,11 +1,11 @@
+import { act, renderHook } from '@testing-library/react';
 import type { Mock } from 'vitest';
 import { useGetPlaceApiData } from '@/geo-map/hooks/useGetPlaceApiData';
-import { type PlaceDetailsResult } from '@/geo-map/types/PlaceApi';
-import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
-import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
-import { act, renderHook } from '@testing-library/react';
+import type { PlaceDetailsResult } from '@/geo-map/types/PlaceApi';
 import { useAddressAutocomplete } from '@/ui/field/input/hooks/useAddressAutocomplete';
 import { useCountryUtils } from '@/ui/field/input/hooks/useCountryUtils';
+import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
+import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
 
 vi.mock('@/geo-map/hooks/useGetPlaceApiData');
 vi.mock('../useCountryUtils');

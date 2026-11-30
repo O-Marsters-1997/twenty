@@ -1,4 +1,4 @@
-import { type PhoneCountryOption } from '../types/PhoneCountryOption';
+import type { PhoneCountryOption } from '../types/PhoneCountryOption';
 
 export const PHONE_COUNTRY_OPTIONS: readonly PhoneCountryOption[] = [
   { value: 'CA', label: 'Canada', callingCode: '1', flag: '🇨🇦' },

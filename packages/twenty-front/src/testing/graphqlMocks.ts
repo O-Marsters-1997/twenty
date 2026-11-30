@@ -1,46 +1,43 @@
-import { parse, type FieldNode } from 'graphql';
-import { graphql, http, HttpResponse, type GraphQLQuery } from 'msw';
-import { getOperationName } from '~/utils/getOperationName';
-
-import { FIND_MANY_OBJECT_METADATA_ITEMS } from '@/object-metadata/graphql/queries';
-import { GET_CURRENT_USER } from '@/users/graphql/queries/getCurrentUser';
-import { REACT_APP_SERVER_BASE_URL } from '~/config';
-import { mockedClientConfig } from '~/testing/mock-data/config';
-import { mockedNoteRecords } from '~/testing/mock-data/generated/data/notes/mock-notes-data';
-import { mockedPersonRecords } from '~/testing/mock-data/generated/data/people/mock-people-data';
-import { mockedWorkspaceMemberRecords } from '~/testing/mock-data/generated/data/workspaceMembers/mock-workspaceMembers-data';
-import { mockedViews } from '~/testing/mock-data/generated/metadata/views/mock-views-data';
-import { mockedPublicWorkspaceDataBySubdomain } from '~/testing/mock-data/publicWorkspaceDataBySubdomain';
-import { mockedUserData } from '~/testing/mock-data/users';
-
-import { GET_PUBLIC_WORKSPACE_DATA_BY_DOMAIN } from '@/auth/graphql/queries/getPublicWorkspaceDataByDomain';
-import { GET_ROLE } from '@/settings/roles/graphql/queries/getRoleQuery';
-import { GET_ROLES } from '@/settings/roles/graphql/queries/getRolesQuery';
-import { mockedCompanyRecords } from '~/testing/mock-data/generated/data/companies/mock-companies-data';
-import { mockedTaskRecords } from '~/testing/mock-data/generated/data/tasks/mock-tasks-data';
-import { mockedStandardObjectMetadataQueryResult } from '~/testing/mock-data/generated/metadata/objects/mock-objects-metadata';
-import { mockedRoles } from '~/testing/mock-data/generated/metadata/roles/mock-roles-data';
-import { mockedCommandMenuItems } from '~/testing/mock-data/generated/metadata/command-menu-items/mock-command-menu-items-data';
-
-import { type Task } from '@/activities/types/Task';
-import { getJunctionRecordsFromRecord } from '@/object-record/record-field/ui/utils/junction/getJunctionRecordsFromRecord';
-import { FIND_MINIMAL_METADATA } from '@/metadata-store/graphql/queries/findMinimalMetadata';
+import { type FieldNode, parse } from 'graphql';
+import { type GraphQLQuery, graphql, HttpResponse, http } from 'msw';
 import {
   getConnectionTypename,
   getEdgeTypename,
   isDefined,
 } from 'twenty-shared/utils';
+import type { Task } from '@/activities/types/Task';
+import { GET_PUBLIC_WORKSPACE_DATA_BY_DOMAIN } from '@/auth/graphql/queries/getPublicWorkspaceDataByDomain';
+import { FIND_MINIMAL_METADATA } from '@/metadata-store/graphql/queries/findMinimalMetadata';
+import { FIND_MANY_OBJECT_METADATA_ITEMS } from '@/object-metadata/graphql/queries';
 import { getEmptyPageInfo } from '@/object-record/cache/utils/getEmptyPageInfo';
 import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
+import { getJunctionRecordsFromRecord } from '@/object-record/record-field/ui/utils/junction/getJunctionRecordsFromRecord';
+import { GET_ROLE } from '@/settings/roles/graphql/queries/getRoleQuery';
+import { GET_ROLES } from '@/settings/roles/graphql/queries/getRolesQuery';
+import { GET_CURRENT_USER } from '@/users/graphql/queries/getCurrentUser';
+import { REACT_APP_SERVER_BASE_URL } from '~/config';
+import { mockedClientConfig } from '~/testing/mock-data/config';
+import { mockedCompanyRecords } from '~/testing/mock-data/generated/data/companies/mock-companies-data';
+import { mockedNoteRecords } from '~/testing/mock-data/generated/data/notes/mock-notes-data';
+import { mockedPersonRecords } from '~/testing/mock-data/generated/data/people/mock-people-data';
+import { mockedTaskRecords } from '~/testing/mock-data/generated/data/tasks/mock-tasks-data';
+import { mockedWorkspaceMemberRecords } from '~/testing/mock-data/generated/data/workspaceMembers/mock-workspaceMembers-data';
 import { mockedApiKeys } from '~/testing/mock-data/generated/metadata/api-keys/mock-api-keys-data';
+import { mockedCommandMenuItems } from '~/testing/mock-data/generated/metadata/command-menu-items/mock-command-menu-items-data';
 import { mockedMinimalMetadata } from '~/testing/mock-data/generated/metadata/minimal/mock-minimal-metadata';
 import { mockedNavigationMenuItems } from '~/testing/mock-data/generated/metadata/navigation-menu-items/mock-navigation-menu-items-data';
+import { mockedStandardObjectMetadataQueryResult } from '~/testing/mock-data/generated/metadata/objects/mock-objects-metadata';
+import { mockedRoles } from '~/testing/mock-data/generated/metadata/roles/mock-roles-data';
+import { mockedViews } from '~/testing/mock-data/generated/metadata/views/mock-views-data';
+import { mockedPublicWorkspaceDataBySubdomain } from '~/testing/mock-data/publicWorkspaceDataBySubdomain';
+import { mockedUserData } from '~/testing/mock-data/users';
 import {
   getWorkflowMock,
   getWorkflowVersionsMock,
   workflowQueryResult,
 } from '~/testing/mock-data/workflow';
 import { oneSucceededWorkflowRunQueryResult } from '~/testing/mock-data/workflow-run';
+import { getOperationName } from '~/utils/getOperationName';
 
 const peopleMock = [...mockedPersonRecords];
 const companiesMock = [...mockedCompanyRecords];

@@ -1,7 +1,7 @@
+import * as stylex from '@stylexjs/stylex';
 import { IconArrowUp } from 'twenty-ui/icon';
 import { Loader } from 'twenty-ui/primitives/feedback';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   backgroundTransparent,

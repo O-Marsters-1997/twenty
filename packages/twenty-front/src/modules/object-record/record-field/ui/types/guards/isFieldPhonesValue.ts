@@ -1,4 +1,4 @@
-import { type FieldPhonesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldPhonesValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { phonesFieldValueSchema } from '@/object-record/record-field/ui/validation-schemas/phonesFieldValueSchema';
 
 export const isFieldPhonesValue = (

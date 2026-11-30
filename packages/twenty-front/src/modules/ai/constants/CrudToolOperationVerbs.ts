@@ -1,7 +1,7 @@
 import { msg } from '@lingui/core/macro';
-import { type DatabaseCrudOperation } from 'twenty-shared/ai';
+import type { DatabaseCrudOperation } from 'twenty-shared/ai';
 
-import { type ToolStatusLabels } from '@/ai/types/ToolStatusLabels';
+import type { ToolStatusLabels } from '@/ai/types/ToolStatusLabels';
 
 export const CRUD_TOOL_OPERATION_VERBS: Record<
   DatabaseCrudOperation,

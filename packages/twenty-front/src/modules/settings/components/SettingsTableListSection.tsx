@@ -1,17 +1,15 @@
-import { type ComponentType, type ReactNode } from 'react';
-
+import * as stylex from '@stylexjs/stylex';
+import type { ComponentType, ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-
-import { Table } from '@/ui/layout/table/components/Table';
-import { TableCell } from '@/ui/layout/table/components/TableCell';
-import { TableHeader } from '@/ui/layout/table/components/TableHeader';
-import { TableRow } from '@/ui/layout/table/components/TableRow';
 import { Section } from 'twenty-ui/components/layout';
 import { IconChevronRight, IconPlus } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
 import { themeCssVariables } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { Table } from '@/ui/layout/table/components/Table';
+import { TableCell } from '@/ui/layout/table/components/TableCell';
+import { TableHeader } from '@/ui/layout/table/components/TableHeader';
+import { TableRow } from '@/ui/layout/table/components/TableRow';
 
 const styles = stylex.create({
   tableRows: {

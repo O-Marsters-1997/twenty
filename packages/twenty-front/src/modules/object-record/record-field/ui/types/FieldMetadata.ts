@@ -1,16 +1,16 @@
-import { type FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
-import { type ZodHelperLiteral } from '@/object-record/record-field/ui/types/ZodHelperLiteral';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type CurrencyCode } from 'twenty-shared/constants';
+import type { CurrencyCode } from 'twenty-shared/constants';
 import {
-  ConnectedAccountProvider,
   type AllowedAddressSubField,
+  ConnectedAccountProvider,
   type FieldMetadataMultiItemSettings,
   type FileCategory,
 } from 'twenty-shared/types';
-import { type ThemeColor } from 'twenty-ui/theme';
+import type { ThemeColor } from 'twenty-ui/theme';
 import { z } from 'zod';
-import { type RelationType } from '~/generated-metadata/graphql';
+import type { FieldMetadataItemRelation } from '@/object-metadata/types/FieldMetadataItemRelation';
+import type { ZodHelperLiteral } from '@/object-record/record-field/ui/types/ZodHelperLiteral';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { RelationType } from '~/generated-metadata/graphql';
 
 type BaseFieldMetadata = {
   description?: string | null;

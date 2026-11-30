@@ -1,11 +1,10 @@
 import * as stylex from '@stylexjs/stylex';
+import { Checkbox } from 'twenty-ui/primitives/input';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
-
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 import { RECORD_TABLE_COLUMN_CHECKBOX_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnCheckboxWidthClassName';
 import { useRecordTableBodyContextOrThrow } from '@/object-record/record-table/contexts/RecordTableBodyContext';
 import { RecordTableCellStyleWrapper } from '@/object-record/record-table/record-table-cell/components/RecordTableCellStyleWrapper';
-import { Checkbox } from 'twenty-ui/primitives/input';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 export const RecordTableCellCheckboxPlaceholder = () => {
   const { hasUserSelectedAllRecords } = useRecordTableBodyContextOrThrow();

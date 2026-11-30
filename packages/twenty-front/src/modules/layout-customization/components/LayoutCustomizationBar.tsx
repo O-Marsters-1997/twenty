@@ -1,10 +1,11 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useAtomValue } from 'jotai';
 import { isDefined } from 'twenty-shared/utils';
 import { IconCheck, IconPaint } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-
+import { color, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { LayoutCustomizationBarMenuDropdown } from '@/layout-customization/components/LayoutCustomizationBarMenuDropdown';
 import { LayoutCustomizationBarResetConfirmationModal } from '@/layout-customization/components/LayoutCustomizationBarResetConfirmationModal';
 import { useCancelLayoutCustomization } from '@/layout-customization/hooks/useCancelLayoutCustomization';
@@ -17,8 +18,6 @@ import { pageLayoutPersistedComponentState } from '@/page-layout/states/pageLayo
 import { SaveAndCancelButtons } from '@/settings/components/SaveAndCancelButtons/SaveAndCancelButtons';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { PageLayoutType } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
-import { color, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   animatedContainer: {

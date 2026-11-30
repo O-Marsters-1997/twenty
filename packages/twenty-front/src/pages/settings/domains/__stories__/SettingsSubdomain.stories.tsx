@@ -1,16 +1,15 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, userEvent, within } from 'storybook/test';
 
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
+import { SettingsSubdomainPage } from '~/pages/settings/domains/SettingsSubdomainPage';
 import {
   PageDecorator,
   type PageDecoratorArgs,
 } from '~/testing/decorators/PageDecorator';
 import { graphqlMocks } from '~/testing/graphqlMocks';
 import { mockCurrentWorkspace } from '~/testing/mock-data/users';
-
-import { SettingsSubdomainPage } from '~/pages/settings/domains/SettingsSubdomainPage';
 
 const meta: Meta<PageDecoratorArgs> = {
   title: 'Pages/Settings/Domains/SettingsSubdomain',

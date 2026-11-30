@@ -1,3 +1,17 @@
+import {
+  type ComputedDatum,
+  type PieCustomLayerProps,
+  ResponsivePie,
+} from '@nivo/pie';
+import * as stylex from '@stylexjs/stylex';
+import {
+  type MouseEvent as ReactMouseEvent,
+  useCallback,
+  useMemo,
+  useRef,
+} from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { themeCssVariables, useTheme } from 'twenty-ui/theme';
 import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
 import { GraphWidgetChartContainer } from '@/page-layout/widgets/graph/components/GraphWidgetChartContainer';
 import { GraphWidgetLegend } from '@/page-layout/widgets/graph/components/GraphWidgetLegend';
@@ -8,27 +22,13 @@ import { PieChartCenterMetric } from '@/page-layout/widgets/graph/graph-widget-p
 import { PIE_CHART_MARGINS } from '@/page-layout/widgets/graph/graph-widget-pie-chart/constants/PieChartMargins';
 import { usePieChartData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/hooks/usePieChartData';
 import { graphWidgetPieTooltipComponentState } from '@/page-layout/widgets/graph/graph-widget-pie-chart/states/graphWidgetPieTooltipComponentState';
-import { type PieChartDataItemWithColor } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartDataItem';
+import type { PieChartDataItemWithColor } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartDataItem';
 import { getPieChartFormattedValue } from '@/page-layout/widgets/graph/graph-widget-pie-chart/utils/getPieChartFormattedValue';
-import { type GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
+import type { GraphColorMode } from '@/page-layout/widgets/graph/types/GraphColorMode';
 import { createGraphColorRegistry } from '@/page-layout/widgets/graph/utils/createGraphColorRegistry';
-import { type GraphValueFormatOptions } from '@/page-layout/widgets/graph/utils/graphFormatters';
+import type { GraphValueFormatOptions } from '@/page-layout/widgets/graph/utils/graphFormatters';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import {
-  ResponsivePie,
-  type ComputedDatum,
-  type PieCustomLayerProps,
-} from '@nivo/pie';
-import {
-  type MouseEvent as ReactMouseEvent,
-  useCallback,
-  useMemo,
-  useRef,
-} from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { useTheme, themeCssVariables } from 'twenty-ui/theme';
-import { type PieChartConfiguration } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
+import type { PieChartConfiguration } from '~/generated-metadata/graphql';
 import '~/third-party-styles/pie-chart.css';
 
 type GraphWidgetPieChartProps = {

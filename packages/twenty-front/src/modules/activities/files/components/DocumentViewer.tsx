@@ -1,3 +1,4 @@
+import DocViewer, { DocViewerRenderers } from '@cyntler/react-doc-viewer';
 import { UnavailableFilePreview } from '@/activities/files/components/UnavailableFilePreview';
 import { VideoPreview } from '@/activities/files/components/VideoPreview';
 import { PREVIEWABLE_EXTENSIONS } from '@/activities/files/constants/PreviewableExtensions';
@@ -7,7 +8,6 @@ import {
   fetchCsvPreview,
 } from '@/activities/files/utils/fetchCsvPreview';
 import { getFileType } from '@/activities/files/utils/getFileType';
-import DocViewer, { DocViewerRenderers } from '@cyntler/react-doc-viewer';
 import '@cyntler/react-doc-viewer/dist/index.css';
 import { Trans, useLingui } from '@lingui/react/macro';
 import { type ReactNode, useEffect, useState } from 'react';

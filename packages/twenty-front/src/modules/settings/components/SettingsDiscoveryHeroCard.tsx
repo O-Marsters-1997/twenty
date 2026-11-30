@@ -1,13 +1,13 @@
-import { type SettingsCustomizeVideoModalTab } from '@/settings/types/SettingsCustomizeVideoModalTab';
-import { SettingsCustomizeVideoModal } from '@/settings/components/SettingsCustomizeVideoModal';
-import { HeroPlayButton } from '@/ui/layout/hero/components/HeroPlayButton';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { useLingui } from '@lingui/react/macro';
-import { type ReactNode } from 'react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 import { Card } from 'twenty-ui/primitives/surfaces';
 import { useThemeColorScheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { background, borderColor } from 'twenty-ui/theme/tokens.stylex';
+import { SettingsCustomizeVideoModal } from '@/settings/components/SettingsCustomizeVideoModal';
+import type { SettingsCustomizeVideoModalTab } from '@/settings/types/SettingsCustomizeVideoModalTab';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import { HeroPlayButton } from '@/ui/layout/hero/components/HeroPlayButton';
 
 const DEFAULT_COVER_HEIGHT = 150;
 

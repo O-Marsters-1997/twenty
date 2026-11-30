@@ -1,6 +1,6 @@
 import { isDefined } from 'twenty-shared/utils';
 
-import { type ObjectRecordQueryProgress } from '@/object-record/types/ObjectRecordQueryProgress';
+import type { ObjectRecordQueryProgress } from '@/object-record/types/ObjectRecordQueryProgress';
 
 export const computeProgressText = (
   progress?: ObjectRecordQueryProgress,

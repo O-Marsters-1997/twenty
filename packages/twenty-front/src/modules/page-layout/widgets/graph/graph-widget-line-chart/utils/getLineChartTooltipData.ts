@@ -1,11 +1,11 @@
-import { type GraphWidgetTooltipItem } from '@/page-layout/widgets/graph/components/GraphWidgetTooltip';
-import { type LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
+import type { LineSeries, SliceTooltipProps } from '@nivo/line';
+import { isDefined } from 'twenty-shared/utils';
+import type { GraphWidgetTooltipItem } from '@/page-layout/widgets/graph/components/GraphWidgetTooltip';
+import type { LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
 import {
   formatGraphValue,
   type GraphValueFormatOptions,
 } from '@/page-layout/widgets/graph/utils/graphFormatters';
-import { type LineSeries, type SliceTooltipProps } from '@nivo/line';
-import { isDefined } from 'twenty-shared/utils';
 
 type GetLineChartTooltipDataParameters = {
   slice: SliceTooltipProps<LineSeries>['slice'];

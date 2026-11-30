@@ -1,6 +1,6 @@
+import type { LayoutItem } from 'react-grid-layout';
 import { DEFAULT_WIDGET_SIZE } from 'twenty-shared/constants';
 import { PENDING_WIDGET_PLACEHOLDER_LAYOUT_KEY } from '@/page-layout/constants/PendingWidgetPlaceholderLayoutKey';
-import { type LayoutItem } from 'react-grid-layout';
 
 export const createPendingWidgetPlaceholderLayoutItem = (
   draggedArea: { x: number; y: number; w: number; h: number },

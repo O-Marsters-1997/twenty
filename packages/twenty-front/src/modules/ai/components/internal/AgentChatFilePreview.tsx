@@ -1,23 +1,23 @@
-import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
-import { type AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
-import { getFileType } from '@/activities/files/utils/getFileType';
-import { useFileCategoryColors } from '@/file/hooks/useFileCategoryColors';
-import { IconMapping } from '@/file/utils/fileIconMappings';
-import { getFileCategoryFromExtension } from '@/object-record/record-field/ui/utils/getFileCategoryFromExtension';
-import { AvatarOrIcon } from '@/ui/field/display/components/internal/AvatarOrIcon/AvatarOrIcon';
-import { filePreviewState } from '@/ui/field/display/states/filePreviewState';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useCallback } from 'react';
-import { type ExtendedFileUIPart } from 'twenty-shared/ai';
+import type { ExtendedFileUIPart } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 import { type IconComponent, IconX } from 'twenty-ui/icon';
 import { Chip } from 'twenty-ui/primitives/data-display';
 import { Loader } from 'twenty-ui/primitives/feedback';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { borderRadius, color, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
+import { getFileType } from '@/activities/files/utils/getFileType';
+import { useFileCategoryColors } from '@/file/hooks/useFileCategoryColors';
+import { IconMapping } from '@/file/utils/fileIconMappings';
+import { getFileCategoryFromExtension } from '@/object-record/record-field/ui/utils/getFileCategoryFromExtension';
+import { AvatarOrIcon } from '@/ui/field/display/components/internal/AvatarOrIcon/AvatarOrIcon';
+import { filePreviewState } from '@/ui/field/display/states/filePreviewState';
+import { getChipLabel } from '@/ui/field/display/utils/getChipLabel';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 
 const styles = stylex.create({
   previewButton: {

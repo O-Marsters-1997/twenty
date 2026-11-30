@@ -1,5 +1,6 @@
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useContext } from 'react';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import {
@@ -7,10 +8,16 @@ import {
   isFieldValueRestricted,
   isNonEmptyArray,
 } from 'twenty-shared/utils';
-
+import {
+  borderColor,
+  fontColor,
+  fontSize,
+  fontWeight,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { CalendarEventNotSharedContent } from '@/activities/calendar/components/CalendarEventNotSharedContent';
 import { CalendarEventParticipantsAvatarGroup } from '@/activities/calendar/components/CalendarEventParticipantsAvatarGroup';
-import { type CalendarEvent } from '@/activities/calendar/types/CalendarEvent';
+import type { CalendarEvent } from '@/activities/calendar/types/CalendarEvent';
 import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
 import { useOpenCalendarEventInSidePanel } from '@/side-panel/hooks/useOpenCalendarEventInSidePanel';
 import { UserContext } from '@/users/contexts/UserContext';
@@ -19,14 +26,6 @@ import {
   formatToHumanReadableMonth,
   formatToHumanReadableTime,
 } from '~/utils/format/formatDate';
-import * as stylex from '@stylexjs/stylex';
-import {
-  borderColor,
-  fontColor,
-  fontSize,
-  fontWeight,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   eventCardCalendarEventContainer: {

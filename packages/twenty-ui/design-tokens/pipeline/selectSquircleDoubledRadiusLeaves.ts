@@ -1,5 +1,5 @@
 import { ROUND_RADIUS_TOKENS } from '../roundRadiusTokens';
-import { type CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
+import type { CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
 
 type RadiusLeaf = CollectedTokenLeaf & { path: [string, string, string] };
 

@@ -3,17 +3,35 @@ layer: application
 
 workspace:
   inheritedTasks:
-    exclude: ['typecheck']
+    exclude: ["typecheck"]
 
 tasks:
   setup:
     script: bunx playwright install && cp .env.example .env
-    inputs: ['.env.example', 'package.json']
+    inputs: [".env.example", "package.json"]
     options:
       cache: true
 
   test:
     command: bunx playwright test
-    inputs: ['tests/**/*', 'lib/**/*', 'reporters/**/*', 'playwright.config.ts', 'package.json']
+    inputs:
+      [
+        "tests/**/*",
+        "lib/**/*",
+        "reporters/**/*",
+        "playwright.config.ts",
+        "package.json",
+      ]
     options:
       cache: true
+
+  lint:
+    command: biome check .
+    inputs: ["**/*.{ts,js,cjs,mjs}", "/biome.json"]
+    options:
+      cache: true
+
+  fmt:
+    command: biome check --write .
+    options:
+      cache: false

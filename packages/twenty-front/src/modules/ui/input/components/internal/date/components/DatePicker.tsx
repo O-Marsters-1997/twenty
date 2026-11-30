@@ -1,12 +1,12 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-import { Suspense, lazy, type ComponentType } from 'react';
+import { t } from '@lingui/core/macro';
+import { type ComponentType, lazy, Suspense } from 'react';
 import type { DatePickerProps as ReactDatePickerLibProps } from 'react-datepicker';
-import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
-
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { CalendarStartDay } from 'twenty-shared/constants';
+import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 
 import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import { DatePickerHeader } from '@/ui/input/components/internal/date/components/DatePickerHeader';
 import { RelativeDatePickerHeader } from '@/ui/input/components/internal/date/components/RelativeDatePickerHeader';
 import {
@@ -14,22 +14,20 @@ import {
   StyledDatePickerContainer,
 } from '@/ui/input/components/internal/date/components/StyledDatePickerContainer';
 import { getRelativeDatePickerCalendarRange } from '@/ui/input/components/internal/date/utils/getRelativeDatePickerCalendarRange';
-import { t } from '@lingui/core/macro';
 import '~/third-party-styles/react-datepicker.css';
 
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import * as stylex from '@stylexjs/stylex';
 import { Temporal } from 'temporal-polyfill';
-import { type Nullable } from 'twenty-shared/types';
+import type { Nullable } from 'twenty-shared/types';
 import {
   isDefined,
+  type RelativeDateFilter,
   turnJSDateToPlainDate,
   turnPlainDateToShiftedDateInSystemTimeZone,
-  type RelativeDateFilter,
 } from 'twenty-shared/utils';
 import { IconCalendarX } from 'twenty-ui/icon';
 import { Text } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   backgroundTransparent,
@@ -38,6 +36,7 @@ import {
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const styles = stylex.create({
   buttonContainer: {

@@ -1,28 +1,28 @@
-import { onboardingLayout } from '../../../../onboarding/constants/onboardingLayout.stylex';
+import { Trans, useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import QRCodeModule from 'react-qr-code';
+import { MainButton } from 'twenty-ui/components/input';
+import { IconCopy } from 'twenty-ui/icon';
+import { Loader } from 'twenty-ui/primitives/feedback';
+import { useTheme } from 'twenty-ui/theme';
+import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { TwoFactorAuthenticationSetupEffect } from '@/auth/components/TwoFactorAuthenticationProvisionEffect';
+import {
+  StyledTwoFactorInstructions,
+  StyledTwoFactorMainContent,
+} from '@/auth/sign-in-up/components/internal/SignInUpTwoFactorAuthenticationStyles';
 import { qrCodeState } from '@/auth/states/qrCode';
 import {
   SignInUpStep,
   signInUpStepState,
 } from '@/auth/states/signInUpStepState';
-import {
-  StyledTwoFactorInstructions,
-  StyledTwoFactorMainContent,
-} from '@/auth/sign-in-up/components/internal/SignInUpTwoFactorAuthenticationStyles';
 import { ONBOARDING_CONTENT_BLOCK_WIDTH } from '@/onboarding/constants/OnboardingContentBlockWidth';
 import { extractSecretFromOtpUri } from '@/settings/two-factor-authentication/utils/extractSecretFromOtpUri';
-import { Trans, useLingui } from '@lingui/react/macro';
-import QRCodeModule from 'react-qr-code';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { MainButton } from 'twenty-ui/components/input';
-import { IconCopy } from 'twenty-ui/icon';
-import { Loader } from 'twenty-ui/primitives/feedback';
-import { useTheme } from 'twenty-ui/theme';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { resolveCjsModuleDefaultExport } from '~/utils/resolveCjsModuleDefaultExport';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { resolveCjsModuleDefaultExport } from '~/utils/resolveCjsModuleDefaultExport';
+import { onboardingLayout } from '../../../../onboarding/constants/onboardingLayout.stylex';
 
 const QRCode = resolveCjsModuleDefaultExport(QRCodeModule);
 

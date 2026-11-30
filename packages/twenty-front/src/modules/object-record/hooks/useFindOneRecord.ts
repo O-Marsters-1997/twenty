@@ -1,17 +1,16 @@
 import { useQuery } from '@apollo/client/react';
 import { useMemo } from 'react';
-
+import type { RecordGqlFields } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
-import { type ObjectMetadataItemIdentifier } from '@/object-metadata/types/ObjectMetadataItemIdentifier';
+import type { ObjectMetadataItemIdentifier } from '@/object-metadata/types/ObjectMetadataItemIdentifier';
 import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
 import { useGenerateDepthRecordGqlFieldsFromObject } from '@/object-record/graphql/record-gql-fields/hooks/useGenerateDepthRecordGqlFieldsFromObject';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
 import { useFindOneRecordQuery } from '@/object-record/hooks/useFindOneRecordQuery';
 import { useObjectPermissionsForObject } from '@/object-record/hooks/useObjectPermissionsForObject';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type RecordGqlFields } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const useFindOneRecord = <T extends ObjectRecord = ObjectRecord>({
   objectNameSingular,

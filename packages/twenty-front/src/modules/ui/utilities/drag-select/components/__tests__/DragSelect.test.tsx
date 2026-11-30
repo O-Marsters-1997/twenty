@@ -1,10 +1,9 @@
-import type { MockedFunction } from 'vitest';
 import { render } from '@testing-library/react';
 import { act } from 'react';
-
-import { type PointerEventListener } from '@/ui/utilities/pointer-event/types/PointerEventListener';
-import { useDragSelect } from '@/ui/utilities/drag-select/hooks/useDragSelect';
+import type { MockedFunction } from 'vitest';
 import { DragSelect } from '@/ui/utilities/drag-select/components/DragSelect';
+import { useDragSelect } from '@/ui/utilities/drag-select/hooks/useDragSelect';
+import type { PointerEventListener } from '@/ui/utilities/pointer-event/types/PointerEventListener';
 
 vi.mock('../../hooks/useDragSelect');
 vi.mock('../../hooks/useDragSelectWithAutoScroll', () => ({

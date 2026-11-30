@@ -1,7 +1,7 @@
-import { interpolateCommandMenuItemFields } from '@/command-menu-item/display/utils/interpolateCommandMenuItemFields';
+import type { CommandMenuContextApi } from 'twenty-shared/types';
 import { EMPTY_COMMAND_MENU_CONTEXT_API } from '@/command-menu-item/constants/EmptyCommandMenuContextApi';
-import { type CommandMenuContextApi } from 'twenty-shared/types';
-import { type CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
+import { interpolateCommandMenuItemFields } from '@/command-menu-item/display/utils/interpolateCommandMenuItemFields';
+import type { CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
 
 const buildContextApi = (
   overrides: Partial<CommandMenuContextApi>,

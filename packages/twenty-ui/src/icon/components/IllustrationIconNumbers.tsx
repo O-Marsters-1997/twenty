@@ -1,6 +1,6 @@
 import IllustrationIconNumbersRaw from '@assets/icons/illustration-numbers.svg?react';
 import { IllustrationIconWrapper } from '@ui/icon/components/IllustrationIconWrapper';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IllustrationIconNumbersProps = Pick<IconComponentProps, 'size'>;

@@ -2,7 +2,7 @@ import { isWidgetViewType } from 'twenty-shared/utils';
 
 import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
 import { viewsSelector } from '@/views/states/selectors/viewsSelector';
-import { type View } from '@/views/types/View';
+import type { View } from '@/views/types/View';
 
 export const viewsFromObjectMetadataItemFamilySelector =
   createAtomFamilySelector<View[], { objectMetadataItemId: string }>({

@@ -1,7 +1,7 @@
 import { Temporal } from 'temporal-polyfill';
 
 import { LOG_CONSOLE_TIME_RANGE_PRESETS } from '@/log-console/constants/LogConsoleTimeRangePresets';
-import { type LogConsoleTimeRange } from '@/log-console/types/LogConsoleTimeRange';
+import type { LogConsoleTimeRange } from '@/log-console/types/LogConsoleTimeRange';
 
 export const isLogConsoleTimeRangeWithinRetention = ({
   timeRange,

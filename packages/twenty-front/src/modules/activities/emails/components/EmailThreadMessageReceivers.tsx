@@ -1,8 +1,8 @@
-import { type EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
-import { getDisplayNameFromParticipant } from '@/activities/emails/utils/getDisplayNameFromParticipant';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import * as stylex from '@stylexjs/stylex';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { EmailThreadMessageParticipant } from '@/activities/emails/types/EmailThreadMessageParticipant';
+import { getDisplayNameFromParticipant } from '@/activities/emails/utils/getDisplayNameFromParticipant';
 
 type EmailThreadMessageReceiversProps = {
   receivers: EmailThreadMessageParticipant[];

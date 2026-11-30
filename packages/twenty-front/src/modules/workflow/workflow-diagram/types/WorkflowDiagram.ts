@@ -1,17 +1,12 @@
-import {
-  type WorkflowActionType,
-  type WorkflowRunStepStatus,
-  type WorkflowTriggerType,
+import type { MessageDescriptor } from '@lingui/core';
+import type { Connection, Edge, Node, Position } from '@xyflow/react';
+import type { StepStatus } from 'twenty-shared/workflow';
+import type {
+  WorkflowActionType,
+  WorkflowRunStepStatus,
+  WorkflowTriggerType,
 } from '@/workflow/types/Workflow';
-import { type WorkflowStepConnectionOptions } from '@/workflow/workflow-diagram/types/WorkflowStepConnectionOptions';
-import { type MessageDescriptor } from '@lingui/core';
-import {
-  type Connection,
-  type Edge,
-  type Node,
-  type Position,
-} from '@xyflow/react';
-import { type StepStatus } from 'twenty-shared/workflow';
+import type { WorkflowStepConnectionOptions } from '@/workflow/workflow-diagram/types/WorkflowStepConnectionOptions';
 
 export type WorkflowDiagramStepNode = Node<WorkflowDiagramStepNodeData>;
 export type WorkflowDiagramNode = Node<WorkflowDiagramNodeData>;

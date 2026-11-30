@@ -1,13 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { StyledBubbleMenuContainer } from '@/advanced-text-editor/components/StyledBubbleMenuContainer';
-import { BubbleMenuIconButton } from '@/advanced-text-editor/components/BubbleMenuIconButton';
-import { EditLinkDropdown } from '@/advanced-text-editor/components/EditLinkDropdown';
-import { TurnIntoBlockDropdown } from '@/advanced-text-editor/components/TurnIntoBlockDropdown';
-import { useTextBubbleState } from '@/advanced-text-editor/hooks/useTextBubbleState';
-import { hasEditorExtension } from '@/advanced-text-editor/utils/hasEditorExtension';
-import { isTextSelected } from '@/advanced-text-editor/utils/isTextSelected';
-import { getEditLinkDropdownId } from '@/advanced-text-editor/utils/getEditLinkDropdownId';
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 import { NodeSelection } from '@tiptap/pm/state';
 import { BubbleMenu } from '@tiptap/react/menus';
 import {
@@ -18,6 +10,14 @@ import {
   IconStrikethrough,
   IconUnderline,
 } from 'twenty-ui/icon';
+import { BubbleMenuIconButton } from '@/advanced-text-editor/components/BubbleMenuIconButton';
+import { EditLinkDropdown } from '@/advanced-text-editor/components/EditLinkDropdown';
+import { StyledBubbleMenuContainer } from '@/advanced-text-editor/components/StyledBubbleMenuContainer';
+import { TurnIntoBlockDropdown } from '@/advanced-text-editor/components/TurnIntoBlockDropdown';
+import { useTextBubbleState } from '@/advanced-text-editor/hooks/useTextBubbleState';
+import { getEditLinkDropdownId } from '@/advanced-text-editor/utils/getEditLinkDropdownId';
+import { hasEditorExtension } from '@/advanced-text-editor/utils/hasEditorExtension';
+import { isTextSelected } from '@/advanced-text-editor/utils/isTextSelected';
 
 type TextBubbleMenuProps = {
   editor: Editor;

@@ -1,10 +1,10 @@
-import { EventRowDynamicComponent } from '@/activities/timeline-activities/rows/components/EventRowDynamicComponent';
-import { type TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { EventRowDynamicComponent } from '@/activities/timeline-activities/rows/components/EventRowDynamicComponent';
+import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 vi.mock(
   '@/activities/timeline-activities/rows/main-object/components/EventRowMainObject',

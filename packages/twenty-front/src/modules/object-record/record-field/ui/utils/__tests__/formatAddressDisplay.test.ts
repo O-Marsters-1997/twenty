@@ -1,4 +1,4 @@
-import { type FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldAddressValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { formatAddressDisplay } from '@/object-record/record-field/ui/utils/formatAddressDisplay';
 
 describe('formatAddressDisplay', () => {

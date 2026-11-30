@@ -1,5 +1,5 @@
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 import { t } from '@lingui/core/macro';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 
 type MemberNameFieldsProps = {
   memberId: string;

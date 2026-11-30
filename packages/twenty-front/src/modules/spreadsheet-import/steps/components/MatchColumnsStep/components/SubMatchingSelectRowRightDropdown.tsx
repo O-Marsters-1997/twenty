@@ -1,20 +1,18 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { Dropdown } from 'twenty-ui/components/navigation';
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
-
-import { getFieldOptions } from '@/spreadsheet-import/utils/getFieldOptions';
-
 import { SubMatchingSelectDropdownButton } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/SubMatchingSelectDropdownButton';
 import { SubMatchingSelectInput } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/SubMatchingSelectInput';
-import {
-  type SpreadsheetMatchedSelectColumn,
-  type SpreadsheetMatchedSelectOptionsColumn,
+import type {
+  SpreadsheetMatchedSelectColumn,
+  SpreadsheetMatchedSelectOptionsColumn,
 } from '@/spreadsheet-import/types/SpreadsheetColumn';
-import { type SpreadsheetMatchedOptions } from '@/spreadsheet-import/types/SpreadsheetMatchedOptions';
+import type { SpreadsheetMatchedOptions } from '@/spreadsheet-import/types/SpreadsheetMatchedOptions';
+import { getFieldOptions } from '@/spreadsheet-import/utils/getFieldOptions';
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
-import { useLingui } from '@lingui/react/macro';
-import { Dropdown } from 'twenty-ui/components/navigation';
-import { type SelectOption } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
 
 type SubMatchingSelectRowRightDropdownProps = {
   option: SpreadsheetMatchedOptions | Partial<SpreadsheetMatchedOptions>;

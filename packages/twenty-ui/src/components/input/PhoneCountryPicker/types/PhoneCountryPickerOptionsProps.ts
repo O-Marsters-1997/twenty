@@ -1,4 +1,4 @@
-import { type PhoneCountryOption } from './PhoneCountryOption';
+import type { PhoneCountryOption } from './PhoneCountryOption';
 
 export type PhoneCountryPickerOptionsProps = {
   countries: readonly PhoneCountryOption[];

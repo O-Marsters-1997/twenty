@@ -1,8 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { BubbleMenuIconButton } from '@/advanced-text-editor/components/BubbleMenuIconButton';
-import { StyledBubbleMenuContainer } from '@/advanced-text-editor/components/StyledBubbleMenuContainer';
-import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 import { BubbleMenu } from '@tiptap/react/menus';
 import {
   IconAlignCenter,
@@ -10,6 +7,9 @@ import {
   IconAlignRight,
   IconTrash,
 } from 'twenty-ui/icon';
+import { BubbleMenuIconButton } from '@/advanced-text-editor/components/BubbleMenuIconButton';
+import { StyledBubbleMenuContainer } from '@/advanced-text-editor/components/StyledBubbleMenuContainer';
+import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
 
 type ImageBubbleMenuProps = {
   editor: Editor;

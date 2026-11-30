@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ReactElement } from 'react';
+import type { ReactElement } from 'react';
 
 import { overflowingListItemsMarker } from '../OverflowingList.stylex';
 import { useFocusedElementUnmountRef } from './useFocusedElementUnmountRef';

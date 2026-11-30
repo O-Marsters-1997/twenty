@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
+import type { ComponentProps } from 'react';
 import { fontColor, fontSize } from 'twenty-ui/theme/tokens.stylex';
-import { type ComponentProps } from 'react';
 
 const styles = stylex.create({
   label: {

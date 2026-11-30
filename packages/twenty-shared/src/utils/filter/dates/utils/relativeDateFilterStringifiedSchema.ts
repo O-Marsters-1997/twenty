@@ -1,6 +1,6 @@
-import { relativeDateFilterSchema } from '@/utils/filter/dates/utils/relativeDateFilterSchema';
 import { isNonEmptyArray } from '@sniptt/guards';
 import z from 'zod';
+import { relativeDateFilterSchema } from '@/utils/filter/dates/utils/relativeDateFilterSchema';
 
 const REGEX_FOR_RELATIVE_DATE_FILTER_STRINGIFIED_PARSING =
   /((?:THIS)|(?:PAST)|(?:NEXT))_(\d*)_(DAY|MONTH|YEAR|WEEK|QUARTER|HOUR|MINUTE|SECOND)(?:(?:;;([^;;]*);;)?(?:(MONDAY|SUNDAY|SATURDAY);;)?)?/;

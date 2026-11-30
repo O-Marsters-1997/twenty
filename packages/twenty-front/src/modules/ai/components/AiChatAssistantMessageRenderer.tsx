@@ -1,14 +1,4 @@
-import { AiChatCompactionIndicator } from '@/ai/components/AiChatCompactionIndicator';
-import { AiChatInitialLoadingIndicator } from '@/ai/components/AiChatInitialLoadingIndicator';
-import { ThinkingStepsDisplay } from '@/ai/components/ThinkingStepsDisplay';
-
-import { AiChatFormStatusRenderer } from '@/ai/components/AiChatFormStatusRenderer';
-import { AiChatQuestionStatusRenderer } from '@/ai/components/AiChatQuestionStatusRenderer';
-import { AiChatToolCallApprovalStatusRenderer } from '@/ai/components/AiChatToolCallApprovalStatusRenderer';
-import { LazyMarkdownContent } from '@/ai/components/LazyMarkdownRenderer';
-import { groupContiguousThinkingStepParts } from '@/ai/utils/groupContiguousThinkingStepParts';
-import { isEmptyReasoningPart } from '@/ai/utils/isEmptyReasoningPart';
-import { isHiddenCompleteWorkspaceSetupToolPart } from '@/ai/utils/isHiddenCompleteWorkspaceSetupToolPart';
+import * as stylex from '@stylexjs/stylex';
 import { getToolName, isToolUIPart } from 'ai';
 import {
   ASK_QUESTION_TOOL_NAME,
@@ -18,8 +8,17 @@ import {
   PROPOSE_TOOL_CALL_TOOL_NAME,
   REQUEST_FORM_TOOL_NAME,
 } from 'twenty-shared/ai';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { AiChatCompactionIndicator } from '@/ai/components/AiChatCompactionIndicator';
+import { AiChatFormStatusRenderer } from '@/ai/components/AiChatFormStatusRenderer';
+import { AiChatInitialLoadingIndicator } from '@/ai/components/AiChatInitialLoadingIndicator';
+import { AiChatQuestionStatusRenderer } from '@/ai/components/AiChatQuestionStatusRenderer';
+import { AiChatToolCallApprovalStatusRenderer } from '@/ai/components/AiChatToolCallApprovalStatusRenderer';
+import { LazyMarkdownContent } from '@/ai/components/LazyMarkdownRenderer';
+import { ThinkingStepsDisplay } from '@/ai/components/ThinkingStepsDisplay';
+import { groupContiguousThinkingStepParts } from '@/ai/utils/groupContiguousThinkingStepParts';
+import { isEmptyReasoningPart } from '@/ai/utils/isEmptyReasoningPart';
+import { isHiddenCompleteWorkspaceSetupToolPart } from '@/ai/utils/isHiddenCompleteWorkspaceSetupToolPart';
 
 const styles = stylex.create({
   messagePartsContainer: {

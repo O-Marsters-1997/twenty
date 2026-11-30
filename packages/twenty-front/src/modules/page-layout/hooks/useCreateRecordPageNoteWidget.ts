@@ -1,14 +1,14 @@
+import { t } from '@lingui/core/macro';
+import { useStore } from 'jotai';
+import { SidePanelPages } from 'twenty-shared/types';
+import { v4 as uuidv4 } from 'uuid';
 import { pageLayoutDraftComponentState } from '@/page-layout/states/pageLayoutDraftComponentState';
 import { pageLayoutEditingWidgetIdComponentState } from '@/page-layout/states/pageLayoutEditingWidgetIdComponentState';
 import { addWidgetToTab } from '@/page-layout/utils/addWidgetToTab';
 import { createDefaultStandaloneRichTextWidget } from '@/page-layout/utils/createDefaultStandaloneRichTextWidget';
 import { useNavigatePageLayoutSidePanel } from '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
-import { t } from '@lingui/core/macro';
-import { useStore } from 'jotai';
-import { SidePanelPages } from 'twenty-shared/types';
 import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';
-import { v4 as uuidv4 } from 'uuid';
 
 export const useCreateRecordPageNoteWidget = (pageLayoutId?: string) => {
   const { navigatePageLayoutSidePanel } = useNavigatePageLayoutSidePanel();

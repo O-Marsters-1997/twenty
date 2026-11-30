@@ -1,10 +1,9 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { buildRatioNumeratorFilter } from '@/page-layout/widgets/graph/graph-widget-aggregate-chart/utils/buildRatioNumeratorFilter';
 import {
   FieldMetadataType,
   type RatioAggregateConfig,
 } from '~/generated-metadata/graphql';
-
-import { buildRatioNumeratorFilter } from '@/page-layout/widgets/graph/graph-widget-aggregate-chart/utils/buildRatioNumeratorFilter';
 
 describe('buildRatioNumeratorFilter', () => {
   const mockBooleanField = {

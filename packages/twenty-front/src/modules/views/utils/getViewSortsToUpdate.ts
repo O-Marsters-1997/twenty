@@ -1,6 +1,6 @@
-import { areViewSortsEqual } from '@/views/utils/areViewSortsEqual';
 import { isDefined } from 'twenty-shared/utils';
-import { type ViewSort } from '@/views/types/ViewSort';
+import type { ViewSort } from '@/views/types/ViewSort';
+import { areViewSortsEqual } from '@/views/utils/areViewSortsEqual';
 import { compareStrictlyExceptForNullAndUndefined } from '~/utils/compareStrictlyExceptForNullAndUndefined';
 
 export const getViewSortsToUpdate = (

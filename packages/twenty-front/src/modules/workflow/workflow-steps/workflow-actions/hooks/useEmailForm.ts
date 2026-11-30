@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { type EmailFormData } from '@/workflow/types/EmailFormData';
-import { type WorkflowEmailAction } from '@/workflow/types/WorkflowEmailAction';
-import { type JsonValue } from 'type-fest';
+import type { JsonValue } from 'type-fest';
 import { useDebouncedCallback } from 'use-debounce';
+import type { EmailFormData } from '@/workflow/types/EmailFormData';
+import type { WorkflowEmailAction } from '@/workflow/types/WorkflowEmailAction';
 
 type UseEmailFormParams = {
   action: WorkflowEmailAction;

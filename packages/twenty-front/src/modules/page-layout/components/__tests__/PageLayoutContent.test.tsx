@@ -1,10 +1,10 @@
-import { PageLayoutContent } from '@/page-layout/components/PageLayoutContent';
-import { type WidgetInsertionContext } from '@/page-layout/states/widgetInsertionContextComponentState';
-import { makeTab } from '@/page-layout/testing/pageLayoutDraftFixtures';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import type * as React from 'react';
+import { PageLayoutContent } from '@/page-layout/components/PageLayoutContent';
+import type { WidgetInsertionContext } from '@/page-layout/states/widgetInsertionContextComponentState';
+import { makeTab } from '@/page-layout/testing/pageLayoutDraftFixtures';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import {
   PageLayoutTabLayoutMode,
   PageLayoutType,

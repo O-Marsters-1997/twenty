@@ -1,6 +1,6 @@
-import { type GraphQLView } from '@/views/types/GraphQLView';
 import { isDefined } from 'twenty-shared/utils';
-import { type UpdateViewInput } from '~/generated-metadata/graphql';
+import type { GraphQLView } from '@/views/types/GraphQLView';
+import type { UpdateViewInput } from '~/generated-metadata/graphql';
 
 export const convertUpdateViewInputToGql = (
   view: Partial<GraphQLView & { __typename?: string }>,

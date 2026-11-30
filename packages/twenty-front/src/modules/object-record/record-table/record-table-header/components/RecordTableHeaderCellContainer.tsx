@@ -1,13 +1,13 @@
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import * as stylex from '@stylexjs/stylex';
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   background,
   borderColor,
   fontColor,
 } from 'twenty-ui/theme/tokens.stylex';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 type RecordTableHeaderCellContainerProps = ComponentProps<'div'> & {
   shouldDisplayBorderBottom: boolean;
@@ -32,13 +32,7 @@ export const RecordTableHeaderCellContainer = ({
         : styles.interactive,
   );
 
-  return (
-    <div
-      // oxlint-disable-next-line react/jsx-props-no-spreading
-      {...divProps}
-      {...mergeClassName(stylexProps, className)}
-    />
-  );
+  return <div {...divProps} {...mergeClassName(stylexProps, className)} />;
 };
 
 const styles = stylex.create({

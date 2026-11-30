@@ -1,11 +1,11 @@
 import { act, renderHook } from '@testing-library/react';
 import { createStore, Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { useSaveDraftRoleToDB } from '@/settings/roles/role/hooks/useSaveDraftRoleToDB';
 import { settingsDraftRoleFamilyState } from '@/settings/roles/states/settingsDraftRoleFamilyState';
 import { settingsPersistedRoleFamilyState } from '@/settings/roles/states/settingsPersistedRoleFamilyState';
-import { type RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
+import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 import { CreateOneRoleDocument } from '~/generated-metadata/graphql';
 
 const mockUseMutation = vi.fn();

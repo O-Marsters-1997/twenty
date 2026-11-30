@@ -1,23 +1,11 @@
-import { aiEvaluationModelsState } from '@/client-config/states/aiEvaluationModelsState';
-import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
-import { Select } from '@/ui/input/components/Select';
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { type WorkflowClassifyAction } from '@/workflow/types/Workflow';
-import { WorkflowStepBody } from '@/workflow/workflow-steps/components/WorkflowStepBody';
-import { WorkflowStepFooter } from '@/workflow/workflow-steps/components/WorkflowStepFooter';
-import { WorkflowClassifyQuestionCriteria } from '@/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowClassifyQuestionCriteria';
-import { useClassifyForm } from '@/workflow/workflow-steps/workflow-actions/classify-action/hooks/useClassifyForm';
-import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import {
-  type AiEvaluationQuestionType,
   AI_EVALUATION_QUESTION_TYPES,
+  type AiEvaluationQuestionType,
   JEV_MODEL_ID,
 } from 'twenty-shared/ai';
-import { type WorkflowClassifyQuestion } from 'twenty-shared/workflow';
-import { v4 } from 'uuid';
+import type { WorkflowClassifyQuestion } from 'twenty-shared/workflow';
 import {
   IconListCheck,
   IconPercentage,
@@ -27,8 +15,20 @@ import {
 } from 'twenty-ui/icon';
 import { Button, Field } from 'twenty-ui/primitives/input';
 import { Separator } from 'twenty-ui/primitives/layout';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { v4 } from 'uuid';
+import { aiEvaluationModelsState } from '@/client-config/states/aiEvaluationModelsState';
+import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import { Select } from '@/ui/input/components/Select';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import type { WorkflowClassifyAction } from '@/workflow/types/Workflow';
+import { WorkflowStepBody } from '@/workflow/workflow-steps/components/WorkflowStepBody';
+import { WorkflowStepFooter } from '@/workflow/workflow-steps/components/WorkflowStepFooter';
+import { WorkflowClassifyQuestionCriteria } from '@/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowClassifyQuestionCriteria';
+import { useClassifyForm } from '@/workflow/workflow-steps/workflow-actions/classify-action/hooks/useClassifyForm';
+import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
 
 const styles = stylex.create({
   question: {

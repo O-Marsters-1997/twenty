@@ -1,6 +1,6 @@
-import { type RestrictedFieldsPermissions } from './RestrictedFieldsPermissions';
-import { type RowLevelPermissionPredicate } from './RowLevelPermissionPredicate';
-import { type RowLevelPermissionPredicateGroup } from './RowLevelPermissionPredicateGroup';
+import type { RestrictedFieldsPermissions } from './RestrictedFieldsPermissions';
+import type { RowLevelPermissionPredicate } from './RowLevelPermissionPredicate';
+import type { RowLevelPermissionPredicateGroup } from './RowLevelPermissionPredicateGroup';
 
 export type ObjectPermissions = {
   canReadObjectRecords: boolean;

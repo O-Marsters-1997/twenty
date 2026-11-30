@@ -1,7 +1,7 @@
-import { type TriggerEventType } from '@/ui/navigation/types/TriggerEventType';
-import { type ComponentPropsWithRef, type MouseEvent } from 'react';
-import { type Link } from 'react-router-dom';
-import { type ChipProps } from 'twenty-ui/primitives/data-display';
+import type { ComponentPropsWithRef, MouseEvent } from 'react';
+import type { Link } from 'react-router-dom';
+import type { ChipProps } from 'twenty-ui/primitives/data-display';
+import type { TriggerEventType } from '@/ui/navigation/types/TriggerEventType';
 
 export type LinkChipProps = Omit<
   ChipProps,

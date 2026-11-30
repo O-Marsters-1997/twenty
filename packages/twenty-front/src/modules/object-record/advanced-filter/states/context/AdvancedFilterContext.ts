@@ -1,6 +1,6 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 import { createContext } from 'react';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 
 type AdvancedFilterContextType = {
   onUpdate?: () => void;

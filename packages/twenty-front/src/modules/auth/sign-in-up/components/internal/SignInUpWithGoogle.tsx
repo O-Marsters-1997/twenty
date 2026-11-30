@@ -1,4 +1,9 @@
+import { useLingui } from '@lingui/react/macro';
+import { memo } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { MainButton } from 'twenty-ui/components/input';
+import { IconGoogle } from 'twenty-ui/icon';
+import { useTheme } from 'twenty-ui/theme';
 import { useHasMultipleAuthMethods } from '@/auth/sign-in-up/hooks/useHasMultipleAuthMethods';
 import { useSignInWithGoogle } from '@/auth/sign-in-up/hooks/useSignInWithGoogle';
 import { lastAuthenticatedMethodState } from '@/auth/states/lastAuthenticatedMethodState';
@@ -7,17 +12,12 @@ import {
   signInUpStepState,
 } from '@/auth/states/signInUpStepState';
 import { AuthenticatedMethod } from '@/auth/types/AuthenticatedMethod';
-import { type SocialSsoSignInUpActionType } from '@/auth/types/SocialSsoSignInUpActionType';
-import { useLingui } from '@lingui/react/macro';
-import { memo } from 'react';
-import { MainButton } from 'twenty-ui/components/input';
-import { IconGoogle } from 'twenty-ui/icon';
+import type { SocialSsoSignInUpActionType } from '@/auth/types/SocialSsoSignInUpActionType';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { LastUsedPill } from './LastUsedPill';
-import { StyledSsoButtonContainer } from './SignInUpSsoButtonStyles';
-import { useTheme } from 'twenty-ui/theme';
 import { SignInUpSeparator } from './SignInUpSeparator';
+import { StyledSsoButtonContainer } from './SignInUpSsoButtonStyles';
 
 const GoogleIcon = memo(() => {
   const theme = useTheme();

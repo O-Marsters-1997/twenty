@@ -1,9 +1,9 @@
+import { isDefined, uncapitalize } from 'twenty-shared/utils';
 import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
 import { getObjectRecordIdentifier } from '@/object-metadata/utils/getObjectRecordIdentifier';
 import { recordStoreFamilyState } from '@/object-record/record-store/states/recordStoreFamilyState';
-import { type ObjectRecordIdentifier } from '@/object-record/types/ObjectRecordIdentifier';
+import type { ObjectRecordIdentifier } from '@/object-record/types/ObjectRecordIdentifier';
 import { createAtomFamilySelector } from '@/ui/utilities/state/jotai/utils/createAtomFamilySelector';
-import { isDefined, uncapitalize } from 'twenty-shared/utils';
 
 export const recordStoreIdentifiersFamilySelector = createAtomFamilySelector<
   ObjectRecordIdentifier[],

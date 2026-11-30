@@ -1,7 +1,7 @@
 import { FieldMetadataType } from '@/types/FieldMetadataType';
-import {
-  type FormOutputSchema,
-  type RecordOutputSchemaV2,
+import type {
+  FormOutputSchema,
+  RecordOutputSchemaV2,
 } from '../../types/OutputSchema';
 import { searchVariableInOutputSchema } from '../search-variable-in-output-schema';
 

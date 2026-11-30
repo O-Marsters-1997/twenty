@@ -4,12 +4,12 @@ import {
   type CurrentWorkspaceMember,
   currentWorkspaceMemberState,
 } from '@/auth/states/currentWorkspaceMemberState';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { UPDATE_WORKSPACE_MEMBER_SETTINGS } from '@/workspace-member/graphql/mutations/updateWorkspaceMemberSettings';
 import {
   mergeWorkspaceMemberSettingsIntoCurrent,
   type WorkspaceMemberSettingsUpdateInput,
 } from '@/workspace-member/utils/mergeWorkspaceMemberSettingsIntoCurrent';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 
 type UpdateWorkspaceMemberSettingsMutationData = {
   updateWorkspaceMemberSettings: boolean;

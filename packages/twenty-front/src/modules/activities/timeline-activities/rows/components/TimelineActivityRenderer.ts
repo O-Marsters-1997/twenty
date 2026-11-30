@@ -1,6 +1,6 @@
-import { type ComponentType } from 'react';
+import type { ComponentType } from 'react';
 
-import { type TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
+import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
 
 export type StandardTimelineActivityRendererProps = {
   event: TimelineActivity;

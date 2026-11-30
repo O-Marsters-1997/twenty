@@ -1,6 +1,6 @@
 import type { Mock } from 'vitest';
-import { REACT_APP_SERVER_BASE_URL } from '~/config';
 import { getClientConfig } from '@/client-config/utils/getClientConfig';
+import { REACT_APP_SERVER_BASE_URL } from '~/config';
 
 global.fetch = vi.fn();
 

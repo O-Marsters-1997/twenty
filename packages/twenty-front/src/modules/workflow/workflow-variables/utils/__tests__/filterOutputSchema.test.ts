@@ -1,7 +1,7 @@
-import { type RecordOutputSchemaV2 } from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
-import { type FindRecordsOutputSchema } from '@/workflow/workflow-variables/types/FindRecordsOutputSchema';
 import { FieldMetadataType } from 'twenty-shared/types';
-import { type BaseOutputSchemaV2 } from 'twenty-shared/workflow';
+import type { BaseOutputSchemaV2 } from 'twenty-shared/workflow';
+import type { FindRecordsOutputSchema } from '@/workflow/workflow-variables/types/FindRecordsOutputSchema';
+import type { RecordOutputSchemaV2 } from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
 import { filterOutputSchema } from '@/workflow/workflow-variables/utils/filterOutputSchema';
 
 describe('filterOutputSchema', () => {

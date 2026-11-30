@@ -1,6 +1,6 @@
+import { isDefined } from 'twenty-shared/utils';
 import { objectMetadataItemFamilySelector } from '@/object-metadata/states/objectMetadataItemFamilySelector';
 import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useObjectNameSingularFromPlural = ({
   objectNamePlural,

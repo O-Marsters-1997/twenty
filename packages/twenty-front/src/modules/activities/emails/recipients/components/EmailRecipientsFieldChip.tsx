@@ -1,12 +1,12 @@
-import { type RefObject } from 'react';
-import { Dropdown } from 'twenty-ui/components/navigation';
 import { useLingui } from '@lingui/react/macro';
+import type { RefObject } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { Dropdown } from 'twenty-ui/components/navigation';
 import { Avatar } from 'twenty-ui/primitives/data-display';
 
 import { EmailRecipientChipMenuContent } from '@/activities/emails/recipients/components/EmailRecipientChipMenuContent';
-import { type EmailRecipientResolution } from '@/activities/emails/recipients/hooks/useEmailRecipientsResolution';
-import { type EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
+import type { EmailRecipientResolution } from '@/activities/emails/recipients/hooks/useEmailRecipientsResolution';
+import type { EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
 import { formatEmailRecipient } from '@/activities/emails/recipients/utils/formatEmailRecipient';
 import { getEmailIdentityDisplayName } from '@/activities/emails/utils/getEmailIdentityDisplayName';
 import { BaseChip } from '@/ui/input/components/BaseChip';

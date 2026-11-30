@@ -1,8 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
 import { motion } from 'framer-motion';
-
-import { AnimatedCheckmark } from '@/ui/navigation/step-bar/components/internal/AnimatedCheckmark/AnimatedCheckmark';
-import { useIsMobile } from 'twenty-ui/utilities';
 import { useTheme } from 'twenty-ui/theme';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import {
@@ -12,6 +9,8 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { AnimatedCheckmark } from '@/ui/navigation/step-bar/components/internal/AnimatedCheckmark/AnimatedCheckmark';
 
 const styles = stylex.create({
   container: {

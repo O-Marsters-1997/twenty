@@ -1,3 +1,15 @@
+import { plural, t } from '@lingui/core/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { type MouseEvent, type Ref, useContext } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { Chip } from 'twenty-ui/primitives/data-display';
+import {
+  accent,
+  backgroundTransparent,
+  borderRadius,
+  spacing,
+} from 'twenty-ui/theme/tokens.stylex';
 import { getLinkToShowPage } from '@/object-metadata/utils/getLinkToShowPage';
 import { RecordChip } from '@/object-record/components/RecordChip';
 import { visibleRecordFieldsComponentSelector } from '@/object-record/record-field/states/visibleRecordFieldsComponentSelector';
@@ -22,18 +34,6 @@ import { useAtomComponentSelectorValue } from '@/ui/utilities/state/jotai/hooks/
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useAtomFamilyStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue';
 import { recordListRowMarker } from './RecordListRow.stylex';
-import { plural, t } from '@lingui/core/macro';
-import { isNonEmptyString } from '@sniptt/guards';
-import { type MouseEvent, type Ref, useContext } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { Chip } from 'twenty-ui/primitives/data-display';
-import * as stylex from '@stylexjs/stylex';
-import {
-  accent,
-  backgroundTransparent,
-  borderRadius,
-  spacing,
-} from 'twenty-ui/theme/tokens.stylex';
 
 const isRowHovered = stylex.when.ancestor(':hover', recordListRowMarker);
 const isRowActive = stylex.when.ancestor(':active', recordListRowMarker);

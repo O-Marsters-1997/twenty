@@ -1,9 +1,9 @@
-import { TopBar } from '@/ui/layout/top-bar/components/TopBar';
+import * as stylex from '@stylexjs/stylex';
 import { TintedIconTile } from 'twenty-ui/components/data-display';
 import { IconBuildingSkyscraper, IconChevronDown } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, fontWeight, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { TopBar } from '@/ui/layout/top-bar/components/TopBar';
 
 const styles = stylex.create({
   viewPicker: {

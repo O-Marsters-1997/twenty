@@ -1,8 +1,9 @@
 const loadLogConsoleActiveSourceId = async () => {
   vi.resetModules();
 
-  const { logConsoleActiveSourceIdState } =
-    await import('@/log-console/states/logConsoleActiveSourceIdState');
+  const { logConsoleActiveSourceIdState } = await import(
+    '@/log-console/states/logConsoleActiveSourceIdState'
+  );
   const { createStore } = await import('jotai');
 
   return createStore().get(logConsoleActiveSourceIdState.atom);

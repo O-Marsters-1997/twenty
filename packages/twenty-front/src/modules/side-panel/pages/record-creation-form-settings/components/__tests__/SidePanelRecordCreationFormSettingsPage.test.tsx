@@ -3,9 +3,10 @@ import { I18nProvider } from '@lingui/react';
 import { act, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { MemoryRouter } from 'react-router-dom';
-
+import { SidePanelPages } from 'twenty-shared/types';
+import { IconPlus } from 'twenty-ui/icon';
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { SidePanelRecordCreationFormSettingsPage } from '@/side-panel/pages/record-creation-form-settings/components/SidePanelRecordCreationFormSettingsPage';
 import { recordCreationFormSettingsObjectMetadataIdComponentState } from '@/side-panel/pages/record-creation-form-settings/states/recordCreationFormSettingsObjectMetadataIdComponentState';
@@ -15,8 +16,6 @@ import {
   jotaiStore,
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
-import { SidePanelPages } from 'twenty-shared/types';
-import { IconPlus } from 'twenty-ui/icon';
 import {
   FieldMetadataType,
   PageLayoutTabLayoutMode,

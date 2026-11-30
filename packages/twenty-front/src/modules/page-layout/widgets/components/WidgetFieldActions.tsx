@@ -1,4 +1,4 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { WidgetActionFieldEdit } from '@/page-layout/widgets/components/WidgetActionFieldEdit';
 import { WidgetActionFieldSeeAll } from '@/page-layout/widgets/components/WidgetActionFieldSeeAll';
 import { useFieldWidgetActionVisibility } from '@/page-layout/widgets/field/hooks/useFieldWidgetActionVisibility';

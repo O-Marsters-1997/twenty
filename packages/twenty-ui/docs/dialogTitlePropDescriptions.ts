@@ -1,4 +1,4 @@
-import { type DialogTitleProps } from '../src/primitives/surfaces/Dialog/types/DialogTitleProps';
+import type { DialogTitleProps } from '../src/primitives/surfaces/Dialog/types/DialogTitleProps';
 import { HEADING_PROP_DESCRIPTIONS } from './headingPropDescriptions';
 
 export const DIALOG_TITLE_PROP_DESCRIPTIONS = {

@@ -5,7 +5,7 @@ import {
 } from 'twenty-shared/logic-function';
 import { capitalize, isPlainObject } from 'twenty-shared/utils';
 
-import { type ToolArgumentField } from '@/workflow/workflow-steps/workflow-actions/send-chat-message-action/types/ToolArgumentField';
+import type { ToolArgumentField } from '@/workflow/workflow-steps/workflow-actions/send-chat-message-action/types/ToolArgumentField';
 
 const SIMPLE_TYPES = new Set(['string', 'number', 'integer', 'boolean']);
 

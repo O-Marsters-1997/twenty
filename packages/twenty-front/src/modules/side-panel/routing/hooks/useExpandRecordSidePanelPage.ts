@@ -4,7 +4,7 @@ import { isDefined } from 'twenty-shared/utils';
 import { useNavigateToRecordPageFromSidePanel } from '@/side-panel/pages/record-page/hooks/useNavigateToRecordPageFromSidePanel';
 import { useCurrentSidePanelRoutedPath } from '@/side-panel/routing/hooks/useCurrentSidePanelRoutedPath';
 import { getRecordShowParamsFromPath } from '@/side-panel/routing/utils/getRecordShowParamsFromPath';
-import { type SidePanelExpandTarget } from '@/side-panel/types/SidePanelExpandTarget';
+import type { SidePanelExpandTarget } from '@/side-panel/types/SidePanelExpandTarget';
 
 // Not the generic routed hook: a record also carries the open tab across and clears a stale parent view
 export const useExpandRecordSidePanelPage =

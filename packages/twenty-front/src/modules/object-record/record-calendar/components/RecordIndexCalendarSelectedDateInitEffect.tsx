@@ -1,9 +1,9 @@
+import { useEffect } from 'react';
+import { Temporal } from 'temporal-polyfill';
 import { hasInitializedRecordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/hasInitializedRecordCalendarSelectedDateComponentState';
 import { recordCalendarSelectedDateComponentState } from '@/object-record/record-calendar/states/recordCalendarSelectedDateComponentState';
 import { useUserTimezone } from '@/ui/input/components/internal/date/hooks/useUserTimezone';
 import { useAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentState';
-import { useEffect } from 'react';
-import { Temporal } from 'temporal-polyfill';
 
 export const RecordIndexCalendarSelectedDateInitEffect = () => {
   const [, setRecordCalendarSelectedDate] = useAtomComponentState(

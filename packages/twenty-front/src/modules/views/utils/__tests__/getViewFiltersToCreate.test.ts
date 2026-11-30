@@ -1,5 +1,5 @@
-import { type ViewFilter } from '@/views/types/ViewFilter';
 import { ViewFilterOperand } from 'twenty-shared/types';
+import type { ViewFilter } from '@/views/types/ViewFilter';
 import { getViewFiltersToCreate } from '@/views/utils/getViewFiltersToCreate';
 
 describe('getViewFiltersToCreate', () => {

@@ -1,15 +1,14 @@
-import type { Mock } from 'vitest';
-import { act, renderHook } from '@testing-library/react';
-import { type UseFormReturn } from 'react-hook-form';
-import { MemoryRouter } from 'react-router-dom';
-
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
+import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
+import type { UseFormReturn } from 'react-hook-form';
+import { MemoryRouter } from 'react-router-dom';
+import type { Mock } from 'vitest';
 
 import { useAuth } from '@/auth/hooks/useAuth';
 import { useSignInUp } from '@/auth/sign-in-up/hooks/useSignInUp';
-import { type Form } from '@/auth/sign-in-up/hooks/useSignInUpForm';
+import type { Form } from '@/auth/sign-in-up/hooks/useSignInUpForm';
 import { signInUpModeState } from '@/auth/states/signInUpModeState';
 import { workspacePublicDataState } from '@/auth/states/workspacePublicDataState';
 import { SignInUpMode } from '@/auth/types/SignInUpMode';
@@ -17,7 +16,7 @@ import {
   jotaiStore,
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
-import { type PublicWorkspaceData } from '~/generated-metadata/graphql';
+import type { PublicWorkspaceData } from '~/generated-metadata/graphql';
 
 vi.mock('@/auth/hooks/useAuth', () => ({ useAuth: vi.fn() }));
 

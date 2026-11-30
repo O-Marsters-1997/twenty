@@ -31,11 +31,10 @@ describe('assertIsDefinedOrThrow', () => {
   });
 
   it('narrows the type after assertion (compile-time check)', () => {
-    // oxlint-disable-next-line prefer-arrow/prefer-arrow-functions
     function expectString(s: string) {
       expect(typeof s).toBe('string');
     }
-    let maybe: string | undefined | null = 'ok';
+    const maybe: string | undefined | null = 'ok';
     assertIsDefinedOrThrow(maybe);
     // After the assertion, TypeScript should treat `maybe` as `string`.
     expectString(maybe);

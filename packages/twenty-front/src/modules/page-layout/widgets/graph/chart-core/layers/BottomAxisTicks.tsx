@@ -1,4 +1,5 @@
 import { useTheme } from 'twenty-ui/theme';
+
 type BottomAxisTicksProps = {
   bottomTickValues: (string | number)[];
   getBottomTickPosition: (value: string | number, index: number) => number;

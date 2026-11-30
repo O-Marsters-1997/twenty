@@ -1,10 +1,10 @@
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { buildValueFromFilter } from '@/object-record/record-table/utils/buildValueFromFilter';
-import { type ObjectRecord } from 'twenty-shared/types';
+import type { ObjectRecord } from 'twenty-shared/types';
 import { deepMerge, isDefined } from 'twenty-shared/utils';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { isCompositeFieldType } from '@/object-record/object-filter-dropdown/utils/isCompositeFieldType';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
+import { buildValueFromFilter } from '@/object-record/record-table/utils/buildValueFromFilter';
 
 export const buildRecordInputFromFilter = ({
   currentRecordFilters,

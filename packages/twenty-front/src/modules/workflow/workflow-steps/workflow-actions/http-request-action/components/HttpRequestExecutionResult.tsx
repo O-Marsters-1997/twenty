@@ -1,9 +1,9 @@
+import { t } from '@lingui/core/macro';
 import {
   type ExecutionStatus,
   WorkflowStepExecutionResult,
 } from '@/workflow/components/WorkflowStepExecutionResult';
 import type { HttpRequestTestData } from '@/workflow/workflow-steps/workflow-actions/http-request-action/types/HttpRequestTestData';
-import { t } from '@lingui/core/macro';
 
 export const HttpRequestExecutionResult = ({
   httpRequestTestData,

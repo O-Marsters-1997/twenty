@@ -4,7 +4,7 @@ import * as stylex from '@stylexjs/stylex';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 
 import { spacing } from '../../../theme/tokens.stylex';
-import { type RadioGroupProps } from './types/RadioGroupProps';
+import type { RadioGroupProps } from './types/RadioGroupProps';
 
 export const RadioGroup = <TValue,>({
   className,

@@ -1,18 +1,12 @@
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString, isString } from '@sniptt/guards';
-import { type DynamicToolUIPart, type ToolUIPart } from 'ai';
-import {
-  type AskQuestionToolResult,
-  type AskQuestionsToolResult,
+import * as stylex from '@stylexjs/stylex';
+import type { DynamicToolUIPart, ToolUIPart } from 'ai';
+import type {
+  AskQuestionsToolResult,
+  AskQuestionToolResult,
 } from 'twenty-shared/ai';
 import { IconHelpCircle } from 'twenty-ui/icon';
-
-import { AiChatAskStatusRow } from '@/ai/components/AiChatAskStatusRow';
-import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
-import { getAskedQuestionEntries } from '@/ai/utils/getAskedQuestionEntries';
-import { getChatReferenceSegments } from '@/ai/utils/getChatReferenceSegments';
-import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
-import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
   borderColor,
@@ -21,6 +15,11 @@ import {
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { AiChatAskStatusRow } from '@/ai/components/AiChatAskStatusRow';
+import { aiChatAskStyles } from '@/ai/components/AiChatAskStyledComponents';
+import { TextWithChatReferences } from '@/ai/components/TextWithChatReferences';
+import { getAskedQuestionEntries } from '@/ai/utils/getAskedQuestionEntries';
+import { getChatReferenceSegments } from '@/ai/utils/getChatReferenceSegments';
 
 const styles = stylex.create({
   answersCard: {

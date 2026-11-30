@@ -2,7 +2,7 @@ import { RECORD_LIST_ROW_FIELD_MAX_WIDTH } from '@/object-record/record-list/con
 import { RECORD_LIST_ROW_FIELD_MIN_WIDTH } from '@/object-record/record-list/constants/RecordListRowFieldMinWidth';
 import { RECORD_LIST_ROW_LABEL_IDENTIFIER_WIDTH } from '@/object-record/record-list/constants/RecordListRowLabelIdentifierWidth';
 import { RECORD_LIST_ROW_OVERFLOW_CHIP_SLOT_WIDTH } from '@/object-record/record-list/constants/RecordListRowOverflowChipSlotWidth';
-import { type RecordListDisplayedFields } from '@/object-record/record-list/types/RecordListDisplayedFields';
+import type { RecordListDisplayedFields } from '@/object-record/record-list/types/RecordListDisplayedFields';
 
 const ROW_HORIZONTAL_PADDING_WIDTH = 12;
 const ROW_ITEM_GAP_WIDTH = 12;

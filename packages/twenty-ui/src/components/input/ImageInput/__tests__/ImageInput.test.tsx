@@ -1,9 +1,8 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import type { ImageInputProps } from '@ui/components/input';
 import { type ChangeEvent, createRef } from 'react';
 import { describe, expect, expectTypeOf, it, vi } from 'vitest';
-
-import { type ImageInputProps } from '@ui/components/input';
 
 import { ImageInput } from '../ImageInput';
 

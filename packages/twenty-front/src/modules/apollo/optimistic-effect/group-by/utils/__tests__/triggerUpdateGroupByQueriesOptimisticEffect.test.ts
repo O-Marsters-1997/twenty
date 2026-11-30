@@ -1,9 +1,7 @@
-import { type ApolloCache } from '@apollo/client';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
-
+import type { ApolloCache } from '@apollo/client';
 import { triggerUpdateGroupByQueriesOptimisticEffect } from '@/apollo/optimistic-effect/group-by/utils/triggerUpdateGroupByQueriesOptimisticEffect';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
 
 describe('triggerUpdateGroupByQueriesOptimisticEffect', () => {
   const mockObjectMetadataItem: EnrichedObjectMetadataItem = {

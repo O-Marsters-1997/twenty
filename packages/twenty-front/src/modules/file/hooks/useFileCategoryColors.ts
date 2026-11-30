@@ -1,8 +1,8 @@
-import { type AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
-import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-import { useTheme, type ThemeColor } from 'twenty-ui/theme';
+import { type ThemeColor, useTheme } from 'twenty-ui/theme';
+import type { AttachmentFileCategory } from '@/activities/files/types/AttachmentFileCategory';
+import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 
 export const useFileCategoryColors = (): Record<
   AttachmentFileCategory,

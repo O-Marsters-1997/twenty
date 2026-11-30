@@ -1,7 +1,6 @@
 import { renderHook } from '@testing-library/react';
-
-import { JestObjectMetadataItemSetter } from '~/testing/jest/JestObjectMetadataItemSetter';
 import { useObjectNameSingularFromPlural } from '@/object-metadata/hooks/useObjectNameSingularFromPlural';
+import { JestObjectMetadataItemSetter } from '~/testing/jest/JestObjectMetadataItemSetter';
 
 describe('useObjectNameSingularFromPlural', () => {
   it('should work as expected', async () => {

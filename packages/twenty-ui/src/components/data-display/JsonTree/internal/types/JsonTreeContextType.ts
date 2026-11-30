@@ -1,5 +1,5 @@
-import { type GetJsonNodeHighlighting } from '../../types/GetJsonNodeHighlighting';
-import { type ShouldExpandNodeInitiallyProps } from '../../types/ShouldExpandNodeInitiallyProps';
+import type { GetJsonNodeHighlighting } from '../../types/GetJsonNodeHighlighting';
+import type { ShouldExpandNodeInitiallyProps } from '../../types/ShouldExpandNodeInitiallyProps';
 
 export type JsonTreeContextType = {
   getNodeHighlighting?: GetJsonNodeHighlighting;

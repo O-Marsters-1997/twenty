@@ -1,5 +1,5 @@
+import type { JSX } from 'react';
 import { Text } from 'react-email';
-import { type JSX } from 'react';
 
 type HighlightedTextProps = {
   value: JSX.Element | JSX.Element[] | string | undefined;

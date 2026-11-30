@@ -1,12 +1,12 @@
-import { useState } from 'react';
+import { useToast } from '@ui/components/feedback/Toast/hooks/useToast';
 
 import { ToastProvider } from '@ui/components/feedback/Toast/ToastProvider';
-import { useToast } from '@ui/components/feedback/Toast/hooks/useToast';
 import { Button } from '@ui/primitives/input/Button/Button';
+import { useState } from 'react';
 
 import { Toaster } from '../Toaster';
 import { DEFAULT_TIMING_DURATION } from './DefaultTimingDuration';
-import { type ToasterTimingExampleProps } from './ToasterTimingExampleProps';
+import type { ToasterTimingExampleProps } from './ToasterTimingExampleProps';
 
 const SelfRemovingAction = () => {
   const [isVisible, setIsVisible] = useState(true);

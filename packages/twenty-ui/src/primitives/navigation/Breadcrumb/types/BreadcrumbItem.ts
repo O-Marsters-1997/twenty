@@ -1,5 +1,5 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type Ref } from 'react';
+import type { useRender } from '@base-ui/react/use-render';
+import type { Ref } from 'react';
 
 export type BreadcrumbItem = Omit<
   useRender.ComponentProps<

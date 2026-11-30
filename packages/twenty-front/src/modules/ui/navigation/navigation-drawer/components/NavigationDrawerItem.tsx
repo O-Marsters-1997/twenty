@@ -1,31 +1,17 @@
-import { type NavigationDrawerItemProps } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerItemProps';
-import { VisuallyHidden } from 'twenty-ui/primitives/accessibility';
-import { isObject } from '@sniptt/guards';
-import { useIsNavigationDrawerContentExpanded } from '@/ui/navigation/navigation-drawer/hooks/useIsNavigationDrawerContentExpanded';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import { NavigationDrawerAnimatedCollapseWrapper } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerAnimatedCollapseWrapper';
-import { NavigationDrawerItemBreadcrumb } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerItemBreadcrumb';
-import { StyledNavigationDrawerUnreadDot } from '@/ui/navigation/navigation-drawer/components/StyledNavigationDrawerUnreadDot';
-import { navigationDrawerItemMarker } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerItem.stylex';
-import { NavigationDrawerItemEditingContext } from '@/ui/navigation/navigation-drawer/contexts/NavigationDrawerItemEditingContext';
-import { useNavigationDrawerTooltip } from '@/ui/navigation/navigation-drawer/hooks/useNavigationDrawerTooltip';
-import { isNavigationDrawerExpandedState } from '@/ui/navigation/states/isNavigationDrawerExpanded';
-import { useMouseDownNavigation } from '@/ui/navigation/hooks/useMouseDownNavigation';
-import { useIsMobile } from 'twenty-ui/utilities';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
 import { t } from '@lingui/core/macro';
+import { isObject } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { type ElementType, type MouseEvent, useContext } from 'react';
 import { Link } from 'react-router-dom';
 import { isAbsoluteUrl, isDefined } from 'twenty-shared/utils';
+import { VisuallyHidden } from 'twenty-ui/primitives/accessibility';
 import { Badge } from 'twenty-ui/primitives/data-display';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import {
-  Shortcut,
   OverflowingTextWithTooltip,
+  Shortcut,
 } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
-import { openUrlInNewTab } from '~/utils/openUrlInNewTab';
-import * as stylex from '@stylexjs/stylex';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   backgroundTransparent,
@@ -37,6 +23,20 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useIsMobile } from 'twenty-ui/utilities';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
+import { useMouseDownNavigation } from '@/ui/navigation/hooks/useMouseDownNavigation';
+import { NavigationDrawerAnimatedCollapseWrapper } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerAnimatedCollapseWrapper';
+import { navigationDrawerItemMarker } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerItem.stylex';
+import { NavigationDrawerItemBreadcrumb } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerItemBreadcrumb';
+import { StyledNavigationDrawerUnreadDot } from '@/ui/navigation/navigation-drawer/components/StyledNavigationDrawerUnreadDot';
+import { NavigationDrawerItemEditingContext } from '@/ui/navigation/navigation-drawer/contexts/NavigationDrawerItemEditingContext';
+import { useIsNavigationDrawerContentExpanded } from '@/ui/navigation/navigation-drawer/hooks/useIsNavigationDrawerContentExpanded';
+import { useNavigationDrawerTooltip } from '@/ui/navigation/navigation-drawer/hooks/useNavigationDrawerTooltip';
+import type { NavigationDrawerItemProps } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerItemProps';
+import { isNavigationDrawerExpandedState } from '@/ui/navigation/states/isNavigationDrawerExpanded';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
+import { openUrlInNewTab } from '~/utils/openUrlInNewTab';
 
 const DEFAULT_INDENTATION_LEVEL = 1;
 

@@ -2,7 +2,7 @@ import { render } from '@testing-library/react';
 import { AppPath } from 'twenty-shared/types';
 
 import { AiChatInboxSelectionEffect } from '@/ai/components/AiChatInboxSelectionEffect';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 
 const navigate = vi.fn();
 

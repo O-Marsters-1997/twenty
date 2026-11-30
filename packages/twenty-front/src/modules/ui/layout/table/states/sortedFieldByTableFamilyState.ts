@@ -1,4 +1,4 @@
-import { type TableSortValue } from '@/ui/layout/table/types/TableSortValue';
+import type { TableSortValue } from '@/ui/layout/table/types/TableSortValue';
 import { createAtomFamilyState } from '@/ui/utilities/state/jotai/utils/createAtomFamilyState';
 
 export type SortedFieldByTableFamilyStateKey = {

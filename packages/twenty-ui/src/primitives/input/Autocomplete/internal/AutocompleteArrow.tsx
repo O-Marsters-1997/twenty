@@ -2,11 +2,11 @@ import { Autocomplete as AutocompletePrimitive } from '@base-ui/react/autocomple
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { blur } from '../../../../theme/tokens.stylex';
 import { autocompleteArrowMarker } from '../Autocomplete.stylex';
-import { type AutocompleteArrowProps } from '../types/AutocompleteArrowProps';
+import type { AutocompleteArrowProps } from '../types/AutocompleteArrowProps';
 
 export const AutocompleteArrow = ({
   className,

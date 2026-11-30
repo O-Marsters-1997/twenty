@@ -1,12 +1,11 @@
-import { type SettingsRolePermissionsSettingPermission } from '@/settings/roles/role-permissions/permission-flags/types/SettingsRolePermissionsSettingPermission';
 import { t } from '@lingui/core/macro';
 import { useMemo } from 'react';
 import {
   IconApps,
+  IconAppWindow,
   IconCreditCard,
   IconHierarchy,
   IconKey,
-  IconAppWindow,
   IconLock,
   IconPlug,
   IconSettings,
@@ -16,6 +15,7 @@ import {
   IconSpy,
   IconUsers,
 } from 'twenty-ui/icon';
+import type { SettingsRolePermissionsSettingPermission } from '@/settings/roles/role-permissions/permission-flags/types/SettingsRolePermissionsSettingPermission';
 import { PermissionFlagType } from '~/generated-metadata/graphql';
 
 type UseSettingsRolePermissionFlagConfigParams = {

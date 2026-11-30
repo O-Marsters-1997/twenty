@@ -1,8 +1,8 @@
+import { isFieldMetadataDateKind } from 'twenty-shared/utils';
 import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
 import { DateAggregateOperations } from '@/object-record/record-table/constants/DateAggregateOperations';
-import { type ExtendedAggregateOperations } from '@/object-record/record-table/types/ExtendedAggregateOperations';
-import { isFieldMetadataDateKind } from 'twenty-shared/utils';
-import { type FieldMetadataType } from '~/generated-metadata/graphql';
+import type { ExtendedAggregateOperations } from '@/object-record/record-table/types/ExtendedAggregateOperations';
+import type { FieldMetadataType } from '~/generated-metadata/graphql';
 
 export const convertAggregateOperationToExtendedAggregateOperation = (
   aggregateOperation: AggregateOperations,

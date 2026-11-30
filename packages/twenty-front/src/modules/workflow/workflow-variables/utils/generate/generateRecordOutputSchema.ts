@@ -1,18 +1,18 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { getRelationIdFieldNames } from '@/object-metadata/utils/getRelationIdFieldNames';
-import {
-  type FieldOutputSchemaV2,
-  type RecordFieldLeaf,
-  type RecordOutputSchemaV2,
-} from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
-import { generateFakeValue } from '@/workflow/workflow-variables/utils/generate/generateFakeValue';
 import {
   compositeTypeDefinitions,
   FieldMetadataType,
   RelationType,
 } from 'twenty-shared/types';
 import { capitalize, isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { getRelationIdFieldNames } from '@/object-metadata/utils/getRelationIdFieldNames';
+import type {
+  FieldOutputSchemaV2,
+  RecordFieldLeaf,
+  RecordOutputSchemaV2,
+} from '@/workflow/workflow-variables/types/RecordOutputSchemaV2';
+import { generateFakeValue } from '@/workflow/workflow-variables/utils/generate/generateFakeValue';
 
 const camelToTitleCase = (camelCaseText: string): string =>
   capitalize(

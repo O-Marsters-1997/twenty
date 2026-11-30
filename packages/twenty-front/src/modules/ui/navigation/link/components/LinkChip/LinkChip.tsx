@@ -1,10 +1,9 @@
 import * as stylex from '@stylexjs/stylex';
 import { Link } from 'react-router-dom';
-import { type LinkChipProps } from './types/LinkChipProps';
-
-import { LINK_CHIP_CLICK_OUTSIDE_ID } from '@/ui/navigation/link/constants/LinkChipClickOutsideId';
-import { useMouseDownNavigation } from '@/ui/navigation/hooks/useMouseDownNavigation';
 import { Chip } from 'twenty-ui/primitives/data-display';
+import { useMouseDownNavigation } from '@/ui/navigation/hooks/useMouseDownNavigation';
+import { LINK_CHIP_CLICK_OUTSIDE_ID } from '@/ui/navigation/link/constants/LinkChipClickOutsideId';
+import type { LinkChipProps } from './types/LinkChipProps';
 
 const styles = stylex.create({
   linkContainer: {

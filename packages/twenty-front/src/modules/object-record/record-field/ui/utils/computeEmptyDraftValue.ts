@@ -1,6 +1,7 @@
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import { type FieldInputDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { CustomError } from 'twenty-shared/utils';
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type { FieldInputDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isFieldAddress } from '@/object-record/record-field/ui/types/guards/isFieldAddress';
 import { isFieldCurrency } from '@/object-record/record-field/ui/types/guards/isFieldCurrency';
 import { isFieldDateTime } from '@/object-record/record-field/ui/types/guards/isFieldDateTime';
@@ -11,7 +12,6 @@ import { isFieldRawJson } from '@/object-record/record-field/ui/types/guards/isF
 import { isFieldRelation } from '@/object-record/record-field/ui/types/guards/isFieldRelation';
 import { isFieldText } from '@/object-record/record-field/ui/types/guards/isFieldText';
 import { isFieldUuid } from '@/object-record/record-field/ui/types/guards/isFieldUuid';
-import { CustomError } from 'twenty-shared/utils';
 
 type computeEmptyDraftValueParams = {
   fieldDefinition: Pick<FieldDefinition<FieldMetadata>, 'type'>;

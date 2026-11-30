@@ -4,9 +4,8 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter, useLocation } from 'react-router-dom';
 import { NavigationMenuItemType } from 'twenty-shared/types';
-import { type NavigationMenuItem } from '~/generated-metadata/graphql';
-
 import { NavigationMenuItemFolderSubItem } from '@/navigation-menu-item/display/folder/components/NavigationMenuItemFolderSubItem';
+import type { NavigationMenuItem } from '~/generated-metadata/graphql';
 
 const LocationProbe = () => {
   const location = useLocation();

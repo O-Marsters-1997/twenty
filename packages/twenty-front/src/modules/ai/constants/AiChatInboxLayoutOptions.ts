@@ -1,4 +1,4 @@
-import { type MessageDescriptor } from '@lingui/core';
+import type { MessageDescriptor } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
 import {
   IconAddressBook,
@@ -7,7 +7,7 @@ import {
 } from 'twenty-ui/icon';
 
 import { AI_CHAT_INBOX_LAYOUT } from '@/ai/constants/AiChatInboxLayout';
-import { type AiChatInboxLayout } from '@/ai/types/AiChatInboxLayout';
+import type { AiChatInboxLayout } from '@/ai/types/AiChatInboxLayout';
 
 export const AI_CHAT_INBOX_LAYOUT_OPTIONS: Record<
   AiChatInboxLayout,

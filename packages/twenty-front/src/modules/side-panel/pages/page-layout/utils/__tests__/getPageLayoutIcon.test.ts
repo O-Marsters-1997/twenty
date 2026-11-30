@@ -1,4 +1,3 @@
-import { getPageLayoutIcon } from '@/side-panel/pages/page-layout/utils/getPageLayoutIcon';
 import { SidePanelPages } from 'twenty-shared/types';
 import {
   IconAppWindow,
@@ -11,6 +10,7 @@ import {
   IconPlus,
   IconTable,
 } from 'twenty-ui/icon';
+import { getPageLayoutIcon } from '@/side-panel/pages/page-layout/utils/getPageLayoutIcon';
 
 describe('getPageLayoutIcon', () => {
   it.each([

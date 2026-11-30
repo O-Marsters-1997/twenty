@@ -5,10 +5,10 @@ import { listItemMarker } from '@ui/primitives/navigation/ListItem/ListItem.styl
 import { listItemStyles } from '@ui/primitives/navigation/ListItem/ListItemStyles.stylex';
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { focusStyles } from '../../../../styles/focus.stylex';
-import { type AutocompleteItemProps } from '../types/AutocompleteItemProps';
+import type { AutocompleteItemProps } from '../types/AutocompleteItemProps';
 
 export const AutocompleteItem = ({
   className,

@@ -1,9 +1,8 @@
-import { objectMetadataItemFamilySelector } from '@/object-metadata/states/objectMetadataItemFamilySelector';
-import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
-import { isDefined } from 'twenty-shared/utils';
-
 import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { type GraphWidgetFieldSelection } from '@/page-layout/types/GraphWidgetFieldSelection';
+import { isDefined } from 'twenty-shared/utils';
+import { objectMetadataItemFamilySelector } from '@/object-metadata/states/objectMetadataItemFamilySelector';
+import type { GraphWidgetFieldSelection } from '@/page-layout/types/GraphWidgetFieldSelection';
+import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
 
 export const useOpportunityDefaultChartConfig = () => {
   const opportunityObjectMetadata = useAtomFamilySelectorValue(

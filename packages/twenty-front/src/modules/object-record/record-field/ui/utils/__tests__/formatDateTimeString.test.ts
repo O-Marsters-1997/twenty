@@ -1,8 +1,8 @@
+import { subDays } from 'date-fns';
+import { enUS } from 'date-fns/locale';
 import { DateFormat } from '@/localization/constants/DateFormat';
 import { TimeFormat } from '@/localization/constants/TimeFormat';
 import { FieldDateDisplayFormat } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { subDays } from 'date-fns';
-import { enUS } from 'date-fns/locale';
 import { formatDateTimeString } from '@/object-record/record-field/ui/utils/formatDateTimeString';
 
 describe('formatDateTimeString', () => {

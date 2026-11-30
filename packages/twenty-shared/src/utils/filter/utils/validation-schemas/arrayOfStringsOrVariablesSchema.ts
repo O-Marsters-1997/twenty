@@ -1,5 +1,5 @@
-import { isValidVariable } from '@/utils/validation/isValidVariable';
 import { z } from 'zod';
+import { isValidVariable } from '@/utils/validation/isValidVariable';
 
 export const arrayOfStringsOrVariablesSchema = z
   .string()

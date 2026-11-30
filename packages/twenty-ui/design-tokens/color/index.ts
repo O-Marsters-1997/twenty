@@ -11,6 +11,7 @@ import { GREEN_COLOR_TOKENS } from './green';
 import { IRIS_COLOR_TOKENS } from './iris';
 import { JADE_COLOR_TOKENS } from './jade';
 import { LIME_COLOR_TOKENS } from './lime';
+import { MAIN_COLOR_TOKENS } from './mainColors';
 import { MAUVE_COLOR_TOKENS } from './mauve';
 import { MINT_COLOR_TOKENS } from './mint';
 import { OLIVE_COLOR_TOKENS } from './olive';
@@ -28,7 +29,6 @@ import { TOMATO_COLOR_TOKENS } from './tomato';
 import { TURQUOISE_COLOR_TOKENS } from './turquoise';
 import { VIOLET_COLOR_TOKENS } from './violet';
 import { YELLOW_COLOR_TOKENS } from './yellow';
-import { MAIN_COLOR_TOKENS } from './mainColors';
 
 export const COLOR_TOKENS = {
   ...MAIN_COLOR_TOKENS,

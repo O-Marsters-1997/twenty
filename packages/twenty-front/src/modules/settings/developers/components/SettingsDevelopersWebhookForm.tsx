@@ -1,17 +1,5 @@
-import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
-import { Controller, FormProvider } from 'react-hook-form';
-
-import { SaveAndCancelButtons } from '@/settings/components/SaveAndCancelButtons/SaveAndCancelButtons';
-import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
-import { SettingsSkeletonLoader } from '@/settings/components/SettingsSkeletonLoader';
-import { type WebhookFormMode } from '@/settings/developers/constants/WebhookFormMode';
-import { useWebhookForm } from '@/settings/developers/hooks/useWebhookForm';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { TextArea } from '@/ui/input/components/TextArea';
-import { ConfirmationDialog } from '@/ui/layout/dialog/components/ConfirmationDialog';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
-import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
 import { Trans, useLingui } from '@lingui/react/macro';
+import { Controller, FormProvider } from 'react-hook-form';
 import { SettingsPath } from 'twenty-shared/types';
 import {
   getSettingsPath,
@@ -22,9 +10,20 @@ import {
 import { Section } from 'twenty-ui/components/layout';
 import { IconTrash } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import { useNavigateSettings } from '~/hooks/useNavigateSettings';
-import { SETTINGS_API_WEBHOOKS_TABS } from '@/settings/developers/constants/SettingsApiWebhooksTabs';
+import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
+import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLayout';
+import { SaveAndCancelButtons } from '@/settings/components/SaveAndCancelButtons/SaveAndCancelButtons';
 import { SettingsDatabaseEventsForm } from '@/settings/components/SettingsDatabaseEventsForm';
+import { SettingsPageContainer } from '@/settings/components/SettingsPageContainer';
+import { SettingsSkeletonLoader } from '@/settings/components/SettingsSkeletonLoader';
+import { SETTINGS_API_WEBHOOKS_TABS } from '@/settings/developers/constants/SettingsApiWebhooksTabs';
+import type { WebhookFormMode } from '@/settings/developers/constants/WebhookFormMode';
+import { useWebhookForm } from '@/settings/developers/hooks/useWebhookForm';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { TextArea } from '@/ui/input/components/TextArea';
+import { ConfirmationDialog } from '@/ui/layout/dialog/components/ConfirmationDialog';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import { useNavigateSettings } from '~/hooks/useNavigateSettings';
 
 const DELETE_WEBHOOK_MODAL_ID = 'delete-webhook-modal';
 
@@ -80,7 +79,6 @@ export const SettingsDevelopersWebhookForm = ({
   const secretTextInputId = `${webhookId}-secret`;
 
   return (
-    // oxlint-disable-next-line react/jsx-props-no-spreading
     <FormProvider {...formConfig}>
       <SettingsPageLayout
         title={getTitle()}

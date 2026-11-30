@@ -1,8 +1,3 @@
-import { useGetStandardObjectIcon } from '@/object-metadata/hooks/useGetStandardObjectIcon';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { useRecordChipData } from '@/object-record/hooks/useRecordChipData';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 import * as stylex from '@stylexjs/stylex';
 import { Avatar } from 'twenty-ui/primitives/data-display';
 import { useTheme } from 'twenty-ui/theme';
@@ -12,6 +7,11 @@ import {
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useGetStandardObjectIcon } from '@/object-metadata/hooks/useGetStandardObjectIcon';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { useRecordChipData } from '@/object-record/hooks/useRecordChipData';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
 
 const styles = stylex.create({
   root: {

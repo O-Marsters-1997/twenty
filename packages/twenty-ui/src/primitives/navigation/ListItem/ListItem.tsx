@@ -3,18 +3,18 @@ import { isString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
 
 import { IconCheck, IconChevronRight } from '@ui/icon';
-import { Shortcut } from '@ui/primitives/typography/Shortcut/Shortcut';
 import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
+import { Shortcut } from '@ui/primitives/typography/Shortcut/Shortcut';
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import { focusStyles } from '../../../styles/focus.stylex';
 import { ListItemCheckboxIndicator } from './internal/ListItemCheckboxIndicator';
 import { listItemMarker } from './ListItem.stylex';
 import { listItemStyles as styles } from './ListItemStyles.stylex';
-import { type ListItemProps } from './types/ListItemProps';
+import type { ListItemProps } from './types/ListItemProps';
 
 import './ListItem.css';
 

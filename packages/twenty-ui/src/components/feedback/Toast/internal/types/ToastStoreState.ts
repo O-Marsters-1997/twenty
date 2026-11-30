@@ -1,4 +1,4 @@
-import { type ToastEntry } from './ToastEntry';
+import type { ToastEntry } from './ToastEntry';
 
 export type ToastStoreState = {
   toasts: ToastEntry[];

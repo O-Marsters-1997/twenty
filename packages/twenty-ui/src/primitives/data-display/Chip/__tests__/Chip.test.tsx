@@ -1,8 +1,7 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen } from '@testing-library/react';
 import { createRef } from 'react';
 import { describe, expect, it, vi } from 'vitest';
-
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 
 import { Chip } from '../Chip';
 
@@ -74,6 +73,7 @@ describe('Chip content and composition', () => {
             href="https://twenty.com"
             target="_blank"
             aria-label="Open Twenty"
+            rel="noopener"
           />
         }
         aria-label="Open Twenty"

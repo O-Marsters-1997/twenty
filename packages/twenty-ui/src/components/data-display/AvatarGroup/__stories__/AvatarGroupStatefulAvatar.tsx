@@ -1,7 +1,6 @@
-import { useState } from 'react';
-
 import { Avatar } from '@ui/primitives/data-display/Avatar/Avatar';
 import { Button } from '@ui/primitives/input/Button/Button';
+import { useState } from 'react';
 
 export const AvatarGroupStatefulAvatar = ({ name }: { name: string }) => {
   const [selectionCount, setSelectionCount] = useState(0);

@@ -1,7 +1,7 @@
-import {
-  type FieldMetadataType,
-  type FilterableAndTSVectorFieldType,
-  type ViewFilterOperand,
+import type {
+  FieldMetadataType,
+  FilterableAndTSVectorFieldType,
+  ViewFilterOperand,
 } from '@/types';
 import { isEmptinessOperand } from '@/utils/filter/isEmptinessOperand';
 import { getFilterTypeFromFieldType } from '@/utils/filter/utils/getFilterTypeFromFieldType';

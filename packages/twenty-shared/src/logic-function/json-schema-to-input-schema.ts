@@ -1,9 +1,9 @@
-import { type InputJsonSchema } from '@/logic-function/input-json-schema.type';
-import {
-  type InputSchema,
-  type InputSchemaProperty,
-} from '@/workflow/types/InputSchema';
 import { isNonEmptyString } from '@sniptt/guards';
+import type { InputJsonSchema } from '@/logic-function/input-json-schema.type';
+import type {
+  InputSchema,
+  InputSchemaProperty,
+} from '@/workflow/types/InputSchema';
 
 const convertProperty = (jsonSchema: InputJsonSchema): InputSchemaProperty => {
   const property: InputSchemaProperty = { type: 'unknown' };

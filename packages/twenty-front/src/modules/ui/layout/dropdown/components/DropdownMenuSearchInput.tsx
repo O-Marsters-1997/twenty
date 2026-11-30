@@ -1,14 +1,14 @@
 import { msg } from '@lingui/core/macro';
 import { useLingui } from '@lingui/react/macro';
-import { useInputFocusWithoutScrollOnMount } from '@/ui/input/hooks/useInputFocusWithoutScrollOnMount';
-import { forwardRef, type InputHTMLAttributes } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import { forwardRef, type InputHTMLAttributes } from 'react';
 import {
   font,
   fontColor,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useInputFocusWithoutScrollOnMount } from '@/ui/input/hooks/useInputFocusWithoutScrollOnMount';
 
 const styles = stylex.create({
   dropdownMenuSearchInputContainer: {

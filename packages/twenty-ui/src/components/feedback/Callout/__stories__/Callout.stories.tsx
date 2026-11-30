@@ -1,9 +1,6 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Callout } from '@ui/components/feedback/Callout/Callout';
-import { type CalloutStatus } from '@ui/components/feedback/Callout/types/CalloutStatus';
+import type { CalloutStatus } from '@ui/components/feedback/Callout/types/CalloutStatus';
 import { InlineBanner } from '@ui/components/feedback/InlineBanner/InlineBanner';
 import { IconAlertTriangle } from '@ui/icon';
 import { Button } from '@ui/primitives/input';
@@ -11,11 +8,12 @@ import { Text } from '@ui/primitives/typography';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
-  ComponentDecorator,
   type CatalogStory,
+  ComponentDecorator,
 } from '@ui/testing';
-
 import { ThemeProvider, themeCssVariables } from '@ui/theme';
+import { useState } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 const THEMED_ICON_SIZE = 20;
 

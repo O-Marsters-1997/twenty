@@ -1,4 +1,4 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 type GetAvailableObjectMetadataForNewSidebarItemProps = {
   objectMetadataItems: EnrichedObjectMetadataItem[];

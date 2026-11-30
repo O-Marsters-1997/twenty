@@ -1,15 +1,14 @@
+import { Popover } from '@ui/primitives/surfaces/Popover/Popover';
+import { isDefined } from '@ui/utilities/utils/isDefined';
+import { preventDismissingClickActivation } from '@ui/utilities/utils/preventDismissingClickActivation';
 import { useCallback, useContext, useRef, useState } from 'react';
 
-import { Popover } from '@ui/primitives/surfaces/Popover/Popover';
-import { preventDismissingClickActivation } from '@ui/utilities/utils/preventDismissingClickActivation';
-import { isDefined } from '@ui/utilities/utils/isDefined';
-
-import { type DropdownRootProps } from '../types/DropdownRootProps';
-import { type DropdownType } from '../types/DropdownType';
+import type { DropdownRootProps } from '../types/DropdownRootProps';
+import type { DropdownType } from '../types/DropdownType';
 import { DropdownContext } from './DropdownContext';
-import { type DropdownFocusTarget } from './DropdownFocusTarget';
-import { type DropdownPageFocusRequest } from './DropdownPageFocusRequest';
+import type { DropdownFocusTarget } from './DropdownFocusTarget';
 import { DropdownNestedRootEffect } from './DropdownNestedRootEffect';
+import type { DropdownPageFocusRequest } from './DropdownPageFocusRequest';
 import { isDropdownDismissPrevented } from './isDropdownDismissPrevented';
 import { useRegisteredElementId } from './useRegisteredElementId';
 

@@ -1,4 +1,4 @@
-import { type ButtonGroupProps } from '../src/primitives/input/ButtonGroup/types/ButtonGroupProps';
+import type { ButtonGroupProps } from '../src/primitives/input/ButtonGroup/types/ButtonGroupProps';
 
 export const BUTTON_GROUP_PROP_DESCRIPTIONS = {
   attached:

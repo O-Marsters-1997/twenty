@@ -1,12 +1,12 @@
-import { type FlatView } from '@/metadata-store/types/FlatView';
-import { type FlatViewField } from '@/metadata-store/types/FlatViewField';
-import { type FlatViewFieldGroup } from '@/metadata-store/types/FlatViewFieldGroup';
-import { type FlatViewFilter } from '@/metadata-store/types/FlatViewFilter';
-import { type FlatViewFilterGroup } from '@/metadata-store/types/FlatViewFilterGroup';
-import { type FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
-import { type FlatViewSort } from '@/metadata-store/types/FlatViewSort';
-import { type ViewWithRelations } from '@/views/types/ViewWithRelations';
 import { convertViewFilterValueToString } from 'twenty-shared/utils';
+import type { FlatView } from '@/metadata-store/types/FlatView';
+import type { FlatViewField } from '@/metadata-store/types/FlatViewField';
+import type { FlatViewFieldGroup } from '@/metadata-store/types/FlatViewFieldGroup';
+import type { FlatViewFilter } from '@/metadata-store/types/FlatViewFilter';
+import type { FlatViewFilterGroup } from '@/metadata-store/types/FlatViewFilterGroup';
+import type { FlatViewGroup } from '@/metadata-store/types/FlatViewGroup';
+import type { FlatViewSort } from '@/metadata-store/types/FlatViewSort';
+import type { ViewWithRelations } from '@/views/types/ViewWithRelations';
 
 type SplitResult = {
   flatViews: FlatView[];

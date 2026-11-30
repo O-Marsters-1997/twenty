@@ -1,5 +1,5 @@
-import { TimeFormat } from '@/localization/constants/TimeFormat';
 import { IMask } from 'react-imask';
+import { TimeFormat } from '@/localization/constants/TimeFormat';
 
 export const getTimeBlocks = (timeFormat: TimeFormat) => {
   const isHour12 = timeFormat === TimeFormat.HOUR_12;

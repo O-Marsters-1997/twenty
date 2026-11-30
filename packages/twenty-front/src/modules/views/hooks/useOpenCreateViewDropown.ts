@@ -1,12 +1,11 @@
+import { isDefined } from 'twenty-shared/utils';
+import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
 import { useOpenDropdown } from '@/ui/layout/dropdown/hooks/useOpenDropdown';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { type View } from '@/views/types/View';
-import { useRecordIndexContextOrThrow } from '@/object-record/record-index/contexts/RecordIndexContext';
-import { getViewPickerDropdownId } from '@/views/view-picker/utils/getViewPickerDropdownId';
+import type { View } from '@/views/types/View';
 import { useViewPickerMode } from '@/views/view-picker/hooks/useViewPickerMode';
 import { viewPickerReferenceViewIdComponentState } from '@/views/view-picker/states/viewPickerReferenceViewIdComponentState';
-
-import { isDefined } from 'twenty-shared/utils';
+import { getViewPickerDropdownId } from '@/views/view-picker/utils/getViewPickerDropdownId';
 
 export const useOpenCreateViewDropdown = (viewBardId?: string) => {
   const setViewPickerReferenceViewId = useSetAtomComponentState(

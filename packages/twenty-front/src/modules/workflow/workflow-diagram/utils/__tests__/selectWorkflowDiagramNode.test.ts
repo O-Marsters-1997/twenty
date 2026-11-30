@@ -1,4 +1,4 @@
-import { type WorkflowDiagram } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
+import type { WorkflowDiagram } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 import { selectWorkflowDiagramNode } from '@/workflow/workflow-diagram/utils/selectWorkflowDiagramNode';
 
 describe('selectWorkflowDiagramNode', () => {

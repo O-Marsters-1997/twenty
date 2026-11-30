@@ -1,7 +1,7 @@
 import { isVerticalListPosition } from '@/page-layout/utils/isVerticalListPosition';
 import {
-  type PageLayoutWidgetPosition,
   PageLayoutTabLayoutMode,
+  type PageLayoutWidgetPosition,
 } from '~/generated-metadata/graphql';
 
 describe('isVerticalListPosition', () => {

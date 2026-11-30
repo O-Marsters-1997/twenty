@@ -1,4 +1,3 @@
-/* oxlint-disable */
 // @ts-nocheck
 import { type CommandMenuItemFieldsFragment } from '~/generated-metadata/graphql';
 

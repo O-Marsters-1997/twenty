@@ -1,6 +1,6 @@
-import {
-  type DatabaseEventAction,
-  type ObjectRecordEvent,
+import type {
+  DatabaseEventAction,
+  ObjectRecordEvent,
 } from '~/generated-metadata/graphql';
 
 export const groupObjectRecordSseEventsByEventType = ({

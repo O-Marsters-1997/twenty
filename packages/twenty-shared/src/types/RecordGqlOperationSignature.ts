@@ -1,5 +1,5 @@
-import { type RecordGqlFields } from './RecordGqlFields';
-import { type RecordGqlOperationVariables } from './RecordGqlOperationVariables';
+import type { RecordGqlFields } from './RecordGqlFields';
+import type { RecordGqlOperationVariables } from './RecordGqlOperationVariables';
 
 export type RecordGqlOperationSignature = {
   objectNameSingular: string;

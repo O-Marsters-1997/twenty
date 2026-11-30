@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ListItemButton } from '@ui/components/navigation/ListItemButton/ListItemButton';
 import { IconCopy, IconUser } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';

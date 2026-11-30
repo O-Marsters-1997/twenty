@@ -5,7 +5,7 @@ import {
   normalizeTimelinePhonesDiffValue,
   type TimelinePhonesDiffValue,
 } from '@/activities/timeline-activities/utils/normalizeTimelinePhonesDiffValue';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { isFieldValueEmpty } from '@/object-record/record-field/ui/utils/isFieldValueEmpty';
 
 export const isLogConsoleFieldValueEmpty = ({

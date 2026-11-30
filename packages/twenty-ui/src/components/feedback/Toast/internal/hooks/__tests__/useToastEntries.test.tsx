@@ -1,5 +1,5 @@
 import { act, renderHook } from '@testing-library/react';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { expect, it, vi } from 'vitest';
 
 import { useToast } from '../../../hooks/useToast';

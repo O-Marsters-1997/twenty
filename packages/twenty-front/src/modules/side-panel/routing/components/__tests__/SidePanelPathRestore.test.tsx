@@ -1,19 +1,18 @@
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { act, render, waitFor } from '@testing-library/react';
-import { type getDefaultStore } from 'jotai';
+import type { getDefaultStore } from 'jotai';
+import { type ReactNode, StrictMode } from 'react';
 import {
   createPath,
   MemoryRouter,
   useLocation,
   useNavigate,
 } from 'react-router-dom';
-import { StrictMode, type ReactNode } from 'react';
 import { SidePanelPages } from 'twenty-shared/types';
-
-import { WorkspaceRouteObjectsContext } from '@/app/routing/components/WorkspaceRouteObjectsProvider';
-import { type WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
 import { PageChangeEffect } from '@/app/effect-components/PageChangeEffect';
+import { WorkspaceRouteObjectsContext } from '@/app/routing/components/WorkspaceRouteObjectsProvider';
+import type { WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
 import { SidePanelPathUrlSyncEffect } from '@/side-panel/routing/components/SidePanelPathUrlSyncEffect';
 import { useOpenRoutedPageInSidePanel } from '@/side-panel/routing/hooks/useOpenRoutedPageInSidePanel';
 import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';

@@ -1,4 +1,4 @@
-import { type CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
+import type { CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
 import { buildLeafTree } from './buildLeafTree';
 import { renderStaticTokenValue } from './renderStaticTokenValue';
 import { serializeTree } from './serializeTree';

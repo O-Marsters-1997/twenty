@@ -1,4 +1,4 @@
-import { type FieldManifest } from '@/application/fieldManifestType';
+import type { FieldManifest } from '@/application/fieldManifestType';
 import type { FieldMetadataType } from '@/types';
 
 type DistributiveOmit<T, K extends PropertyKey> = T extends unknown

@@ -1,11 +1,10 @@
-/* oxlint-disable no-console */
 import { generateApiKeys } from './mock-data/generate-api-keys.js';
 import { generateCommandMenuItems } from './mock-data/generate-command-menu-items.js';
-import { generateObjectMetadata } from './mock-data/generate-object-metadata.js';
 import { generateMinimalMetadata } from './mock-data/generate-minimal-metadata.js';
+import { generateNavigationMenuItems } from './mock-data/generate-navigation-menu-items.js';
+import { generateObjectMetadata } from './mock-data/generate-object-metadata.js';
 import { generateRecordData } from './mock-data/generate-record-data.js';
 import { generateRoles } from './mock-data/generate-roles.js';
-import { generateNavigationMenuItems } from './mock-data/generate-navigation-menu-items.js';
 import { generateViews } from './mock-data/generate-views.js';
 import { authenticate } from './mock-data/utils.js';
 

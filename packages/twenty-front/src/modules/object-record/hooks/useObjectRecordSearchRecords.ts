@@ -1,12 +1,12 @@
+import type { WatchQueryFetchPolicy } from '@apollo/client';
+import { useQuery } from '@apollo/client/react';
+import { useMemo } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { MAX_SEARCH_RESULTS } from '@/command-menu/constants/MaxSearchResults';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useDoObjectMetadataItemsExist } from '@/object-metadata/hooks/useDoObjectMetadataItemsExist';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { type WatchQueryFetchPolicy } from '@apollo/client';
-import { useQuery } from '@apollo/client/react';
-import { useMemo } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import {
   type ObjectRecordFilterInput,
   SearchDocument,

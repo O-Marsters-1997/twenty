@@ -1,3 +1,3 @@
-import { type AlertDialog as AlertDialogPrimitive } from '@base-ui/react/alert-dialog';
+import type { AlertDialog as AlertDialogPrimitive } from '@base-ui/react/alert-dialog';
 
 export type AlertDialogBackdropProps = AlertDialogPrimitive.Backdrop.Props;

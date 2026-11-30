@@ -1,6 +1,6 @@
+import { isDefined } from 'twenty-shared/utils';
 import { HeadlessEngineCommandWrapperEffect } from '@/command-menu-item/engine-command/components/HeadlessEngineCommandWrapperEffect';
 import { useHeadlessCommandContextApi } from '@/command-menu-item/engine-command/hooks/useHeadlessCommandContextApi';
-import { isDefined } from 'twenty-shared/utils';
 
 export const ExportNoteSingleRecordCommand = () => {
   const { selectedRecords } = useHeadlessCommandContextApi();
@@ -25,16 +25,15 @@ export const ExportNoteSingleRecordCommand = () => {
     try {
       parsedBody = JSON.parse(initialBody);
     } catch {
-      // oxlint-disable-next-line no-console
       console.warn(
         `Failed to parse body for record ${recordId}, for rich text version 'v2'`,
       );
-      // oxlint-disable-next-line no-console
       console.warn(initialBody);
     }
 
-    const { exportBlockNoteEditorToPdf } =
-      await import('@/command-menu-item/record/single-record/utils/exportBlockNoteEditorToPdf');
+    const { exportBlockNoteEditorToPdf } = await import(
+      '@/command-menu-item/record/single-record/utils/exportBlockNoteEditorToPdf'
+    );
 
     await exportBlockNoteEditorToPdf(parsedBody, filename);
   };

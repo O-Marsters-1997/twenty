@@ -1,18 +1,17 @@
-import { computeProgressText } from '@/command-menu-item/utils/computeProgressText';
-import { SIDE_PANEL_FOCUS_ID } from '@/side-panel/constants/SidePanelFocusId';
-import { type ObjectRecordQueryProgress } from '@/object-record/types/ObjectRecordQueryProgress';
-import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 import { useLingui } from '@lingui/react/macro';
-
+import * as stylex from '@stylexjs/stylex';
 import { Key } from 'ts-key-enum';
 import { IconBoxMultiple } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { computeProgressText } from '@/command-menu-item/utils/computeProgressText';
+import type { ObjectRecordQueryProgress } from '@/object-record/types/ObjectRecordQueryProgress';
+import { SIDE_PANEL_FOCUS_ID } from '@/side-panel/constants/SidePanelFocusId';
+import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 
 const styles = stylex.create({
   footerContainer: {

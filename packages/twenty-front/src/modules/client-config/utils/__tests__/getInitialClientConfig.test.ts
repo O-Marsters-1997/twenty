@@ -1,5 +1,5 @@
-import { getInitialClientConfig } from '@/client-config/utils/getInitialClientConfig';
 import { getClientConfig } from '@/client-config/utils/getClientConfig';
+import { getInitialClientConfig } from '@/client-config/utils/getInitialClientConfig';
 
 vi.mock('@/client-config/utils/getClientConfig', () => ({
   getClientConfig: vi.fn(),

@@ -1,24 +1,22 @@
-import * as stylex from '@stylexjs/stylex';
 import { useLingui } from '@lingui/react/macro';
-
-import { recordIndexAllRecordIdsComponentSelector } from '@/object-record/record-index/states/selectors/recordIndexAllRecordIdsComponentSelector';
+import * as stylex from '@stylexjs/stylex';
+import { Checkbox } from 'twenty-ui/primitives/input';
 import {
   background,
   borderColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-
-import { RECORD_TABLE_COLUMN_CHECKBOX_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnCheckboxWidthClassName';
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
-import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
+import { recordIndexAllRecordIdsComponentSelector } from '@/object-record/record-index/states/selectors/recordIndexAllRecordIdsComponentSelector';
 import { useResetRecordSelection } from '@/object-record/record-selection/hooks/useResetRecordSelection';
+import { allRecordsSelectedStatusComponentSelector } from '@/object-record/record-selection/states/selectors/allRecordsSelectedStatusComponentSelector';
+import { RECORD_TABLE_COLUMN_CHECKBOX_WIDTH_CLASS_NAME } from '@/object-record/record-table/constants/RecordTableColumnCheckboxWidthClassName';
+import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
 import { useSelectAllRows } from '@/object-record/record-table/hooks/internal/useSelectAllRows';
 import { isRecordTableInitialLoadingComponentState } from '@/object-record/record-table/states/isRecordTableInitialLoadingComponentState';
-import { allRecordsSelectedStatusComponentSelector } from '@/object-record/record-selection/states/selectors/allRecordsSelectedStatusComponentSelector';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import { useAtomComponentSelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentSelectorValue';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
-import { Checkbox } from 'twenty-ui/primitives/input';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 export const RecordTableHeaderCheckboxColumn = () => {
   const { t } = useLingui();

@@ -1,9 +1,9 @@
 import { isObject } from '@sniptt/guards';
 
 import { WorkflowActionType } from '@/workflow/types/WorkflowActionType';
-import {
-  type IfElseStepInput,
-  type ValidatableWorkflowStep,
+import type {
+  IfElseStepInput,
+  ValidatableWorkflowStep,
 } from '@/workflow/validation/types/WorkflowValidation';
 
 export const isIfElseStepInput = (

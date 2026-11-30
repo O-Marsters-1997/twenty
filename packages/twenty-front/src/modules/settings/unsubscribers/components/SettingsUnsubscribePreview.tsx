@@ -1,6 +1,5 @@
 import { useLingui } from '@lingui/react/macro';
-
-import { useUnsubscribeTopics } from '@/activities/emails/hooks/useUnsubscribeTopics';
+import * as stylex from '@stylexjs/stylex';
 import { Section } from 'twenty-ui/components/layout';
 import {
   Button,
@@ -8,10 +7,7 @@ import {
   Radio,
   RadioGroup,
 } from 'twenty-ui/primitives/input';
-import { LabeledDivider } from '@/ui/layout/line/components/LabeledDivider';
 import { Card } from 'twenty-ui/primitives/surfaces';
-import { UnsubscribeTopicVisibility } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   borderColor,
@@ -21,6 +17,9 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useUnsubscribeTopics } from '@/activities/emails/hooks/useUnsubscribeTopics';
+import { LabeledDivider } from '@/ui/layout/line/components/LabeledDivider';
+import { UnsubscribeTopicVisibility } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   viewport: {

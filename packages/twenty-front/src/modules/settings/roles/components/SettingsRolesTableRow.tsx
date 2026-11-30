@@ -1,19 +1,19 @@
-import { AppChip } from '@/applications/components/AppChip';
-import { type ApplicationWithoutRelation } from '@/applications/types/ApplicationWithoutRelation';
-import { getCustomApplicationLogoUrl } from '@/applications/utils/getCustomApplicationLogoUrl';
-import { currentWorkspaceMembersState } from '@/auth/states/currentWorkspaceMembersState';
-import { type RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
-import { TableCell } from '@/ui/layout/table/components/TableCell';
-import { TableRow } from '@/ui/layout/table/components/TableRow';
 import { t } from '@lingui/core/macro';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import * as stylex from '@stylexjs/stylex';
 import { SettingsPath } from 'twenty-shared/types';
 import { getSettingsPath } from 'twenty-shared/utils';
 import { IconChevronRight, IconLock, useIcons } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import { WorkspaceMemberAvatarStack } from '@/workspace-member/components/WorkspaceMemberAvatarStack';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { AppChip } from '@/applications/components/AppChip';
+import type { ApplicationWithoutRelation } from '@/applications/types/ApplicationWithoutRelation';
+import { getCustomApplicationLogoUrl } from '@/applications/utils/getCustomApplicationLogoUrl';
+import { currentWorkspaceMembersState } from '@/auth/states/currentWorkspaceMembersState';
+import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
+import { TableCell } from '@/ui/layout/table/components/TableCell';
+import { TableRow } from '@/ui/layout/table/components/TableRow';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { WorkspaceMemberAvatarStack } from '@/workspace-member/components/WorkspaceMemberAvatarStack';
 
 const styles = stylex.create({
   nameCell: {

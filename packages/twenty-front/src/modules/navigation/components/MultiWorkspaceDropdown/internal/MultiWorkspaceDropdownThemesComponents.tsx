@@ -1,7 +1,7 @@
+import { useLingui } from '@lingui/react/macro';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 import { useColorScheme } from '@/workspace-member/hooks/useColorScheme';
-import { useLingui } from '@lingui/react/macro';
 
 export const MultiWorkspaceDropdownThemesComponents = () => {
   const { t } = useLingui();

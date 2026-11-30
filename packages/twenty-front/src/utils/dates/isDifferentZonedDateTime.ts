@@ -1,5 +1,5 @@
 import { Temporal } from 'temporal-polyfill';
-import { type Nullable } from 'twenty-shared/types';
+import type { Nullable } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 
 export const isDifferentZonedDateTime = (

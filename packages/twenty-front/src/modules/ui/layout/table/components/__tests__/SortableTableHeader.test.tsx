@@ -1,11 +1,11 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createStore, Provider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { SortableTableHeader } from '@/ui/layout/table/components/SortableTableHeader';
-import { type TableSortValue } from '@/ui/layout/table/types/TableSortValue';
+import type { TableSortValue } from '@/ui/layout/table/types/TableSortValue';
 
 const renderHeader = (initialSort: TableSortValue) => {
   const store = createStore();

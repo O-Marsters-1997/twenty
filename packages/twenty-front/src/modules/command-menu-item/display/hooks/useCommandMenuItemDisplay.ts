@@ -1,11 +1,11 @@
+import { useContext } from 'react';
+import { useIcons } from 'twenty-ui/icon';
 import { CommandMenuContext } from '@/command-menu-item/contexts/CommandMenuContext';
 import { interpolateCommandMenuItemFields } from '@/command-menu-item/display/utils/interpolateCommandMenuItemFields';
 import { useCommandMenuItemClick } from '@/command-menu-item/hooks/useCommandMenuItemClick';
-import { type CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
+import type { CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
 import { COMMAND_MENU_DEFAULT_ICON } from '@/workflow/workflow-trigger/constants/CommandMenuDefaultIcon';
 import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
-import { useContext } from 'react';
-import { useIcons } from 'twenty-ui/icon';
 import { FeatureFlagKey } from '~/generated-metadata/graphql';
 
 export const useCommandMenuItemDisplay = (item: CommandMenuItemDefinition) => {

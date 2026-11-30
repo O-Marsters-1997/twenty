@@ -1,4 +1,4 @@
-import { isAiModelTier, type AiModelTier } from 'twenty-shared/ai';
+import { type AiModelTier, isAiModelTier } from 'twenty-shared/ai';
 
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 

@@ -1,5 +1,5 @@
 import { type Dispatch, type SetStateAction, useState } from 'react';
-import { type EmailAttachment } from 'twenty-shared/types';
+import type { EmailAttachment } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 
 import { useUploadEmailAttachment } from '@/activities/emails/hooks/useUploadEmailAttachment';

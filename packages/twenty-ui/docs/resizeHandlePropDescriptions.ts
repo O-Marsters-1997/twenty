@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type ResizeHandle } from '../src/primitives/layout/ResizeHandle/ResizeHandle';
+import type { ResizeHandle } from '../src/primitives/layout/ResizeHandle/ResizeHandle';
 
 export const RESIZE_HANDLE_PROP_DESCRIPTIONS = {
   axis: 'Pointer movement axis without `edge`: `y` for height or `x` for width.',

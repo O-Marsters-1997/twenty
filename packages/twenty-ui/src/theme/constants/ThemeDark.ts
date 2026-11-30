@@ -1,7 +1,7 @@
 // Generated from design-tokens by scripts/generateThemeTokens.ts.
 // Do not edit manually. Regenerate with: npx moon run twenty-ui:generate-tokens.
 import { themeSpacing } from '../internal/themeSpacing';
-import { type THEME_LIGHT } from './ThemeLight';
+import type { THEME_LIGHT } from './ThemeLight';
 
 export const THEME_DARK: typeof THEME_LIGHT = {
   icon: {

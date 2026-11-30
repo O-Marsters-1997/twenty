@@ -1,4 +1,4 @@
-import { type Page } from '@playwright/test';
+import type { Page } from '@playwright/test';
 import { postBackendGraphQL } from './post-backend-graphql';
 
 export const createCoreWorkflow = async ({

@@ -1,7 +1,7 @@
-import { isOnOnboardingVerifyPath } from '@/auth/utils/isOnOnboardingVerifyPath';
-import { OnboardingPulsingLogo } from '@/onboarding/components/OnboardingPulsingLogo';
 import * as stylex from '@stylexjs/stylex';
 import { background } from 'twenty-ui/theme/tokens.stylex';
+import { isOnOnboardingVerifyPath } from '@/auth/utils/isOnOnboardingVerifyPath';
+import { OnboardingPulsingLogo } from '@/onboarding/components/OnboardingPulsingLogo';
 
 const styles = stylex.create({
   container: {

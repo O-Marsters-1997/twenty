@@ -1,5 +1,5 @@
-import { type Meta } from '@storybook/react-vite';
-
+import type { Meta } from '@storybook/react-vite';
+import { Provider as JotaiProvider } from 'jotai';
 import {
   editableTableInitialData,
   importedColums,
@@ -11,7 +11,6 @@ import { ValidationStep } from '@/spreadsheet-import/steps/components/Validation
 import { DialogComponentInstanceContext } from '@/ui/feedback/dialog-manager/contexts/DialogComponentInstanceContext';
 import { isDialogOpenedComponentState } from '@/ui/layout/dialog/states/isDialogOpenedComponentState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { Provider as JotaiProvider } from 'jotai';
 
 const meta: Meta<typeof ValidationStep> = {
   title: 'Modules/SpreadsheetImport/ValidationStep',

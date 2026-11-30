@@ -1,4 +1,4 @@
-import { type CoreRecordReferenceField } from '@/object-record/record-field/ui/types/CoreRecordReferenceField';
+import type { CoreRecordReferenceField } from '@/object-record/record-field/ui/types/CoreRecordReferenceField';
 import { getCoreRecordReferenceFieldsRecordGqlFields } from '@/object-record/record-field/ui/utils/getCoreRecordReferenceFieldsRecordGqlFields';
 
 const CORE_RECORD_REFERENCE_FIELDS: CoreRecordReferenceField[] = [

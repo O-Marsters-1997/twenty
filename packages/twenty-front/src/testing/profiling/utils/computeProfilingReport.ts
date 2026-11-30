@@ -1,5 +1,5 @@
-import { type ProfilingDataPoint } from '~/testing/profiling/types/ProfilingDataPoint';
-import { type ProfilingReport } from '~/testing/profiling/types/ProfilingReportByRun';
+import type { ProfilingDataPoint } from '~/testing/profiling/types/ProfilingDataPoint';
+import type { ProfilingReport } from '~/testing/profiling/types/ProfilingReportByRun';
 
 export const computeProfilingReport = (
   dataPoints: ProfilingDataPoint[],
@@ -42,8 +42,8 @@ export const computeProfilingReport = (
       ...Object.values(profilingReport.runs[runName].sumById),
     );
 
-    const intermediaryValuesForVariance = valuesUnsorted.map((value) =>
-      Math.pow(value - mean, 2),
+    const intermediaryValuesForVariance = valuesUnsorted.map(
+      (value) => (value - mean) ** 2,
     );
 
     profilingReport.runs[runName].variance =

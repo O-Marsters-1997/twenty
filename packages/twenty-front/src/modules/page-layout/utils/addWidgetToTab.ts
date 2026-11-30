@@ -1,9 +1,9 @@
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { isDefined } from 'twenty-shared/utils';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { isVerticalListPosition } from '@/page-layout/utils/isVerticalListPosition';
 import { reindexWidgetsToVerticalListPositions } from '@/page-layout/utils/reindexWidgetsToVerticalListPositions';
 import { sortWidgetsByVerticalListPosition } from '@/page-layout/utils/sortWidgetsByVerticalListPosition';
-import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutTabLayoutMode } from '~/generated-metadata/graphql';
 
 export const addWidgetToTab = (

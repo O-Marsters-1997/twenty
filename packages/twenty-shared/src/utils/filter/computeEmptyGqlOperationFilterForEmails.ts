@@ -1,12 +1,11 @@
-import {
-  type EmailsFilter,
-  type PartialFieldMetadataItem,
-  type RecordGqlOperationFilter,
+import { isNonEmptyString } from '@sniptt/guards';
+import type {
+  EmailsFilter,
+  PartialFieldMetadataItem,
+  RecordGqlOperationFilter,
 } from '@/types';
 import { CustomError } from '@/utils/errors';
-
-import { type RecordFilter } from '@/utils/filter/turnRecordFilterGroupIntoGqlOperationFilter';
-import { isNonEmptyString } from '@sniptt/guards';
+import type { RecordFilter } from '@/utils/filter/turnRecordFilterGroupIntoGqlOperationFilter';
 
 export const computeEmptyGqlOperationFilterForEmails = ({
   recordFilter,

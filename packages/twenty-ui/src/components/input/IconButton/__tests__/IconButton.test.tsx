@@ -1,9 +1,8 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, expect, it, vi } from 'vitest';
-
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { IconSearch } from '@ui/icon';
+import { describe, expect, it, vi } from 'vitest';
 
 import { IconButton } from '../IconButton';
 

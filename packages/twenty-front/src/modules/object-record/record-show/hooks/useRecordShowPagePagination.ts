@@ -7,25 +7,24 @@ import {
   useParams,
   useSearchParams,
 } from 'react-router-dom';
-
-import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
-import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
-import { lastShowPageRecordIdState } from '@/object-record/record-field/ui/states/lastShowPageRecordId';
-import { computeCursorArgFilter } from '@/object-record/graphql/utils/computeCursorArgFilter';
-import { extractOrderByFieldNames } from '@/object-record/graphql/utils/extractOrderByFieldNames';
-import { reverseOrderBy } from '@/object-record/graphql/utils/reverseOrderBy';
-import { useSidePanelHistory } from '@/side-panel/hooks/useSidePanelHistory';
-import { useOpenRoutedPageInSidePanel } from '@/side-panel/routing/hooks/useOpenRoutedPageInSidePanel';
-import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
-import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
-import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { useQueryVariablesFromParentView } from '@/views/hooks/useQueryVariablesFromParentView';
 import {
   AppPath,
   type RecordGqlFields,
   SidePanelPages,
 } from 'twenty-shared/types';
 import { combineFilters, getAppPath, isDefined } from 'twenty-shared/utils';
+import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
+import { computeCursorArgFilter } from '@/object-record/graphql/utils/computeCursorArgFilter';
+import { extractOrderByFieldNames } from '@/object-record/graphql/utils/extractOrderByFieldNames';
+import { reverseOrderBy } from '@/object-record/graphql/utils/reverseOrderBy';
+import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
+import { lastShowPageRecordIdState } from '@/object-record/record-field/ui/states/lastShowPageRecordId';
+import { useSidePanelHistory } from '@/side-panel/hooks/useSidePanelHistory';
+import { useOpenRoutedPageInSidePanel } from '@/side-panel/routing/hooks/useOpenRoutedPageInSidePanel';
+import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
+import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
+import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
+import { useQueryVariablesFromParentView } from '@/views/hooks/useQueryVariablesFromParentView';
 
 export const useRecordShowPagePagination = (
   propsObjectNameSingular: string,
@@ -186,7 +185,6 @@ export const useRecordShowPagePagination = (
   const recordBefore = recordsBefore[0];
   const recordAfter = recordsAfter[0];
 
-  // oxlint-disable-next-line twenty/no-navigate-prefer-link
   const navigateToRecord = (targetRecordId: string) => {
     const destinationPath = `${getAppPath(
       AppPath.RecordShowPage,

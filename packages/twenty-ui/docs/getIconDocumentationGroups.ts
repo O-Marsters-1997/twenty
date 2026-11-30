@@ -1,7 +1,7 @@
 import type ts from 'typescript';
 
 import { getIconProps } from './getIconProps';
-import { type IconDocumentationGroup } from './IconDocumentationGroup';
+import type { IconDocumentationGroup } from './IconDocumentationGroup';
 
 export const getIconDocumentationGroups = ({
   checker,

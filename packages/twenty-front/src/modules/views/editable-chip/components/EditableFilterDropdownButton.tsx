@@ -1,12 +1,10 @@
 import { useCallback } from 'react';
-
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { Dropdown } from '@/ui/layout/dropdown/components/Dropdown';
-import { EditableFilterChip } from '@/views/editable-chip/components/EditableFilterChip';
-
 import { useRemoveRecordFilter } from '@/object-record/record-filter/hooks/useRemoveRecordFilter';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 import { isRecordFilterConsideredEmpty } from '@/object-record/record-filter/utils/isRecordFilterConsideredEmpty';
+import { Dropdown } from '@/ui/layout/dropdown/components/Dropdown';
 import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
+import { EditableFilterChip } from '@/views/editable-chip/components/EditableFilterChip';
 import { EditableFilterChipDropdownContent } from '@/views/editable-chip/components/EditableFilterChipDropdownContent';
 import { EditableRelationFilterChip } from '@/views/editable-chip/components/EditableRelationFilterChip';
 import { getEditableChipDropdownId } from '@/views/editable-chip/utils/getEditableChipDropdownId';

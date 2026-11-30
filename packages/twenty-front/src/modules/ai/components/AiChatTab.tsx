@@ -1,18 +1,16 @@
+import * as stylex from '@stylexjs/stylex';
 import { type DragEvent, useState } from 'react';
-
+import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { DropZone } from '@/activities/files/components/DropZone';
 import { AgentChatHasBeenOpenedEffect } from '@/ai/components/AgentChatHasBeenOpenedEffect';
-import { AgentChatThreadMarkAsReadEffect } from '@/ai/components/AgentChatThreadMarkAsReadEffect';
 import { AgentChatStreamingPartsDiffSyncEffect } from '@/ai/components/AgentChatStreamingPartsDiffSyncEffect';
+import { AgentChatThreadMarkAsReadEffect } from '@/ai/components/AgentChatThreadMarkAsReadEffect';
 import { AiChatEditorSection } from '@/ai/components/AiChatEditorSection';
+import { AiChatQueuedMessages } from '@/ai/components/AiChatQueuedMessages';
+import { AiChatTabMessageList } from '@/ai/components/AiChatTabMessageList';
 import { useAiChatFileUpload } from '@/ai/hooks/useAiChatFileUpload';
 import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-
-import { AiChatQueuedMessages } from '@/ai/components/AiChatQueuedMessages';
-import { AiChatTabMessageList } from '@/ai/components/AiChatTabMessageList';
-import * as stylex from '@stylexjs/stylex';
-import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

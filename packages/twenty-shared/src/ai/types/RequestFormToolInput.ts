@@ -1,6 +1,6 @@
 import type z from 'zod';
 
-import { type workflowFormFieldSchema } from '@/workflow/schemas/form-action-settings-schema';
+import type { workflowFormFieldSchema } from '@/workflow/schemas/form-action-settings-schema';
 
 export type RequestFormField = Pick<
   z.infer<typeof workflowFormFieldSchema>,

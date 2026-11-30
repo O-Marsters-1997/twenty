@@ -1,16 +1,15 @@
 import { DirectionProvider } from '@base-ui/react/direction-provider';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import { expect, userEvent, within } from 'storybook/test';
 
 import { Slider } from '../Slider';
-import { type SliderRootProps } from '../types/SliderRootProps';
+import type { SliderRootProps } from '../types/SliderRootProps';
 
 const meta = {
   title: 'UI/Input/Slider',

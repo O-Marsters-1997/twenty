@@ -1,12 +1,11 @@
-import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-
+import { act } from 'react';
+import { ObjectOpenRecordIn, OpenRecordIn } from 'twenty-shared/types';
+import type { Mock } from 'vitest';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { useResolveOpenRecordIn } from '@/object-record/record-index/hooks/useResolveOpenRecordIn';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { act } from 'react';
-import { ObjectOpenRecordIn, OpenRecordIn } from 'twenty-shared/types';
 
 vi.mock('twenty-ui/utilities', async () => ({
   ...(await vi.importActual('twenty-ui/utilities')),

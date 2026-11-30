@@ -1,14 +1,13 @@
 import * as stylex from '@stylexjs/stylex';
 import { useEffect, useRef } from 'react';
-import { type AnimatedPlaceholderType } from './types/AnimatedPlaceholderType';
-
+import { isDefined } from 'twenty-shared/utils';
+import { useThemeColorScheme } from 'twenty-ui/theme';
+import { animationDuration } from 'twenty-ui/theme/tokens.stylex';
 import { BACKGROUND } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/constants/Background';
 import { DARK_BACKGROUND } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/constants/DarkBackground';
 import { DARK_MOVING_IMAGE } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/constants/DarkMovingImage';
 import { MOVING_IMAGE } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/constants/MovingImage';
-import { isDefined } from 'twenty-shared/utils';
-import { useThemeColorScheme } from 'twenty-ui/theme';
-import { animationDuration } from 'twenty-ui/theme/tokens.stylex';
+import type { AnimatedPlaceholderType } from './types/AnimatedPlaceholderType';
 
 const styles = stylex.create({
   container: {

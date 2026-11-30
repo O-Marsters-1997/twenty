@@ -1,6 +1,6 @@
+import { isNonEmptyString } from '@sniptt/guards';
 import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
-import { isNonEmptyString } from '@sniptt/guards';
 import { PermissionFlagType } from '~/generated-metadata/graphql';
 
 export const useCanAddSelectOption = (fieldMetadataId: string) => {

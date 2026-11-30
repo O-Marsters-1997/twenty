@@ -1,24 +1,23 @@
 import { useLingui } from '@lingui/react/macro';
-
-import { AiModelPicker } from '@/ai/components/AiModelPicker';
-import { SettingsAgentModelCapabilities } from '@/ai/components/SettingsAgentModelCapabilities';
-import { aiModelsState } from '@/client-config/states/aiModelsState';
-import { IconPicker } from '@/ui/input/components/IconPicker';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
-import { TextArea } from '@/ui/input/components/TextArea';
-import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { Section } from 'twenty-ui/components/layout';
 import { IconTrash } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import { type Agent } from '~/generated-metadata/graphql';
+import { color, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { AiModelPicker } from '@/ai/components/AiModelPicker';
+import { SettingsAgentModelCapabilities } from '@/ai/components/SettingsAgentModelCapabilities';
+import { aiModelsState } from '@/client-config/states/aiModelsState';
 import { CoreAgentDeleteConfirmationModal } from '@/object-core/agents/components/CoreAgentDeleteConfirmationModal';
 import { CoreAgentResponseFormat } from '@/object-core/agents/components/CoreAgentResponseFormat';
+import type { CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
 import { computeMetadataNameFromLabel } from '@/object-metadata/utils/computeMetadataNameFromLabel';
-import { type CoreAgentFormValues } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
+import { IconPicker } from '@/ui/input/components/IconPicker';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { TextArea } from '@/ui/input/components/TextArea';
+import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import * as stylex from '@stylexjs/stylex';
-import { color, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { Agent } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   formContainer: {

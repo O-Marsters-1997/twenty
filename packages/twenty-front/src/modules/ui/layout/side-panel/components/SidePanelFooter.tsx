@@ -1,12 +1,12 @@
-import { SidePanelFooterWidthContext } from '@/ui/layout/side-panel/contexts/SidePanelFooterWidthContext';
-import { NodeDimension } from '@/ui/utilities/dimensions/components/NodeDimension';
-import { Fragment, useCallback, useState } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import { Fragment, useCallback, useState } from 'react';
 import {
   background,
   borderColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { SidePanelFooterWidthContext } from '@/ui/layout/side-panel/contexts/SidePanelFooterWidthContext';
+import { NodeDimension } from '@/ui/utilities/dimensions/components/NodeDimension';
 
 const styles = stylex.create({
   actionsRow: {

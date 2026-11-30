@@ -1,6 +1,6 @@
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode, act } from 'react';
+import { act, type ReactNode } from 'react';
 
 import { useDragSelect } from '@/ui/utilities/drag-select/hooks/useDragSelect';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';

@@ -1,8 +1,8 @@
-import { type MockedResponse } from '@apollo/client/testing';
+import type { MockedResponse } from '@apollo/client/testing';
 import { act, renderHook, screen } from '@testing-library/react';
 import { GraphQLError } from 'graphql';
-import { type Store } from 'jotai/vanilla/store';
-import { type ReactNode } from 'react';
+import type { Store } from 'jotai/vanilla/store';
+import type { ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';

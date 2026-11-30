@@ -62,22 +62,22 @@
     color: var(--t-font-color-tertiary);
   }
 
-  [data-resize-corner='se'] > svg {
+  [data-resize-corner="se"] > svg {
     transform: translate(
       calc(-1 * var(--t-spacing-2)),
       calc(-1 * var(--t-spacing-2))
     );
   }
 
-  [data-resize-corner='sw'] > svg {
+  [data-resize-corner="sw"] > svg {
     transform: translate(var(--t-spacing-2), calc(-1 * var(--t-spacing-2)));
   }
 
-  [data-resize-corner='ne'] > svg {
+  [data-resize-corner="ne"] > svg {
     transform: translate(calc(-1 * var(--t-spacing-2)), var(--t-spacing-2));
   }
 
-  [data-resize-corner='nw'] > svg {
+  [data-resize-corner="nw"] > svg {
     transform: translate(var(--t-spacing-2), var(--t-spacing-2));
   }
 }

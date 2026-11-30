@@ -1,5 +1,5 @@
-import { type ObjectPermissionAction } from '@/application/objectPermissionActionType';
-import { type RoleManifest } from '@/application/roleManifestType';
+import type { ObjectPermissionAction } from '@/application/objectPermissionActionType';
+import type { RoleManifest } from '@/application/roleManifestType';
 
 export type EffectiveObjectPermissions = Record<
   ObjectPermissionAction,

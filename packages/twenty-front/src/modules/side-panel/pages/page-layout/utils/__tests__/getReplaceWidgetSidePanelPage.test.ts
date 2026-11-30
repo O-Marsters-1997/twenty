@@ -1,5 +1,5 @@
-import { getReplaceWidgetSidePanelPage } from '@/side-panel/pages/page-layout/utils/getReplaceWidgetSidePanelPage';
 import { SidePanelPages } from 'twenty-shared/types';
+import { getReplaceWidgetSidePanelPage } from '@/side-panel/pages/page-layout/utils/getReplaceWidgetSidePanelPage';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 describe('getReplaceWidgetSidePanelPage', () => {

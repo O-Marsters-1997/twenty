@@ -1,19 +1,18 @@
-import { LightIconButton } from '@ui/components/input/LightIconButton/LightIconButton';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { action } from 'storybook/actions';
-import { expect, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { TintedIconTile } from '@ui/components/data-display/TintedIconTile/TintedIconTile';
-import { type MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
+import { LightIconButton } from '@ui/components/input/LightIconButton/LightIconButton';
+import type { MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
 import { MenuItemDraggable } from '@ui/components/navigation/MenuItemDraggable/MenuItemDraggable';
 import { IconBell, IconMinus } from '@ui/icon';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
-  ComponentDecorator,
   type CatalogDimension,
   type CatalogOptions,
+  ComponentDecorator,
 } from '@ui/testing';
+import { action } from 'storybook/actions';
+import { expect, within } from 'storybook/test';
 
 const meta: Meta<typeof MenuItemDraggable> = {
   id: 'ui-navigation-menu-menuitem-menuitemdraggable',

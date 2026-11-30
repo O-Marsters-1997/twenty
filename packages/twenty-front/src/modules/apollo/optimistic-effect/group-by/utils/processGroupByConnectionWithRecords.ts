@@ -1,13 +1,14 @@
+import type { FieldFunctionOptions } from '@apollo/client/cache';
 import { doesRecordBelongToGroup } from '@/apollo/optimistic-effect/group-by/utils/doesRecordBelongToGroup';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
 import { createCacheEdgeWithRecordRef } from '@/object-record/cache/utils/createCacheEdgeWithRecordRef';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
 import { isRecordMatchingFilter } from '@/object-record/record-filter/utils/isRecordMatchingFilter';
-import { type FieldFunctionOptions } from '@apollo/client/cache';
 
 type ReadFieldFunction = FieldFunctionOptions['readField'];
 type ToReferenceFunction = FieldFunctionOptions['toReference'];
+
 import { isDefined } from 'twenty-shared/utils';
 
 type ProcessGroupByConnectionWithRecordsArgs = {

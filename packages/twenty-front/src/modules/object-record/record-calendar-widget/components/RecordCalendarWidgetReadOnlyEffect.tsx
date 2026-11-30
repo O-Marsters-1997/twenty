@@ -1,6 +1,6 @@
+import { useLayoutEffect } from 'react';
 import { isRecordCalendarReadOnlyComponentState } from '@/object-record/record-calendar/states/isRecordCalendarReadOnlyComponentState';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { useLayoutEffect } from 'react';
 
 type RecordCalendarWidgetReadOnlyEffectProps = {
   recordCalendarId: string;

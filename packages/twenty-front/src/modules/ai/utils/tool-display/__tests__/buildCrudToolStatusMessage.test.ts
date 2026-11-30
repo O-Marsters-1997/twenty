@@ -1,8 +1,7 @@
 import { i18n } from '@lingui/core';
 import { ToolCategory } from 'twenty-shared/ai';
-
+import type { ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
 import { buildCrudToolStatusMessage } from '@/ai/utils/tool-display/buildCrudToolStatusMessage';
-import { type ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
 
 beforeEach(() => {
   i18n.load('en', {});

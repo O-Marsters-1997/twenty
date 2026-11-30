@@ -1,12 +1,10 @@
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import React, { type ReactNode } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { IconComponent } from 'twenty-ui/icon';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
-
-import { type CommandMenuItemSectionContext } from '@/command-menu-item/types/CommandMenuItemSectionContext';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderColor,
   fontColor,
@@ -14,6 +12,7 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { CommandMenuItemSectionContext } from '@/command-menu-item/types/CommandMenuItemSectionContext';
 
 const styles = stylex.create({
   heading: {

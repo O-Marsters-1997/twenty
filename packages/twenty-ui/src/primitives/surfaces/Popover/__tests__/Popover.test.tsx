@@ -1,11 +1,9 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { ThemeProvider } from '@ui/theme/ThemeProvider';
 import { createRef, type ReactNode } from 'react';
 import { describe, expect, it, vi } from 'vitest';
-
-import { ThemeProvider } from '@ui/theme/ThemeProvider';
-
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 
 import { Popover } from '../Popover';
 

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import {
-  coreAgentFormSchema,
   type CoreAgentFormValues,
+  coreAgentFormSchema,
 } from '@/object-core/agents/validation-schemas/coreAgentFormSchema';
 
 export const useCoreAgentFormState = (initialValues: CoreAgentFormValues) => {

@@ -1,13 +1,11 @@
-import type * as ActualModule0 from 'twenty-shared/types';
-import type * as ActualModule1 from '@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
-import { type getDefaultStore } from 'jotai';
+import type { getDefaultStore } from 'jotai';
 import { MemoryRouter } from 'react-router-dom';
+import type * as ActualModule0 from 'twenty-shared/types';
 import { SidePanelPages } from 'twenty-shared/types';
 import { IconTable } from 'twenty-ui/icon';
-
 import { MAIN_CONTEXT_STORE_INSTANCE_ID } from '@/context-store/constants/MainContextStoreInstanceId';
 import { contextStoreCurrentObjectMetadataItemIdComponentState } from '@/context-store/states/contextStoreCurrentObjectMetadataItemIdComponentState';
 import { contextStoreTargetedRecordsRuleComponentState } from '@/context-store/states/contextStoreTargetedRecordsRuleComponentState';
@@ -19,6 +17,7 @@ import {
   makeWidget,
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
 import { SidePanelRouter } from '@/side-panel/components/SidePanelRouter';
+import type * as ActualModule1 from '@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings';
 import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
 import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
 import { sidePanelSubPageStackComponentState } from '@/side-panel/states/sidePanelSubPageStackComponentState';

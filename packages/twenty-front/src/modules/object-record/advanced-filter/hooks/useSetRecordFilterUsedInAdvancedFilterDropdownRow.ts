@@ -1,12 +1,12 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import { getAdvancedFilterObjectFilterDropdownComponentInstanceId } from '@/object-record/advanced-filter/utils/getAdvancedFilterObjectFilterDropdownComponentInstanceId';
 import { fieldMetadataItemIdUsedInDropdownComponentState } from '@/object-record/object-filter-dropdown/states/fieldMetadataItemIdUsedInDropdownComponentState';
 import { objectFilterDropdownCurrentRecordFilterComponentState } from '@/object-record/object-filter-dropdown/states/objectFilterDropdownCurrentRecordFilterComponentState';
 import { relationTargetFieldMetadataIdUsedInDropdownComponentState } from '@/object-record/object-filter-dropdown/states/relationTargetFieldMetadataIdUsedInDropdownComponentState';
 import { selectedOperandInDropdownComponentState } from '@/object-record/object-filter-dropdown/states/selectedOperandInDropdownComponentState';
 import { subFieldNameUsedInDropdownComponentState } from '@/object-record/object-filter-dropdown/states/subFieldNameUsedInDropdownComponentState';
-import { type RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
-import { useCallback } from 'react';
-import { useStore } from 'jotai';
+import type { RecordFilter } from '@/object-record/record-filter/types/RecordFilter';
 
 export const useSetRecordFilterUsedInAdvancedFilterDropdownRow = () => {
   const store = useStore();

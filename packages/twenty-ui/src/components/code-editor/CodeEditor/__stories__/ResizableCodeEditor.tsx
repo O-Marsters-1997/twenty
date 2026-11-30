@@ -1,9 +1,8 @@
+import { Button } from '@ui/primitives/input/Button/Button';
 import { useState } from 'react';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-
 import { CodeEditor } from '../CodeEditor';
-import { type CodeEditorProps } from '../types/CodeEditorProps';
+import type { CodeEditorProps } from '../types/CodeEditorProps';
 
 export const ResizableCodeEditor = (props: CodeEditorProps) => {
   const [height, setHeight] = useState(props.height);

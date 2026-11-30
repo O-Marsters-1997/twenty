@@ -1,8 +1,4 @@
 import { act, renderHook } from '@testing-library/react';
-
-import { useCreateOneObjectMetadataItem } from '@/object-metadata/hooks/useCreateOneObjectMetadataItem';
-
-import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 import {
   findManyCommandMenuItemsQuery,
   findManyNavigationMenuItemsQuery,
@@ -11,14 +7,15 @@ import {
   responseData,
   variables,
 } from '@/object-metadata/hooks/__mocks__/useCreateOneObjectMetadataItem';
-
-import { jestExpectSuccessfulMetadataRequestResult } from '@/object-metadata/hooks/__tests__/utils/jest-expect-metadata-request-status.util';
-import { GetCurrentUserDocument } from '~/generated-metadata/graphql';
-import { mockedUserData } from '~/testing/mock-data/users';
 import {
   query as findManyObjectMetadataItemsQuery,
   responseData as findManyObjectMetadataItemsResponseData,
 } from '@/object-metadata/hooks/__mocks__/useFindManyObjectMetadataItems';
+import { jestExpectSuccessfulMetadataRequestResult } from '@/object-metadata/hooks/__tests__/utils/jest-expect-metadata-request-status.util';
+import { useCreateOneObjectMetadataItem } from '@/object-metadata/hooks/useCreateOneObjectMetadataItem';
+import { GetCurrentUserDocument } from '~/generated-metadata/graphql';
+import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
+import { mockedUserData } from '~/testing/mock-data/users';
 
 const mocks = [
   {

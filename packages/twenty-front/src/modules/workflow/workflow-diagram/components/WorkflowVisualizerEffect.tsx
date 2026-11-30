@@ -1,9 +1,9 @@
+import { useEffect } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
 import { useWorkflowWithCurrentVersion } from '@/workflow/hooks/useWorkflowWithCurrentVersion';
 import { workflowVisualizerWorkflowIdComponentState } from '@/workflow/states/workflowVisualizerWorkflowIdComponentState';
 import { workflowVisualizerWorkflowVersionIdComponentState } from '@/workflow/states/workflowVisualizerWorkflowVersionIdComponentState';
-import { useEffect } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 export const WorkflowVisualizerEffect = ({
   workflowId,

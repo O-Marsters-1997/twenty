@@ -1,7 +1,7 @@
 import {
+  type AiModelTier,
   DEFAULT_AI_AGENT_MODEL_TIER,
   DEFAULT_AI_CHAT_MODEL_TIER,
-  type AiModelTier,
 } from 'twenty-shared/ai';
 
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';

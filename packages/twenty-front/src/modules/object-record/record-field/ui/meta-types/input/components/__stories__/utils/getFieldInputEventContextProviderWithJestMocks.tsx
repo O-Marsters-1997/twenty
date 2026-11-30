@@ -1,6 +1,6 @@
-import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
-import { type PropsWithChildren } from 'react';
+import type { PropsWithChildren } from 'react';
 import { fn } from 'storybook/test';
+import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
 
 type FieldInputEventContextProviderWithJestMocksProps = PropsWithChildren;
 

@@ -1,11 +1,11 @@
+import { isDefined } from 'twenty-shared/utils';
 import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
 import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
 import { formatFieldMetadataItemAsColumnDefinition } from '@/object-metadata/utils/formatFieldMetadataItemAsColumnDefinition';
 import { useResolveFieldMetadataIdFromNameOrId } from '@/page-layout/hooks/useResolveFieldMetadataIdFromNameOrId';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { isFieldWidget } from '@/page-layout/widgets/field/utils/isFieldWidget';
 import { useTargetRecord } from '@/ui/layout/contexts/useTargetRecord';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useFieldWidgetFieldDefinition = (widget: PageLayoutWidget) => {
   const targetRecord = useTargetRecord();

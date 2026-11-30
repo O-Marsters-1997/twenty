@@ -1,4 +1,4 @@
-import { type CrowdinContext } from '../types/crowdin-context.type';
+import type { CrowdinContext } from '../types/crowdin-context.type';
 import { crowdinRequest } from './crowdin-request.util';
 import { isTranslationAlreadyPresentError } from './is-translation-already-present-error.util';
 

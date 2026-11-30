@@ -4,9 +4,9 @@ import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useFindOneRecordQuery } from '@/object-record/hooks/useFindOneRecordQuery';
 import { SUBMIT_FORM_STEP } from '@/workflow/graphql/mutations/submitFormStep';
-import {
-  type SubmitFormStepMutation,
-  type SubmitFormStepMutationVariables,
+import type {
+  SubmitFormStepMutation,
+  SubmitFormStepMutationVariables,
 } from '~/generated/graphql';
 
 export const useSubmitFormStep = ({

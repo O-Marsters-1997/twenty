@@ -1,4 +1,4 @@
-import { type DesignTokenLeaf } from './types/DesignTokenLeaf';
+import type { DesignTokenLeaf } from './types/DesignTokenLeaf';
 
 export const token = (
   value: string | { light: string; dark: string },

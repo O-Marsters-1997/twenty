@@ -1,7 +1,7 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
-import { getTabsRenderableForTargetObject } from '@/page-layout/utils/getTabsRenderableForTargetObject';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
+import { getTabsRenderableForTargetObject } from '@/page-layout/utils/getTabsRenderableForTargetObject';
 import {
   PageLayoutTabLayoutMode,
   WidgetConfigurationType,

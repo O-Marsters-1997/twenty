@@ -1,20 +1,8 @@
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { useEffect } from 'react';
 import { useIMask } from 'react-imask';
-
-import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
-import { Select } from '@/ui/input/components/Select';
-import { DateTimePickerInput } from '@/ui/input/components/internal/date/components/DateTimePickerInput';
-import { useTimeInput } from '@/ui/input/components/internal/date/hooks/useTimeInput';
-import { getDatePickerDropdownIds } from '@/ui/input/components/internal/date/utils/getDatePickerDropdownIds';
-import { getMonthSelectOptions } from '@/ui/input/components/internal/date/utils/getMonthSelectOptions';
-import { getTimeBlocks } from '@/ui/input/components/internal/date/utils/getTimeBlocks';
-import { getTimeMask } from '@/ui/input/components/internal/date/utils/getTimeMask';
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
-import { t } from '@lingui/core/macro';
-import { type Temporal } from 'temporal-polyfill';
+import type { Temporal } from 'temporal-polyfill';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
 import { isDefined } from 'twenty-shared/utils';
 import { LightIconButton } from 'twenty-ui/components/input';
@@ -25,7 +13,6 @@ import {
   IconChevronRight,
   IconClock,
 } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
   borderColor,
@@ -36,6 +23,18 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
+import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
+import { DateTimePickerInput } from '@/ui/input/components/internal/date/components/DateTimePickerInput';
+import { useTimeInput } from '@/ui/input/components/internal/date/hooks/useTimeInput';
+import { getDatePickerDropdownIds } from '@/ui/input/components/internal/date/utils/getDatePickerDropdownIds';
+import { getMonthSelectOptions } from '@/ui/input/components/internal/date/utils/getMonthSelectOptions';
+import { getTimeBlocks } from '@/ui/input/components/internal/date/utils/getTimeBlocks';
+import { getTimeMask } from '@/ui/input/components/internal/date/utils/getTimeMask';
+import { Select } from '@/ui/input/components/Select';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const YEARS_SELECT_OPTIONS = Array.from(
   { length: 200 },

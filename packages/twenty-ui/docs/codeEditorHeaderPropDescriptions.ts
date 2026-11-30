@@ -1,4 +1,4 @@
-import { type CodeEditorHeaderProps } from '../src/components/code-editor/CodeEditorHeader/types/CodeEditorHeaderProps';
+import type { CodeEditorHeaderProps } from '../src/components/code-editor/CodeEditorHeader/types/CodeEditorHeaderProps';
 
 export const CODE_EDITOR_HEADER_PROP_DESCRIPTIONS = {
   title:

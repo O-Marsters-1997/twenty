@@ -1,4 +1,4 @@
-import { type Expression } from 'expr-eval-fork';
+import type { Expression } from 'expr-eval-fork';
 
 import { isDefined } from '@/utils/validation/isDefined';
 import { validationRuleParser } from '@/utils/validation-rule/validationRuleParser';

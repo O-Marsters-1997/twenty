@@ -1,8 +1,8 @@
+import { FirstDayOfTheWeek } from 'twenty-shared/types';
+import type { RelativeDateFilter } from 'twenty-shared/utils';
 import type { MockedFunction } from 'vitest';
 import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
 import { stringifyRelativeDateFilter } from '@/views/view-filter-value/utils/stringifyRelativeDateFilter';
-import { FirstDayOfTheWeek } from 'twenty-shared/types';
-import { type RelativeDateFilter } from 'twenty-shared/utils';
 
 vi.mock('@/localization/utils/detection/detectCalendarStartDay');
 

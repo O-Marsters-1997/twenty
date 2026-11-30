@@ -1,11 +1,11 @@
-import {
-  type WorkflowIfElseAction,
-  type WorkflowStep,
+import { Position } from '@xyflow/react';
+import type {
+  WorkflowIfElseAction,
+  WorkflowStep,
 } from '@/workflow/types/Workflow';
-import { type WorkflowContext } from '@/workflow/workflow-diagram/types/WorkflowContext';
+import type { WorkflowContext } from '@/workflow/workflow-diagram/types/WorkflowContext';
 import { generateWorkflowDiagram } from '@/workflow/workflow-diagram/utils/generateWorkflowDiagram';
 import { getEdgePath } from '@/workflow/workflow-diagram/workflow-edges/utils/getEdgePath';
-import { Position } from '@xyflow/react';
 
 const branchStep: WorkflowIfElseAction = {
   id: 'if-else',

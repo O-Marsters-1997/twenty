@@ -1,9 +1,9 @@
-import {
-  type FieldPhonesValue,
-  type PhoneRecord,
-} from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isNonEmptyString } from '@sniptt/guards';
 import { isDefined } from 'twenty-shared/utils';
+import type {
+  FieldPhonesValue,
+  PhoneRecord,
+} from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const createPhonesFromFieldValue = (
   fieldValue: FieldPhonesValue,

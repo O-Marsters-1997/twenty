@@ -1,9 +1,9 @@
-import { SocialLink } from '@/ui/field/display/components/SocialLink/SocialLink';
 import { isNonEmptyString } from '@sniptt/guards';
 import { getSafeUrl } from 'twenty-shared/utils';
-import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
+import { SocialLink } from '@/ui/field/display/components/SocialLink/SocialLink';
 import { checkUrlType } from '@/ui/field/display/utils/checkUrlType';
 import { isSocialLinkType } from '@/ui/field/display/utils/isSocialLinkType';
+import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 
 type LinkDisplayProps = {
   value: { url: string; label?: string | null };

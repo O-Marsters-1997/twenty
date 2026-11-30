@@ -1,19 +1,17 @@
-import { isDefined } from '@ui/utilities/utils/isDefined';
-import { IconChevronRight } from '@ui/icon';
-import { type MouseEvent } from 'react';
-import { type MenuItemProps } from './types/MenuItemProps';
-
+import * as stylex from '@stylexjs/stylex';
 import { MenuItemLeftContent } from '@ui/components/navigation/MenuItem/parts/MenuItemLeftContent';
 import {
   StyledHoverableMenuItemBase,
   StyledMenuItemHoverableButtons,
   StyledMenuItemRightContent,
 } from '@ui/components/navigation/MenuItem/parts/StyledMenuItemBase';
+import { IconChevronRight } from '@ui/icon';
 import { Shortcut } from '@ui/primitives/typography/Shortcut/Shortcut';
 import { useTheme } from '@ui/theme';
-import * as stylex from '@stylexjs/stylex';
-
+import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { MouseEvent } from 'react';
 import { animationDuration } from '../../../theme/tokens.stylex';
+import type { MenuItemProps } from './types/MenuItemProps';
 
 export const MenuItem = ({
   accent = 'default',

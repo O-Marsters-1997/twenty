@@ -1,9 +1,8 @@
 import { ApolloLink, gql, type Operation } from '@apollo/client';
 import { map } from 'rxjs';
+import { isDefined } from 'twenty-shared/utils';
 import { logDebug } from '~/utils/logDebug';
 import { logError } from '~/utils/logError';
-
-import { isDefined } from 'twenty-shared/utils';
 import formatTitle from './formatTitle';
 
 const getGroup = (collapsed: boolean) =>
@@ -76,7 +75,6 @@ export const loggerLink = (getSchemaName: (operation: Operation) => string) =>
             errors.forEach((err: any) => {
               logDebug(
                 `%c${err.message}`,
-                // oxlint-disable-next-line twenty/no-hardcoded-colors
                 'color: #F51818; font-weight: lighter',
               );
             });

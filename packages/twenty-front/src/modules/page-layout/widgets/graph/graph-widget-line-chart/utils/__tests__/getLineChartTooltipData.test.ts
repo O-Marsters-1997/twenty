@@ -1,11 +1,7 @@
-import { type LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
+import type { LineSeries, Point, SliceTooltipProps } from '@nivo/line';
+import type { LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartEnrichedSeries';
 import { getLineChartTooltipData } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/getLineChartTooltipData';
-import { type GraphValueFormatOptions } from '@/page-layout/widgets/graph/utils/graphFormatters';
-import {
-  type LineSeries,
-  type Point,
-  type SliceTooltipProps,
-} from '@nivo/line';
+import type { GraphValueFormatOptions } from '@/page-layout/widgets/graph/utils/graphFormatters';
 
 type MockPointOverrides = {
   seriesId: string;

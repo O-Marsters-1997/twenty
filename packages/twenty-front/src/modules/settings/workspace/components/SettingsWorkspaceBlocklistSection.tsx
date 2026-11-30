@@ -1,12 +1,12 @@
-import { type BlocklistItem } from '@/accounts/types/BlocklistItem';
+import { useLingui } from '@lingui/react/macro';
+import { BlocklistScope, CoreObjectNameSingular } from 'twenty-shared/types';
+import { Section } from 'twenty-ui/components/layout';
+import type { BlocklistItem } from '@/accounts/types/BlocklistItem';
 import { useCreateManyRecords } from '@/object-record/hooks/useCreateManyRecords';
 import { useDeleteOneRecord } from '@/object-record/hooks/useDeleteOneRecord';
 import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
 import { SettingsAccountsBlocklistInput } from '@/settings/accounts/components/SettingsAccountsBlocklistInput';
 import { SettingsAccountsBlocklistTable } from '@/settings/accounts/components/SettingsAccountsBlocklistTable';
-import { useLingui } from '@lingui/react/macro';
-import { BlocklistScope, CoreObjectNameSingular } from 'twenty-shared/types';
-import { Section } from 'twenty-ui/components/layout';
 
 export const SettingsWorkspaceBlocklistSection = () => {
   const { t } = useLingui();

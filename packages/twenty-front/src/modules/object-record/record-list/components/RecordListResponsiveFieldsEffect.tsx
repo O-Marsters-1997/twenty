@@ -1,7 +1,7 @@
-import { recordListRowWidthComponentState } from '@/object-record/record-list/states/recordListRowWidthComponentState';
-import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
 import { useLayoutEffect } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { recordListRowWidthComponentState } from '@/object-record/record-list/states/recordListRowWidthComponentState';
+import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
 
 type RecordListResponsiveFieldsEffectProps = {
   containerElement: HTMLElement | null;

@@ -1,8 +1,8 @@
-import { AppErrorDisplay } from '@/error-handler/components/internal/AppErrorDisplay';
-import { type AppErrorDisplayProps } from '@/error-handler/types/AppErrorDisplayProps';
 import { t } from '@lingui/core/macro';
 import * as stylex from '@stylexjs/stylex';
 import { background } from 'twenty-ui/theme/tokens.stylex';
+import { AppErrorDisplay } from '@/error-handler/components/internal/AppErrorDisplay';
+import type { AppErrorDisplayProps } from '@/error-handler/types/AppErrorDisplayProps';
 
 type AppFullScreenErrorFallbackProps = AppErrorDisplayProps;
 

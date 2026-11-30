@@ -1,13 +1,13 @@
-import { type OutputSchemaField } from '@/ai/types/OutputSchemaField';
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import type { AgentResponseSchema } from 'twenty-shared/ai';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { AgentOutputSchemaBuilder } from '@/ai/components/AgentOutputSchemaBuilder';
+import type { OutputSchemaField } from '@/ai/types/OutputSchemaField';
 import { fieldsToSchema } from '@/ai/utils/fieldsToSchema';
 import { schemaToFields } from '@/ai/utils/schemaToFields';
 import { Select } from '@/ui/input/components/Select';
-import { AgentOutputSchemaBuilder } from '@/ai/components/AgentOutputSchemaBuilder';
-import { t } from '@lingui/core/macro';
-import { useState } from 'react';
-import { type AgentResponseSchema } from 'twenty-shared/ai';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   container: {

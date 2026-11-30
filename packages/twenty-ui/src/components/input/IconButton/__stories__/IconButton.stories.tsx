@@ -1,20 +1,19 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconPlus, IconSearch, IconTrash } from '@ui/icon';
-import { Text } from '@ui/primitives/typography';
+import type { ButtonColor } from '@ui/primitives/input/Button/types/ButtonColor';
+import type { ButtonVariant } from '@ui/primitives/input/Button/types/ButtonVariant';
 import { ButtonGroup } from '@ui/primitives/input/ButtonGroup/ButtonGroup';
-import { type ButtonColor } from '@ui/primitives/input/Button/types/ButtonColor';
-import { type ButtonVariant } from '@ui/primitives/input/Button/types/ButtonVariant';
+import { Text } from '@ui/primitives/typography';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 import { IconButton } from '../IconButton';
-import { type IconButtonProps } from '../types/IconButtonProps';
+import type { IconButtonProps } from '../types/IconButtonProps';
 
 const meta: Meta<typeof IconButton> = {
   id: 'ui-components-iconbutton',

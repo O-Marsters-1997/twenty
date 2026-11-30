@@ -1,5 +1,5 @@
-import { type AgentChatInboxAction } from '@/ai/types/AgentChatInboxAction';
-import { type AgentChatInboxState } from '@/ai/types/AgentChatInboxState';
+import type { AgentChatInboxAction } from '@/ai/types/AgentChatInboxAction';
+import type { AgentChatInboxState } from '@/ai/types/AgentChatInboxState';
 import { isDefined } from '@/utils/validation/isDefined';
 
 // What a chat without the member's row reads as: one they can open but do

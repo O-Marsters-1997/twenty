@@ -1,21 +1,21 @@
+import { useApolloClient } from '@apollo/client/react';
+import { useCallback } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { type MetadataEntityKey } from '@/metadata-store/states/metadataStoreState';
+import type { MetadataEntityKey } from '@/metadata-store/states/metadataStoreState';
 import { splitObjectMetadataGqlResponse } from '@/metadata-store/utils/splitObjectMetadataGqlResponse';
 import { splitPageLayoutWithRelated } from '@/metadata-store/utils/splitPageLayoutWithRelated';
 import { splitViewWithRelated } from '@/metadata-store/utils/splitViewWithRelated';
 import { FIND_MANY_OBJECT_METADATA_ITEMS } from '@/object-metadata/graphql/queries';
 import { transformPageLayout } from '@/page-layout/utils/transformPageLayout';
-import { useApolloClient } from '@apollo/client/react';
-import { useCallback } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import {
-  FindAllViewsDocument,
-  FindManyCommandMenuItemsDocument,
-  FindAllRecordPageLayoutsDocument,
   FindAllRecordFormPageLayoutsDocument,
+  FindAllRecordPageLayoutsDocument,
+  FindAllViewsDocument,
   FindFieldsWidgetViewsDocument,
-  FindTableWidgetViewsDocument,
+  FindManyCommandMenuItemsDocument,
   FindManyNavigationMenuItemsDocument,
+  FindTableWidgetViewsDocument,
   type ObjectMetadataItemsQuery,
   ViewType,
 } from '~/generated-metadata/graphql';

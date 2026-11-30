@@ -1,23 +1,20 @@
-import { type MouseEvent, type MouseEventHandler, useState } from 'react';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
 import illustrationUserUrl from '@assets/icons/illustration-user.svg?url';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { IconUser } from '@ui/icon';
+import { Avatar } from '@ui/primitives/data-display/Avatar/Avatar';
+import type { AvatarProps } from '@ui/primitives/data-display/Avatar/types/AvatarProps';
+import type { AvatarRootProps } from '@ui/primitives/data-display/Avatar/types/AvatarRootProps';
+import type { AvatarShape } from '@ui/primitives/data-display/Avatar/types/AvatarShape';
+import { Button } from '@ui/primitives/input/Button/Button';
 import {
+  A11Y_DEFER_COLOR_CONTRAST,
   AVATAR_URL_MOCK,
-  ComponentDecorator,
   CatalogDecorator,
   type CatalogStory,
-  A11Y_DEFER_COLOR_CONTRAST,
+  ComponentDecorator,
 } from '@ui/testing';
-
-import { Avatar } from '@ui/primitives/data-display/Avatar/Avatar';
-import { type AvatarProps } from '@ui/primitives/data-display/Avatar/types/AvatarProps';
-import { type AvatarRootProps } from '@ui/primitives/data-display/Avatar/types/AvatarRootProps';
-import { type AvatarShape } from '@ui/primitives/data-display/Avatar/types/AvatarShape';
-import { Button } from '@ui/primitives/input/Button/Button';
-import { IconUser } from '@ui/icon';
+import { type MouseEvent, type MouseEventHandler, useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 const VALID_IMAGE = illustrationUserUrl;
 const INVALID_IMAGE = 'data:image/png;base64,invalid';

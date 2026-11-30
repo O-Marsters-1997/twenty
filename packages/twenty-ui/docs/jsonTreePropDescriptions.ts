@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type JsonTree } from '../src/components/data-display/JsonTree/JsonTree';
+import type { JsonTree } from '../src/components/data-display/JsonTree/JsonTree';
 
 export const JSON_TREE_PROP_DESCRIPTIONS = {
   value: 'JSON value to display. Supply value or entries, not both.',

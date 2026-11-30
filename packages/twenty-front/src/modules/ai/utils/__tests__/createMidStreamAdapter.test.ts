@@ -1,4 +1,4 @@
-import { type UIMessageChunk } from 'ai';
+import type { UIMessageChunk } from 'ai';
 
 import { createMidStreamAdapter } from '@/ai/utils/createMidStreamAdapter';
 

@@ -1,4 +1,4 @@
-import { type AiModelEffort } from './ai-model-effort.const';
+import type { AiModelEffort } from './ai-model-effort.const';
 
 export const AI_MODEL_EFFORT_LABELS: Record<AiModelEffort, string> = {
   none: 'no reasoning',

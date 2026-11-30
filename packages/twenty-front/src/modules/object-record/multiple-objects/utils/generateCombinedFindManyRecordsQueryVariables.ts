@@ -1,5 +1,5 @@
-import { type RecordGqlOperationSignature } from 'twenty-shared/types';
 import { isNonEmptyString } from '@sniptt/guards';
+import type { RecordGqlOperationSignature } from 'twenty-shared/types';
 import { capitalize, isDefined, isNonEmptyArray } from 'twenty-shared/utils';
 
 export const generateCombinedFindManyRecordsQueryVariables = ({

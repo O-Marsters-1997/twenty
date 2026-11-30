@@ -1,7 +1,6 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { Logo } from '@/auth/components/Logo';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { AVATAR_URL_MOCK, ComponentDecorator } from 'twenty-ui/testing';
+import { Logo } from '@/auth/components/Logo';
 import { MemoryRouterDecorator } from '~/testing/decorators/MemoryRouterDecorator';
 
 const logoUrl = AVATAR_URL_MOCK;

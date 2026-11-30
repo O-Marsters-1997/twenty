@@ -1,5 +1,5 @@
-import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
 import { computeBandScale } from '@/page-layout/widgets/graph/chart-core/utils/computeBandScale';
+import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
 import { BarChartLayout } from '~/generated-metadata/graphql';
 
 type BarChartMargins = {

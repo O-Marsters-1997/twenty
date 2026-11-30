@@ -1,14 +1,14 @@
+import { Trans } from '@lingui/react/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
+import { useId } from 'react';
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import { recordStoreFamilySelector } from '@/object-record/record-store/states/selectors/recordStoreFamilySelector';
 import { StyledHeaderIdentifierLabel } from '@/ui/layout/page/components/StyledHeaderIdentifierLabel';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { useAtomFamilySelectorValue } from '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import * as stylex from '@stylexjs/stylex';
-import { Trans } from '@lingui/react/macro';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useId } from 'react';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
 import {
   beautifyExactDateTime,
   beautifyPastDateRelativeToNow,

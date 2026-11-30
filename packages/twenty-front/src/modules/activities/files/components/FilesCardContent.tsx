@@ -1,17 +1,16 @@
+import { Trans, useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import { IconPlus } from 'twenty-ui/icon';
+import { Button } from 'twenty-ui/primitives/input';
 import { SkeletonLoader } from '@/activities/components/SkeletonLoader';
 import { AttachmentList } from '@/activities/files/components/AttachmentList';
 import { AttachmentUploadTrigger } from '@/activities/files/components/AttachmentUploadTrigger';
 import { DropZone } from '@/activities/files/components/DropZone';
-import { type Attachment } from '@/activities/files/types/Attachment';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { Attachment } from '@/activities/files/types/Attachment';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
 import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
-import { Trans, useLingui } from '@lingui/react/macro';
-import { useState } from 'react';
-
-import { IconPlus } from 'twenty-ui/icon';
-import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   attachmentsContainer: {

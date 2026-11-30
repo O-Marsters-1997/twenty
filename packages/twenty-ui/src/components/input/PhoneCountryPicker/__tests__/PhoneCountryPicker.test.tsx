@@ -1,9 +1,8 @@
-import { render, screen } from '@testing-library/react';
-import { type ReactNode } from 'react';
-import { describe, expect, it } from 'vitest';
-
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
+import { render, screen } from '@testing-library/react';
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
+import type { ReactNode } from 'react';
+import { describe, expect, it } from 'vitest';
 
 import { PhoneCountryPicker } from '../PhoneCountryPicker';
 

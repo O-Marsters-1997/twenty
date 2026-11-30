@@ -1,12 +1,12 @@
-import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
-import { UPDATE_PAGE_LAYOUT_WIDGET_IS_ACTIVE } from '@/page-layout/graphql/mutations/updatePageLayoutWidgetIsActive';
-import { useUpdatePageLayoutWidgetsIsActive } from '@/page-layout/hooks/useUpdatePageLayoutWidgetsIsActive';
-import { type MockedResponse } from '@apollo/client/testing';
+import type { MockedResponse } from '@apollo/client/testing';
 import { MockedProvider } from '@apollo/client/testing/react';
 import { act, renderHook } from '@testing-library/react';
 import { GraphQLError } from 'graphql';
 import { createStore, Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
+import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
+import { UPDATE_PAGE_LAYOUT_WIDGET_IS_ACTIVE } from '@/page-layout/graphql/mutations/updatePageLayoutWidgetIsActive';
+import { useUpdatePageLayoutWidgetsIsActive } from '@/page-layout/hooks/useUpdatePageLayoutWidgetsIsActive';
 
 const handleMetadataError = vi.fn();
 

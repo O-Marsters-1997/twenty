@@ -1,14 +1,14 @@
-import { recordTableZIndex } from '../../constants/recordTableLayout.stylex';
-import { getRecordTableColumnFieldWidthClassName } from '@/object-record/record-table/utils/getRecordTableColumnFieldWidthClassName';
-import { mergeClassName } from '@/page-layout/utils/mergeClassName';
 import * as stylex from '@stylexjs/stylex';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import {
   accent,
   background,
   borderColor,
   fontColor,
 } from 'twenty-ui/theme/tokens.stylex';
+import { getRecordTableColumnFieldWidthClassName } from '@/object-record/record-table/utils/getRecordTableColumnFieldWidthClassName';
+import { mergeClassName } from '@/page-layout/utils/mergeClassName';
+import { recordTableZIndex } from '../../constants/recordTableLayout.stylex';
 
 export const RecordTableCellFirstRowFirstColumn = ({
   children,

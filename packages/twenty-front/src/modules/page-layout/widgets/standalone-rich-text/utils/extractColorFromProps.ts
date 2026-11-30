@@ -1,5 +1,5 @@
-import { type BlockNoteColor } from '@/page-layout/widgets/standalone-rich-text/types/BlockNoteColor';
 import { isString } from '@sniptt/guards';
+import type { BlockNoteColor } from '@/page-layout/widgets/standalone-rich-text/types/BlockNoteColor';
 
 export const extractColorFromProps = (
   props: Record<string, unknown>,

@@ -1,8 +1,7 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-import { aiChatContentContainerStyles } from '@/ai/components/StyledAiChatContentContainer';
-
 import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { aiChatContentContainerStyles } from '@/ai/components/StyledAiChatContentContainer';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 
 const styles = stylex.create({
   skeletonContainer: {

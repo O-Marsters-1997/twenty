@@ -1,4 +1,8 @@
+import { useLingui } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
+import { IconLock } from 'twenty-ui/icon';
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
+import { useTheme } from 'twenty-ui/theme';
 import {
   backgroundTransparent,
   borderColor,
@@ -9,10 +13,6 @@ import {
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
-import { useLingui } from '@lingui/react/macro';
-import { IconLock } from 'twenty-ui/icon';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { useTheme } from 'twenty-ui/theme';
 import { MessageChannelVisibility } from '~/generated/graphql';
 
 const styles = stylex.create({

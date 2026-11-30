@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { MetricRow } from '@ui/components';
 import { IconFiles } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Card } from '@ui/primitives/surfaces/Card/Card';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
+import { useState } from 'react';
+import { expect, userEvent, within } from 'storybook/test';
 
 const meta: Meta<typeof MetricRow> = {
   id: 'ui-data-display-metricrow',

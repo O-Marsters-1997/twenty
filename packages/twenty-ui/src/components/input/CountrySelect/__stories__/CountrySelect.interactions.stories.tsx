@@ -1,14 +1,13 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type CSSProperties, useState } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
 import { ThemeProvider } from '@ui/theme/ThemeProvider';
+import { type CSSProperties, useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { CountrySelect } from '../CountrySelect';
-import { type CountrySelectProps } from '../types/CountrySelectProps';
+import type { CountrySelectProps } from '../types/CountrySelectProps';
 import { COUNTRY_CHOICES } from './COUNTRY_CHOICES';
 import { CountrySelectExample } from './CountrySelectExample';
 import { waitForCountryPopup } from './waitForCountryPopup';

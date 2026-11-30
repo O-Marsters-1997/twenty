@@ -1,4 +1,4 @@
-import { type RecordPickerPickableMorphItem } from '@/object-record/record-picker/types/RecordPickerPickableMorphItem';
+import type { RecordPickerPickableMorphItem } from '@/object-record/record-picker/types/RecordPickerPickableMorphItem';
 
 export const upsertMorphItem = (
   morphItems: RecordPickerPickableMorphItem[],

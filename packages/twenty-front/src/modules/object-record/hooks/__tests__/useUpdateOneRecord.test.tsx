@@ -1,5 +1,5 @@
-import type { Mock } from 'vitest';
 import { act, renderHook } from '@testing-library/react';
+import type { Mock } from 'vitest';
 
 import {
   query,

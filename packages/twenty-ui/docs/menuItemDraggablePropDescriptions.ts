@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type MenuItemDraggable } from '../src/components/navigation/MenuItemDraggable/MenuItemDraggable';
+import type { MenuItemDraggable } from '../src/components/navigation/MenuItemDraggable/MenuItemDraggable';
 
 export const MENU_ITEM_DRAGGABLE_PROP_DESCRIPTIONS = {
   LeftIcon: 'Leading icon component.',

@@ -1,8 +1,8 @@
-import { type FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
-import { type FlatIndexMetadataItem } from '@/metadata-store/types/FlatIndexMetadataItem';
-import { type FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
+import type { FlatFieldMetadataItem } from '@/metadata-store/types/FlatFieldMetadataItem';
+import type { FlatIndexMetadataItem } from '@/metadata-store/types/FlatIndexMetadataItem';
+import type { FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
 import { mapPaginatedObjectMetadataItemsToObjectMetadataItems } from '@/object-metadata/utils/mapPaginatedObjectMetadataItemsToObjectMetadataItems';
-import { type ObjectMetadataItemsQuery } from '~/generated-metadata/graphql';
+import type { ObjectMetadataItemsQuery } from '~/generated-metadata/graphql';
 
 type SplitResult = {
   flatObjects: FlatObjectMetadataItem[];

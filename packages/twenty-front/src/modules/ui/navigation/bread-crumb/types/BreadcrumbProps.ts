@@ -1,4 +1,4 @@
-import { type BreadcrumbItem } from 'twenty-ui/primitives/navigation';
+import type { BreadcrumbItem } from 'twenty-ui/primitives/navigation';
 
 export type BreadcrumbProps = {
   className?: string;

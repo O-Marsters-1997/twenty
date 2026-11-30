@@ -1,12 +1,11 @@
 import { DirectionProvider } from '@base-ui/react/direction-provider';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fireEvent, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ComponentDecorator } from '@ui/testing';
+import { expect, fireEvent, fn, userEvent, within } from 'storybook/test';
 
 import { ResizeHandle } from '../ResizeHandle';
-import { type ResizeHandleProps } from '../types/ResizeHandleProps';
+import type { ResizeHandleProps } from '../types/ResizeHandleProps';
 
 import { ControlledResizeHandle } from './ControlledResizeHandle';
 import { withMockPointerCapture } from './withMockPointerCapture';

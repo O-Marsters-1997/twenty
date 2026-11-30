@@ -1,4 +1,4 @@
-import { ContextStorePageType, type CommandMenuContextApi } from '@/types';
+import { type CommandMenuContextApi, ContextStorePageType } from '@/types';
 import { evaluateConditionalAvailabilityExpression } from '../evaluateConditionalAvailabilityExpression';
 
 const buildContext = (

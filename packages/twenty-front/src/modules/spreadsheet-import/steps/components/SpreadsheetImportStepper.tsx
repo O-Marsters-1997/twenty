@@ -1,18 +1,18 @@
-import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
-import { ImportDataStep } from '@/spreadsheet-import/steps/components/ImportDataStep';
-import { type SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
-import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
+import * as stylex from '@stylexjs/stylex';
 import { useCallback, useState } from 'react';
 import { useToast } from 'twenty-ui/components/feedback';
 import { Loader } from 'twenty-ui/primitives/feedback';
 import { Dialog } from 'twenty-ui/primitives/surfaces';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
+import { ImportDataStep } from '@/spreadsheet-import/steps/components/ImportDataStep';
+import type { SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
+import { SpreadsheetImportStepType } from '@/spreadsheet-import/steps/types/SpreadsheetImportStepType';
 import { MatchColumnsStep } from './MatchColumnsStep/MatchColumnsStep';
 import { SelectHeaderStep } from './SelectHeaderStep/SelectHeaderStep';
 import { SelectSheetStep } from './SelectSheetStep/SelectSheetStep';
 import { UploadStep } from './UploadStep/UploadStep';
 import { ValidationStep } from './ValidationStep/ValidationStep';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type SpreadsheetImportStepperProps = {
   nextStep: () => void;

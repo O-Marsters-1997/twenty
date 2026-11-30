@@ -1,6 +1,7 @@
+import * as stylex from '@stylexjs/stylex';
 import { useContext } from 'react';
-import { type StepFilter, type StepFilterGroup } from 'twenty-shared/types';
-
+import type { StepFilter, StepFilterGroup } from 'twenty-shared/types';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { CoreWorkflowFilterFieldSelect } from '@/object-core/workflows/components/CoreWorkflowFilterFieldSelect';
 import { CoreWorkflowFilterValueInput } from '@/object-core/workflows/components/CoreWorkflowFilterValueInput';
 import { AdvancedFilterSidePanelColumn } from '@/object-record/advanced-filter/side-panel/components/AdvancedFilterSidePanelColumn';
@@ -8,8 +9,6 @@ import { WorkflowStepFilterLogicalOperatorCell } from '@/workflow/workflow-steps
 import { WorkflowStepFilterOperandSelect } from '@/workflow/workflow-steps/filters/components/WorkflowStepFilterOperandSelect';
 import { WorkflowStepFilterOptionsDropdown } from '@/workflow/workflow-steps/filters/components/WorkflowStepFilterOptionsDropdown';
 import { WorkflowStepFilterContext } from '@/workflow/workflow-steps/filters/states/context/WorkflowStepFilterContext';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type CoreWorkflowFilterColumnProps = {
   stepFilterGroup: StepFilterGroup;

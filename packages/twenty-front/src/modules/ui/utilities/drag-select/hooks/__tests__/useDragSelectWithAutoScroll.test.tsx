@@ -1,7 +1,6 @@
 import { renderHook } from '@testing-library/react';
-
-import { useComponentInstanceStateContext } from '@/ui/utilities/state/component-state/hooks/useComponentInstanceStateContext';
 import { useDragSelectWithAutoScroll } from '@/ui/utilities/drag-select/hooks/useDragSelectWithAutoScroll';
+import { useComponentInstanceStateContext } from '@/ui/utilities/state/component-state/hooks/useComponentInstanceStateContext';
 
 vi.mock(
   '@/ui/utilities/state/component-state/hooks/useComponentInstanceStateContext',

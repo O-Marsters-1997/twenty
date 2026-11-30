@@ -1,4 +1,4 @@
-import { type CalendarEventComposerInitialValues } from '@/activities/calendar/types/CalendarEventComposerInitialValues';
+import type { CalendarEventComposerInitialValues } from '@/activities/calendar/types/CalendarEventComposerInitialValues';
 import { SidePanelPageComponentInstanceContext } from '@/side-panel/states/contexts/SidePanelPageComponentInstanceContext';
 import { createAtomComponentState } from '@/ui/utilities/state/jotai/utils/createAtomComponentState';
 

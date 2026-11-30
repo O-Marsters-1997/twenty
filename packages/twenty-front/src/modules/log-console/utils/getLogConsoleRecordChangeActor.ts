@@ -3,8 +3,8 @@ import { isNonEmptyString } from '@sniptt/guards';
 import { isDefined } from 'twenty-shared/utils';
 
 import { LOG_CONSOLE_RECORD_ACTIONS } from '@/log-console/constants/LogConsoleRecordActions';
-import { type FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 
 export const getLogConsoleRecordChangeActor = (
   entry: EventLogRecord,

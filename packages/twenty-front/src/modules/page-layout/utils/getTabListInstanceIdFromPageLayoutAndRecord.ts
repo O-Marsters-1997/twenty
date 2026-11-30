@@ -1,7 +1,7 @@
-import { type TargetRecordIdentifier } from '@/ui/layout/contexts/TargetRecordIdentifier';
-import { type LayoutRenderingContextType } from '@/ui/layout/contexts/LayoutRenderingContext';
-import { getTabListInstanceIdFromPageLayoutId } from './getTabListInstanceIdFromPageLayoutId';
 import { isDefined } from 'twenty-shared/utils';
+import type { LayoutRenderingContextType } from '@/ui/layout/contexts/LayoutRenderingContext';
+import type { TargetRecordIdentifier } from '@/ui/layout/contexts/TargetRecordIdentifier';
+import { getTabListInstanceIdFromPageLayoutId } from './getTabListInstanceIdFromPageLayoutId';
 
 export const getTabListInstanceIdFromPageLayoutAndRecord = ({
   pageLayoutId,

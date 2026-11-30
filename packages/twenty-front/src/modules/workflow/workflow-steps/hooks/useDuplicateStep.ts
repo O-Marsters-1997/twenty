@@ -1,11 +1,11 @@
+import type { Difference } from 'microdiff';
+import { useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
 import { useGetUpdatableWorkflowVersionOrThrow } from '@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow';
 import { workflowLastCreatedStepIdComponentState } from '@/workflow/states/workflowLastCreatedStepIdComponentState';
 import { workflowSelectedNodeComponentState } from '@/workflow/workflow-diagram/states/workflowSelectedNodeComponentState';
 import { useDuplicateWorkflowVersionStep } from '@/workflow/workflow-steps/hooks/useDuplicateWorkflowVersionStep';
-import { type Difference } from 'microdiff';
-import { useState } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useDuplicateStep = () => {
   const [isLoading, setIsLoading] = useState(false);

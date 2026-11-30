@@ -1,9 +1,8 @@
+import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { createRef, type ComponentPropsWithRef, type MouseEvent } from 'react';
+import { type ComponentPropsWithRef, createRef, type MouseEvent } from 'react';
 import { describe, expect, it, vi } from 'vitest';
-
-import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 
 import { Breadcrumb } from '../Breadcrumb';
 

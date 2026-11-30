@@ -1,7 +1,7 @@
 import { renderHook } from '@testing-library/react';
 
 import { useNotes } from '@/activities/notes/hooks/useNotes';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 
 vi.mock('@/activities/hooks/useActivities', () => ({
   useActivities: vi.fn(() => ({

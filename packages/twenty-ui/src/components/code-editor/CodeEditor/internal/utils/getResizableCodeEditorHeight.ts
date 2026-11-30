@@ -1,7 +1,7 @@
 import { isNumber } from '@sniptt/guards';
 
 import { CODE_EDITOR_DEFAULT_HEIGHT } from '../constants/CodeEditorDefaultHeight';
-import { type ResizedCodeEditorHeight } from '../types/ResizedCodeEditorHeight';
+import type { ResizedCodeEditorHeight } from '../types/ResizedCodeEditorHeight';
 import { getBoundedCodeEditorHeight } from './getBoundedCodeEditorHeight';
 
 export const getResizableCodeEditorHeight = ({

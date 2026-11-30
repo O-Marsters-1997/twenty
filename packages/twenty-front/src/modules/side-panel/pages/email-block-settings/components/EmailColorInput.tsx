@@ -1,11 +1,11 @@
-import { EmailFieldLabel } from '@/side-panel/pages/email-block-settings/components/EmailFieldLabel';
-import { TextInput } from '@/ui/input/components/TextInput';
 import * as stylex from '@stylexjs/stylex';
 import {
   borderColor,
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { EmailFieldLabel } from '@/side-panel/pages/email-block-settings/components/EmailFieldLabel';
+import { TextInput } from '@/ui/input/components/TextInput';
 
 const styles = stylex.create({
   row: {
@@ -51,7 +51,6 @@ const styles = stylex.create({
 
 const HEX_COLOR_PATTERN = /^#[0-9a-fA-F]{6}$/;
 
-// oxlint-disable-next-line twenty/no-hardcoded-colors
 const COLOR_SWATCH_FALLBACK = '#ffffff';
 
 type EmailColorInputProps = {

@@ -1,9 +1,8 @@
 import { renderHook } from '@testing-library/react';
 import { Fragment, Slice } from '@tiptap/pm/model';
 import type { Editor } from '@tiptap/react';
-
-import { parseEditorContent } from '@/workflow/workflow-variables/utils/parseEditorContent';
 import { useTextVariableEditor } from '@/object-record/record-field/ui/form-types/hooks/useTextVariableEditor';
+import { parseEditorContent } from '@/workflow/workflow-variables/utils/parseEditorContent';
 
 const mockPasteEvent = (text: string) =>
   ({

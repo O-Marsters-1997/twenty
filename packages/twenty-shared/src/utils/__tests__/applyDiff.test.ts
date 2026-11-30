@@ -1,4 +1,4 @@
-import { type Difference } from 'microdiff';
+import type { Difference } from 'microdiff';
 
 import { applyDiff } from '@/utils/applyDiff';
 
@@ -388,9 +388,7 @@ describe('applyDiff', () => {
         ];
 
         expect(() => applyDiff(obj, diffs)).toThrow(
-          new RegExp(
-            `Refusing to set forbidden property key.*prototype pollution protection`,
-          ),
+          /Refusing to set forbidden property key.*prototype pollution protection/,
         );
       });
     });

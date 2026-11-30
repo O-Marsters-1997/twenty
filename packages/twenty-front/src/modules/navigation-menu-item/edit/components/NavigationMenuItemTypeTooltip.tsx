@@ -1,18 +1,18 @@
-import { type ReactElement } from 'react';
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { useLingui } from '@lingui/react/macro';
+import type { ReactElement } from 'react';
 import { NavigationMenuItemType } from 'twenty-shared/types';
 import {
   IconAddressBook,
   IconBox,
+  type IconComponent,
   IconFolder,
   IconLink,
   IconPerspective,
   IconTable,
-  type IconComponent,
 } from 'twenty-ui/icon';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { useTheme } from 'twenty-ui/theme';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 
 type NavigationMenuItemTypeTooltipProps = {
   type: NavigationMenuItemType;

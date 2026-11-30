@@ -1,10 +1,10 @@
+import { FloatingPortal, flip, offset, useFloating } from '@floating-ui/react';
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { zIndex } from '@/ui/layout/constants/layout.stylex';
 import { OverlayContainer } from '@/ui/layout/overlay/components/OverlayContainer';
 import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useListenClickOutside';
-import { flip, FloatingPortal, offset, useFloating } from '@floating-ui/react';
-import { type ReactNode } from 'react';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 type ExpandedFieldDisplayProps = {
   anchorElement?: HTMLElement;

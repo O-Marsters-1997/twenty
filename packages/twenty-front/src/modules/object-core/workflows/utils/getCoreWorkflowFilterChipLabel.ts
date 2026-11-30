@@ -1,12 +1,12 @@
 import { t } from '@lingui/core/macro';
-import { ViewFilterOperand, type StepFilter } from 'twenty-shared/types';
+import { type StepFilter, ViewFilterOperand } from 'twenty-shared/types';
 import {
   isDefined,
   parseJson,
   safeParseRelativeDateFilterJsonStringified,
 } from 'twenty-shared/utils';
 
-import { type CoreWorkflowFilterFieldDefinition } from '@/object-core/workflows/constants/CoreWorkflowFilterFields';
+import type { CoreWorkflowFilterFieldDefinition } from '@/object-core/workflows/constants/CoreWorkflowFilterFields';
 import { findCoreWorkflowFilterField } from '@/object-core/workflows/utils/findCoreWorkflowFilterField';
 import { getOperandLabelShort } from '@/object-record/object-filter-dropdown/utils/getOperandLabel';
 import { getRelativeDateDisplayValue } from '@/object-record/object-filter-dropdown/utils/getRelativeDateDisplayValue';

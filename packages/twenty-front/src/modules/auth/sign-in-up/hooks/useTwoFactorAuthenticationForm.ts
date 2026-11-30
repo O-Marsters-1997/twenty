@@ -5,10 +5,7 @@ import { z } from 'zod';
 
 const createOtpValidationSchema = () =>
   z.object({
-    otp: z
-      .string()
-      .trim()
-      .length(6, t`OTP must be exactly 6 digits`),
+    otp: z.string().trim().length(6, t`OTP must be exactly 6 digits`),
   });
 
 export type OTPFormValues = z.infer<

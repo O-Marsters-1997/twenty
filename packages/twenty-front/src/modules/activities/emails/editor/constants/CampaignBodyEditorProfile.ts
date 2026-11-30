@@ -1,8 +1,8 @@
-import { EmailThemedDocument } from '@/activities/emails/editor/extensions/EmailThemedDocument';
 import { CampaignVariableTag } from '@/activities/emails/editor/extensions/campaign-variables/CampaignVariableTag';
-import { BlockDragAndDrop } from '@/advanced-text-editor/extensions/BlockDragAndDrop';
+import { EmailThemedDocument } from '@/activities/emails/editor/extensions/EmailThemedDocument';
 import { ADVANCED_TEXT_EDITOR_BLOCK_EXTENSIONS } from '@/advanced-text-editor/constants/AdvancedTextEditorBlockExtensions';
-import { type AdvancedTextEditorProfile } from '@/advanced-text-editor/types/AdvancedTextEditorProfile';
+import { BlockDragAndDrop } from '@/advanced-text-editor/extensions/BlockDragAndDrop';
+import type { AdvancedTextEditorProfile } from '@/advanced-text-editor/types/AdvancedTextEditorProfile';
 import { buildFullRichTextExtensions } from '@/advanced-text-editor/utils/buildFullRichTextExtensions';
 
 export const CAMPAIGN_BODY_EDITOR_PROFILE = {

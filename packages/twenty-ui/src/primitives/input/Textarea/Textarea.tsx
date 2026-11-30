@@ -1,5 +1,7 @@
 import { Input as InputPrimitive } from '@base-ui/react/input';
 import * as stylex from '@stylexjs/stylex';
+import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import { isDefined } from '@ui/utilities/utils/isDefined';
 import {
   type ChangeEvent,
   useLayoutEffect,
@@ -7,9 +9,6 @@ import {
   useRef,
   useState,
 } from 'react';
-
-import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { isDefined } from '@ui/utilities/utils/isDefined';
 
 import {
   backgroundTransparent,
@@ -22,13 +21,12 @@ import {
   fontWeight,
   spacing,
 } from '../../../theme/tokens.stylex';
-
-import { TextareaControl } from './internal/TextareaControl';
 import { formatInlineBlockSize } from './internal/formatInlineBlockSize';
 import { mergeRefs } from './internal/mergeRefs';
 import { observeTextareaWidth } from './internal/observeTextareaWidth';
 import { resizeTextareaToContent } from './internal/resizeTextareaToContent';
-import { type TextareaProps } from './types/TextareaProps';
+import { TextareaControl } from './internal/TextareaControl';
+import type { TextareaProps } from './types/TextareaProps';
 
 export const Textarea = ({
   size = 'md',

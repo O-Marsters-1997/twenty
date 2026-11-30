@@ -1,7 +1,15 @@
-import { test as base, expect, Locator, Page } from '@playwright/test';
+import {
+  test as base,
+  expect,
+  type Locator,
+  type Page,
+} from '@playwright/test';
 import { createCoreWorkflow } from '../requests/create-core-workflow';
 import { deleteCoreWorkflows } from '../requests/delete-core-workflows';
-import { WorkflowActionType, WorkflowTriggerType } from '../types/workflows';
+import type {
+  WorkflowActionType,
+  WorkflowTriggerType,
+} from '../types/workflows';
 
 export class WorkflowVisualizerPage {
   #page: Page;

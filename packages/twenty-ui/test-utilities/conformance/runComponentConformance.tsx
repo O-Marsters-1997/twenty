@@ -1,4 +1,6 @@
 import { render, screen } from '@testing-library/react';
+import { ThemeProvider } from '@ui/theme';
+import { isDefined } from '@ui/utilities';
 import {
   cloneElement,
   createElement,
@@ -13,15 +15,12 @@ import {
   describe,
   expect,
   it,
-  vi,
   type MockInstance,
+  vi,
 } from 'vitest';
 
-import { ThemeProvider } from '@ui/theme';
-import { isDefined } from '@ui/utilities';
-
-import { type ComponentConformanceCase } from './types/ComponentConformanceCase';
-import { type ComponentConformanceOptions } from './types/ComponentConformanceOptions';
+import type { ComponentConformanceCase } from './types/ComponentConformanceCase';
+import type { ComponentConformanceOptions } from './types/ComponentConformanceOptions';
 import { hideGlobals } from './utils/hideGlobals';
 
 const CONFORMANCE_TEST_ID = 'conformance-root';

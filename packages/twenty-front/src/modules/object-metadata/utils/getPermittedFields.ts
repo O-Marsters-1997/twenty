@@ -1,6 +1,6 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { ObjectPermissions } from 'twenty-shared/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { getFieldPermissions } from '@/object-metadata/utils/getFieldPermissions';
-import { type ObjectPermissions } from 'twenty-shared/types';
 
 type GetPermittedFieldsArgs = {
   fields: FieldMetadataItem[];

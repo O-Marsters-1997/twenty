@@ -1,10 +1,9 @@
-import { useCallback } from 'react';
-
-import { useOrigin } from '@/domain-manager/hooks/useOrigin';
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
+import { useCallback } from 'react';
 import { useToast } from 'twenty-ui/components/feedback';
+import { useOrigin } from '@/domain-manager/hooks/useOrigin';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { ResendEmailVerificationTokenDocument } from '~/generated-metadata/graphql';
 
 export const useHandleResendEmailVerificationToken = () => {

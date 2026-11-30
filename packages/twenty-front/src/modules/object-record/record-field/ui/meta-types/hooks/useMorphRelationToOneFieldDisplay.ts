@@ -1,20 +1,16 @@
 import { isNonEmptyString } from '@sniptt/guards';
 import { useContext } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { PreComputedChipGeneratorsContext } from '@/object-metadata/contexts/PreComputedChipGeneratorsContext';
-
-import { FIELD_EDIT_BUTTON_WIDTH } from '@/ui/field/display/constants/FieldEditButtonWidth';
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
+import type { FieldMorphRelationManyToOneValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 import { assertFieldMetadata } from '@/object-record/record-field/ui/types/guards/assertFieldMetadata';
 import { isFieldMorphRelation } from '@/object-record/record-field/ui/types/guards/isFieldMorphRelation';
 
 import { useRecordFieldValue } from '@/object-record/record-store/hooks/useRecordFieldValue';
-
-import { type FieldMorphRelationManyToOneValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { isDefined } from 'twenty-shared/utils';
+import { FIELD_EDIT_BUTTON_WIDTH } from '@/ui/field/display/constants/FieldEditButtonWidth';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 export const useMorphRelationToOneFieldDisplay = () => {
   const { recordId, fieldDefinition, maxWidth } = useContext(FieldContext);

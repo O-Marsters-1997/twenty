@@ -1,4 +1,4 @@
-import { type EachTestingContext } from '@/testing/types/EachTestingContext';
+import type { EachTestingContext } from '@/testing/types/EachTestingContext';
 import { trimAndRemoveDuplicatedWhitespacesFromString } from '../trim-and-remove-duplicated-whitespaces-from-string';
 
 type TrimAndRemoveWhitespacesTestCase = EachTestingContext<{

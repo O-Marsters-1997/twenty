@@ -1,14 +1,14 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { filterSortableFieldMetadataItems } from '@/object-metadata/utils/filterSortableFieldMetadataItems';
-import { type RecordSort } from '@/object-record/record-sort/types/RecordSort';
-import { Select } from '@/ui/input/components/Select';
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { IconArrowsSort, IconTrash, useIcons } from 'twenty-ui/icon';
 import { Button, type SelectOption } from 'twenty-ui/primitives/input';
-import { v4 as uuidv4 } from 'uuid';
-import { ViewSortDirection } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { v4 as uuidv4 } from 'uuid';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { filterSortableFieldMetadataItems } from '@/object-metadata/utils/filterSortableFieldMetadataItems';
+import type { RecordSort } from '@/object-record/record-sort/types/RecordSort';
+import { Select } from '@/ui/input/components/Select';
+import { ViewSortDirection } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({
   container: {

@@ -1,6 +1,5 @@
-import { FieldMetadataType } from '~/generated-metadata/graphql';
-
 import { isSelectOptionDefaultValue } from '@/settings/data-model/utils/isSelectOptionDefaultValue';
+import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 describe('isSelectOptionDefaultValue', () => {
   describe('SELECT field', () => {

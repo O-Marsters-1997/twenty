@@ -1,4 +1,4 @@
-import { type Temporal } from 'temporal-polyfill';
+import type { Temporal } from 'temporal-polyfill';
 import { ViewFilterOperand } from 'twenty-shared/types';
 
 import { FieldMetadataType } from '~/generated-metadata/graphql';

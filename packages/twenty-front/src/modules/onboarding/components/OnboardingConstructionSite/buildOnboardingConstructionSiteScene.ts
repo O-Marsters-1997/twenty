@@ -1,9 +1,9 @@
 import { isDefined } from 'twenty-shared/utils';
 
-import { type OnboardingConstructionSiteConstruction } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteConstruction';
-import {
-  type OnboardingConstructionSiteInstances,
-  type OnboardingConstructionSiteMeshName,
+import type { OnboardingConstructionSiteConstruction } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteConstruction';
+import type {
+  OnboardingConstructionSiteInstances,
+  OnboardingConstructionSiteMeshName,
 } from '@/onboarding/components/OnboardingConstructionSite/OnboardingConstructionSiteInstances';
 import {
   type OnboardingConstructionSiteVector,
@@ -966,13 +966,11 @@ export const buildOnboardingConstructionSiteScene = ({
           (MIXER_TRUCK_TURN_END_PROGRESS - MIXER_TRUCK_TURN_START_PROGRESS),
       ),
     );
-    const driveProgress = Math.pow(
+    const driveProgress =
       clampToUnitRange(
         (exitProgress - MIXER_TRUCK_TURN_END_PROGRESS) /
           (1 - MIXER_TRUCK_TURN_END_PROGRESS),
-      ),
-      2,
-    );
+      ) ** 2;
     const turnAngle = Math.PI * turnProgress;
     const turnRadius = MIXER_TRUCK_TURN_RADIUS * frame.scale;
     buildMixerTruck(

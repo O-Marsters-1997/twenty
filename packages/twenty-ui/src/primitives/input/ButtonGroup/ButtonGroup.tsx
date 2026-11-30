@@ -13,7 +13,7 @@ import {
 } from '../../../theme/tokens.stylex';
 import { buttonVars } from '../Button/Button.stylex';
 import { ButtonGroupContext } from './internal/ButtonGroupContext';
-import { type ButtonGroupProps } from './types/ButtonGroupProps';
+import type { ButtonGroupProps } from './types/ButtonGroupProps';
 
 export const ButtonGroup = ({
   attached = true,

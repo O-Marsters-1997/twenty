@@ -1,6 +1,6 @@
-import type { Mock } from 'vitest';
 import { act, renderHook, waitFor } from '@testing-library/react';
-import { type EmailAttachment } from 'twenty-shared/types';
+import type { EmailAttachment } from 'twenty-shared/types';
+import type { Mock } from 'vitest';
 
 import { useAttachEmailFiles } from '@/activities/emails/hooks/useAttachEmailFiles';
 import { useUploadEmailAttachment } from '@/activities/emails/hooks/useUploadEmailAttachment';

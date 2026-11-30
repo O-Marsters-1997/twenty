@@ -1,6 +1,6 @@
-import { type RecordChipData } from '@/object-record/record-field/ui/types/RecordChipData';
 import { isFieldFullNameValue } from '@/object-record/record-field/ui/types/guards/isFieldFullNameValue';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { RecordChipData } from '@/object-record/record-field/ui/types/RecordChipData';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 type GenerateDefaultRecordChipDataArgs = {
   record: ObjectRecord;

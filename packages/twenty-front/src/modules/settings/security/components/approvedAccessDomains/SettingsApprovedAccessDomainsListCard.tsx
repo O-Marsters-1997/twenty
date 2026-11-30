@@ -1,8 +1,13 @@
-import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
+import { useQuery } from '@apollo/client/react';
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-
 import { SettingsPath } from 'twenty-shared/types';
-
+import { getSettingsPath } from 'twenty-shared/utils';
+import { IconAt, IconMailCog } from 'twenty-ui/icon';
+import { Status } from 'twenty-ui/primitives/data-display';
+import { ToastOnQueryErrorEffect } from '@/apollo/components/ToastOnQueryErrorEffect';
 import { SettingsCard } from '@/settings/components/SettingsCard';
 import { SettingsListCard } from '@/settings/components/SettingsListCard';
 import { useGetAddedRelativeDateDescription } from '@/settings/hooks/useGetAddedRelativeDateDescription';
@@ -10,13 +15,6 @@ import { SettingsSecurityApprovedAccessDomainRowDropdownMenu } from '@/settings/
 import { SettingsSecurityApprovedAccessDomainValidationEffect } from '@/settings/security/components/approvedAccessDomains/SettingsSecurityApprovedAccessDomainValidationEffect';
 import { approvedAccessDomainsState } from '@/settings/security/states/ApprovedAccessDomainsState';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { useQuery } from '@apollo/client/react';
-import * as stylex from '@stylexjs/stylex';
-import { useLingui } from '@lingui/react/macro';
-import { useEffect } from 'react';
-import { getSettingsPath } from 'twenty-shared/utils';
-import { Status } from 'twenty-ui/primitives/data-display';
-import { IconAt, IconMailCog } from 'twenty-ui/icon';
 import { GetApprovedAccessDomainsDocument } from '~/generated-metadata/graphql';
 
 const styles = stylex.create({

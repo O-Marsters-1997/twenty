@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type OverflowingList } from '../src/components/layout/OverflowingList/OverflowingList';
+import type { OverflowingList } from '../src/components/layout/OverflowingList/OverflowingList';
 
 export const OVERFLOWING_LIST_PROP_DESCRIPTIONS = {
   children: 'Complete ordered list of elements, each with a stable key.',

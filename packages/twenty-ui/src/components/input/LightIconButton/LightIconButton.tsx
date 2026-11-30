@@ -1,12 +1,11 @@
 import * as stylex from '@stylexjs/stylex';
-import { useContext } from 'react';
-
 import { IconButton } from '@ui/components/input/IconButton/IconButton';
 import { ButtonGroupContext } from '@ui/primitives/input/ButtonGroup/internal/ButtonGroupContext';
 import { mergeXstyles } from '@ui/utilities/internal/mergeXstyles';
+import { useContext } from 'react';
 
 import { fontColor, iconSize } from '../../../theme/tokens.stylex';
-import { type LightIconButtonProps } from './types/LightIconButtonProps';
+import type { LightIconButtonProps } from './types/LightIconButtonProps';
 
 export const LightIconButton = ({
   color,

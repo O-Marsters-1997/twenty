@@ -1,5 +1,5 @@
 import { usePersistedCampaignDraft } from '@/activities/emails/hooks/usePersistedCampaignDraft';
-import { type MessageCampaign } from '@/activities/emails/types/MessageCampaign';
+import type { MessageCampaign } from '@/activities/emails/types/MessageCampaign';
 
 type CampaignDetailsDraft = {
   listId: string | null;

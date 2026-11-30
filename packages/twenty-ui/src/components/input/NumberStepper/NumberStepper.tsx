@@ -4,18 +4,18 @@ import * as stylex from '@stylexjs/stylex';
 
 import { IconMinus, IconPlus } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
-import { type ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
+import type { ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
 import { inputStyles } from '@ui/primitives/input/Input/Input.stylex';
 import { NumberField } from '@ui/primitives/input/NumberField/NumberField';
 import { numberFieldStyles } from '@ui/primitives/input/NumberField/NumberField.stylex';
-import { type NumberFieldRootProps } from '@ui/primitives/input/NumberField/types/NumberFieldRootProps';
+import type { NumberFieldRootProps } from '@ui/primitives/input/NumberField/types/NumberFieldRootProps';
 import { useTheme } from '@ui/theme';
 import { mergeXstyles } from '@ui/utilities/internal/mergeXstyles';
 
 import { fontWeight, spacing } from '../../../theme/tokens.stylex';
 import { NUMBER_STEPPER_FORMAT } from './internal/constants/NumberStepperFormat';
 import { isBlurRoundingOfCurrentValue } from './internal/utils/isBlurRoundingOfCurrentValue';
-import { type NumberStepperProps } from './types/NumberStepperProps';
+import type { NumberStepperProps } from './types/NumberStepperProps';
 
 export const NumberStepper = ({
   value,

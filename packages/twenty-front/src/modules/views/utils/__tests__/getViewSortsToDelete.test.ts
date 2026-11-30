@@ -1,6 +1,6 @@
-import { type ViewSort } from '@/views/types/ViewSort';
-import { ViewSortDirection } from '~/generated-metadata/graphql';
+import type { ViewSort } from '@/views/types/ViewSort';
 import { getViewSortsToDelete } from '@/views/utils/getViewSortsToDelete';
+import { ViewSortDirection } from '~/generated-metadata/graphql';
 
 describe('getViewSortsToDelete', () => {
   const baseSort: ViewSort = {

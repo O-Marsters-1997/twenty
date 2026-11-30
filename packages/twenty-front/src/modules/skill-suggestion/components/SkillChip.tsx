@@ -1,4 +1,4 @@
-import { type NodeViewProps } from '@tiptap/core';
+import type { NodeViewProps } from '@tiptap/core';
 import { NodeViewWrapper } from '@tiptap/react';
 
 import { SkillReferenceChip } from '@/skill-suggestion/components/SkillReferenceChip';

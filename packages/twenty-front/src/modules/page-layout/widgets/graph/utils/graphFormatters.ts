@@ -1,7 +1,7 @@
 import { formatToShortNumber, isDefined } from 'twenty-shared/utils';
 import {
-  formatNumber as utilFormatNumber,
   type FormatNumberOptions,
+  formatNumber as utilFormatNumber,
 } from '@/localization/utils/formatNumber';
 
 export type GraphValueFormatOptions = {

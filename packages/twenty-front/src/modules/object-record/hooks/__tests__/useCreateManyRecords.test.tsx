@@ -1,7 +1,6 @@
 import { act, renderHook } from '@testing-library/react';
-import { v4 } from 'uuid';
-
 import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { v4 } from 'uuid';
 import { triggerCreateRecordsOptimisticEffect } from '@/apollo/optimistic-effect/utils/triggerCreateRecordsOptimisticEffect';
 import {
   query,

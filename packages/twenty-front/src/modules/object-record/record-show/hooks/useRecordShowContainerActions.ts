@@ -1,7 +1,7 @@
 import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
-import {
-  type RecordUpdateHook,
-  type RecordUpdateHookParams,
+import type {
+  RecordUpdateHook,
+  RecordUpdateHookParams,
 } from '@/object-record/record-field/ui/contexts/FieldContext';
 
 interface UseRecordShowContainerActionsProps {

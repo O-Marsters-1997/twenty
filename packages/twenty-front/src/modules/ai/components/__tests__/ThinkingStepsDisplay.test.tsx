@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { ThemeProvider } from 'twenty-ui/theme';
 
 import { ThinkingStepsDisplay } from '@/ai/components/ThinkingStepsDisplay';
-import { type ThinkingStepPart } from '@/ai/types/ThinkingStepPart';
+import type { ThinkingStepPart } from '@/ai/types/ThinkingStepPart';
 
 vi.mock('~/hooks/useCopyToClipboard', () => ({
   useCopyToClipboard: () => ({

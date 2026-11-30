@@ -1,4 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
+import type { ComponentProps, MouseEvent } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import {
   backgroundTransparent,
   borderColor,
@@ -8,8 +10,6 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { type ComponentProps, type MouseEvent } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 const styles = stylex.create({
   header: {

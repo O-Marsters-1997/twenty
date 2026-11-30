@@ -1,14 +1,14 @@
+import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutTabWidgetDropTarget } from '@/page-layout/components/dnd/PageLayoutTabWidgetDropTarget';
+import { PageLayoutTabListDragHandle } from '@/page-layout/components/PageLayoutTabListDragHandle';
 import { PAGE_LAYOUT_TAB_DND_TYPE } from '@/page-layout/constants/PageLayoutTabDndType';
 import { pageLayoutTabSettingsOpenTabIdComponentState } from '@/page-layout/states/pageLayoutTabSettingsOpenTabIdComponentState';
-import { type PageLayoutTabDragData } from '@/page-layout/types/PageLayoutTabDragData';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutTabDragData } from '@/page-layout/types/PageLayoutTabDragData';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { useLayoutRenderingContext } from '@/ui/layout/contexts/LayoutRenderingContext';
-import { type SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
+import type { SingleTabProps } from '@/ui/layout/tab-list/types/SingleTabProps';
 import { DragDropItemSortableCell } from '@/ui/utilities/drag-and-drop/components/DragDropItemSortableCell';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { isDefined } from 'twenty-shared/utils';
-import { PageLayoutTabListDragHandle } from '@/page-layout/components/PageLayoutTabListDragHandle';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 type PageLayoutTabListReorderableTabProps = {

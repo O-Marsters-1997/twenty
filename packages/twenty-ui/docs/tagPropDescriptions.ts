@@ -1,4 +1,4 @@
-import { type TagProps } from '../src/primitives/data-display/Tag/types/TagProps';
+import type { TagProps } from '../src/primitives/data-display/Tag/types/TagProps';
 
 export const TAG_PROP_DESCRIPTIONS = {
   color: 'Theme color for the tag, or `transparent` for an unfilled label.',

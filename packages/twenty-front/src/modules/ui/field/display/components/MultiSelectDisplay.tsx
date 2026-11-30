@@ -1,9 +1,9 @@
-import { type FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { isDefined } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 import { Tag } from 'twenty-ui/primitives/data-display';
-import { type SelectOption } from 'twenty-ui/primitives/input';
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 const styles = stylex.create({
   container: {

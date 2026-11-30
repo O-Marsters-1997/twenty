@@ -1,4 +1,6 @@
+import { FieldMetadataType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { JsonValue } from 'type-fest';
 import { FormAddressFieldInput } from '@/object-record/record-field/ui/form-types/components/FormAddressFieldInput';
 import { FormArrayFieldInput } from '@/object-record/record-field/ui/form-types/components/FormArrayFieldInput';
 import { FormBooleanFieldInput } from '@/object-record/record-field/ui/form-types/components/FormBooleanFieldInput';
@@ -17,28 +19,27 @@ import { FormMultiSelectFieldInput } from '@/object-record/record-field/ui/form-
 import { FormNumberFieldInput } from '@/object-record/record-field/ui/form-types/components/FormNumberFieldInput';
 import { FormPhoneFieldInput } from '@/object-record/record-field/ui/form-types/components/FormPhoneFieldInput';
 import { FormRawJsonFieldInput } from '@/object-record/record-field/ui/form-types/components/FormRawJsonFieldInput';
-import { FormRelationToOneFieldInput } from '@/object-record/record-field/ui/form-types/components/FormRelationToOneFieldInput';
 import { FormRecordRichTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormRecordRichTextFieldInput';
+import { FormRelationToOneFieldInput } from '@/object-record/record-field/ui/form-types/components/FormRelationToOneFieldInput';
 import { FormRichTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormRichTextFieldInput';
 import { FormSelectFieldInput } from '@/object-record/record-field/ui/form-types/components/FormSelectFieldInput';
 import { FormTextFieldInput } from '@/object-record/record-field/ui/form-types/components/FormTextFieldInput';
 import { FormUuidFieldInput } from '@/object-record/record-field/ui/form-types/components/FormUuidFieldInput';
-import { type FormFieldInputSettings } from '@/object-record/record-field/ui/form-types/types/FormFieldInputSettings';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldAddressValue,
-  type FieldArrayValue,
-  type FieldEmailsValue,
-  type FieldFullNameValue,
-  type FieldMetadata,
-  type FieldMultiSelectValue,
-  type FieldPhonesValue,
-  type FieldRelationToOneValue,
-  type FieldRelationValue,
-  type FieldRichTextValue,
-  type FormFieldCurrencyValue,
-  type FormFieldLinksValue,
+import type { FormFieldInputSettings } from '@/object-record/record-field/ui/form-types/types/FormFieldInputSettings';
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldAddressValue,
+  FieldArrayValue,
+  FieldEmailsValue,
+  FieldFullNameValue,
+  FieldMetadata,
+  FieldMultiSelectValue,
+  FieldPhonesValue,
+  FieldRelationToOneValue,
+  FieldRelationValue,
+  FieldRichTextValue,
+  FormFieldCurrencyValue,
+  FormFieldLinksValue,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { isFieldAddress } from '@/object-record/record-field/ui/types/guards/isFieldAddress';
 import { isFieldArray } from '@/object-record/record-field/ui/types/guards/isFieldArray';
@@ -60,8 +61,7 @@ import { isFieldRichText } from '@/object-record/record-field/ui/types/guards/is
 import { isFieldSelect } from '@/object-record/record-field/ui/types/guards/isFieldSelect';
 import { isFieldText } from '@/object-record/record-field/ui/types/guards/isFieldText';
 import { isFieldUuid } from '@/object-record/record-field/ui/types/guards/isFieldUuid';
-import { FieldMetadataType } from 'twenty-shared/types';
-import { type JsonValue } from 'type-fest';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 
 type FormFieldInputProps = {
   field: Pick<FieldDefinition<FieldMetadata>, 'label' | 'metadata' | 'type'>;

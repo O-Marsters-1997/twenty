@@ -1,7 +1,7 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import { IconBell } from '@ui/icon';
-import { type SwitchSize } from '@ui/primitives/input/Switch/types/SwitchSize';
+import type { SwitchSize } from '@ui/primitives/input/Switch/types/SwitchSize';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
@@ -10,7 +10,7 @@ import {
 } from '@ui/testing';
 
 import { SettingsRow } from '../SettingsRow';
-import { type SettingsRowProps } from '../types/SettingsRowProps';
+import type { SettingsRowProps } from '../types/SettingsRowProps';
 
 const meta: Meta<typeof SettingsRow> = {
   id: 'ui-components-settingsrow',

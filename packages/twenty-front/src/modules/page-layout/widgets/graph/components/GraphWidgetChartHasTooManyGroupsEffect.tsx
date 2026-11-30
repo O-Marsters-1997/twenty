@@ -1,6 +1,6 @@
+import { useEffect } from 'react';
 import { hasWidgetTooManyGroupsComponentState } from '@/page-layout/widgets/graph/states/hasWidgetTooManyGroupsComponentState';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import { useEffect } from 'react';
 
 type GraphWidgetChartHasTooManyGroupsEffectProps = {
   hasTooManyGroups: boolean;

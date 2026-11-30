@@ -1,18 +1,15 @@
-import {
-  type WorkflowStep,
-  type WorkflowTrigger,
-} from '@/workflow/types/Workflow';
-import {
-  type WorkflowDiagramEdgeData,
-  type WorkflowDiagramEdgeType,
-  type WorkflowRunDiagram,
-  type WorkflowRunDiagramNode,
-  type WorkflowRunDiagramStepNodeData,
+import { isDefined } from 'twenty-shared/utils';
+import { StepStatus, type WorkflowRunStepInfos } from 'twenty-shared/workflow';
+import type { WorkflowStep, WorkflowTrigger } from '@/workflow/types/Workflow';
+import type {
+  WorkflowDiagramEdgeData,
+  WorkflowDiagramEdgeType,
+  WorkflowRunDiagram,
+  WorkflowRunDiagramNode,
+  WorkflowRunDiagramStepNodeData,
 } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 import { generateWorkflowDiagram } from '@/workflow/workflow-diagram/utils/generateWorkflowDiagram';
 import { isStepNode } from '@/workflow/workflow-diagram/utils/isStepNode';
-import { isDefined } from 'twenty-shared/utils';
-import { StepStatus, type WorkflowRunStepInfos } from 'twenty-shared/workflow';
 
 const shouldOpenStep = ({
   nodeId,
@@ -59,7 +56,7 @@ export const generateWorkflowRunDiagram = ({
         id: string;
         data: WorkflowRunDiagramStepNodeData;
       }
-    | undefined = undefined;
+    | undefined;
 
   const workflowDiagram = generateWorkflowDiagram({
     trigger,

@@ -1,17 +1,16 @@
 import * as stylex from '@stylexjs/stylex';
-import React from 'react';
-
 import { joinClassNames } from '@ui/utilities/internal/joinClassNames';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import React from 'react';
 
 import { computeThemeFromCss } from './internal/computeThemeFromCss';
 import { getThemeContext } from './internal/getThemeContext';
 import { getThemeScopeContext } from './internal/getThemeScopeContext';
 import { resolveExplicitTheme } from './internal/resolveExplicitTheme';
-import { type ThemeContextType } from './internal/ThemeContextType';
-import { type ThemeProviderProps } from './ThemeProviderProps';
-import { type ThemeType } from './themeTypes';
+import type { ThemeContextType } from './internal/ThemeContextType';
+import type { ThemeProviderProps } from './ThemeProviderProps';
 import { darkTheme } from './themes.stylex';
+import type { ThemeType } from './themeTypes';
 
 const DARK_THEME_CLASS_NAME = stylex.props(darkTheme).className ?? '';
 

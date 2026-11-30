@@ -1,9 +1,8 @@
+import { Button } from '@ui/primitives/input/Button/Button';
 import { useState } from 'react';
 
-import { Button } from '@ui/primitives/input/Button/Button';
-
 import { CountrySelect } from '../CountrySelect';
-import { type CountrySelectProps } from '../types/CountrySelectProps';
+import type { CountrySelectProps } from '../types/CountrySelectProps';
 import { COUNTRY_CHOICES } from './COUNTRY_CHOICES';
 
 type CountrySelectAvailabilityExampleProps = Partial<CountrySelectProps> & {

@@ -1,4 +1,4 @@
-import { type ConnectedAccountProvider } from 'twenty-shared/types';
+import type { ConnectedAccountProvider } from 'twenty-shared/types';
 
 type ReplyContextLoading = {
   loading: true;

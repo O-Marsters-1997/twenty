@@ -1,4 +1,4 @@
-import { type BadgeProps } from '../src/primitives/data-display/Badge/types/BadgeProps';
+import type { BadgeProps } from '../src/primitives/data-display/Badge/types/BadgeProps';
 
 export const BADGE_PROP_DESCRIPTIONS = {
   children: 'Caller-provided text, numbers, icons, or other inline content.',

@@ -1,5 +1,5 @@
 import { convertBarOrLineChartConfigToPieChart } from '@/side-panel/pages/page-layout/utils/convertBarOrLineChartConfigToPieChart';
-import { type BarChartConfiguration } from '~/generated-metadata/graphql';
+import type { BarChartConfiguration } from '~/generated-metadata/graphql';
 import {
   TEST_BAR_CHART_CONFIGURATION,
   TEST_LINE_CHART_CONFIGURATION,

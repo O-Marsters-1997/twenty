@@ -1,7 +1,7 @@
-import { useOnboardingMotionTransition } from '@/onboarding/hooks/useOnboardingMotionTransition';
 import * as stylex from '@stylexjs/stylex';
 import { AnimatePresence, motion } from 'framer-motion';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
+import { useOnboardingMotionTransition } from '@/onboarding/hooks/useOnboardingMotionTransition';
 
 const styles = stylex.create({
   reveal: {

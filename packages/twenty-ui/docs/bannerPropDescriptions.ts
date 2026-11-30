@@ -1,5 +1,5 @@
-import { type ComponentProps } from 'react';
-import { type Banner } from '../src/primitives/feedback/Banner/Banner';
+import type { ComponentProps } from 'react';
+import type { Banner } from '../src/primitives/feedback/Banner/Banner';
 
 export const BANNER_PROP_DESCRIPTIONS = {
   children: 'Caller-provided content, including text, links and controls.',

@@ -3,14 +3,14 @@ import * as stylex from '@stylexjs/stylex';
 
 import { useProvidedTextDirection } from '@ui/primitives/layout/DirectionProvider/internal/useProvidedTextDirection';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import {
   dialogPopupMarker,
   dialogPopupSizeStyles,
   dialogStyles,
 } from '../../internal/Dialog.stylex';
-import { type DialogPopupProps } from '../types/DialogPopupProps';
+import type { DialogPopupProps } from '../types/DialogPopupProps';
 
 export const DialogPopup = ({
   size = 'md',

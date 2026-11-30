@@ -3,7 +3,7 @@ import { isObject, isString } from '@sniptt/guards';
 import { evalFromContext } from '@/utils/evalFromContext';
 import { isDefined } from '@/utils/validation';
 
-const VARIABLE_PATTERN = RegExp('\\{\\{([^{}]+)\\}\\}', 'g');
+const VARIABLE_PATTERN = /\{\{([^{}]+)\}\}/g;
 
 export const isVariableReference = (input: unknown): boolean =>
   isString(input) && isDefined(input.match(VARIABLE_PATTERN));

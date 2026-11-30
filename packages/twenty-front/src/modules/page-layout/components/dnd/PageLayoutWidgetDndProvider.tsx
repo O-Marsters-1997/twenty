@@ -1,9 +1,9 @@
 import { DragDropProvider } from '@dnd-kit/react';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { PAGE_LAYOUT_DND_SENSORS } from '@/page-layout/constants/PageLayoutDndSensors';
 import { usePageLayoutWidgetDragAndDrop } from '@/page-layout/hooks/usePageLayoutWidgetDragAndDrop';
-import { type PageLayoutWidgetDndData } from '@/page-layout/types/PageLayoutWidgetDndData';
+import type { PageLayoutWidgetDndData } from '@/page-layout/types/PageLayoutWidgetDndData';
 import { DND_KIT_PROVIDER_PLUGINS_WITHOUT_DROP_ANIMATION } from '@/ui/utilities/drag-and-drop/constants/DndKitProviderPluginsWithoutDropAnimation';
 import { DragDropItemDndContext } from '@/ui/utilities/drag-and-drop/context/DragDropItemDndContext';
 

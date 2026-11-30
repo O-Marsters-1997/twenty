@@ -1,6 +1,6 @@
-import { SETTINGS_FIELD_TYPE_CONFIGS } from '@/settings/data-model/constants/SettingsFieldTypeConfigs';
-import { type SettingsFieldType } from '@/settings/data-model/types/SettingsFieldType';
 import { z } from 'zod';
+import { SETTINGS_FIELD_TYPE_CONFIGS } from '@/settings/data-model/constants/SettingsFieldTypeConfigs';
+import type { SettingsFieldType } from '@/settings/data-model/types/SettingsFieldType';
 
 export const settingsDataModelFieldTypeFormSchema = z.object({
   type: z.enum(

@@ -1,4 +1,4 @@
-import { lazy, type ComponentType } from 'react';
+import { type ComponentType, lazy } from 'react';
 import {
   isStandardTimelineActivityRendererUniversalIdentifier,
   STANDARD_TIMELINE_ACTIVITY_RENDERER_UNIVERSAL_IDENTIFIERS,
@@ -6,19 +6,19 @@ import {
 } from 'twenty-shared/timeline';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type StandardTimelineActivityRendererProps } from '@/activities/timeline-activities/rows/components/TimelineActivityRenderer';
+import type { StandardTimelineActivityRendererProps } from '@/activities/timeline-activities/rows/components/TimelineActivityRenderer';
 import { isTimelineActivityWithLinkedRecord } from '@/activities/timeline-activities/types/TimelineActivity';
 
 const EventCardCalendarEvent = lazy(() =>
-  import('@/activities/timeline-activities/rows/calendar/components/EventCardCalendarEvent').then(
-    (module) => ({ default: module.EventCardCalendarEvent }),
-  ),
+  import(
+    '@/activities/timeline-activities/rows/calendar/components/EventCardCalendarEvent'
+  ).then((module) => ({ default: module.EventCardCalendarEvent })),
 );
 
 const EventCardMessage = lazy(() =>
-  import('@/activities/timeline-activities/rows/message/components/EventCardMessage').then(
-    (module) => ({ default: module.EventCardMessage }),
-  ),
+  import(
+    '@/activities/timeline-activities/rows/message/components/EventCardMessage'
+  ).then((module) => ({ default: module.EventCardMessage })),
 );
 
 type MessageTimelineActivityRendererProps =

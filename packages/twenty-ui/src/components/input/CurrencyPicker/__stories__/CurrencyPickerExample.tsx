@@ -1,6 +1,5 @@
-import { type ComponentProps, useState } from 'react';
-
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
+import { type ComponentProps, useState } from 'react';
 
 import { CurrencyPicker } from '../CurrencyPicker';
 import { CURRENCY_PICKER_STORY_OPTIONS } from './currencyPickerStoryOptions';

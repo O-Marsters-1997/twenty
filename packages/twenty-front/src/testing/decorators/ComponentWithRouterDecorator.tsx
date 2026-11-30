@@ -1,6 +1,5 @@
-import { AppNavigatorProvider } from '@/app/components/AppNavigatorProvider';
-import { type JSX } from 'react';
-import { type Decorator } from '@storybook/react-vite';
+import type { Decorator } from '@storybook/react-vite';
+import type { JSX } from 'react';
 import {
   createMemoryRouter,
   createRoutesFromElements,
@@ -8,13 +7,12 @@ import {
   Route,
   RouterProvider,
 } from 'react-router-dom';
-
+import { ComponentStorybookLayout } from 'twenty-ui/testing';
+import { AppNavigatorProvider } from '@/app/components/AppNavigatorProvider';
 import {
   computeLocation,
   isRouteParams,
 } from '~/testing/decorators/PageDecorator';
-
-import { ComponentStorybookLayout } from 'twenty-ui/testing';
 
 interface StrictArgs {
   [name: string]: unknown;

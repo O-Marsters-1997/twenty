@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
 import { motion, useReducedMotion } from 'framer-motion';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { useTheme } from 'twenty-ui/theme';
 
 const styles = stylex.create({

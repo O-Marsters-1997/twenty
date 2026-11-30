@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
 import { action } from 'storybook/actions';
 import { within } from 'storybook/test';
 import { IconGoogle } from 'twenty-ui/icon';
-
 import { ImportContacts } from '~/pages/onboarding/ImportContacts';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   viewport: {

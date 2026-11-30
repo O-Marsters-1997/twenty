@@ -1,5 +1,5 @@
-import { type FormatRecordSerializedRelationProperties } from '../FormatRecordSerializedRelationProperties';
-import { type SerializedRelation } from '../SerializedRelation';
+import type { FormatRecordSerializedRelationProperties } from '../FormatRecordSerializedRelationProperties';
+import type { SerializedRelation } from '../SerializedRelation';
 
 export type ChartRecordFilter = {
   fieldMetadataId: SerializedRelation;

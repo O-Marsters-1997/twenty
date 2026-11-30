@@ -1,12 +1,12 @@
+import * as stylex from '@stylexjs/stylex';
 import { GraphDataLabel } from '@/page-layout/widgets/graph/components/GraphDataLabel';
-import { type BarChartLabelData } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartLabelData';
-import { type BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
+import type { BarChartLabelData } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartLabelData';
+import type { BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
 import { computeBarChartGroupedLabels } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeBarChartGroupedLabels';
 import { computeBarChartStackedLabels } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/computeBarChartStackedLabels';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
-import { type GraphLabelData } from '@/page-layout/widgets/graph/types/GraphLabelData';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { GraphLabelData } from '@/page-layout/widgets/graph/types/GraphLabelData';
 import { BarChartLayout } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 
 type BarChartTotalsLayerProps = {
   bars: BarPosition[];

@@ -1,11 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { type Progress, ProgressRing } from '@ui/primitives/feedback';
 import { ProgressBar } from '@ui/primitives/feedback/ProgressBar/ProgressBar';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ComponentDecorator } from '@ui/testing/decorators/ComponentDecorator';
+import { useState } from 'react';
+import { expect, userEvent, within } from 'storybook/test';
 
 const meta: Meta<typeof ProgressBar> = {
   title: 'UI/Feedback/ProgressBar/ProgressBar',

@@ -11,7 +11,6 @@ COPY ./patches /app/patches
 COPY ./packages/twenty-e2e-testing/package.json ./packages/twenty-e2e-testing/moon.yml /app/packages/twenty-e2e-testing/
 COPY ./packages/twenty-emails/package.json ./packages/twenty-emails/moon.yml /app/packages/twenty-emails/
 COPY ./packages/twenty-front/package.json /app/packages/twenty-front/
-COPY ./packages/twenty-oxlint-rules/package.json ./packages/twenty-oxlint-rules/moon.yml /app/packages/twenty-oxlint-rules/
 COPY ./packages/twenty-shared/package.json /app/packages/twenty-shared/
 COPY ./packages/twenty-ui/package.json /app/packages/twenty-ui/
 COPY ./packages/twenty-utils/package.json ./packages/twenty-utils/moon.yml /app/packages/twenty-utils/
@@ -24,7 +23,6 @@ FROM front-deps AS front-build
 COPY ./packages/twenty-front /app/packages/twenty-front
 COPY ./packages/twenty-ui /app/packages/twenty-ui
 COPY ./packages/twenty-shared /app/packages/twenty-shared
-COPY ./packages/twenty-oxlint-rules /app/packages/twenty-oxlint-rules
 ENV MOON_TOOLCHAIN_FORCE_GLOBALS=true
 RUN npx moon run twenty-front:lingui-extract twenty-front:lingui-compile
 RUN npx moon run twenty-front:build

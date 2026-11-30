@@ -1,8 +1,8 @@
+import { Document } from '@tiptap/extension-document';
 import { VariableTag } from '@/advanced-text-editor/extensions/variable-tag/VariableTag';
-import { type AdvancedTextEditorProfile } from '@/advanced-text-editor/types/AdvancedTextEditorProfile';
+import type { AdvancedTextEditorProfile } from '@/advanced-text-editor/types/AdvancedTextEditorProfile';
 import { buildAdvancedTextEditorExtensions } from '@/advanced-text-editor/utils/buildAdvancedTextEditorExtensions';
 import { buildFullRichTextExtensions } from '@/advanced-text-editor/utils/buildFullRichTextExtensions';
-import { Document } from '@tiptap/extension-document';
 
 const getExtensionNames = (
   extensions: ReturnType<typeof buildAdvancedTextEditorExtensions>,

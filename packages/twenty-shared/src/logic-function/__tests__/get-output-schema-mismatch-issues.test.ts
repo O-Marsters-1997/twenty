@@ -1,9 +1,9 @@
 import { getOutputSchemaMismatchIssues } from '@/logic-function/get-output-schema-mismatch-issues';
-import {
-  type BaseOutputSchemaV2,
-  type Leaf,
-  type LeafType,
-  type Node,
+import type {
+  BaseOutputSchemaV2,
+  Leaf,
+  LeafType,
+  Node,
 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
 
 const leaf = (type: LeafType, label = 'label'): Leaf => ({

@@ -1,4 +1,4 @@
-import { type Shortcut } from '@/keyboard-shortcut-menu/types/Shortcut';
+import type { Shortcut } from '@/keyboard-shortcut-menu/types/Shortcut';
 
 export const KEYBOARD_SHORTCUTS_GENERAL: Shortcut[] = [
   {

@@ -1,8 +1,8 @@
-import { getRecordFilterOperands } from '@/object-record/record-filter/utils/getRecordFilterOperands';
 import {
   type FilterableAndTSVectorFieldType,
   ViewFilterOperand as RecordFilterOperand,
 } from 'twenty-shared/types';
+import { getRecordFilterOperands } from '@/object-record/record-filter/utils/getRecordFilterOperands';
 
 export const getDefaultAdvancedFilterOperand = ({
   filterType,

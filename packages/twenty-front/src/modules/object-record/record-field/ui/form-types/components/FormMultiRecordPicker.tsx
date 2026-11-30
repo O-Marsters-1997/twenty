@@ -1,25 +1,6 @@
-import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
-import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
-import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
-import { FormMultiRecordFieldChips } from '@/object-record/record-field/ui/form-types/components/FormMultiRecordFieldChips';
-import { useOpenFormMultiRecordPicker } from '@/object-record/record-field/ui/form-types/hooks/useOpenFormMultiRecordPicker';
-import {
-  type RecordId,
-  type Variable,
-} from '@/object-record/record-field/ui/form-types/types/RecordPickerValue';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import {
-  type FormMultiRecordPickerDraftValue,
-  getFormMultiRecordPickerDraftValue,
-} from '@/object-record/record-field/ui/form-types/utils/getFormMultiRecordPickerDraftValue';
-import { MultipleRecordPicker } from '@/object-record/record-picker/multiple-record-picker/components/MultipleRecordPicker';
-import { type RecordPickerPickableMorphItem } from '@/object-record/record-picker/types/RecordPickerPickableMorphItem';
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
-import { Dropdown } from '@/ui/layout/dropdown/components/Dropdown';
-import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
 import { t } from '@lingui/core/macro';
 import { isNonEmptyArray } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { useId, useState } from 'react';
 import { QUERY_MAX_RECORDS } from 'twenty-shared/constants';
 import { isDefined, isValidUuid } from 'twenty-shared/utils';
@@ -27,9 +8,28 @@ import { useToast } from 'twenty-ui/components/feedback';
 import { IconChevronDown } from 'twenty-ui/icon';
 import { Field } from 'twenty-ui/primitives/input';
 import { useTheme } from 'twenty-ui/theme';
-import { mapArrayToObject } from '~/utils/array/mapArrayToObject';
-import * as stylex from '@stylexjs/stylex';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
+import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
+import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
+import { FormMultiRecordFieldChips } from '@/object-record/record-field/ui/form-types/components/FormMultiRecordFieldChips';
+import { useOpenFormMultiRecordPicker } from '@/object-record/record-field/ui/form-types/hooks/useOpenFormMultiRecordPicker';
+import type {
+  RecordId,
+  Variable,
+} from '@/object-record/record-field/ui/form-types/types/RecordPickerValue';
+import {
+  type FormMultiRecordPickerDraftValue,
+  getFormMultiRecordPickerDraftValue,
+} from '@/object-record/record-field/ui/form-types/utils/getFormMultiRecordPickerDraftValue';
+import { MultipleRecordPicker } from '@/object-record/record-picker/multiple-record-picker/components/MultipleRecordPicker';
+import type { RecordPickerPickableMorphItem } from '@/object-record/record-picker/types/RecordPickerPickableMorphItem';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
+import { Dropdown } from '@/ui/layout/dropdown/components/Dropdown';
+import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
+import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
+import { mapArrayToObject } from '~/utils/array/mapArrayToObject';
 
 const styles = stylex.create({
   formSelectContainerWrapper: {

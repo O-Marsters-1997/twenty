@@ -1,9 +1,9 @@
-import {
-  type FieldMetadataComplexOption,
-  type FieldMetadataOptions,
+import type {
+  FieldMetadataComplexOption,
+  FieldMetadataOptions,
 } from '@/types/FieldMetadataOptions';
-import { type FieldMetadataType } from '@/types/FieldMetadataType';
-import { type TagColor } from '@/types/TagColor';
+import type { FieldMetadataType } from '@/types/FieldMetadataType';
+import type { TagColor } from '@/types/TagColor';
 
 export type FieldManifestOptions<
   TFieldMetadataType extends FieldMetadataType = FieldMetadataType,

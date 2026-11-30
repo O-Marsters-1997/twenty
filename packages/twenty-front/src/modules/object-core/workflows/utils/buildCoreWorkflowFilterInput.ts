@@ -1,5 +1,5 @@
 import { MAX_CORE_WORKFLOW_FILTER_RULES } from 'twenty-shared/constants';
-import { StepLogicalOperator, type StepFilter } from 'twenty-shared/types';
+import { type StepFilter, StepLogicalOperator } from 'twenty-shared/types';
 import {
   isDefined,
   isRecordFilterOperandExpectingValue,
@@ -8,10 +8,10 @@ import {
 import { CORE_WORKFLOW_FILTER_OPERAND_BY_VIEW_FILTER_OPERAND } from '@/object-core/workflows/constants/CoreWorkflowFilterOperandByViewFilterOperand';
 import { findCoreWorkflowFilterField } from '@/object-core/workflows/utils/findCoreWorkflowFilterField';
 import { isUsableCoreWorkflowFilterRule } from '@/object-core/workflows/utils/isUsableCoreWorkflowFilterRule';
-import { type FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
+import type { FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
 import {
-  CoreWorkflowFilterLogicalOperator,
   type CoreWorkflowFilterInput,
+  CoreWorkflowFilterLogicalOperator,
   type CoreWorkflowFilterRuleInput,
 } from '~/generated/graphql';
 

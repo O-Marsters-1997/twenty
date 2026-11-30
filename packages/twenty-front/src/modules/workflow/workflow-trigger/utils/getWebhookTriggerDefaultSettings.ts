@@ -1,6 +1,6 @@
-import { type WorkflowWebhookTrigger } from '@/workflow/types/Workflow';
-import { type WebhookHttpMethods } from '@/workflow/workflow-trigger/constants/WebhookTriggerHttpMethodOptions';
 import { assertUnreachable } from 'twenty-shared/utils';
+import type { WorkflowWebhookTrigger } from '@/workflow/types/Workflow';
+import type { WebhookHttpMethods } from '@/workflow/workflow-trigger/constants/WebhookTriggerHttpMethodOptions';
 
 export const getWebhookTriggerDefaultSettings = (
   webhookHttpMethods: WebhookHttpMethods,

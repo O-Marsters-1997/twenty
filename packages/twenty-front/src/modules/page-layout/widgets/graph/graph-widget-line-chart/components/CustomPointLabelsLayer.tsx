@@ -1,7 +1,7 @@
+import type { LineCustomSvgLayerProps, LineSeries } from '@nivo/line';
 import { GraphDataLabel } from '@/page-layout/widgets/graph/components/GraphDataLabel';
 import { computeLineChartGroupedLabels } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/computeLineChartGroupedLabels';
 import { computeLineChartStackedLabels } from '@/page-layout/widgets/graph/graph-widget-line-chart/utils/computeLineChartStackedLabels';
-import { type LineCustomSvgLayerProps, type LineSeries } from '@nivo/line';
 
 type CustomPointLabelsLayerProps = Pick<
   LineCustomSvgLayerProps<LineSeries>,

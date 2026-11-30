@@ -1,5 +1,18 @@
+import { useLingui } from '@lingui/react/macro';
+import { isNonEmptyString } from '@sniptt/guards';
+import { useContext, useState } from 'react';
+import type { StepFilter } from 'twenty-shared/types';
+import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
+import {
+  extractRawVariableNamePart,
+  isStandaloneVariableString,
+  TRIGGER_STEP_ID,
+} from 'twenty-shared/workflow';
+import { Dropdown } from 'twenty-ui/components/navigation';
+import { useIcons } from 'twenty-ui/icon';
 import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
 import { useObjectMetadataSelectHelpers } from '@/object-metadata/hooks/useObjectMetadataSelectHelpers';
+import { InputHint } from '@/ui/input/components/internal/InputHint/InputHint';
 import { SelectControl } from '@/ui/input/components/SelectControl';
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
@@ -10,25 +23,11 @@ import { WorkflowStepFilterContext } from '@/workflow/workflow-steps/filters/sta
 import { WorkflowVariablesDropdownSteps } from '@/workflow/workflow-variables/components/WorkflowVariablesDropdownSteps';
 import { useAvailableVariablesInWorkflowStep } from '@/workflow/workflow-variables/hooks/useAvailableVariablesInWorkflowStep';
 import { useSearchVariable } from '@/workflow/workflow-variables/hooks/useSearchVariable';
-import { type StepOutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
-import {
-  type WorkflowVariableSelection,
-  type WorkflowVariableStepSelection,
+import type { StepOutputSchemaV2 } from '@/workflow/workflow-variables/types/StepOutputSchemaV2';
+import type {
+  WorkflowVariableSelection,
+  WorkflowVariableStepSelection,
 } from '@/workflow/workflow-variables/types/WorkflowVariableSelection';
-
-import { InputHint } from '@/ui/input/components/internal/InputHint/InputHint';
-import { useLingui } from '@lingui/react/macro';
-import { isNonEmptyString } from '@sniptt/guards';
-import { useContext, useState } from 'react';
-import { type StepFilter } from 'twenty-shared/types';
-import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
-import { Dropdown } from 'twenty-ui/components/navigation';
-import {
-  TRIGGER_STEP_ID,
-  extractRawVariableNamePart,
-  isStandaloneVariableString,
-} from 'twenty-shared/workflow';
-import { useIcons } from 'twenty-ui/icon';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 type WorkflowStepFilterFieldSelectProps = {

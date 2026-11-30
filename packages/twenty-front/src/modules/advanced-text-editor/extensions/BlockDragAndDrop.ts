@@ -1,6 +1,6 @@
-import { ADVANCED_TEXT_EDITOR_EXTERNAL_DRAG_MIME_TYPE } from '@/advanced-text-editor/constants/AdvancedTextEditorExternalDragMimeType';
 import { Extension, isNodeSelection } from '@tiptap/core';
 import { Plugin, PluginKey, Selection } from '@tiptap/pm/state';
+import { ADVANCED_TEXT_EDITOR_EXTERNAL_DRAG_MIME_TYPE } from '@/advanced-text-editor/constants/AdvancedTextEditorExternalDragMimeType';
 
 export const BlockDragAndDrop = Extension.create({
   name: 'blockDragAndDrop',

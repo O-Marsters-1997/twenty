@@ -1,8 +1,7 @@
-import * as React from 'react';
-
 import { isNonEmptyString } from '@sniptt/guards';
+import type * as React from 'react';
 
-import { type LinkType } from '@/ui/field/display/components/SocialLink/LinkType';
+import type { LinkType } from '@/ui/field/display/components/SocialLink/LinkType';
 import { getDisplayValueByUrlType } from '@/ui/field/display/utils/getDisplayValueByUrlType';
 import { RoundedLink } from '@/ui/navigation/link/components/RoundedLink/RoundedLink';
 

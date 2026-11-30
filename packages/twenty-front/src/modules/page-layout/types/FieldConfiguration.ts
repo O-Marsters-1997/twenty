@@ -1,6 +1,6 @@
-import {
-  type FieldDisplayMode,
-  type WidgetConfigurationType,
+import type {
+  FieldDisplayMode,
+  WidgetConfigurationType,
 } from '~/generated-metadata/graphql';
 
 export type FieldConfiguration = {

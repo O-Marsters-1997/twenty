@@ -1,17 +1,17 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import { isStandaloneVariableString } from 'twenty-shared/workflow';
+import { IconForbid } from 'twenty-ui/icon';
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { RecordChip } from '@/object-record/components/RecordChip';
 import { FormFieldPlaceholder } from '@/object-record/record-field/ui/form-types/components/FormFieldPlaceholder';
-import {
-  type RecordId,
-  type Variable,
-} from '@/object-record/record-field/ui/form-types/types/RecordPickerValue';
 import { VariableChipStandalone } from '@/object-record/record-field/ui/form-types/components/VariableChipStandalone';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { isStandaloneVariableString } from 'twenty-shared/workflow';
-import { t } from '@lingui/core/macro';
-import { isDefined } from 'twenty-shared/utils';
-import { IconForbid } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type {
+  RecordId,
+  Variable,
+} from '@/object-record/record-field/ui/form-types/types/RecordPickerValue';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 const styles = stylex.create({
   recordChipContainer: {

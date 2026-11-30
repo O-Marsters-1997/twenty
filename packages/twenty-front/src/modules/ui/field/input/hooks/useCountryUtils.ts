@@ -1,7 +1,6 @@
 import { useCallback } from 'react';
-
-import { useCountries } from '@/ui/input/components/internal/hooks/useCountries';
 import { isDefined } from 'twenty-shared/utils';
+import { useCountries } from '@/ui/input/components/internal/hooks/useCountries';
 
 export const useCountryUtils = () => {
   const countries = useCountries();

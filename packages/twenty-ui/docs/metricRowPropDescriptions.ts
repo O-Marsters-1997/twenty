@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type MetricRow } from '../src/components/data-display/MetricRow/MetricRow';
+import type { MetricRow } from '../src/components/data-display/MetricRow/MetricRow';
 
 export const METRIC_ROW_PROP_DESCRIPTIONS = {
   children:

@@ -1,13 +1,12 @@
 import * as stylex from '@stylexjs/stylex';
-import { useRef } from 'react';
-
-import { Toast } from '@ui/components/feedback/Toast/Toast';
 import { ToastTimingContext } from '@ui/components/feedback/Toast/internal/contexts/ToastTimingContext';
-import { type ToastEntry } from '@ui/components/feedback/Toast/internal/types/ToastEntry';
+import type { ToastEntry } from '@ui/components/feedback/Toast/internal/types/ToastEntry';
+import { Toast } from '@ui/components/feedback/Toast/Toast';
+import { useRef } from 'react';
 
 import { media } from '../../../../theme/constants.stylex';
 import { toasterVars } from '../Toaster.stylex';
-import { type ToasterProps } from '../types/ToasterProps';
+import type { ToasterProps } from '../types/ToasterProps';
 import { ToasterItemExitEffect } from './ToasterItemExitEffect';
 
 type ToasterItemProps = {

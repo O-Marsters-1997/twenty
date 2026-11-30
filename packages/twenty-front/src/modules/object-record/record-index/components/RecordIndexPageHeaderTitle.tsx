@@ -1,7 +1,7 @@
-import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
 import { t } from '@lingui/core/macro';
 import * as stylex from '@stylexjs/stylex';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
 
 const styles = stylex.create({
   titleWithSelectedRecords: {

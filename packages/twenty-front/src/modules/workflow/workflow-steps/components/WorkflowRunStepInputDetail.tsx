@@ -1,3 +1,11 @@
+import { useLingui } from '@lingui/react/macro';
+import { isDefined } from 'twenty-shared/utils';
+import {
+  type GetJsonNodeHighlighting,
+  JsonTree,
+  type ShouldExpandNodeInitiallyProps,
+} from 'twenty-ui/components/data-display';
+import type { JsonValue } from 'type-fest';
 import { workflowRunIteratorSubStepIterationIndexComponentState } from '@/side-panel/pages/workflow/step/view-run/states/workflowRunIteratorSubStepIterationIndexComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useWorkflowRun } from '@/workflow/hooks/useWorkflowRun';
@@ -7,14 +15,6 @@ import { WorkflowRunStepJsonContainer } from '@/workflow/workflow-steps/componen
 import { getIsDescendantOfIterator } from '@/workflow/workflow-steps/utils/getIsDescendantOfIterator';
 import { getWorkflowRunStepContext } from '@/workflow/workflow-steps/utils/getWorkflowRunStepContext';
 import { getWorkflowVariablesUsedInStep } from '@/workflow/workflow-steps/utils/getWorkflowVariablesUsedInStep';
-import { useLingui } from '@lingui/react/macro';
-import { isDefined } from 'twenty-shared/utils';
-import {
-  type GetJsonNodeHighlighting,
-  JsonTree,
-  type ShouldExpandNodeInitiallyProps,
-} from 'twenty-ui/components/data-display';
-import { type JsonValue } from 'type-fest';
 import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
 
 export const WorkflowRunStepInputDetail = ({ stepId }: { stepId: string }) => {

@@ -1,6 +1,6 @@
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 
-import { type CountrySelectProps } from '../types/CountrySelectProps';
+import type { CountrySelectProps } from '../types/CountrySelectProps';
 import { waitForCountryPopup } from './waitForCountryPopup';
 
 export const assertCountryAvailabilityReset = async ({

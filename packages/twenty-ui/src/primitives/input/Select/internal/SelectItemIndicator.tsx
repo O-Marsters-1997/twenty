@@ -4,9 +4,9 @@ import * as stylex from '@stylexjs/stylex';
 import { IconCheck } from '@ui/icon';
 import { listItemStyles } from '@ui/primitives/navigation/ListItem/ListItemStyles.stylex';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
-import { type SelectItemIndicatorProps } from '../types/SelectItemIndicatorProps';
+import type { SelectItemIndicatorProps } from '../types/SelectItemIndicatorProps';
 
 export const SelectItemIndicator = ({
   className,

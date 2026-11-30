@@ -1,4 +1,4 @@
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 import { useEditorState } from '@tiptap/react';
 
 // useEditorState's snapshot can hold an editor `useEditor` already destroyed; select from the caller's instance.

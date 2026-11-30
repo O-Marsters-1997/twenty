@@ -3,8 +3,8 @@ import { isDefined } from 'twenty-shared/utils';
 import { findFieldMetadataItemByDiffKey } from '@/activities/timeline-activities/utils/findFieldMetadataItemByDiffKey';
 import { LOG_CONSOLE_RECORD_ACTIONS } from '@/log-console/constants/LogConsoleRecordActions';
 import { isLogConsoleFieldValueEmpty } from '@/log-console/utils/isLogConsoleFieldValueEmpty';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 
 export const getLogConsoleRecordChangeFieldDiffs = ({
   entry,

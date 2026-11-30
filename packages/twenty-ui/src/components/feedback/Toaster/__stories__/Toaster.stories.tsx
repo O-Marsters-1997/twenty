@@ -1,19 +1,18 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { StrictMode, useState } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { ToastProvider } from '@ui/components/feedback/Toast/ToastProvider';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
 import { ComponentDecorator } from '@ui/testing';
 import { ThemeProvider } from '@ui/theme/ThemeProvider';
+import { StrictMode, useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 import { Toaster } from '../Toaster';
 import { ToastControls } from './ToastControls';
 import { ToasterExample } from './ToasterExample';
-import { type ToasterExampleProps } from './ToasterExampleProps';
+import type { ToasterExampleProps } from './ToasterExampleProps';
 import { ToasterUpdateExample } from './ToasterUpdateExample';
-import { type ToasterUpdateExampleProps } from './ToasterUpdateExampleProps';
+import type { ToasterUpdateExampleProps } from './ToasterUpdateExampleProps';
 
 const meta: Meta<ToasterUpdateExampleProps> = {
   id: 'ui-feedback-toaster',

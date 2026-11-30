@@ -1,6 +1,6 @@
-import type * as ActualModule0 from 'react-error-boundary';
 import { render, screen } from '@testing-library/react';
-import { type FallbackProps } from 'react-error-boundary';
+import type * as ActualModule0 from 'react-error-boundary';
+import type { FallbackProps } from 'react-error-boundary';
 import { SidePanelRoutedPage } from '@/side-panel/routing/components/SidePanelRoutedPage';
 
 let mockLocation = {

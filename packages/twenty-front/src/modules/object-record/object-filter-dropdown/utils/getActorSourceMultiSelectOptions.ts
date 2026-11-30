@@ -1,4 +1,3 @@
-import { type SelectableItem } from '@/object-record/select/types/SelectableItem';
 import {
   IconApi,
   IconCsv,
@@ -9,6 +8,7 @@ import {
   IconUserCircle,
   IconWebhook,
 } from 'twenty-ui/icon';
+import type { SelectableItem } from '@/object-record/select/types/SelectableItem';
 
 export const getActorSourceMultiSelectOptions = (
   selectedSourceNames: string[],

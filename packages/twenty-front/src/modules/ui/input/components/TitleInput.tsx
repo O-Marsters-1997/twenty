@@ -1,14 +1,6 @@
-import { TextInput } from '@/ui/input/components/TextInput';
-import { type TextInputSize } from '@/ui/input/types/TextInputSize';
+import * as stylex from '@stylexjs/stylex';
 import { useRef, useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
-import { TitleInputAutoOpenEffect } from '@/ui/input/components/TitleInputAutoOpenEffect';
-import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
-import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
-import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
-import * as stylex from '@stylexjs/stylex';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import {
   backgroundTransparent,
@@ -16,6 +8,13 @@ import {
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { TextInput } from '@/ui/input/components/TextInput';
+import { TitleInputAutoOpenEffect } from '@/ui/input/components/TitleInputAutoOpenEffect';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
+import type { TextInputSize } from '@/ui/input/types/TextInputSize';
+import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
+import { useRemoveFocusItemFromFocusStackById } from '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById';
+import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
 
 type CommonInputProps = {
   instanceId: string;

@@ -1,13 +1,13 @@
 import { t } from '@lingui/core/macro';
+import type { Editor } from '@tiptap/core';
+import { BubbleMenu } from '@tiptap/react/menus';
+import { getSafeUrl } from 'twenty-shared/utils';
+import { IconExternalLink, IconLinkOff } from 'twenty-ui/icon';
 import { BubbleMenuIconButton } from '@/advanced-text-editor/components/BubbleMenuIconButton';
 import { EditLinkDropdown } from '@/advanced-text-editor/components/EditLinkDropdown';
 import { StyledBubbleMenuContainer } from '@/advanced-text-editor/components/StyledBubbleMenuContainer';
 import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
 import { getEditLinkDropdownId } from '@/advanced-text-editor/utils/getEditLinkDropdownId';
-import { type Editor } from '@tiptap/core';
-import { BubbleMenu } from '@tiptap/react/menus';
-import { IconExternalLink, IconLinkOff } from 'twenty-ui/icon';
-import { getSafeUrl } from 'twenty-shared/utils';
 import { openUrlInNewTab } from '~/utils/openUrlInNewTab';
 
 type LinkBubbleMenuProps = {

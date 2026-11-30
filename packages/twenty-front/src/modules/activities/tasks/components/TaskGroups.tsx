@@ -1,9 +1,9 @@
+import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { useCreateActivityForTargetRecord } from '@/activities/hooks/useCreateActivityForTargetRecord';
 import { TaskGroupsContent } from '@/activities/tasks/components/TaskGroupsContent';
 import { useTasks } from '@/activities/tasks/hooks/useTasks';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 import { WidgetHeaderCountEffect } from '@/page-layout/widgets/components/WidgetHeaderCountEffect';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
 
 type TaskGroupsProps = {
   filterDropdownId?: string;

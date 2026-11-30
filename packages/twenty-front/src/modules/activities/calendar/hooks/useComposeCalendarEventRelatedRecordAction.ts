@@ -1,10 +1,10 @@
-import { useComposeCalendarEventForTargetRecord } from '@/activities/calendar/hooks/useComposeCalendarEventForTargetRecord';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
-import { type RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
-import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
 import { t } from '@lingui/core/macro';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { IconCalendarEvent } from 'twenty-ui/icon';
+import { useComposeCalendarEventForTargetRecord } from '@/activities/calendar/hooks/useComposeCalendarEventForTargetRecord';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
+import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
 import { PermissionFlagType } from '~/generated-metadata/graphql';
 
 export const useComposeCalendarEventRelatedRecordAction = (

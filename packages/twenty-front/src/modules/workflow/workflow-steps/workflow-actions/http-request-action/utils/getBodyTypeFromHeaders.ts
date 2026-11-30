@@ -1,9 +1,9 @@
-import { BODY_TYPES } from '@/workflow/workflow-steps/workflow-actions/http-request-action/constants/HttpRequest';
 import { isDefined } from 'twenty-shared/utils';
 import {
   type BodyType,
   CONTENT_TYPE_VALUES_HTTP_REQUEST,
 } from 'twenty-shared/workflow';
+import { BODY_TYPES } from '@/workflow/workflow-steps/workflow-actions/http-request-action/constants/HttpRequest';
 
 export const getBodyTypeFromHeaders = (
   headers?: Record<string, string>,

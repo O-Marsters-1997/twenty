@@ -1,8 +1,8 @@
 import React from 'react';
 
 import { themeCssVariables } from '../themeCssVariables';
-import { type ThemeType } from '../themeTypes';
-import { type ThemeContextType } from './ThemeContextType';
+import type { ThemeType } from '../themeTypes';
+import type { ThemeContextType } from './ThemeContextType';
 
 let themeContext: React.Context<ThemeContextType> | undefined;
 

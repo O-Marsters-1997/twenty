@@ -1,9 +1,9 @@
+import { Extension } from '@tiptap/core';
+import { EMAIL_IMAGE_MIME_TYPES } from 'twenty-shared/constants';
 import {
   UploadImagePlugin,
   type UploadImagePluginProps,
 } from '@/advanced-text-editor/extensions/resizable-image/UploadImagePlugin';
-import { Extension } from '@tiptap/core';
-import { EMAIL_IMAGE_MIME_TYPES } from 'twenty-shared/constants';
 
 type UploadImageOptions = Omit<UploadImagePluginProps, 'editor'>;
 

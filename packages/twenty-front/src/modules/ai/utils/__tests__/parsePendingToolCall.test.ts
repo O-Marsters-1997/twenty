@@ -1,4 +1,4 @@
-import { type ExtendedUIMessagePart } from 'twenty-shared/ai';
+import type { ExtendedUIMessagePart } from 'twenty-shared/ai';
 
 import { parsePendingToolCall } from '@/ai/utils/parsePendingToolCall';
 

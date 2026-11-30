@@ -1,11 +1,10 @@
-import { type Nullable } from '@/types';
+import type { Temporal } from 'temporal-polyfill';
+import type { Nullable } from '@/types';
 import { assertUnreachable, type DateTimePeriod } from '@/utils';
-
-import { type FirstDayOfTheWeekSchema } from '@/utils/filter/dates/utils/firstDayOfWeekSchema';
+import type { FirstDayOfTheWeekSchema } from '@/utils/filter/dates/utils/firstDayOfWeekSchema';
 import { getFirstDayOfTheWeekAsISONumber } from '@/utils/filter/dates/utils/getFirstDayOfTheWeekAsISONumber';
 import { FIRST_DAY_OF_WEEK_ISO_8601_MONDAY } from '@/utils/filter/dates/utils/getNextPeriodStart';
 import { isDefined } from '@/utils/validation';
-import { type Temporal } from 'temporal-polyfill';
 
 export const getPeriodStart = (
   dateTime: Temporal.ZonedDateTime,

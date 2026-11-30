@@ -1,15 +1,14 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
+import { IconPlus } from 'twenty-ui/icon';
+import { Button } from 'twenty-ui/primitives/input';
 import { CustomResolverFetchMoreLoader } from '@/activities/components/CustomResolverFetchMoreLoader';
 import { SkeletonLoader } from '@/activities/components/SkeletonLoader';
 import { NoteList } from '@/activities/notes/components/NoteList';
-import { type Note } from '@/activities/types/Note';
+import type { Note } from '@/activities/types/Note';
 import { AnimatedPlaceholder } from '@/ui/feedback/empty-state/components/AnimatedPlaceholder/AnimatedPlaceholder';
 import { EmptyState } from '@/ui/feedback/empty-state/components/EmptyState';
-import { t } from '@lingui/core/macro';
-import { isDefined } from 'twenty-shared/utils';
-
-import { IconPlus } from 'twenty-ui/icon';
-import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   notesContainer: {

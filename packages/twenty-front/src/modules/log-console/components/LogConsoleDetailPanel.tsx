@@ -1,5 +1,6 @@
 import { useLingui } from '@lingui/react/macro';
 import { isNonEmptyString, isString } from '@sniptt/guards';
+import * as stylex from '@stylexjs/stylex';
 import { formatInTimeZone } from 'date-fns-tz';
 import { useState } from 'react';
 import { isDefined } from 'twenty-shared/utils';
@@ -14,28 +15,6 @@ import {
 import { Card } from 'twenty-ui/primitives/surfaces';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
 import { themeCssVariables, useTheme } from 'twenty-ui/theme';
-
-import { allowRequestsToTwentyIconsState } from '@/client-config/states/allowRequestsToTwentyIcons';
-import { TimeFormat } from '@/localization/constants/TimeFormat';
-import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
-import { StyledLogConsoleFieldsCard } from '@/log-console/components/StyledLogConsoleFieldsCard';
-import { logConsoleQueries } from './LogConsole.stylex';
-import { useLogConsoleTimeZone } from '@/log-console/hooks/useLogConsoleTimeZone';
-import { logConsoleSelectedLogState } from '@/log-console/states/logConsoleSelectedLogState';
-import { ObjectMetadataIcon } from '@/object-metadata/components/ObjectMetadataIcon';
-import { objectMetadataItemsByIdMapSelector } from '@/object-metadata/states/objectMetadataItemsByIdMapSelector';
-import { getObjectRecordIdentifier } from '@/object-metadata/utils/getObjectRecordIdentifier';
-import { FieldWidgetShowMoreButton } from '@/page-layout/widgets/field/components/FieldWidgetShowMoreButton';
-import { LogConsoleFieldRow } from '@/log-console/components/LogConsoleFieldRow';
-import { APP_HEADER_HEIGHT } from '@/ui/layout/constants/AppHeaderHeight';
-import { HeaderIdentifier } from '@/ui/layout/page/components/HeaderIdentifier';
-import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { type EventLogRecord } from '~/generated-metadata/graphql';
-import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
-import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
-import * as stylex from '@stylexjs/stylex';
 import {
   borderColor,
   fontColor,
@@ -44,6 +23,26 @@ import {
   general,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { allowRequestsToTwentyIconsState } from '@/client-config/states/allowRequestsToTwentyIcons';
+import { TimeFormat } from '@/localization/constants/TimeFormat';
+import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import { LogConsoleFieldRow } from '@/log-console/components/LogConsoleFieldRow';
+import { StyledLogConsoleFieldsCard } from '@/log-console/components/StyledLogConsoleFieldsCard';
+import { useLogConsoleTimeZone } from '@/log-console/hooks/useLogConsoleTimeZone';
+import { logConsoleSelectedLogState } from '@/log-console/states/logConsoleSelectedLogState';
+import { ObjectMetadataIcon } from '@/object-metadata/components/ObjectMetadataIcon';
+import { objectMetadataItemsByIdMapSelector } from '@/object-metadata/states/objectMetadataItemsByIdMapSelector';
+import { getObjectRecordIdentifier } from '@/object-metadata/utils/getObjectRecordIdentifier';
+import { FieldWidgetShowMoreButton } from '@/page-layout/widgets/field/components/FieldWidgetShowMoreButton';
+import { APP_HEADER_HEIGHT } from '@/ui/layout/constants/AppHeaderHeight';
+import { HeaderIdentifier } from '@/ui/layout/page/components/HeaderIdentifier';
+import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
+import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
+import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
+import { logConsoleQueries } from './LogConsole.stylex';
 
 const COLLAPSED_MESSAGE_STACK_LINE_COUNT = 1;
 

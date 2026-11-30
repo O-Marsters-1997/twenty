@@ -1,10 +1,11 @@
+import type { FieldFunctionOptions } from '@apollo/client/cache';
 import { encodeCursor } from '@/apollo/utils/encodeCursor';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
-import { type FieldFunctionOptions } from '@apollo/client/cache';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
 
 type ToReferenceFunction = FieldFunctionOptions['toReference'];
+
 import { getEdgeTypename, isDefined } from 'twenty-shared/utils';
 
 type CreateCacheEdgeWithRecordRefParams = {

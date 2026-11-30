@@ -1,13 +1,12 @@
 import { Input as InputPrimitive } from '@base-ui/react/input';
 import * as stylex from '@stylexjs/stylex';
-import { useContext } from 'react';
-
 import { InputGroupContext } from '@ui/primitives/input/InputGroup/internal/InputGroupContext';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useContext } from 'react';
 
 import { inputStyles } from './Input.stylex';
-import { type InputProps } from './types/InputProps';
+import type { InputProps } from './types/InputProps';
 
 export const Input = ({ size, className, xstyle, ...props }: InputProps) => {
   const inputGroup = useContext(InputGroupContext);

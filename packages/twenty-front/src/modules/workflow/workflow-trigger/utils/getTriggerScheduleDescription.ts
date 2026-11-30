@@ -1,9 +1,8 @@
-import { type Locale } from 'date-fns';
-
-import { type WorkflowCronTrigger } from '@/workflow/types/Workflow';
-import { describeCronExpression } from '~/utils/cron-to-human/describeCronExpression';
-import { convertScheduleToCronExpression } from '@/workflow/workflow-trigger/utils/convertScheduleToCronExpression';
 import { t } from '@lingui/core/macro';
+import type { Locale } from 'date-fns';
+import type { WorkflowCronTrigger } from '@/workflow/types/Workflow';
+import { convertScheduleToCronExpression } from '@/workflow/workflow-trigger/utils/convertScheduleToCronExpression';
+import { describeCronExpression } from '~/utils/cron-to-human/describeCronExpression';
 
 export const getTriggerScheduleDescription = (
   trigger: WorkflowCronTrigger,

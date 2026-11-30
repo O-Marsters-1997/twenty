@@ -1,13 +1,13 @@
 import { t } from '@lingui/core/macro';
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import { useId } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { Field } from 'twenty-ui/primitives/input';
 import { FormFieldInputInnerContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputInnerContainer';
 import { FormFieldInputRowContainer } from '@/object-record/record-field/ui/form-types/components/FormFieldInputRowContainer';
 import { TextVariableEditor } from '@/object-record/record-field/ui/form-types/components/TextVariableEditor';
 import { useTextVariableEditor } from '@/object-record/record-field/ui/form-types/hooks/useTextVariableEditor';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import { Field } from 'twenty-ui/primitives/input';
-import { useId } from 'react';
-import { isDefined } from 'twenty-shared/utils';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 import { turnIntoEmptyStringIfWhitespacesOnly } from '~/utils/string/turnIntoEmptyStringIfWhitespacesOnly';
 
 type FormRawJsonFieldInputProps = {

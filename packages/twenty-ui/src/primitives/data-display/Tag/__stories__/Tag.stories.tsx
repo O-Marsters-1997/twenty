@@ -1,7 +1,6 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconUser } from '@ui/icon';
+import { Tag } from '@ui/primitives/data-display/Tag/Tag';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
@@ -9,9 +8,8 @@ import {
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
-import { type ThemeColor, MAIN_COLOR_NAMES } from '@ui/theme';
-
-import { Tag } from '@ui/primitives/data-display/Tag/Tag';
+import { MAIN_COLOR_NAMES, type ThemeColor } from '@ui/theme';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 
 const meta: Meta<typeof Tag> = {
   title: 'UI/Data Display/Tag',

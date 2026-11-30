@@ -1,5 +1,5 @@
-import { type FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
 import { createContext } from 'react';
+import type { FilterSettings } from '@/workflow/workflow-steps/filters/types/FilterSettings';
 
 type WorkflowStepFilterContextType = {
   stepId: string;

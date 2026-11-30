@@ -3,11 +3,11 @@ import { useMutation } from '@apollo/client/react';
 import { t } from '@lingui/core/macro';
 import { useCallback } from 'react';
 import { CrudOperationType } from 'twenty-shared/types';
-import { ResetPageLayoutWidgetToDefaultDocument } from '~/generated-metadata/graphql';
+import { useToast } from 'twenty-ui/components/feedback';
 
 import { useMetadataErrorHandler } from '@/metadata-error-handler/hooks/useMetadataErrorHandler';
 import { useRefreshPageLayoutAfterReset } from '@/page-layout/hooks/useRefreshPageLayoutAfterReset';
-import { useToast } from 'twenty-ui/components/feedback';
+import { ResetPageLayoutWidgetToDefaultDocument } from '~/generated-metadata/graphql';
 
 export const useResetPageLayoutWidgetToDefault = (
   pageLayoutIdFromProps: string,

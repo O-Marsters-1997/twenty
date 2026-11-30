@@ -1,10 +1,9 @@
 import { i18n } from '@lingui/core';
 import { ToolCategory } from 'twenty-shared/ai';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
 import { getToolDisplayMessage } from '@/ai/utils/tool-display/getToolDisplayMessage';
 import { unwrapToolInput } from '@/ai/utils/tool-display/unwrapToolInput';
-import { type ToolDisplayContext } from '@/ai/types/ToolDisplayContext';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 const emptyDisplayContext: ToolDisplayContext = {
   labelByName: new Map(),

@@ -4,10 +4,10 @@ import {
   isNumber,
   isString,
 } from '@sniptt/guards';
+import { useJsonTreeContextOrThrow } from '@ui/components/data-display/JsonTree/internal/hooks/useJsonTreeContextOrThrow';
 import { JsonArrayNode } from '@ui/components/data-display/JsonTree/internal/JsonArrayNode';
 import { JsonObjectNode } from '@ui/components/data-display/JsonTree/internal/JsonObjectNode';
 import { JsonValueNode } from '@ui/components/data-display/JsonTree/internal/JsonValueNode';
-import { useJsonTreeContextOrThrow } from '@ui/components/data-display/JsonTree/internal/hooks/useJsonTreeContextOrThrow';
 import { isArray } from '@ui/components/data-display/JsonTree/internal/utils/isArray';
 import {
   IconCheckbox,
@@ -16,7 +16,7 @@ import {
   IconTypography,
 } from '@ui/icon';
 import { isDefined } from '@ui/utilities/utils/isDefined';
-import { type JsonValue } from 'type-fest';
+import type { JsonValue } from 'type-fest';
 
 export const JsonNode = ({
   label,

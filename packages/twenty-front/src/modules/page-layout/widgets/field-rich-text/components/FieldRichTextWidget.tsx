@@ -1,6 +1,6 @@
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
-import { FieldRichTextCard } from '@/page-layout/widgets/field-rich-text/components/FieldRichTextCard';
 import * as stylex from '@stylexjs/stylex';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import { FieldRichTextCard } from '@/page-layout/widgets/field-rich-text/components/FieldRichTextCard';
 
 const styles = stylex.create({
   container: {

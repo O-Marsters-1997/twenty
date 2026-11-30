@@ -1,5 +1,5 @@
 import { EMPTY_NODE_ID } from '@/workflow/workflow-diagram/constants/EmptyNodeId';
-import { type WorkflowDiagramStepNode } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
+import type { WorkflowDiagramStepNode } from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 
 export const WORKFLOW_DIAGRAM_EMPTY_NODE_DEFINITION = {
   id: EMPTY_NODE_ID,

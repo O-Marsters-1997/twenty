@@ -1,10 +1,10 @@
+import type { Temporal } from 'temporal-polyfill';
 import { addUnitToZonedDateTime } from '@/utils/filter/dates/utils/addUnitToZonedDateTime';
 import { getNextPeriodStart } from '@/utils/filter/dates/utils/getNextPeriodStart';
 import { getPeriodStart } from '@/utils/filter/dates/utils/getPeriodStart';
-import { type RelativeDateFilter } from '@/utils/filter/dates/utils/relativeDateFilterSchema';
+import type { RelativeDateFilter } from '@/utils/filter/dates/utils/relativeDateFilterSchema';
 import { subUnitFromZonedDateTime } from '@/utils/filter/dates/utils/subUnitFromZonedDateTime';
 import { isDefined } from '@/utils/validation';
-import { type Temporal } from 'temporal-polyfill';
 
 export const resolveRelativeDateTimeFilter = (
   relativeDateFilter: RelativeDateFilter,

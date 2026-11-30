@@ -1,4 +1,4 @@
-import { type CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
+import type { CompositeFieldSubFieldName } from '@/settings/data-model/types/CompositeFieldSubFieldName';
 
 export const ICON_NAME_BY_SUB_FIELD: Partial<
   Record<CompositeFieldSubFieldName, string>

@@ -1,8 +1,8 @@
-import { useUpdateObjectViewOptions } from '@/object-record/object-options-dropdown/hooks/useUpdateObjectViewOptions';
-import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 import { useEffect } from 'react';
 import { Key } from 'ts-key-enum';
 import { useDebouncedCallback } from 'use-debounce';
+import { useUpdateObjectViewOptions } from '@/object-record/object-options-dropdown/hooks/useUpdateObjectViewOptions';
+import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 
 export const useDebouncedSetAndPersistViewName = ({
   focusId,

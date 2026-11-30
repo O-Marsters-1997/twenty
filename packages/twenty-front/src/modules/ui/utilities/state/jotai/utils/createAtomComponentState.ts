@@ -1,10 +1,9 @@
 import { atom } from 'jotai';
-
-import { type ComponentInstanceStateContext } from '@/ui/utilities/state/component-state/types/ComponentInstanceStateContext';
-import { type ComponentStateKey } from '@/ui/utilities/state/component-state/types/ComponentStateKey';
-import { globalComponentInstanceContextMap } from '@/ui/utilities/state/component-state/utils/globalComponentInstanceContextMap';
-import { type ComponentState } from '@/ui/utilities/state/jotai/types/ComponentState';
 import { isDefined } from 'twenty-shared/utils';
+import type { ComponentInstanceStateContext } from '@/ui/utilities/state/component-state/types/ComponentInstanceStateContext';
+import type { ComponentStateKey } from '@/ui/utilities/state/component-state/types/ComponentStateKey';
+import { globalComponentInstanceContextMap } from '@/ui/utilities/state/component-state/utils/globalComponentInstanceContextMap';
+import type { ComponentState } from '@/ui/utilities/state/jotai/types/ComponentState';
 
 export const createAtomComponentState = <ValueType>({
   key,

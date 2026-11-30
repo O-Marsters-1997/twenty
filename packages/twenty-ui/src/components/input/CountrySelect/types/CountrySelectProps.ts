@@ -1,7 +1,7 @@
-import { type DropdownContentProps } from '@ui/components/navigation/Dropdown/types/DropdownContentProps';
-import { type DropdownTriggerProps } from '@ui/components/navigation/Dropdown/types/DropdownTriggerProps';
+import type { DropdownContentProps } from '@ui/components/navigation/Dropdown/types/DropdownContentProps';
+import type { DropdownTriggerProps } from '@ui/components/navigation/Dropdown/types/DropdownTriggerProps';
 
-import { type CountryChoice } from './CountryChoice';
+import type { CountryChoice } from './CountryChoice';
 
 export type CountrySelectProps = Omit<
   DropdownTriggerProps,

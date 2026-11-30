@@ -1,9 +1,8 @@
-import { type ReactNode } from 'react';
-
-import { RecordShowPageShell } from '~/pages/object-record/RecordShowPageShell';
+import type { ReactNode } from 'react';
 import { useRecordShowPage } from '@/object-record/record-show/hooks/useRecordShowPage';
 import { useRecordShowPageResource } from '@/object-record/record-show/hooks/useRecordShowPageResource';
-import { type RecordShowPageHeaderTitleMode } from '@/object-record/record-show/types/RecordShowPageHeaderTitleMode';
+import type { RecordShowPageHeaderTitleMode } from '@/object-record/record-show/types/RecordShowPageHeaderTitleMode';
+import { RecordShowPageShell } from '~/pages/object-record/RecordShowPageShell';
 
 export type RecordShowPageParameters = {
   objectNameSingular?: string;

@@ -1,5 +1,5 @@
-import { FileUploadContext } from '@/file-upload/contexts/FileUploadContext';
 import { useContext } from 'react';
+import { FileUploadContext } from '@/file-upload/contexts/FileUploadContext';
 
 export const useFileUpload = () => {
   const context = useContext(FileUploadContext);

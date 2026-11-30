@@ -1,4 +1,4 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 import { FieldMetadataType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
@@ -7,12 +7,12 @@ import { Button } from 'twenty-ui/primitives/input';
 import { mockRsiValues } from '@/spreadsheet-import/__mocks__/mockRsiValues';
 import { ReactSpreadsheetImportContextProvider } from '@/spreadsheet-import/components/ReactSpreadsheetImportContextProvider';
 import { SpreadSheetImportModalWrapper } from '@/spreadsheet-import/components/SpreadSheetImportModalWrapper';
-import { MatchColumnsStep } from '@/spreadsheet-import/steps/components/MatchColumnsStep/MatchColumnsStep';
 import { matchColumnsState } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/states/initialComputedColumnsState';
 import { suggestedFieldsByColumnHeaderState } from '@/spreadsheet-import/steps/components/MatchColumnsStep/components/states/suggestedFieldsByColumnHeaderState';
-import { type SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
-import { type SpreadsheetImportField } from '@/spreadsheet-import/types/SpreadsheetImportField';
+import { MatchColumnsStep } from '@/spreadsheet-import/steps/components/MatchColumnsStep/MatchColumnsStep';
+import type { SpreadsheetImportStep } from '@/spreadsheet-import/steps/types/SpreadsheetImportStep';
 import { SpreadsheetColumnType } from '@/spreadsheet-import/types/SpreadsheetColumnType';
+import type { SpreadsheetImportField } from '@/spreadsheet-import/types/SpreadsheetImportField';
 import { DialogComponentInstanceContext } from '@/ui/feedback/dialog-manager/contexts/DialogComponentInstanceContext';
 import { useDialog } from '@/ui/layout/dialog/hooks/useDialog';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
@@ -52,15 +52,17 @@ const fields: SpreadsheetImportField[] = [
   ...[
     { key: 'addressStreet1', label: 'Street 1' },
     { key: 'addressCity', label: 'City' },
-  ].map(({ key, label }): SpreadsheetImportField => ({
-    Icon: null,
-    key: `address.${key}`,
-    label: `Address / ${label}`,
-    fieldMetadataItemId: addressField.id,
-    fieldMetadataType: FieldMetadataType.ADDRESS,
-    fieldType: { type: 'input' },
-    isNestedField: true,
-  })),
+  ].map(
+    ({ key, label }): SpreadsheetImportField => ({
+      Icon: null,
+      key: `address.${key}`,
+      label: `Address / ${label}`,
+      fieldMetadataItemId: addressField.id,
+      fieldMetadataType: FieldMetadataType.ADDRESS,
+      fieldType: { type: 'input' },
+      isNestedField: true,
+    }),
+  ),
   {
     Icon: null,
     key: 'team',

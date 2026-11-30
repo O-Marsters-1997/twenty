@@ -1,14 +1,14 @@
+import { isNonEmptyString } from '@sniptt/guards';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { useEffect, useState } from 'react';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
+import { ListItemButton } from 'twenty-ui/components/navigation';
+import { ComponentDecorator } from 'twenty-ui/testing';
 import { SelectableList } from '@/ui/layout/selectable-list/components/SelectableList';
 import { SelectableListItem } from '@/ui/layout/selectable-list/components/SelectableListItem';
 import { useSelectableListNativeItemRef } from '@/ui/layout/selectable-list/hooks/useSelectableListNativeItemRef';
 import { usePushFocusItemToFocusStack } from '@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack';
 import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
-import { isNonEmptyString } from '@sniptt/guards';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useEffect, useState } from 'react';
-import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
-import { ListItemButton } from 'twenty-ui/components/navigation';
-import { ComponentDecorator } from 'twenty-ui/testing';
 
 const ITEM_LABELS = [
   'Content Marketing',

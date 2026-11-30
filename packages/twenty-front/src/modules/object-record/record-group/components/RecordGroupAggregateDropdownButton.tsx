@@ -1,13 +1,13 @@
+import * as stylex from '@stylexjs/stylex';
+import type { Nullable } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { Dropdown } from 'twenty-ui/components/navigation';
+import { Tag } from 'twenty-ui/primitives/data-display';
+import { Tooltip } from 'twenty-ui/primitives/surfaces';
 import { StyledHeaderDropdownButton } from '@/ui/layout/dropdown/components/StyledHeaderDropdownButton';
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
 import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { type Nullable } from 'twenty-shared/types';
-import { Dropdown } from 'twenty-ui/components/navigation';
-import { isDefined } from 'twenty-shared/utils';
-import { Tag } from 'twenty-ui/primitives/data-display';
-import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   tagContainer: {

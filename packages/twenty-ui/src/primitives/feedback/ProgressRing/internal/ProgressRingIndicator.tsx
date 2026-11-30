@@ -3,7 +3,7 @@ import * as stylex from '@stylexjs/stylex';
 import { getProgressIndicatorPercentage } from '../../Progress/internal/getProgressIndicatorPercentage';
 import { Progress } from '../../Progress/Progress';
 import { progressRingStyles } from '../ProgressRing.stylex';
-import { type ProgressRingProps } from '../types/ProgressRingProps';
+import type { ProgressRingProps } from '../types/ProgressRingProps';
 
 const RING_SIZE = { sm: 14, md: 16 };
 const STROKE_WIDTH = 2;

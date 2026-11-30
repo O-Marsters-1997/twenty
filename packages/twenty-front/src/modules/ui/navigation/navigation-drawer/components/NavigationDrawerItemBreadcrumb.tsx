@@ -1,7 +1,7 @@
-import { type NavigationDrawerSubItemState } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerSubItemState';
 import * as stylex from '@stylexjs/stylex';
 import { media } from 'twenty-ui/theme/constants.stylex';
 import { borderColor, fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { NavigationDrawerSubItemState } from '@/ui/navigation/navigation-drawer/types/NavigationDrawerSubItemState';
 import './NavigationDrawerItemBreadcrumb.css';
 
 export type NavigationDrawerItemBreadcrumbProps = {

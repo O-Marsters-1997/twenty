@@ -1,15 +1,14 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type FormEventHandler } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
-import { type ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
-import { type ButtonVariant } from '@ui/primitives/input/Button/types/ButtonVariant';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { ButtonProps } from '@ui/primitives/input/Button/types/ButtonProps';
+import type { ButtonVariant } from '@ui/primitives/input/Button/types/ButtonVariant';
 import {
   A11Y_DEFER_COLOR_CONTRAST,
   CatalogDecorator,
   type CatalogStory,
   ComponentDecorator,
 } from '@ui/testing';
+import type { FormEventHandler } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 import { MainButton } from '../MainButton';
 

@@ -1,5 +1,5 @@
+import type { ExtendedUIMessage } from 'twenty-shared/ai';
 import { createAtomFamilyState } from '@/ui/utilities/state/jotai/utils/createAtomFamilyState';
-import { type ExtendedUIMessage } from 'twenty-shared/ai';
 
 export const agentChatFetchedMessagesFamilyState = createAtomFamilyState<
   ExtendedUIMessage[],

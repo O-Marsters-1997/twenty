@@ -1,8 +1,8 @@
+import { render, screen } from '@testing-library/react';
+import type { ReactNode } from 'react';
+import { useIsMobile } from 'twenty-ui/utilities';
 import { AppNavigationDrawer } from '@/navigation/components/AppNavigationDrawer';
 import { useIsSettingsDrawer } from '@/navigation/hooks/useIsSettingsDrawer';
-import { useIsMobile } from 'twenty-ui/utilities';
-import { render, screen } from '@testing-library/react';
-import { type ReactNode } from 'react';
 
 vi.mock('@/navigation/hooks/useIsSettingsDrawer');
 vi.mock('twenty-ui/utilities', async () => ({

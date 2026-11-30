@@ -1,17 +1,17 @@
 import { COMMON_CHART_CONSTANTS } from '@/page-layout/widgets/graph/constants/CommonChartConstants';
 import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
-import { type BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
+import type { BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
 import { getBarChartAxisConfigs } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/getBarChartAxisConfigs';
 import {
-  getBarChartTickConfig,
   type BarChartTickConfig,
+  getBarChartTickConfig,
 } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/getBarChartTickConfig';
 import { truncateTickLabel } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/truncateTickLabel';
-import { type ChartAxisTheme } from '@/page-layout/widgets/graph/types/ChartAxisTheme';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
-import { computeLeftAxisTitleWidth } from '@/page-layout/widgets/graph/utils/computeLeftAxisTitleWidth';
+import type { ChartAxisTheme } from '@/page-layout/widgets/graph/types/ChartAxisTheme';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 import { computeBottomLegendOffsetFromText } from '@/page-layout/widgets/graph/utils/computeBottomLegendOffsetFromText';
 import { computeChartMargins } from '@/page-layout/widgets/graph/utils/computeChartMargins';
+import { computeLeftAxisTitleWidth } from '@/page-layout/widgets/graph/utils/computeLeftAxisTitleWidth';
 import { computeValueTickValues } from '@/page-layout/widgets/graph/utils/computeValueTickValues';
 import {
   formatGraphValue,

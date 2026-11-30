@@ -1,4 +1,4 @@
-import { type CommandMenuContextApi } from 'twenty-shared/types';
+import type { CommandMenuContextApi } from 'twenty-shared/types';
 
 import { resolveCommandMenuItemPinning } from '@/command-menu-item/utils/resolveCommandMenuItemPinning';
 

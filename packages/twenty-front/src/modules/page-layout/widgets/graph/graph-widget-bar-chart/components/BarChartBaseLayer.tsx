@@ -1,9 +1,9 @@
-import { BarChartBaseLayerEffect } from '@/page-layout/widgets/graph/graph-widget-bar-chart/components/BarChartBaseLayerEffect';
-import { type BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
-import { useRef } from 'react';
-import { type BarChartLayout } from '~/generated-metadata/graphql';
 import * as stylex from '@stylexjs/stylex';
+import { useRef } from 'react';
+import { BarChartBaseLayerEffect } from '@/page-layout/widgets/graph/graph-widget-bar-chart/components/BarChartBaseLayerEffect';
+import type { BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { BarChartLayout } from '~/generated-metadata/graphql';
 
 type BarChartBaseLayerProps = {
   bars: BarPosition[];

@@ -1,8 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
 import { FieldContext } from '@/object-record/record-field/ui/contexts/FieldContext';
 import { useRecordIdentifierTitle } from '@/object-record/record-show/hooks/useRecordIdentifierTitle';
 import { RecordTitleCell } from '@/object-record/record-title-cell/components/RecordTitleCell';
 import { RecordTitleCellContainerType } from '@/object-record/record-title-cell/types/RecordTitleCellContainerType';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   title: {

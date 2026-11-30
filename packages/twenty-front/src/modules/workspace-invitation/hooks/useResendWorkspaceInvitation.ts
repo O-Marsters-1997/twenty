@@ -1,10 +1,10 @@
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { useMutation } from '@apollo/client/react';
 import { useToast } from 'twenty-ui/components/feedback';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import {
-  type ResendWorkspaceInvitationMutationVariables,
   GetWorkspaceInvitationsDocument,
   ResendWorkspaceInvitationDocument,
+  type ResendWorkspaceInvitationMutationVariables,
 } from '~/generated-metadata/graphql';
 
 export const useResendWorkspaceInvitation = () => {

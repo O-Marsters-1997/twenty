@@ -1,10 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
-
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { useIcons } from 'twenty-ui/icon';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 
 type ObjectFieldRowWithoutRelationProps = {
   field: FieldMetadataItem;

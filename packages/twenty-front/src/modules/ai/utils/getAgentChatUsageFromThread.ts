@@ -1,7 +1,7 @@
 import { isDefined } from 'twenty-shared/utils';
 
-import { type AgentChatUsageState } from '@/ai/states/agentChatUsageFamilyState';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatUsageState } from '@/ai/states/agentChatUsageFamilyState';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 
 export const getAgentChatUsageFromThread = (
   thread: Pick<

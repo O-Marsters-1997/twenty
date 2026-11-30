@@ -1,12 +1,12 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { isOneToManyRelationField } from '@/object-metadata/utils/isOneToManyRelationField';
 import { isUsableJunctionConfig } from '@/object-record/record-field/ui/utils/junction/isUsableJunctionConfig';
-import { type JunctionObjectMetadataItem } from '@/object-record/record-field/ui/utils/junction/types/JunctionObjectMetadataItem';
+import type { JunctionObjectMetadataItem } from '@/object-record/record-field/ui/utils/junction/types/JunctionObjectMetadataItem';
 import {
   type FieldWidgetJunctionConfig,
   resolveFieldWidgetJunctionConfig,
 } from '@/page-layout/widgets/field/utils/resolveFieldWidgetJunctionConfig';
-import { isDefined } from 'twenty-shared/utils';
 
 type GetFieldWidgetRelationTraversalArgs = {
   sourceFieldMetadataItem: FieldMetadataItem | undefined;

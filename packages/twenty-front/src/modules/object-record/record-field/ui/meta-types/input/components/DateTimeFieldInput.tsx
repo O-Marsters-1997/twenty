@@ -1,12 +1,12 @@
-import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
-import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
-import { DateTimeInput } from '@/ui/field/input/components/DateTimeInput';
-import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { isNonEmptyString } from '@sniptt/guards';
 import { useContext } from 'react';
 import { Temporal } from 'temporal-polyfill';
+import type { Nullable } from 'twenty-shared/types';
+import { FieldInputEventContext } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
 import { useDateTimeField } from '@/object-record/record-field/ui/meta-types/hooks/useDateTimeField';
-import { type Nullable } from 'twenty-shared/types';
+import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
+import { DateTimeInput } from '@/ui/field/input/components/DateTimeInput';
+import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 
 export const DateTimeFieldInput = () => {
   const { fieldValue, setDraftValue } = useDateTimeField();

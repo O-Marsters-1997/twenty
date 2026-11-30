@@ -1,4 +1,3 @@
-/* oxlint-disable */
 // @ts-nocheck
 import { type ViewWithRelations } from '@/views/types/ViewWithRelations';
 

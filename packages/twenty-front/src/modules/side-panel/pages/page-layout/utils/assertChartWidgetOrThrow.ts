@@ -1,7 +1,7 @@
-import { type ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { isNonEmptyString } from '@sniptt/guards';
 import { assertIsDefinedOrThrow } from 'twenty-shared/utils';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { ChartConfiguration } from '@/side-panel/pages/page-layout/types/ChartConfiguration';
 
 type AssertChartWidgetOrThrow = (
   widget: PageLayoutWidget,

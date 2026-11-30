@@ -1,5 +1,5 @@
-import { type CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
-import { type SerializableTree } from '../types/SerializableTree';
+import type { CollectedTokenLeaf } from '../types/CollectedTokenLeaf';
+import type { SerializableTree } from '../types/SerializableTree';
 
 export const buildLeafTree = ({
   leaves,

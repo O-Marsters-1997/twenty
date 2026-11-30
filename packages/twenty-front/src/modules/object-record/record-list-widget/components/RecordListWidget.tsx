@@ -1,5 +1,5 @@
-import { RecordList } from '@/object-record/record-list/components/RecordList';
 import * as stylex from '@stylexjs/stylex';
+import { RecordList } from '@/object-record/record-list/components/RecordList';
 
 const styles = stylex.create({
   listContainer: {

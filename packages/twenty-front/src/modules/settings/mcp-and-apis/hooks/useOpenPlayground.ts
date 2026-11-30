@@ -3,14 +3,13 @@ import { t } from '@lingui/core/macro';
 import { useCallback } from 'react';
 import { SettingsPath } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
-
+import { useToast } from 'twenty-ui/components/feedback';
 import {
   isPlaygroundApiKeyFresh,
   playgroundApiKeyState,
 } from '@/settings/mcp-and-apis/states/playgroundApiKeyState';
-import { type PlaygroundSchemas } from '@/settings/mcp-and-apis/types/PlaygroundSchemas';
+import type { PlaygroundSchemas } from '@/settings/mcp-and-apis/types/PlaygroundSchemas';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
-import { useToast } from 'twenty-ui/components/feedback';
 import { GeneratePlaygroundTokenDocument } from '~/generated-metadata/graphql';
 import { useNavigateSettings } from '~/hooks/useNavigateSettings';
 

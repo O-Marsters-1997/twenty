@@ -1,5 +1,5 @@
-import { type WidgetVisibilityContext } from '@/page-layout/types/WidgetVisibilityContext';
 import { isDefined } from 'twenty-shared/utils';
+import type { WidgetVisibilityContext } from '@/page-layout/types/WidgetVisibilityContext';
 
 type BuildWidgetVisibilityContextParams = {
   isMobile: boolean;

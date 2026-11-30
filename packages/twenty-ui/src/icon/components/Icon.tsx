@@ -1,5 +1,5 @@
 import { useIcons } from '@ui/icon/hooks/useIcons';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 
 export type IconProps = IconComponentProps & {
   name: string;

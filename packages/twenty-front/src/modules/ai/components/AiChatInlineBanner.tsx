@@ -1,6 +1,6 @@
 import {
-  type InlineBannerProps,
   InlineBanner,
+  type InlineBannerProps,
 } from 'twenty-ui/components/feedback';
 
 type AiChatInlineBannerProps = Pick<InlineBannerProps, 'children' | 'action'>;

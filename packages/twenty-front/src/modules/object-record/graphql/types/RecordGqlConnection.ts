@@ -1,5 +1,5 @@
-import { type RecordGqlEdge } from '@/object-record/graphql/types/RecordGqlEdge';
-import { type Nullable } from 'twenty-shared/types';
+import type { Nullable } from 'twenty-shared/types';
+import type { RecordGqlEdge } from '@/object-record/graphql/types/RecordGqlEdge';
 
 export type RecordGqlConnection = {
   __typename?: string;

@@ -1,12 +1,11 @@
 import { Profiler, type ProfilerOnRenderCallback, useCallback } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { profilingQueueState } from '~/testing/profiling/states/profilingQueueState';
 import { profilingSessionDataPointsState } from '~/testing/profiling/states/profilingSessionDataPointsState';
 import { profilingSessionState } from '~/testing/profiling/states/profilingSessionState';
-import { type ProfilingDataPoint } from '~/testing/profiling/types/ProfilingDataPoint';
+import type { ProfilingDataPoint } from '~/testing/profiling/types/ProfilingDataPoint';
 import { getProfilingQueueIdentifier } from '~/testing/profiling/utils/getProfilingQueueIdentifier';
-import { isDefined } from 'twenty-shared/utils';
 
 export const ProfilerWrapper = ({
   profilingId,

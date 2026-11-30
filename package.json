@@ -1,13 +1,13 @@
 {
   "private": true,
   "devDependencies": {
+    "@biomejs/biome": "2.6.9",
     "@moonrepo/cli": "2.6.5",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "concurrently": "^8.2.2",
     "http-server": "^14.1.1",
     "knip": "^6.37.0",
-    "oxfmt": "0.72.0",
     "tsx": "^4.17.0"
   },
   "engines": {
@@ -70,14 +70,8 @@
       "packages/twenty-ui",
       "packages/twenty-utils",
       "packages/twenty-e2e-testing",
-      "packages/twenty-shared",
-      "packages/twenty-oxlint-rules"
+      "packages/twenty-shared"
     ]
-  },
-  "prettier": {
-    "singleQuote": true,
-    "trailingComma": "all",
-    "endOfLine": "lf"
   },
   "patchedDependencies": {
     "danger@13.0.8": "patches/danger@13.0.8.patch",

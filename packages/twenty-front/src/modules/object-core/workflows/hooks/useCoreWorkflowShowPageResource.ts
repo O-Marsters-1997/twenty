@@ -1,8 +1,7 @@
 import { useQuery } from '@apollo/client/react';
 import { useMemo } from 'react';
-
-import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { buildWorkflowShowPageRecordFromCoreWorkflow } from '@/object-core/workflows/utils/buildWorkflowShowPageRecordFromCoreWorkflow';
+import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { GetCoreWorkflowDocument } from '~/generated/graphql';
 
 export const useCoreWorkflowShowPageResource = ({

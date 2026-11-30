@@ -1,12 +1,11 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
+import type {
+  Hotkey,
+  OptionsOrDependencyArray,
+} from 'react-hotkeys-hook/dist/types';
 import { DEBUG_FOCUS_STACK } from '@/ui/utilities/focus/constants/DebugFocusStack';
 import { currentFocusIdSelector } from '@/ui/utilities/focus/states/currentFocusIdSelector';
-import { useStore } from 'jotai';
-import {
-  type Hotkey,
-  type OptionsOrDependencyArray,
-} from 'react-hotkeys-hook/dist/types';
 import { logDebug } from '~/utils/logDebug';
 
 export const useHotkeysOnFocusedElementCallback = (
@@ -69,7 +68,6 @@ export const useHotkeysOnFocusedElementCallback = (
 
       return callback(keyboardEvent, hotkeysEvent);
     },
-    // oxlint-disable-next-line react-hooks/exhaustive-deps
     [...dependencyArray, store],
   );
 };

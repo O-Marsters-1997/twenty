@@ -2,7 +2,7 @@ import { useCallback } from 'react';
 
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { globalComponentInstanceContextMap } from '@/ui/utilities/state/component-state/utils/globalComponentInstanceContextMap';
-import { type ComponentFamilyState } from '@/ui/utilities/state/jotai/types/ComponentFamilyState';
+import type { ComponentFamilyState } from '@/ui/utilities/state/jotai/types/ComponentFamilyState';
 
 export const useAtomComponentFamilyStateCallbackState = <StateType, FamilyKey>(
   componentFamilyState: ComponentFamilyState<StateType, FamilyKey>,

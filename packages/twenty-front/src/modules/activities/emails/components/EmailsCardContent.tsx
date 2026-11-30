@@ -1,13 +1,13 @@
+import * as stylex from '@stylexjs/stylex';
+import { Section } from 'twenty-ui/components/layout';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { ActivityList } from '@/activities/components/ActivityList';
 import { CustomResolverFetchMoreLoader } from '@/activities/components/CustomResolverFetchMoreLoader';
 import { SkeletonLoader } from '@/activities/components/SkeletonLoader';
 import { EmailThreadPreview } from '@/activities/emails/components/EmailThreadPreview';
 import { EmptyInboxPlaceholder } from '@/activities/emails/components/EmptyInboxPlaceholder';
 import { StyledWidgetContentContainer } from '@/ui/layout/components/WidgetContentContainer';
-import * as stylex from '@stylexjs/stylex';
-import { Section } from 'twenty-ui/components/layout';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
-import { type TimelineThread } from '~/generated/graphql';
+import type { TimelineThread } from '~/generated/graphql';
 
 const styles = stylex.create({
   container: {

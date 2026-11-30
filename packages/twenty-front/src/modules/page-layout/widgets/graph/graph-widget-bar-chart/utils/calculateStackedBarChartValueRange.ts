@@ -1,6 +1,6 @@
-import { type ChartValueRange } from '@/page-layout/widgets/graph/types/ChartValueRange';
+import type { BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
+import type { ChartValueRange } from '@/page-layout/widgets/graph/types/ChartValueRange';
 import { calculateValueRangeFromValues } from '@/page-layout/widgets/graph/utils/calculateValueRangeFromValues';
-import { type BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
 
 export const calculateStackedBarChartValueRange = (
   data: BarChartDatum[],

@@ -1,8 +1,8 @@
 import {
+  MAIN_COLOR_NAMES,
+  type ThemeColor,
   type ThemeType,
   type themeCssVariables,
-  type ThemeColor,
-  MAIN_COLOR_NAMES,
 } from '@ui/theme';
 
 export const stringToThemeColor = (string: string): ThemeColor => {

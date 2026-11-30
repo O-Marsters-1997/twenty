@@ -1,17 +1,17 @@
-import { FormNumberFieldInput } from '@/object-record/record-field/ui/form-types/components/FormNumberFieldInput';
-import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
-import { FormNestedFieldInputContainer } from '@/object-record/record-field/ui/form-types/components/FormNestedFieldInputContainer';
-import { FormCurrencyAmountFieldInput } from '@/object-record/record-field/ui/form-types/components/FormCurrencyAmountFieldInput';
-import { FormSelectFieldInput } from '@/object-record/record-field/ui/form-types/components/FormSelectFieldInput';
-import { type FormFieldCurrencyInputSettings } from '@/object-record/record-field/ui/form-types/types/FormFieldCurrencyInputSettings';
-import { type VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
-import { type FormFieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { CURRENCIES } from '@/ui/input/components/internal/currency/constants/Currencies';
-import { Field } from 'twenty-ui/primitives/input';
 import { t } from '@lingui/core/macro';
 import { useMemo } from 'react';
-import { type CurrencyCode } from 'twenty-shared/constants';
+import type { CurrencyCode } from 'twenty-shared/constants';
 import { IconCircleOff } from 'twenty-ui/icon';
+import { Field } from 'twenty-ui/primitives/input';
+import { FormCurrencyAmountFieldInput } from '@/object-record/record-field/ui/form-types/components/FormCurrencyAmountFieldInput';
+import { FormNestedFieldInputContainer } from '@/object-record/record-field/ui/form-types/components/FormNestedFieldInputContainer';
+import { FormNumberFieldInput } from '@/object-record/record-field/ui/form-types/components/FormNumberFieldInput';
+import { FormSelectFieldInput } from '@/object-record/record-field/ui/form-types/components/FormSelectFieldInput';
+import type { FormFieldCurrencyInputSettings } from '@/object-record/record-field/ui/form-types/types/FormFieldCurrencyInputSettings';
+import type { FormFieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { FormFieldInputContainer } from '@/ui/input/components/FormFieldInputContainer';
+import { CURRENCIES } from '@/ui/input/components/internal/currency/constants/Currencies';
+import type { VariablePickerComponent } from '@/ui/input/types/VariablePickerComponent';
 
 type FormCurrencyFieldInputProps = {
   label?: string;

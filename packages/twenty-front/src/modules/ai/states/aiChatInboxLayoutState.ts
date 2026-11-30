@@ -1,5 +1,5 @@
 import { AI_CHAT_INBOX_LAYOUT } from '@/ai/constants/AiChatInboxLayout';
-import { type AiChatInboxLayout } from '@/ai/types/AiChatInboxLayout';
+import type { AiChatInboxLayout } from '@/ai/types/AiChatInboxLayout';
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 
 export const aiChatInboxLayoutState = createAtomState<AiChatInboxLayout>({

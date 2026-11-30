@@ -1,7 +1,7 @@
 import { isNumber } from '@sniptt/guards';
 import { useState } from 'react';
 
-import { type ResizedCodeEditorHeight } from './types/ResizedCodeEditorHeight';
+import type { ResizedCodeEditorHeight } from './types/ResizedCodeEditorHeight';
 import { getCurrentCodeEditorHeight } from './utils/getCurrentCodeEditorHeight';
 import { getResizableCodeEditorHeight } from './utils/getResizableCodeEditorHeight';
 

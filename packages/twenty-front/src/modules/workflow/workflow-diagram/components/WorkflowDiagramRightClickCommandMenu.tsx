@@ -1,17 +1,17 @@
+import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useRef } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { ListItemButton } from 'twenty-ui/components/navigation';
+import { IconPlus, IconReorder } from 'twenty-ui/icon';
+import { background, boxShadow, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useCloseRightClickMenu } from '@/workflow/workflow-diagram/hooks/useCloseRightClickMenu';
 import { useStartNodeCreation } from '@/workflow/workflow-diagram/hooks/useStartNodeCreation';
 import { useWorkflowDiagramScreenToFlowPosition } from '@/workflow/workflow-diagram/hooks/useWorkflowDiagramScreenToFlowPosition';
 import { workflowDiagramRightClickMenuPositionState } from '@/workflow/workflow-diagram/states/workflowDiagramRightClickMenuPositionState';
 import { useTidyUp } from '@/workflow/workflow-version/hooks/useTidyUp';
-import * as stylex from '@stylexjs/stylex';
-import { useLingui } from '@lingui/react/macro';
-import { useRef } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { IconPlus, IconReorder } from 'twenty-ui/icon';
 import { WorkflowDiagramRightClickCommandMenuClickOutsideEffect } from './WorkflowDiagramRightClickCommandMenuClickOutsideEffect';
-import { spacing, background, boxShadow } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   root: {

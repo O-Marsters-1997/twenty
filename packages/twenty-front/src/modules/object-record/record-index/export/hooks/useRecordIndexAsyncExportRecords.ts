@@ -1,8 +1,8 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { useState } from 'react';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { useRecordIndexExportParameters } from '@/object-record/record-index/export/hooks/useRecordIndexExportParameters';
 import { createRecordExportConnection } from '@/record-export/utils/createRecordExportConnection';
-import { useState } from 'react';
-import { type ViewType } from '@/views/types/ViewType';
+import type { ViewType } from '@/views/types/ViewType';
 
 export const useRecordIndexAsyncExportRecords = ({
   objectMetadataItem,

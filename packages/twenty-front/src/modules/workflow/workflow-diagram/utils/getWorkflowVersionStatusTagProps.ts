@@ -1,5 +1,5 @@
-import { type WorkflowVersionStatus } from '@/workflow/types/Workflow';
-import { type TagColor } from 'twenty-ui/primitives/data-display';
+import type { TagColor } from 'twenty-ui/primitives/data-display';
+import type { WorkflowVersionStatus } from '@/workflow/types/Workflow';
 
 export const getWorkflowVersionStatusTagProps = ({
   workflowVersionStatus,

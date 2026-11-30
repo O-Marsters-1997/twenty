@@ -1,7 +1,7 @@
-import { CHAT_REFERENCE_IDENTITY_SHAPE_BY_KIND } from '@/ai/constants/ChatReferenceIdentityShapeByKind';
-import { type ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
-import { type ChatReferenceKind } from '@/ai/types/ChatReferenceKind';
 import { assertUnreachable } from 'twenty-shared/utils';
+import { CHAT_REFERENCE_IDENTITY_SHAPE_BY_KIND } from '@/ai/constants/ChatReferenceIdentityShapeByKind';
+import type { ChatReferenceIdentity } from '@/ai/types/ChatReferenceIdentity';
+import type { ChatReferenceKind } from '@/ai/types/ChatReferenceKind';
 
 type ParsedChatReferenceBody = ChatReferenceIdentity & { displayName: string };
 

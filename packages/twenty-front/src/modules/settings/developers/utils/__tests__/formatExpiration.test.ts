@@ -1,8 +1,8 @@
+import { i18n } from '@lingui/core';
 import {
   formatExpiration,
   isExpired,
 } from '@/settings/developers/utils/formatExpiration';
-import { i18n } from '@lingui/core';
 import { messages as enMessages } from '~/locales/generated/en';
 
 i18n.load('en', enMessages);

@@ -1,18 +1,18 @@
-import { useResolvedAiModel } from '@/ai/hooks/useResolvedAiModel';
-import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
 import { isDefined } from 'twenty-shared/utils';
 import { Section } from 'twenty-ui/components/layout';
 import { IconBrandX, IconWorld } from 'twenty-ui/icon';
 import { Checkbox } from 'twenty-ui/primitives/input';
 import { useTheme } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
 import {
   animationDuration,
   backgroundTransparent,
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useResolvedAiModel } from '@/ai/hooks/useResolvedAiModel';
+import { InputLabel } from '@/ui/input/components/internal/InputLabel/InputLabel';
 
 const styles = stylex.create({
   checkbox: {

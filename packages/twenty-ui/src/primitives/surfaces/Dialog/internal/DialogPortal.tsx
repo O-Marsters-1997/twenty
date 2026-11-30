@@ -3,7 +3,7 @@ import { isUndefined } from '@sniptt/guards';
 
 import { useThemeContainer } from '@ui/theme';
 
-import { type DialogPortalProps } from '../types/DialogPortalProps';
+import type { DialogPortalProps } from '../types/DialogPortalProps';
 
 export const DialogPortal = ({ container, ...props }: DialogPortalProps) => {
   const themeContainer = useThemeContainer();

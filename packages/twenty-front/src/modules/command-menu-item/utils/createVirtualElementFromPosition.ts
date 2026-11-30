@@ -1,4 +1,4 @@
-import { type PositionType } from '@/command-menu-item/types/PositionType';
+import type { PositionType } from '@/command-menu-item/types/PositionType';
 
 export const createVirtualElementFromPosition = ({ x, y }: PositionType) => {
   return {

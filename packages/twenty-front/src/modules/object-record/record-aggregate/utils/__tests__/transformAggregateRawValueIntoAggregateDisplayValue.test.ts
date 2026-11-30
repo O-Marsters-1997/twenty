@@ -1,12 +1,12 @@
+import { enUS } from 'date-fns/locale';
+import { findByProperty } from 'twenty-shared/utils';
 import { DateFormat } from '@/localization/constants/DateFormat';
+import { NumberFormat } from '@/localization/constants/NumberFormat';
 import { TimeFormat } from '@/localization/constants/TimeFormat';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { transformAggregateRawValueIntoAggregateDisplayValue } from '@/object-record/record-aggregate/utils/transformAggregateRawValueIntoAggregateDisplayValue';
 import { AggregateOperations } from '@/object-record/record-table/constants/AggregateOperations';
 import { DateAggregateOperations } from '@/object-record/record-table/constants/DateAggregateOperations';
-import { NumberFormat } from '@/localization/constants/NumberFormat';
-import { enUS } from 'date-fns/locale';
-import { findByProperty } from 'twenty-shared/utils';
 import {
   ChartNumberFormat,
   FieldMetadataType,

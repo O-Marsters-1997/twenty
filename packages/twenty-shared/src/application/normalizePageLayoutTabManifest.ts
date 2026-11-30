@@ -1,11 +1,11 @@
-import {
-  type NormalizedPageLayoutTabManifest,
-  type NormalizedPageLayoutWidgetManifest,
+import type {
+  NormalizedPageLayoutTabManifest,
+  NormalizedPageLayoutWidgetManifest,
 } from '@/application/normalizedPageLayoutManifestType';
-import {
-  type PageLayoutManifest,
-  type PageLayoutTabManifest,
-  type PageLayoutWidgetManifest,
+import type {
+  PageLayoutManifest,
+  PageLayoutTabManifest,
+  PageLayoutWidgetManifest,
 } from '@/application/pageLayoutManifestType';
 import { DEFAULT_WIDGET_SIZE } from '@/constants';
 import {
@@ -16,8 +16,8 @@ import {
 } from '@/types';
 import { assertUnreachable } from '@/utils/assertUnreachable';
 import { getPageLayoutWidgetHeightBehavior } from '@/utils/pageLayout/getPageLayoutWidgetHeightBehavior';
-import { isDefined } from '@/utils/validation/isDefined';
 import { isPlainObject } from '@/utils/typeguard/isPlainObject';
+import { isDefined } from '@/utils/validation/isDefined';
 
 export const normalizePageLayoutTabManifest = ({
   pageLayoutTabManifest,

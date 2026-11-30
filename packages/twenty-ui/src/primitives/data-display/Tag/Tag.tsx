@@ -1,17 +1,16 @@
 import { useRender } from '@base-ui/react/use-render';
 import { isBoolean, isString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { type CSSProperties } from 'react';
-
 import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
 import { themeCssVariables } from '@ui/theme';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { CSSProperties } from 'react';
 
 import './Tag.css';
 import { tagStyles } from './Tag.stylex';
-import { type TagProps } from './types/TagProps';
+import type { TagProps } from './types/TagProps';
 
 const variantStyles = {
   soft: null,

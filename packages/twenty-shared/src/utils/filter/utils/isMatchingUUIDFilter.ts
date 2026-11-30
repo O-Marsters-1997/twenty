@@ -1,4 +1,4 @@
-import { type UUIDFilter, type UUIDFilterValue } from '@/types';
+import type { UUIDFilter, UUIDFilterValue } from '@/types';
 
 export const isMatchingUUIDFilter = ({
   uuidFilter,

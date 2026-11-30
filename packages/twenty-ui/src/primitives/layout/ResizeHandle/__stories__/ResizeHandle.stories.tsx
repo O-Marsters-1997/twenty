@@ -1,8 +1,7 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { ResizeHandle } from '@ui/primitives/layout/ResizeHandle/ResizeHandle';
 import { ComponentDecorator } from '@ui/testing';
 import { expect, userEvent, within } from 'storybook/test';
-
-import { ResizeHandle } from '@ui/primitives/layout/ResizeHandle/ResizeHandle';
 
 import { ResizableDemo } from './ResizableDemo';
 

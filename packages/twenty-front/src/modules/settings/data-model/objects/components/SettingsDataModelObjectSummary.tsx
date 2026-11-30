@@ -1,13 +1,12 @@
 import { t } from '@lingui/core/macro';
-
-import { ObjectMetadataIcon } from '@/object-metadata/components/ObjectMetadataIcon';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { SettingsItemTypeTag } from '@/settings/components/SettingsItemTypeTag';
-import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-import { IconBox } from 'twenty-ui/icon';
-import { useTheme } from 'twenty-ui/theme';
 import * as stylex from '@stylexjs/stylex';
+import { IconBox } from 'twenty-ui/icon';
+import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
+import { useTheme } from 'twenty-ui/theme';
 import { background, fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { ObjectMetadataIcon } from '@/object-metadata/components/ObjectMetadataIcon';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { SettingsItemTypeTag } from '@/settings/components/SettingsItemTypeTag';
 
 export type SettingsDataModelObjectPreviewProps = {
   className?: string;

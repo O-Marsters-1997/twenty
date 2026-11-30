@@ -1,21 +1,3 @@
-import {
-  createColumnBlockContent,
-  createParagraphBlockContent,
-} from '@/advanced-text-editor/constants/AdvancedTextEditorBlockContent';
-import { getAdvancedTextEditorContainerAppearanceSettings } from '@/advanced-text-editor/utils/getAdvancedTextEditorContainerAppearanceSettings';
-import { getAdvancedTextEditorTextBlockSettings } from '@/advanced-text-editor/utils/getAdvancedTextEditorTextBlockSettings';
-import { getAdvancedTextEditorTypographySettings } from '@/advanced-text-editor/utils/getAdvancedTextEditorTypographySettings';
-import { ButtonNode } from '@/advanced-text-editor/extensions/blocks/ButtonNode';
-import { ColumnNode } from '@/advanced-text-editor/extensions/blocks/ColumnNode';
-import { ColumnsNode } from '@/advanced-text-editor/extensions/blocks/ColumnsNode';
-import { DividerNode } from '@/advanced-text-editor/extensions/blocks/DividerNode';
-import { HtmlNode } from '@/advanced-text-editor/extensions/blocks/HtmlNode';
-import { SectionNode } from '@/advanced-text-editor/extensions/blocks/SectionNode';
-import { TextBlockStyle } from '@/advanced-text-editor/extensions/blocks/TextBlockStyle';
-import {
-  type AdvancedTextEditorBlockDefinition,
-  type AdvancedTextEditorBlockNodeType,
-} from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
 import { msg } from '@lingui/core/macro';
 import { TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
 import {
@@ -28,6 +10,24 @@ import {
   IconPhoto,
   IconPilcrow,
 } from 'twenty-ui/icon';
+import {
+  createColumnBlockContent,
+  createParagraphBlockContent,
+} from '@/advanced-text-editor/constants/AdvancedTextEditorBlockContent';
+import { ButtonNode } from '@/advanced-text-editor/extensions/blocks/ButtonNode';
+import { ColumnNode } from '@/advanced-text-editor/extensions/blocks/ColumnNode';
+import { ColumnsNode } from '@/advanced-text-editor/extensions/blocks/ColumnsNode';
+import { DividerNode } from '@/advanced-text-editor/extensions/blocks/DividerNode';
+import { HtmlNode } from '@/advanced-text-editor/extensions/blocks/HtmlNode';
+import { SectionNode } from '@/advanced-text-editor/extensions/blocks/SectionNode';
+import { TextBlockStyle } from '@/advanced-text-editor/extensions/blocks/TextBlockStyle';
+import type {
+  AdvancedTextEditorBlockDefinition,
+  AdvancedTextEditorBlockNodeType,
+} from '@/advanced-text-editor/types/AdvancedTextEditorBlockCatalog';
+import { getAdvancedTextEditorContainerAppearanceSettings } from '@/advanced-text-editor/utils/getAdvancedTextEditorContainerAppearanceSettings';
+import { getAdvancedTextEditorTextBlockSettings } from '@/advanced-text-editor/utils/getAdvancedTextEditorTextBlockSettings';
+import { getAdvancedTextEditorTypographySettings } from '@/advanced-text-editor/utils/getAdvancedTextEditorTypographySettings';
 
 export const ADVANCED_TEXT_EDITOR_BLOCK_CATALOG = {
   [TIPTAP_NODE_TYPES.PARAGRAPH]: {

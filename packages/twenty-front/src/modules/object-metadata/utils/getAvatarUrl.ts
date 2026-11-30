@@ -1,8 +1,8 @@
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 import { getImageIdentifierFieldValue } from './getImageIdentifierFieldValue';
 

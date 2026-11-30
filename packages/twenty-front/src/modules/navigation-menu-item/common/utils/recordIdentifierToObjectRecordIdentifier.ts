@@ -1,9 +1,9 @@
 import { CoreObjectNameSingular } from 'twenty-shared/types';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getAvatarShape } from '@/object-metadata/utils/getAvatarShape';
 import { getBasePathToShowPage } from '@/object-metadata/utils/getBasePathToShowPage';
-import { type ObjectRecordIdentifier } from '@/object-record/types/ObjectRecordIdentifier';
-import { isDefined } from 'twenty-shared/utils';
+import type { ObjectRecordIdentifier } from '@/object-record/types/ObjectRecordIdentifier';
 
 type RecordIdentifierDTO = {
   id: string;

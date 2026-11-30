@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type ToastProvider } from '../src/components/feedback/Toast/ToastProvider';
+import type { ToastProvider } from '../src/components/feedback/Toast/ToastProvider';
 
 export const TOAST_PROVIDER_PROP_DESCRIPTIONS = {
   children:

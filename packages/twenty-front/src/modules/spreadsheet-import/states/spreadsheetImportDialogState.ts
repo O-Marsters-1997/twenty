@@ -1,4 +1,4 @@
-import { type SpreadsheetImportDialogOptions } from '@/spreadsheet-import/types';
+import type { SpreadsheetImportDialogOptions } from '@/spreadsheet-import/types';
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
 
 export type SpreadsheetImportDialogState = {

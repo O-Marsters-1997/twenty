@@ -1,7 +1,6 @@
-import { useLayoutEffect } from 'react';
-
 import { useToastContext } from '@ui/components/feedback/Toast/internal/hooks/useToastContext';
 import { isToastVisible } from '@ui/components/feedback/Toast/internal/utils/isToastVisible';
+import { useLayoutEffect } from 'react';
 
 export const ToasterLifecycleEffect = () => {
   const store = useToastContext();

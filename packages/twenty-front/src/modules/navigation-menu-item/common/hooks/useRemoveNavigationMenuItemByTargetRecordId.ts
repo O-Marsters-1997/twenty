@@ -1,5 +1,6 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
+import { isDefined } from 'twenty-shared/utils';
 import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
@@ -7,8 +8,6 @@ import {
   FindManyNavigationMenuItemsDocument,
   type NavigationMenuItem,
 } from '~/generated-metadata/graphql';
-import { isDefined } from 'twenty-shared/utils';
-import { useStore } from 'jotai';
 
 export const useRemoveNavigationMenuItemByTargetRecordId = () => {
   const store = useStore();

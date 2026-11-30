@@ -1,17 +1,15 @@
+import type { MockedResponse } from '@apollo/client/testing';
 import { renderHook, waitFor } from '@testing-library/react';
-import { type ReactNode } from 'react';
-
+import gql from 'graphql-tag';
+import type { ReactNode } from 'react';
+import { QUERY_DEFAULT_LIMIT_RECORDS } from 'twenty-shared/constants';
+import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
 import { RecordComponentInstanceContextsWrapper } from '@/object-record/components/RecordComponentInstanceContextsWrapper';
 import { RecordGroupContext } from '@/object-record/record-group/states/context/RecordGroupContext';
 import { useRecordIndexTableQuery } from '@/object-record/record-index/hooks/useRecordIndexTableQuery';
 import { RecordTableComponentInstance } from '@/object-record/record-table/components/RecordTableComponentInstance';
-
 import { RecordTableContextProvider } from '@/object-record/record-table/components/RecordTableContextProvider';
 import { ViewComponentInstanceContext } from '@/views/states/contexts/ViewComponentInstanceContext';
-import { type MockedResponse } from '@apollo/client/testing';
-import gql from 'graphql-tag';
-import { QUERY_DEFAULT_LIMIT_RECORDS } from 'twenty-shared/constants';
-import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 import { JestRecordIndexContextProviderWrapper } from '~/testing/jest/JestRecordIndexContextProviderWrapper';
 import { mockedPersonRecords } from '~/testing/mock-data/generated/data/people/mock-people-data';

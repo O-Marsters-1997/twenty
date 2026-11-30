@@ -1,5 +1,5 @@
-import { type ReactNode } from 'react';
-import { type ButtonColor } from 'twenty-ui/primitives/input';
+import type { ReactNode } from 'react';
+import type { ButtonColor } from 'twenty-ui/primitives/input';
 
 export type ConfirmationDialogProps = {
   dialogId: string;

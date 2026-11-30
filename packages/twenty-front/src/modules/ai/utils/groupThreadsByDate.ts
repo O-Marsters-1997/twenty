@@ -1,7 +1,7 @@
 import { t } from '@lingui/core/macro';
 import { differenceInCalendarDays } from 'date-fns';
 
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import { getAgentChatThreadLastActivityAt } from '@/ai/utils/getAgentChatThreadLastActivityAt';
 
 export type AgentChatThreadDateGroup = {

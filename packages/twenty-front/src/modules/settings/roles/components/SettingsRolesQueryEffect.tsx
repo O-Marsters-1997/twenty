@@ -1,13 +1,13 @@
+import { useQuery } from '@apollo/client/react';
+import { useStore } from 'jotai';
+import { useCallback, useEffect } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { settingsPermissionFlagDefinitionsState } from '@/settings/roles/states/settingsPermissionFlagDefinitionsState';
 import { settingsPersistedRoleFamilyState } from '@/settings/roles/states/settingsPersistedRoleFamilyState';
 import { settingsRoleIdsState } from '@/settings/roles/states/settingsRoleIdsState';
 import { settingsRolesIsLoadingState } from '@/settings/roles/states/settingsRolesIsLoadingState';
-import { type RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
+import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { useStore } from 'jotai';
-import { useCallback, useEffect } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { useQuery } from '@apollo/client/react';
 import { GetRolesDocument } from '~/generated-metadata/graphql';
 import { isDeeplyEqual } from '~/utils/isDeeplyEqual';
 

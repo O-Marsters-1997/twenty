@@ -1,12 +1,11 @@
-import { useState } from 'react';
-
-import { EmailThreadMessage } from '@/activities/emails/components/EmailThreadMessage';
-import { type EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
 import { IconArrowsVertical } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-import * as stylex from '@stylexjs/stylex';
 import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { EmailThreadMessage } from '@/activities/emails/components/EmailThreadMessage';
+import type { EmailThreadMessageWithSender } from '@/activities/emails/types/EmailThreadMessageWithSender';
 
 const styles = stylex.create({
   buttonContainer: {

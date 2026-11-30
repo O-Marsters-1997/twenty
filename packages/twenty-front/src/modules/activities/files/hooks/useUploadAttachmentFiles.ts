@@ -1,5 +1,5 @@
 import { useUploadAttachmentFile } from '@/activities/files/hooks/useUploadAttachmentFile';
-import { type ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
+import type { ActivityTargetableObject } from '@/activities/types/ActivityTargetableEntity';
 
 export const useUploadAttachmentFiles = () => {
   const { uploadAttachmentFile } = useUploadAttachmentFile();

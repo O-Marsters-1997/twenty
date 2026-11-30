@@ -4,7 +4,6 @@ import { act } from 'react';
 import { useIsTouchDevice } from 'twenty-ui/utilities';
 
 import { RecordTableComponentInstance } from '@/object-record/record-table/components/RecordTableComponentInstance';
-import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { RecordTableCellContext } from '@/object-record/record-table/contexts/RecordTableCellContext';
 import { RecordTableRowContextProvider } from '@/object-record/record-table/contexts/RecordTableRowContext';
 import { RecordTableRowDraggableContextProvider } from '@/object-record/record-table/contexts/RecordTableRowDraggableContext';
@@ -15,6 +14,7 @@ import {
 } from '@/object-record/record-table/record-table-cell/hooks/__mocks__/cell';
 import { useMoveHoverToCurrentCell } from '@/object-record/record-table/record-table-cell/hooks/useMoveHoverToCurrentCell';
 import { recordTableHoverPositionComponentState } from '@/object-record/record-table/states/recordTableHoverPositionComponentState';
+import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
 vi.mock('twenty-ui/utilities', async () => ({
   ...(await vi.importActual('twenty-ui/utilities')),

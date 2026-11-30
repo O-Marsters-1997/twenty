@@ -1,5 +1,3 @@
-import { ADVANCED_TEXT_EDITOR_BLOCK_SLASH_COMMANDS } from '@/advanced-text-editor/constants/AdvancedTextEditorBlockSlashCommands';
-import { type SlashCommandConfig } from '@/advanced-text-editor/extensions/slash-command/types/SlashCommandConfig';
 import { msg } from '@lingui/core/macro';
 import {
   IconH1,
@@ -9,6 +7,8 @@ import {
   IconListNumbers,
   IconPilcrow,
 } from 'twenty-ui/icon';
+import { ADVANCED_TEXT_EDITOR_BLOCK_SLASH_COMMANDS } from '@/advanced-text-editor/constants/AdvancedTextEditorBlockSlashCommands';
+import type { SlashCommandConfig } from '@/advanced-text-editor/extensions/slash-command/types/SlashCommandConfig';
 
 const TEXT_SLASH_COMMANDS: SlashCommandConfig[] = [
   {

@@ -1,4 +1,4 @@
-import { type WorkflowValidationIssueCode } from '@/workflow/validation/types/WorkflowValidation';
+import type { WorkflowValidationIssueCode } from '@/workflow/validation/types/WorkflowValidation';
 
 // Allowed in a draft being edited, but block activation since a run could not proceed through them.
 export const NON_ACTIVABLE_WORKFLOW_VALIDATION_ISSUE_CODES: ReadonlySet<WorkflowValidationIssueCode> =

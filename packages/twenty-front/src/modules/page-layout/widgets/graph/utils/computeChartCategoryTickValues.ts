@@ -1,6 +1,6 @@
+import { isDefined } from 'twenty-shared/utils';
 import { ROTATION_THRESHOLD_WIDTH } from '@/page-layout/widgets/graph/constants/RotationThresholdWidth';
 import { computeCategoryTickValues } from '@/page-layout/widgets/graph/utils/computeCategoryTickValues';
-import { isDefined } from 'twenty-shared/utils';
 
 export const computeChartCategoryTickValues = ({
   availableSize,

@@ -1,12 +1,12 @@
-import { type CalendarChannel } from '@/accounts/types/CalendarChannel';
-import { type MessageChannel } from '@/accounts/types/MessageChannel';
-import { SyncStatus } from '@/settings/accounts/constants/SyncStatus';
 import {
   CalendarChannelSyncStage,
   CalendarChannelSyncStatus,
   MessageChannelSyncStage,
   MessageChannelSyncStatus,
 } from 'twenty-shared/types';
+import type { CalendarChannel } from '@/accounts/types/CalendarChannel';
+import type { MessageChannel } from '@/accounts/types/MessageChannel';
+import { SyncStatus } from '@/settings/accounts/constants/SyncStatus';
 
 export const computeSyncStatus = (
   messageChannel?: Pick<MessageChannel, 'syncStatus' | 'syncStage' | 'type'>,

@@ -1,3 +1,5 @@
+import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 import { PageLayoutGridLayout } from '@/page-layout/components/PageLayoutGridLayout';
 import { PageLayoutVerticalList } from '@/page-layout/components/PageLayoutVerticalList';
 import { usePageLayoutContentContext } from '@/page-layout/contexts/PageLayoutContentContext';
@@ -8,12 +10,10 @@ import { RecordPageAddWidgetSection } from '@/page-layout/widgets/components/Rec
 import { RecordPageWidgetInsertionSeparator } from '@/page-layout/widgets/components/RecordPageWidgetInsertionSeparator';
 import { StandaloneWidgetPlaceholder } from '@/page-layout/widgets/components/StandaloneWidgetPlaceholder';
 import { isViewportFillingWidget } from '@/page-layout/widgets/utils/isViewportFillingWidget';
-import { isDefined } from 'twenty-shared/utils';
 import {
   PageLayoutTabLayoutMode,
   PageLayoutType,
 } from '~/generated-metadata/graphql';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   emptyStandalonePageContainer: {

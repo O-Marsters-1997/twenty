@@ -7,7 +7,7 @@ import { AI_CHAT_INBOX_LAYOUT } from '@/ai/constants/AiChatInboxLayout';
 import { AI_CHAT_INBOX_LAYOUT_DROPDOWN_ID } from '@/ai/constants/AiChatInboxLayoutDropdownId';
 import { AI_CHAT_INBOX_LAYOUT_OPTIONS } from '@/ai/constants/AiChatInboxLayoutOptions';
 import { aiChatInboxLayoutState } from '@/ai/states/aiChatInboxLayoutState';
-import { type AiChatInboxLayout } from '@/ai/types/AiChatInboxLayout';
+import type { AiChatInboxLayout } from '@/ai/types/AiChatInboxLayout';
 import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
@@ -28,7 +28,6 @@ export const AiChatInboxLayoutDropdown = () => {
     // The menu sits on the list, so the list stays on screen instead of the
     // chat open beside it
     if (layout === AI_CHAT_INBOX_LAYOUT.RECORD_PAGE) {
-      // oxlint-disable-next-line twenty/no-navigate-prefer-link
       navigate(AppPath.AiChatInbox, { threadId: null });
     }
   };

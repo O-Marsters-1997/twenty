@@ -1,11 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-
-import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { SpreadsheetImportStepperContainer } from '@/spreadsheet-import/steps/components/SpreadsheetImportStepperContainer';
 import { stepBarInternalState } from '@/ui/navigation/step-bar/states/stepBarInternalState';
 import { ContextStoreDecorator } from '~/testing/decorators/ContextStoreDecorator';
 import { ObjectMetadataItemsDecorator } from '~/testing/decorators/ObjectMetadataItemsDecorator';
+import { ToastDecorator } from '~/testing/decorators/ToastDecorator';
 
 const meta: Meta<typeof SpreadsheetImportStepperContainer> = {
   title: 'Modules/SpreadsheetImport/Steps',

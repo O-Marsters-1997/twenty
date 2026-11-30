@@ -1,14 +1,14 @@
-import type * as ActualModule0 from 'react';
-import type * as ActualModule1 from '@/ai/contexts/AiChatSurfaceContext';
-import type * as ActualModule2 from 'twenty-ui/utilities';
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
-import { type ReactNode } from 'react';
+import type * as ActualModule0 from 'react';
+import type { ReactNode } from 'react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
-import { AppPath } from 'twenty-shared/types';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
+import { AppPath } from 'twenty-shared/types';
+import type * as ActualModule2 from 'twenty-ui/utilities';
+import type * as ActualModule1 from '@/ai/contexts/AiChatSurfaceContext';
 
 import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
 import { shouldContinueAiChatInSidePanelState } from '@/ai/states/shouldContinueAiChatInSidePanelState';

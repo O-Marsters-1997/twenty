@@ -1,9 +1,9 @@
-import { type OutputSchemaField } from '@/ai/types/OutputSchemaField';
-import {
-  type AgentResponseFieldType,
-  type AgentResponseSchema,
+import type {
+  AgentResponseFieldType,
+  AgentResponseSchema,
 } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
+import type { OutputSchemaField } from '@/ai/types/OutputSchemaField';
 
 export const fieldsToSchema = (
   fields: OutputSchemaField[],

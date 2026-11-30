@@ -1,4 +1,4 @@
-import { type FieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 import { currencyFieldValueSchema } from '@/object-record/record-field/ui/validation-schemas/currencyFieldValueSchema';
 
 export const isFieldCurrencyValue = (

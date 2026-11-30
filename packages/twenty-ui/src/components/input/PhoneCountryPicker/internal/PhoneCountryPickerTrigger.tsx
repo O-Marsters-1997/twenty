@@ -1,16 +1,15 @@
 import { isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { useId } from 'react';
-
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
 import { IconChevronDown, IconWorld } from '@ui/icon';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useId } from 'react';
 
 import { focusStyles } from '../../../../styles/focus.stylex';
 import '../PhoneCountryPicker.css';
 import { phoneCountryPickerStyles } from '../PhoneCountryPicker.stylex';
-import { type PhoneCountryPickerTriggerProps } from '../types/PhoneCountryPickerTriggerProps';
+import type { PhoneCountryPickerTriggerProps } from '../types/PhoneCountryPickerTriggerProps';
 
 export const PhoneCountryPickerTrigger = ({
   country,

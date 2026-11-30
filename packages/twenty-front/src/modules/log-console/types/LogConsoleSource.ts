@@ -1,18 +1,18 @@
-import { type MessageDescriptor } from '@lingui/core';
-import { type ReactNode } from 'react';
-import { type IconComponent } from 'twenty-ui/icon';
+import type { MessageDescriptor } from '@lingui/core';
+import type { ReactNode } from 'react';
+import type { IconComponent } from 'twenty-ui/icon';
 
-import { type LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
-import { type LogConsoleDetailField } from '@/log-console/types/LogConsoleDetailField';
-import { type LogConsoleFilterField } from '@/log-console/types/LogConsoleFilterField';
-import { type LogConsoleIdField } from '@/log-console/types/LogConsoleIdField';
-import { type LogConsoleSeverity } from '@/log-console/types/LogConsoleSeverity';
-import { type LogConsoleSourceId } from '@/log-console/types/LogConsoleSourceId';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import {
-  type EventLogFieldFilterInput,
-  type EventLogRecord,
-  type EventLogTable,
+import type { LogConsoleColumn } from '@/log-console/types/LogConsoleColumn';
+import type { LogConsoleDetailField } from '@/log-console/types/LogConsoleDetailField';
+import type { LogConsoleFilterField } from '@/log-console/types/LogConsoleFilterField';
+import type { LogConsoleIdField } from '@/log-console/types/LogConsoleIdField';
+import type { LogConsoleSeverity } from '@/log-console/types/LogConsoleSeverity';
+import type { LogConsoleSourceId } from '@/log-console/types/LogConsoleSourceId';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type {
+  EventLogFieldFilterInput,
+  EventLogRecord,
+  EventLogTable,
 } from '~/generated-metadata/graphql';
 
 export type LogConsoleSource = {

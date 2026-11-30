@@ -1,9 +1,8 @@
-import { type FieldFunctionOptions } from '@apollo/client/cache';
-
+import type { FieldFunctionOptions } from '@apollo/client/cache';
+import type { RecordGqlOperationOrderBy } from 'twenty-shared/types';
 import { sortCachedObjectEdges } from '@/apollo/optimistic-effect/utils/sortCachedObjectEdges';
-import { type RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
-import { type RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
-import { type RecordGqlOperationOrderBy } from 'twenty-shared/types';
+import type { RecordGqlRefEdge } from '@/object-record/cache/types/RecordGqlRefEdge';
+import type { RecordGqlNode } from '@/object-record/graphql/types/RecordGqlNode';
 
 type NewEntry = {
   edge: RecordGqlRefEdge;

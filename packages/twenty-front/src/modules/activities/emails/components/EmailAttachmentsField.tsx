@@ -1,8 +1,7 @@
-import { type EmailAttachment } from 'twenty-shared/types';
-
-import { AttachmentChip } from '@/file/components/AttachmentChip';
 import * as stylex from '@stylexjs/stylex';
+import type { EmailAttachment } from 'twenty-shared/types';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { AttachmentChip } from '@/file/components/AttachmentChip';
 
 type EmailAttachmentsFieldProps = {
   files: EmailAttachment[];

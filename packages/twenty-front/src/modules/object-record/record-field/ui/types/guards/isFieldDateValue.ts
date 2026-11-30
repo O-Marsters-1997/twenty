@@ -1,6 +1,6 @@
 import { isNull, isString } from '@sniptt/guards';
 
-import { type FieldDateValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldDateValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 // TODO: add zod
 export const isFieldDateValue = (

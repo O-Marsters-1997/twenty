@@ -1,8 +1,7 @@
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
 import { render, screen } from '@testing-library/react';
-import { expect, it } from 'vitest';
-
 import { ThemeProvider } from '@ui/theme/ThemeProvider';
+import { expect, it } from 'vitest';
 
 import { CountrySelect } from '../CountrySelect';
 

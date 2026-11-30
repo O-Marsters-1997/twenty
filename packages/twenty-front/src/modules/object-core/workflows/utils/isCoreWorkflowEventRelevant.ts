@@ -1,6 +1,6 @@
-import { type MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
-import { type CoreWorkflowBroadcastRecord } from '@/object-core/workflows/types/CoreWorkflowBroadcastRecord';
 import { isDefined } from 'twenty-shared/utils';
+import type { MetadataOperationBrowserEventDetail } from '@/browser-event/types/MetadataOperationBrowserEventDetail';
+import type { CoreWorkflowBroadcastRecord } from '@/object-core/workflows/types/CoreWorkflowBroadcastRecord';
 
 export const isCoreWorkflowEventRelevant = (
   detail: MetadataOperationBrowserEventDetail<CoreWorkflowBroadcastRecord>,

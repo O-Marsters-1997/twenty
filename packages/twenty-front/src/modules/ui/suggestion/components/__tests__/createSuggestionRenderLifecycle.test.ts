@@ -1,12 +1,12 @@
+import type { Editor, Range } from '@tiptap/core';
 import type { Mock } from 'vitest';
-import { type Editor, type Range } from '@tiptap/core';
 
 const mockUpdateProps = vi.fn();
 const mockDestroy = vi.fn();
 let mockElement: HTMLElement;
 
 vi.mock('@tiptap/react', () => ({
-  ReactRenderer: vi.fn().mockImplementation(function () {
+  ReactRenderer: vi.fn().mockImplementation(() => {
     mockElement = document.createElement('div');
     return {
       element: mockElement,

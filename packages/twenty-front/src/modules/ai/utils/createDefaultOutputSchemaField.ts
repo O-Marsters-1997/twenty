@@ -1,5 +1,5 @@
-import { type OutputSchemaField } from '@/ai/types/OutputSchemaField';
 import { v4 } from 'uuid';
+import type { OutputSchemaField } from '@/ai/types/OutputSchemaField';
 
 export const createDefaultOutputSchemaField = (): OutputSchemaField => ({
   id: v4(),

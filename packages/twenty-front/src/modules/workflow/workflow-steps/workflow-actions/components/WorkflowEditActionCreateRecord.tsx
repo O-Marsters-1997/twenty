@@ -1,3 +1,11 @@
+import { t } from '@lingui/core/macro';
+import { useEffect, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { canObjectBeManagedByAutomation } from 'twenty-shared/workflow';
+import type { SelectOption } from 'twenty-ui/primitives/input';
+import { Separator } from 'twenty-ui/primitives/layout';
+import type { JsonValue } from 'type-fest';
+import { useDebouncedCallback } from 'use-debounce';
 import { useFilteredObjectMetadataItems } from '@/object-metadata/hooks/useFilteredObjectMetadataItems';
 import { useObjectMetadataItems } from '@/object-metadata/hooks/useObjectMetadataItems';
 import { useObjectMetadataSelectHelpers } from '@/object-metadata/hooks/useObjectMetadataSelectHelpers';
@@ -7,7 +15,7 @@ import { isFieldRelationManyToOne } from '@/object-record/record-field/ui/types/
 import { Select } from '@/ui/input/components/Select';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
 import { useViewOrDefaultView } from '@/views/hooks/useViewOrDefaultView';
-import { type WorkflowCreateRecordAction } from '@/workflow/types/Workflow';
+import type { WorkflowCreateRecordAction } from '@/workflow/types/Workflow';
 import { WorkflowStepBody } from '@/workflow/workflow-steps/components/WorkflowStepBody';
 import { WorkflowStepFooter } from '@/workflow/workflow-steps/components/WorkflowStepFooter';
 import {
@@ -17,14 +25,6 @@ import {
 } from '@/workflow/workflow-steps/workflow-actions/utils/buildUpdatedRecordActionFormData';
 import { shouldDisplayFormField } from '@/workflow/workflow-steps/workflow-actions/utils/shouldDisplayFormField';
 import { WorkflowVariablePicker } from '@/workflow/workflow-variables/components/WorkflowVariablePicker';
-import { t } from '@lingui/core/macro';
-import { useEffect, useState } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { canObjectBeManagedByAutomation } from 'twenty-shared/workflow';
-import { Separator } from 'twenty-ui/primitives/layout';
-import { type SelectOption } from 'twenty-ui/primitives/input';
-import { type JsonValue } from 'type-fest';
-import { useDebouncedCallback } from 'use-debounce';
 
 type CreateRecordFormData = RecordActionFormData;
 

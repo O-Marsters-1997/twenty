@@ -1,10 +1,10 @@
 import { atom, type WritableAtom } from 'jotai';
 
-import {
-  type SelectorGetter,
-  type SelectorSetter,
+import type {
+  SelectorGetter,
+  SelectorSetter,
 } from '@/ui/utilities/state/jotai/types/SelectorCallbacks';
-import { type WritableFamilySelector } from '@/ui/utilities/state/jotai/types/WritableFamilySelector';
+import type { WritableFamilySelector } from '@/ui/utilities/state/jotai/types/WritableFamilySelector';
 import { buildGetHelper } from '@/ui/utilities/state/jotai/utils/buildGetHelper';
 import { buildSetHelper } from '@/ui/utilities/state/jotai/utils/buildSetHelper';
 

@@ -1,8 +1,8 @@
 import { isDefined } from '@/utils';
-import {
-  type BaseOutputSchemaV2,
-  type Leaf,
-  type Node,
+import type {
+  BaseOutputSchemaV2,
+  Leaf,
+  Node,
 } from '@/workflow/workflow-schema/types/BaseOutputSchema';
 
 export const navigateOutputSchemaProperty = ({

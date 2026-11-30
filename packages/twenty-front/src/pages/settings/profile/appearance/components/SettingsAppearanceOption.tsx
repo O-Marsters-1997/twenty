@@ -1,12 +1,9 @@
+import * as stylex from '@stylexjs/stylex';
 import { useId } from 'react';
-
 import { IconCheck } from 'twenty-ui/icon';
 import { Radio } from 'twenty-ui/primitives/input';
 import { useTheme } from 'twenty-ui/theme';
-import { SettingsAppearancePreview } from '~/pages/settings/profile/appearance/components/SettingsAppearancePreview';
-import { appearanceRadioMarker } from './SettingsAppearanceOption.stylex';
-import { type ColorScheme } from '@/ui/theme/types/ColorScheme';
-import * as stylex from '@stylexjs/stylex';
+import { media } from 'twenty-ui/theme/constants.stylex';
 import {
   borderRadius,
   color,
@@ -16,7 +13,9 @@ import {
   grayScale,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { media } from 'twenty-ui/theme/constants.stylex';
+import type { ColorScheme } from '@/ui/theme/types/ColorScheme';
+import { SettingsAppearancePreview } from '~/pages/settings/profile/appearance/components/SettingsAppearancePreview';
+import { appearanceRadioMarker } from './SettingsAppearanceOption.stylex';
 
 const styles = stylex.create({
   choice: {

@@ -1,10 +1,10 @@
-import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
-import { type FieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import {
   convertCurrencyMicrosToCurrencyAmount,
   isDefined,
 } from 'twenty-shared/utils';
+import { useObjectMetadataItem } from '@/object-metadata/hooks/useObjectMetadataItem';
+import type { FieldCurrencyValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 
 export const useExportProcessRecordsForCSV = (objectNameSingular: string) => {

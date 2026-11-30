@@ -1,9 +1,8 @@
-import {
-  type FieldMetadata,
-  type FieldTsVectorMetadata,
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldMetadata,
+  FieldTsVectorMetadata,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
-
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
 
 import { FieldMetadataType } from '~/generated-metadata/graphql';
 

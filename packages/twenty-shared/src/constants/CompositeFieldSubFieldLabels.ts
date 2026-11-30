@@ -1,4 +1,4 @@
-import { type COMPOSITE_FIELD_TYPE_SUB_FIELDS_NAMES } from '@/constants/CompositeFieldTypeSubFieldsNames';
+import type { COMPOSITE_FIELD_TYPE_SUB_FIELDS_NAMES } from '@/constants/CompositeFieldTypeSubFieldsNames';
 import { FieldMetadataType } from '@/types/FieldMetadataType';
 
 export const COMPOSITE_FIELD_SUB_FIELD_LABELS: {

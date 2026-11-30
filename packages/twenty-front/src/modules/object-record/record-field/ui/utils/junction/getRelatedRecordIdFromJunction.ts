@@ -1,7 +1,6 @@
 import { isNonEmptyString } from '@sniptt/guards';
-
-import { getRelatedRecordFromJunction } from '@/object-record/record-field/ui/utils/junction/getRelatedRecordFromJunction';
 import { safeGetNestedProperty } from 'twenty-shared/utils';
+import { getRelatedRecordFromJunction } from '@/object-record/record-field/ui/utils/junction/getRelatedRecordFromJunction';
 
 export const getRelatedRecordIdFromJunction = ({
   junctionRecord,

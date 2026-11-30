@@ -1,11 +1,11 @@
-import {
-  type SpreadsheetImportField,
-  type SpreadsheetImportFieldValidationDefinition,
+import { FieldMetadataType } from 'twenty-shared/types';
+import type {
+  SpreadsheetImportField,
+  SpreadsheetImportFieldValidationDefinition,
 } from '@/spreadsheet-import/types';
-import { type SpreadsheetColumn } from '@/spreadsheet-import/types/SpreadsheetColumn';
+import type { SpreadsheetColumn } from '@/spreadsheet-import/types/SpreadsheetColumn';
 import { SpreadsheetColumnType } from '@/spreadsheet-import/types/SpreadsheetColumnType';
 import { findUnmatchedRequiredFields } from '@/spreadsheet-import/utils/findUnmatchedRequiredFields';
-import { FieldMetadataType } from 'twenty-shared/types';
 
 const nameField: SpreadsheetImportField = {
   key: 'Name',

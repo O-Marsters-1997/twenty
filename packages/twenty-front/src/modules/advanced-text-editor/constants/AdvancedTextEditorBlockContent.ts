@@ -1,4 +1,4 @@
-import { type JSONContent } from '@tiptap/core';
+import type { JSONContent } from '@tiptap/core';
 import { TIPTAP_NODE_TYPES } from 'twenty-shared/utils';
 
 export function createParagraphBlockContent(): JSONContent {

@@ -1,5 +1,5 @@
-import { formatDateISOStringToRelativeDate } from '@/localization/utils/formatDateISOStringToRelativeDate';
 import { enUS, fr } from 'date-fns/locale';
+import { formatDateISOStringToRelativeDate } from '@/localization/utils/formatDateISOStringToRelativeDate';
 
 describe('formatDateISOStringToRelativeDate', () => {
   beforeAll(() => {

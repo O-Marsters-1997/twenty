@@ -1,6 +1,6 @@
-import { type RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 import { isNonEmptyArray } from '@sniptt/guards';
 import { produce } from 'immer';
+import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 
 export const getRoleWithRemovedFieldPermission = (
   role: RoleWithPartialMembers,

@@ -1,13 +1,12 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { useState } from 'react';
-import { expect, fn, userEvent, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconEdit, IconTrash } from '@ui/icon';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
+import { useState } from 'react';
+import { expect, fn, userEvent, within } from 'storybook/test';
 
 import { ListItem } from '../ListItem';
-import { type ListItemProps } from '../types/ListItemProps';
+import type { ListItemProps } from '../types/ListItemProps';
 
 const SelectableListItemExample = (props: ListItemProps) => {
   const [selected, setSelected] = useState(false);

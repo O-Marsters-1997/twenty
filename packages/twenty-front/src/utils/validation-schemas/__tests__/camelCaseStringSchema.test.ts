@@ -1,4 +1,4 @@
-import { type ZodSafeParseError } from 'zod';
+import type { ZodSafeParseError } from 'zod';
 
 import { camelCaseStringSchema } from '~/utils/validation-schemas/camelCaseStringSchema';
 

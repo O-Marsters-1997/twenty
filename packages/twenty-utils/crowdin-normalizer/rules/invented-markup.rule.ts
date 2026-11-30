@@ -1,4 +1,4 @@
-import { type NormalizationRule } from '../types/normalization-rule.type';
+import type { NormalizationRule } from '../types/normalization-rule.type';
 
 // Includes Lingui's numbered tags (<0>), so a source with tags of its own is left alone.
 const TAG_PATTERN = '<\\/?[A-Za-z0-9][^<>]*>';

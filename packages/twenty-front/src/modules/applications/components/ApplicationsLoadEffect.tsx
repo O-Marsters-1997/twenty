@@ -1,16 +1,16 @@
+import { useApolloClient } from '@apollo/client/react';
+import { useStore } from 'jotai';
+import { useCallback, useEffect } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { applicationBroadcastEventCountState } from '@/applications/states/applicationBroadcastEventCountState';
 import { applicationsLoadSequenceState } from '@/applications/states/applicationsLoadSequenceState';
 import { useIsOnAuthOrOnboardingPage } from '@/auth/hooks/useIsOnAuthOrOnboardingPage';
 import { useListenToBrowserEvent } from '@/browser-event/hooks/useListenToBrowserEvent';
 import { useListenToMetadataOperationBrowserEvent } from '@/browser-event/hooks/useListenToMetadataOperationBrowserEvent';
 import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { type FlatApplication } from '@/metadata-store/types/FlatApplication';
+import type { FlatApplication } from '@/metadata-store/types/FlatApplication';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
 import { SSE_CLIENT_RECONNECTED_EVENT_NAME } from '@/sse-db-event/constants/SseClientReconnectedEventName';
-import { useApolloClient } from '@apollo/client/react';
-import { useStore } from 'jotai';
-import { useCallback, useEffect } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 import {
   FindManyApplicationsDocument,
   PermissionFlagType,

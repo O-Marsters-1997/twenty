@@ -1,13 +1,13 @@
 import { useMutation } from '@apollo/client/react';
+import { useStore } from 'jotai';
+
+import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
+import { navigationMenuItemsSelector } from '@/navigation-menu-item/common/states/navigationMenuItemsSelector';
 import {
   type NavigationMenuItem,
   UpdateManyNavigationMenuItemsDocument,
   type UpdateOneNavigationMenuItemInput,
 } from '~/generated-metadata/graphql';
-
-import { useUpdateMetadataStoreDraft } from '@/metadata-store/hooks/useUpdateMetadataStoreDraft';
-import { navigationMenuItemsSelector } from '@/navigation-menu-item/common/states/navigationMenuItemsSelector';
-import { useStore } from 'jotai';
 
 export const useUpdateManyNavigationMenuItems = () => {
   const { updateInDraft, addToDraft, replaceDraft, applyChanges } =

@@ -1,4 +1,5 @@
 import type * as ActualModule0 from 'react-router-dom';
+
 vi.mock(
   '@/onboarding/effect-components/WorkspaceSetupChatSidePanelEffect',
   () => ({
@@ -14,10 +15,9 @@ import {
   useNavigate,
   useRoutes,
 } from 'react-router-dom';
-
-import { type WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
-import { getWorkspaceRouteObjectsForSurface } from '@/app/routing/utils/getWorkspaceRouteObjectsForSurface';
 import { MainAppLayoutWithSidePanel } from '@/app/components/MainAppLayoutWithSidePanel';
+import type { WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
+import { getWorkspaceRouteObjectsForSurface } from '@/app/routing/utils/getWorkspaceRouteObjectsForSurface';
 
 const mockProviderStats = { current: 0, max: 0 };
 const mockSeenParams: Record<string, string | undefined>[] = [];

@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex';
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 import { Field } from 'twenty-ui/primitives/input';
 
 type FormFieldInputContainerProps = Omit<

@@ -1,13 +1,13 @@
-import { getAvatarButtonRender } from '@/ui/field/display/utils/getAvatarButtonRender';
 import { t } from '@lingui/core/macro';
 import { isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
+import { isDefined } from 'twenty-shared/utils';
 
 import { Avatar } from 'twenty-ui/primitives/data-display';
 import { useTheme } from 'twenty-ui/theme';
 import { background, borderRadius, color } from 'twenty-ui/theme/tokens.stylex';
-import { type AvatarOrIconProps } from './types/AvatarOrIconProps';
-import { isDefined } from 'twenty-shared/utils';
+import { getAvatarButtonRender } from '@/ui/field/display/utils/getAvatarButtonRender';
+import type { AvatarOrIconProps } from './types/AvatarOrIconProps';
 
 const styles = stylex.create({
   iconWithBackgroundContainer: {

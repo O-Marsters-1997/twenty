@@ -1,9 +1,9 @@
 import { isDefined } from '@/utils';
-import {
-  type ValidatableWorkflow,
-  type ValidatableWorkflowStep,
-  type WorkflowValidationIssue,
-  type WorkflowValidationResult,
+import type {
+  ValidatableWorkflow,
+  ValidatableWorkflowStep,
+  WorkflowValidationIssue,
+  WorkflowValidationResult,
 } from '@/workflow/validation/types/WorkflowValidation';
 import { buildWorkflowGraph } from '@/workflow/validation/utils/build-workflow-graph.util';
 import { validateWorkflowGraph } from '@/workflow/validation/utils/validate-workflow-graph.util';

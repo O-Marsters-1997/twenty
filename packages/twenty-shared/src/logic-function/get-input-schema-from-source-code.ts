@@ -1,14 +1,15 @@
-import { isDefined } from '@/utils/validation/isDefined';
 import {
   DEFAULT_TOOL_INPUT_SCHEMA,
   type InputJsonSchema,
 } from '@/logic-function';
+import { isDefined } from '@/utils/validation/isDefined';
 
 export const getInputSchemaFromSourceCode = async (
   sourceCode: string,
 ): Promise<InputJsonSchema> => {
-  const { getFunctionInputSchema } =
-    await import('./get-function-input-schema');
+  const { getFunctionInputSchema } = await import(
+    './get-function-input-schema'
+  );
   const inputSchema = getFunctionInputSchema(sourceCode);
 
   const firstParam = inputSchema[0];

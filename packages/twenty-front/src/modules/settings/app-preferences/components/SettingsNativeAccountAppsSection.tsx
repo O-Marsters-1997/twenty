@@ -1,10 +1,10 @@
+import { useLingui } from '@lingui/react/macro';
+import { SettingsPath } from 'twenty-shared/types';
 import { SettingsNativeAccountAppNameCell } from '@/settings/app-preferences/components/SettingsNativeAccountAppNameCell';
 import { SettingsNativeAccountAppStatusCell } from '@/settings/app-preferences/components/SettingsNativeAccountAppStatusCell';
 import { useEnabledNativeAccountApps } from '@/settings/app-preferences/hooks/useEnabledNativeAccountApps';
-import { type NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
+import type { NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
 import { SettingsTableListSection } from '@/settings/components/SettingsTableListSection';
-import { useLingui } from '@lingui/react/macro';
-import { SettingsPath } from 'twenty-shared/types';
 import { useNavigateSettings } from '~/hooks/useNavigateSettings';
 
 export const SettingsNativeAccountAppsSection = () => {

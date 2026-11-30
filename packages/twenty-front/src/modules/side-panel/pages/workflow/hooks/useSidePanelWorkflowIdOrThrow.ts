@@ -1,6 +1,6 @@
+import { isDefined } from 'twenty-shared/utils';
 import { sidePanelWorkflowIdComponentState } from '@/side-panel/pages/workflow/states/sidePanelWorkflowIdComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useSidePanelWorkflowIdOrThrow = () => {
   const sidePanelWorkflowId = useAtomComponentStateValue(

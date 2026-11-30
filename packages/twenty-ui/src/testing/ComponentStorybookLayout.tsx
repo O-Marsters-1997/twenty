@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex';
-import { type JSX } from 'react';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { JSX } from 'react';
 
 import { background, borderColor } from '../theme/tokens.stylex';
 

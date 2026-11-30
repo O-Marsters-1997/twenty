@@ -1,12 +1,11 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-import { Suspense, lazy, type ComponentType } from 'react';
+import { type ComponentType, lazy, Suspense } from 'react';
 import type { DatePickerProps as ReactDatePickerLibProps } from 'react-datepicker';
+import { CalendarStartDay } from 'twenty-shared/constants';
 import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
 
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
-import { CalendarStartDay } from 'twenty-shared/constants';
-
 import { detectCalendarStartDay } from '@/localization/utils/detection/detectCalendarStartDay';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import { DatePickerHeader } from '@/ui/input/components/internal/date/components/DatePickerHeader';
 import {
   DATE_PICKER_CONTAINER_WIDTH,
@@ -14,17 +13,17 @@ import {
 } from '@/ui/input/components/internal/date/components/StyledDatePickerContainer';
 import '~/third-party-styles/react-datepicker.css';
 
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { Temporal } from 'temporal-polyfill';
-import { type Nullable } from 'twenty-shared/types';
-import { isDefined, turnJSDateToPlainDate } from 'twenty-shared/utils';
 import * as stylex from '@stylexjs/stylex';
+import { Temporal } from 'temporal-polyfill';
+import type { Nullable } from 'twenty-shared/types';
+import { isDefined, turnJSDateToPlainDate } from 'twenty-shared/utils';
 import {
   background,
   borderRadius,
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 const DATE_PICKER_SKELETON_PADDING = 16;
 

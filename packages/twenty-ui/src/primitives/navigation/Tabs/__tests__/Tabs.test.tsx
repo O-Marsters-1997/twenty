@@ -1,6 +1,5 @@
-import { type ReactNode } from 'react';
-
 import { runComponentConformance } from '@test-utilities/conformance/runComponentConformance';
+import type { ReactNode } from 'react';
 
 import { Tabs } from '../Tabs';
 

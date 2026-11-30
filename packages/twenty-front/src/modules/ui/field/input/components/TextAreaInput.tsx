@@ -1,17 +1,16 @@
-import { useEffect, useRef, useState, type ChangeEvent } from 'react';
-import TextareaAutosize from 'react-textarea-autosize';
-
-import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
-import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
-import { isDefined } from 'twenty-shared/utils';
-import { turnIntoEmptyStringIfWhitespacesOnly } from '~/utils/string/turnIntoEmptyStringIfWhitespacesOnly';
 import * as stylex from '@stylexjs/stylex';
+import { type ChangeEvent, useEffect, useRef, useState } from 'react';
+import TextareaAutosize from 'react-textarea-autosize';
+import { isDefined } from 'twenty-shared/utils';
 import {
   font,
   fontColor,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { LightCopyIconButton } from '@/ui/input/components/LightCopyIconButton';
+import { useRegisterInputEvents } from '@/ui/input/hooks/useRegisterInputEvents';
+import { turnIntoEmptyStringIfWhitespacesOnly } from '~/utils/string/turnIntoEmptyStringIfWhitespacesOnly';
 
 export type TextAreaInputProps = {
   instanceId: string;

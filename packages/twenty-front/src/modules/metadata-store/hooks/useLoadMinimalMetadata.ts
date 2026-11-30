@@ -1,17 +1,17 @@
-import { FIND_MINIMAL_METADATA } from '@/metadata-store/graphql/queries/findMinimalMetadata';
-import {
-  ALL_METADATA_ENTITY_KEYS,
-  metadataStoreState,
-  type MetadataEntityKey,
-} from '@/metadata-store/states/metadataStoreState';
-import { type FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
-import { type FlatView } from '@/metadata-store/types/FlatView';
-import { type FindMinimalMetadataQuery } from '@/metadata-store/types/MinimalMetadata';
-import { mapAllMetadataNameToEntityKey } from '@/metadata-store/utils/mapAllMetadataNameToEntityKey';
 import { useApolloClient } from '@apollo/client/react';
 import { useStore } from 'jotai';
 import { useCallback } from 'react';
 import { isDefined } from 'twenty-shared/utils';
+import { FIND_MINIMAL_METADATA } from '@/metadata-store/graphql/queries/findMinimalMetadata';
+import {
+  ALL_METADATA_ENTITY_KEYS,
+  type MetadataEntityKey,
+  metadataStoreState,
+} from '@/metadata-store/states/metadataStoreState';
+import type { FlatObjectMetadataItem } from '@/metadata-store/types/FlatObjectMetadataItem';
+import type { FlatView } from '@/metadata-store/types/FlatView';
+import type { FindMinimalMetadataQuery } from '@/metadata-store/types/MinimalMetadata';
+import { mapAllMetadataNameToEntityKey } from '@/metadata-store/utils/mapAllMetadataNameToEntityKey';
 
 export const useLoadMinimalMetadata = () => {
   const client = useApolloClient();

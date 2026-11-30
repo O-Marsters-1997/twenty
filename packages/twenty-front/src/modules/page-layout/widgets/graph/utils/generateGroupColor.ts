@@ -1,7 +1,7 @@
 import { GRAPH_COLOR_SCALE_MAX } from '@/page-layout/widgets/graph/constants/GraphColorScaleMax';
 import { GRAPH_COLOR_SCALE_MIN } from '@/page-layout/widgets/graph/constants/GraphColorScaleMinIndex';
 import { GRAPH_MAXIMUM_NUMBER_OF_GROUP_COLORS } from '@/page-layout/widgets/graph/constants/GraphMaximumNumberOfGroupColors';
-import { type GraphColorScheme } from '@/page-layout/widgets/graph/types/GraphColorScheme';
+import type { GraphColorScheme } from '@/page-layout/widgets/graph/types/GraphColorScheme';
 
 export const generateGroupColor = ({
   colorScheme,

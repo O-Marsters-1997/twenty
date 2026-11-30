@@ -1,10 +1,9 @@
-import { type FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { type ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
+import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
+import type { ViewField } from '@/views/types/ViewField';
 import { mapArrayToObject } from '~/utils/array/mapArrayToObject';
 import { moveArrayItem } from '~/utils/array/moveArrayItem';
-
-import { isDefined } from 'twenty-shared/utils';
-import { type ViewField } from '@/views/types/ViewField';
 
 export const mapViewFieldsToColumnDefinitions = ({
   columnDefinitions,

@@ -1,6 +1,6 @@
-import { type CurrentUserWorkspaceObjectPermissions } from '@/auth/types/CurrentUserWorkspaceObjectPermissions';
+import type { CurrentUserWorkspaceObjectPermissions } from '@/auth/types/CurrentUserWorkspaceObjectPermissions';
 import { createAtomState } from '@/ui/utilities/state/jotai/utils/createAtomState';
-import { type UserWorkspace } from '~/generated-metadata/graphql';
+import type { UserWorkspace } from '~/generated-metadata/graphql';
 
 export type CurrentUserWorkspace = Pick<
   UserWorkspace,

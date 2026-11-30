@@ -1,5 +1,5 @@
-import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
+import type { Mock } from 'vitest';
 
 import { getTimelineThreadsFromObjectRecord } from '@/activities/emails/graphql/queries/getTimelineThreadsFromObjectRecord';
 import { useCustomResolver } from '@/activities/hooks/useCustomResolver';

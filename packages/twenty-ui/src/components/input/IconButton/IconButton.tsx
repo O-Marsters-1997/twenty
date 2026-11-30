@@ -1,16 +1,15 @@
-import * as stylex from '@stylexjs/stylex';
 import { isNonEmptyString } from '@sniptt/guards';
-import { useContext } from 'react';
-
+import * as stylex from '@stylexjs/stylex';
 import { Button } from '@ui/primitives/input/Button/Button';
 import { ButtonGroupContext } from '@ui/primitives/input/ButtonGroup/internal/ButtonGroupContext';
 import { Tooltip } from '@ui/primitives/surfaces/Tooltip/Tooltip';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { mergeXstyles } from '@ui/utilities/internal/mergeXstyles';
+import { useContext } from 'react';
 
 import { background, fontColor, spacing } from '../../../theme/tokens.stylex';
 import './IconButton.css';
-import { type IconButtonProps } from './types/IconButtonProps';
+import type { IconButtonProps } from './types/IconButtonProps';
 
 export const IconButton = ({
   children,

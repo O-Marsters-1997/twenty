@@ -1,7 +1,8 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { Fragment } from 'react';
 import { isDefined } from 'twenty-shared/utils';
-import { type AiAgentStepLogDetails } from 'twenty-shared/workflow';
+import type { AiAgentStepLogDetails } from 'twenty-shared/workflow';
 import {
   IconClock,
   IconCoins,
@@ -10,21 +11,19 @@ import {
   IconTool,
   IconWorld,
 } from 'twenty-ui/icon';
-
-import { formatDuration } from '~/utils/format/formatDuration';
-import { logStyles } from '@/workflow/workflow-steps/workflow-actions/components/workflowRunStepLogsStyles';
-import { WorkflowRunStepLogsToolCallRow } from '@/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow';
-import { formatNumber } from '@/localization/utils/formatNumber';
-import * as stylex from '@stylexjs/stylex';
 import {
-  spacing,
   backgroundTransparent,
   borderColor,
   borderRadius,
+  font,
   fontColor,
   fontSize,
-  font,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { formatNumber } from '@/localization/utils/formatNumber';
+import { WorkflowRunStepLogsToolCallRow } from '@/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow';
+import { logStyles } from '@/workflow/workflow-steps/workflow-actions/components/workflowRunStepLogsStyles';
+import { formatDuration } from '~/utils/format/formatDuration';
 
 const styles = stylex.create({
   modelBadge: {

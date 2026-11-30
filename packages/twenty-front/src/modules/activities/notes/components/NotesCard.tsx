@@ -1,9 +1,9 @@
+import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { useCreateActivityForTargetRecord } from '@/activities/hooks/useCreateActivityForTargetRecord';
 import { NotesCardContent } from '@/activities/notes/components/NotesCardContent';
 import { useNotes } from '@/activities/notes/hooks/useNotes';
 import { WidgetHeaderCountEffect } from '@/page-layout/widgets/components/WidgetHeaderCountEffect';
 import { useTargetRecord } from '@/ui/layout/contexts/useTargetRecord';
-import { CoreObjectNameSingular } from 'twenty-shared/types';
 
 export const NotesCard = () => {
   const targetRecord = useTargetRecord();

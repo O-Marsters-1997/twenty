@@ -1,11 +1,6 @@
-import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
-import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
-import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
-import { menuItemMarker } from '@/ui/navigation/menu-item/components/MenuItemWithOptionDropdown.stylex';
-import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { t } from '@lingui/core/macro';
 import * as stylex from '@stylexjs/stylex';
-import { type MouseEvent } from 'react';
+import type { MouseEvent } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { Dropdown } from 'twenty-ui/components/navigation';
@@ -17,7 +12,12 @@ import {
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
-import { type MenuItemWithOptionDropdownProps } from './types/MenuItemWithOptionDropdownProps';
+import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
+import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
+import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
+import { menuItemMarker } from '@/ui/navigation/menu-item/components/MenuItemWithOptionDropdown.stylex';
+import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
+import type { MenuItemWithOptionDropdownProps } from './types/MenuItemWithOptionDropdownProps';
 
 const HOVER_FINE_POINTER = '@media (hover: hover) and (pointer: fine)';
 

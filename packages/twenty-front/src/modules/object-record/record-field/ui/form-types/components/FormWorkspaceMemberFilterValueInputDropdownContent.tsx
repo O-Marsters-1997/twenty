@@ -4,12 +4,11 @@ import { Dropdown } from 'twenty-ui/components/navigation';
 import { IconUserCircle } from 'twenty-ui/icon';
 import { Avatar } from 'twenty-ui/primitives/data-display';
 import { Field } from 'twenty-ui/primitives/input';
-
+import { normalizeSearchText } from 'twenty-ui/utilities';
 import { CURRENT_WORKSPACE_MEMBER_SELECTABLE_ITEM_ID } from '@/object-record/object-filter-dropdown/constants/CurrentWorkspaceMemberSelectableItemId';
-import { type SelectableItem } from '@/object-record/select/types/SelectableItem';
+import type { SelectableItem } from '@/object-record/select/types/SelectableItem';
 import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 import { getAbsoluteImageUrl } from '~/utils/image/getAbsoluteImageUrl';
-import { normalizeSearchText } from 'twenty-ui/utilities';
 
 type FormWorkspaceMemberFilterValueInputDropdownContentProps = {
   searchFilter: string;

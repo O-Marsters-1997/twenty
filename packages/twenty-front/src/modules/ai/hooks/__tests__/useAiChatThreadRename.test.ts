@@ -1,9 +1,9 @@
-import type { Mock } from 'vitest';
 import { act, renderHook } from '@testing-library/react';
+import type { Mock } from 'vitest';
 
 import { useAiChatThreadRename } from '@/ai/hooks/useAiChatThreadRename';
 import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
-import { type AgentChatThread } from '~/generated-metadata/graphql';
+import type { AgentChatThread } from '~/generated-metadata/graphql';
 
 vi.mock('@/object-record/hooks/useUpdateOneRecord', () => ({
   useUpdateOneRecord: vi.fn(),

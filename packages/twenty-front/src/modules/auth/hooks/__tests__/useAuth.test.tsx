@@ -1,9 +1,10 @@
-import { useAuth } from '@/auth/hooks/useAuth';
-
 import { MockedProvider } from '@apollo/client/testing/react';
-import { type ReactNode, act } from 'react';
+import { renderHook } from '@testing-library/react';
+import { getDefaultStore } from 'jotai';
+import { act, type ReactNode } from 'react';
 import { MemoryRouter } from 'react-router-dom';
-
+import { WorkspaceActivationStatus } from 'twenty-shared/workspace';
+import { ToastProvider } from 'twenty-ui/components/feedback';
 import {
   email,
   mocks,
@@ -11,6 +12,7 @@ import {
   results,
   token,
 } from '@/auth/hooks/__mocks__/useAuth';
+import { useAuth } from '@/auth/hooks/useAuth';
 import {
   type CurrentUser,
   currentUserState,
@@ -20,10 +22,6 @@ import {
   currentWorkspaceState,
 } from '@/auth/states/currentWorkspaceState';
 import { returnToPathState } from '@/auth/states/returnToPathState';
-import { renderHook } from '@testing-library/react';
-import { getDefaultStore } from 'jotai';
-import { WorkspaceActivationStatus } from 'twenty-shared/workspace';
-import { ToastProvider } from 'twenty-ui/components/feedback';
 
 const redirectSpy = vi.fn();
 

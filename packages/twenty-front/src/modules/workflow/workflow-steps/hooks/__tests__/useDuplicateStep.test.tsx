@@ -1,6 +1,6 @@
-import { useDuplicateStep } from '@/workflow/workflow-steps/hooks/useDuplicateStep';
 import { act, renderHook } from '@testing-library/react';
 import { WorkflowVisualizerComponentInstanceContext } from '@/workflow/workflow-diagram/states/contexts/WorkflowVisualizerComponentInstanceContext';
+import { useDuplicateStep } from '@/workflow/workflow-steps/hooks/useDuplicateStep';
 
 const mockGetUpdatableWorkflowVersion = vi.fn();
 const mockDuplicateWorkflowVersionStep = vi.fn().mockResolvedValue({

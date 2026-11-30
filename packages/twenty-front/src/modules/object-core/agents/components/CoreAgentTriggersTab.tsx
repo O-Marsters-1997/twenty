@@ -1,17 +1,16 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import {
   AGENT_TRIGGER_LIMITS,
   type AgentTrigger,
 } from 'twenty-shared/application';
 import { Section } from 'twenty-ui/components/layout';
-import { IconClock, IconAddressBook } from 'twenty-ui/icon';
+import { IconAddressBook, IconClock } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
-
+import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { CoreAgentTriggerCard } from '@/object-core/agents/components/CoreAgentTriggerCard';
 import { buildDefaultCoreAgentTrigger } from '@/object-core/agents/utils/buildDefaultCoreAgentTrigger';
 import { useObjectMetadataItemSelectOptions } from '@/object-metadata/hooks/useObjectMetadataItemSelectOptions';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   triggerList: {

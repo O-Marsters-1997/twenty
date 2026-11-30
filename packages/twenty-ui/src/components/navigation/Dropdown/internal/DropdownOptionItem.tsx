@@ -1,17 +1,16 @@
 import { Button as ButtonPrimitive } from '@base-ui/react/button';
-import { useId } from 'react';
 import * as stylex from '@stylexjs/stylex';
-
 import { ListItem } from '@ui/primitives/navigation/ListItem/ListItem';
 import { isRenderableSlot } from '@ui/utilities/internal/isRenderableSlot';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useId } from 'react';
 
 import { dropdownStyles } from '../Dropdown.stylex';
+import type { DropdownOptionItemProps } from '../types/DropdownOptionItemProps';
 import { DropdownItemOwner } from './DropdownItemOwner';
-import { getNativeDisabled } from './getNativeDisabled';
 import { DropdownItemWithActions } from './DropdownItemWithActions';
-import { type DropdownOptionItemProps } from '../types/DropdownOptionItemProps';
+import { getNativeDisabled } from './getNativeDisabled';
 import { useDropdownContext } from './useDropdownContext';
 import { useDropdownItemFocus } from './useDropdownItemFocus';
 

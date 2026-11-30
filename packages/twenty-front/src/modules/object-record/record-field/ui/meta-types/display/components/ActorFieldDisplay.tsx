@@ -1,7 +1,7 @@
+import { isDefined } from 'twenty-shared/utils';
 import { useIsFieldEmpty } from '@/object-record/record-field/ui/hooks/useIsFieldEmpty';
 import { useActorFieldDisplay } from '@/object-record/record-field/ui/meta-types/hooks/useActorFieldDisplay';
 import { ActorDisplay } from '@/ui/field/display/components/ActorDisplay';
-import { isDefined } from 'twenty-shared/utils';
 
 export const ActorFieldDisplay = () => {
   const actorFieldDisplay = useActorFieldDisplay();

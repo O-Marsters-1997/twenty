@@ -1,7 +1,7 @@
-import { ColoredIcon } from '@/ui/icon/components/ColoredIcon';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { getObjectColorWithFallback } from '@/object-metadata/utils/getObjectColorWithFallback';
 import { useIcons } from 'twenty-ui/icon';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { getObjectColorWithFallback } from '@/object-metadata/utils/getObjectColorWithFallback';
+import { ColoredIcon } from '@/ui/icon/components/ColoredIcon';
 
 export type ObjectMetadataIconInput = Pick<
   EnrichedObjectMetadataItem,

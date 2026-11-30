@@ -1,5 +1,5 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { type E164Number } from 'libphonenumber-js';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { E164Number } from 'libphonenumber-js';
 import { useState } from 'react';
 import ReactPhoneNumberInput from 'react-phone-number-input';
 import 'react-phone-number-input/style.css';

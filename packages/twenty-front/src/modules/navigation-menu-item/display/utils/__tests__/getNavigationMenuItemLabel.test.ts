@@ -1,12 +1,11 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { type View } from '@/views/types/View';
+import { getNavigationMenuItemLabel } from '@/navigation-menu-item/display/utils/getNavigationMenuItemLabel';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { View } from '@/views/types/View';
 import {
+  type NavigationMenuItem,
   NavigationMenuItemType,
   ViewKey,
-  type NavigationMenuItem,
 } from '~/generated-metadata/graphql';
-
-import { getNavigationMenuItemLabel } from '@/navigation-menu-item/display/utils/getNavigationMenuItemLabel';
 
 type ObjectMetadata = Pick<
   EnrichedObjectMetadataItem,

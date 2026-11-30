@@ -1,9 +1,13 @@
-import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import { compositeTypeDefinitions } from 'twenty-shared/types';
+import { isCompositePropertySupportedInGroupBy } from 'twenty-shared/utils';
+import { ListItemButton } from 'twenty-ui/components/navigation';
+import { IconChevronLeft, useIcons } from 'twenty-ui/icon';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { getCompositeSubFieldLabel } from '@/object-record/object-filter-dropdown/utils/getCompositeSubFieldLabel';
 import { ICON_NAME_BY_SUB_FIELD } from '@/object-record/record-filter/constants/IconNameBySubField';
 import { SETTINGS_COMPOSITE_FIELD_TYPE_CONFIGS } from '@/settings/data-model/constants/SettingsCompositeFieldTypeConfigs';
-import { type CompositeFieldType } from '@/settings/data-model/types/CompositeFieldType';
+import type { CompositeFieldType } from '@/settings/data-model/types/CompositeFieldType';
+import { SelectOptionIcon } from '@/ui/input/components/SelectOptionIcon';
 import { DropdownMenuHeader } from '@/ui/layout/dropdown/components/DropdownMenuHeader/DropdownMenuHeader';
 import { DropdownMenuHeaderLeftComponent } from '@/ui/layout/dropdown/components/DropdownMenuHeader/internal/DropdownMenuHeaderLeftComponent';
 import { DropdownMenuItemsContainer } from '@/ui/layout/dropdown/components/DropdownMenuItemsContainer';
@@ -13,10 +17,6 @@ import { SelectableListItem } from '@/ui/layout/selectable-list/components/Selec
 import { selectedItemIdComponentState } from '@/ui/layout/selectable-list/states/selectedItemIdComponentState';
 import { useAvailableComponentInstanceIdOrThrow } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { IconChevronLeft, useIcons } from 'twenty-ui/icon';
-import { ListItemButton } from 'twenty-ui/components/navigation';
-import { compositeTypeDefinitions } from 'twenty-shared/types';
-import { isCompositePropertySupportedInGroupBy } from 'twenty-shared/utils';
 
 type ChartGroupByFieldSelectionCompositeFieldViewProps = {
   compositeField: FieldMetadataItem;

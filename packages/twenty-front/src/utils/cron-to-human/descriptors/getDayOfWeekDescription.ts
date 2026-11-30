@@ -1,11 +1,10 @@
 import { t } from '@lingui/core/macro';
 import { format, type Locale } from 'date-fns';
 import { isDefined } from 'twenty-shared/utils';
-
+import type { CronDescriptionOptions } from '~/utils/cron-to-human/types/CronDescriptionOptions';
 import { isListValue } from '~/utils/validation/isListValue';
 import { isNumericRange } from '~/utils/validation/isNumericRange';
 import { isStepValue } from '~/utils/validation/isStepValue';
-import { type CronDescriptionOptions } from '~/utils/cron-to-human/types/CronDescriptionOptions';
 
 const getDayName = (
   dayNum: number,

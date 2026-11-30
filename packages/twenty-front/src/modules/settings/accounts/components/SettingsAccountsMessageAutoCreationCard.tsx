@@ -1,7 +1,7 @@
-import { SettingsAccountsMessageAutoCreationIcon } from '@/settings/accounts/components/SettingsAccountsMessageAutoCreationIcon';
-import { SettingsRadioSettingsCard } from '@/settings/components/SettingsRadioSettingsCard';
 import { msg } from '@lingui/core/macro';
 import { MessageChannelContactAutoCreationPolicy } from 'twenty-shared/types';
+import { SettingsAccountsMessageAutoCreationIcon } from '@/settings/accounts/components/SettingsAccountsMessageAutoCreationIcon';
+import { SettingsRadioSettingsCard } from '@/settings/components/SettingsRadioSettingsCard';
 
 type SettingsAccountsMessageAutoCreationCardProps = {
   onChange: (nextValue: MessageChannelContactAutoCreationPolicy) => void;

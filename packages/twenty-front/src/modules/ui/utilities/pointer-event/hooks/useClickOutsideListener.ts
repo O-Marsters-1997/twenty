@@ -1,8 +1,7 @@
+import { useStore } from 'jotai';
 import { useCallback } from 'react';
-
 import { clickOutsideListenerIsActivatedComponentState } from '@/ui/utilities/pointer-event/states/clickOutsideListenerIsActivatedComponentState';
 import { clickOutsideListenerMouseDownHappenedComponentState } from '@/ui/utilities/pointer-event/states/clickOutsideListenerMouseDownHappenedComponentState';
-import { useStore } from 'jotai';
 
 export const useClickOutsideListener = (instanceId: string) => {
   const store = useStore();

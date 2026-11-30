@@ -1,13 +1,12 @@
 import { renderHook } from '@testing-library/react';
 import { act } from 'react';
-
+import { SidePanelPages } from 'twenty-shared/types';
+import { Icon123, useIcons } from 'twenty-ui/icon';
+import { ContextStoreViewType } from '@/context-store/types/ContextStoreViewType';
 import { SIDE_PANEL_COMPONENT_INSTANCE_ID } from '@/side-panel/constants/SidePanelComponentInstanceId';
 import { useNavigateSidePanel } from '@/side-panel/hooks/useNavigateSidePanel';
 import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
-import { ContextStoreViewType } from '@/context-store/types/ContextStoreViewType';
-import { SidePanelPages } from 'twenty-shared/types';
-import { Icon123, useIcons } from 'twenty-ui/icon';
 import { getJestMetadataAndApolloMocksAndCommandMenuWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksAndCommandMenuWrapper';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
 

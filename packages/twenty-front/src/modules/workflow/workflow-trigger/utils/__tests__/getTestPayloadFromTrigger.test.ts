@@ -1,4 +1,4 @@
-import { type WorkflowTrigger } from '@/workflow/types/Workflow';
+import type { WorkflowTrigger } from '@/workflow/types/Workflow';
 import { getTestPayloadFromTrigger } from '@/workflow/workflow-trigger/utils/getTestPayloadFromTrigger';
 
 describe('getTestPayloadFromTrigger', () => {

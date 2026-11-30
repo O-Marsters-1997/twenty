@@ -1,5 +1,5 @@
-import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
+import type { Mock } from 'vitest';
 
 import { useTimelineActivities } from '@/activities/timeline-activities/hooks/useTimelineActivities';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';

@@ -1,5 +1,5 @@
-import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 import * as stylex from '@stylexjs/stylex';
+import { recordTableLayout } from '../../constants/recordTableLayout.stylex';
 
 export const RecordTableAddButtonPlaceholderCell = ({
   xstyle,

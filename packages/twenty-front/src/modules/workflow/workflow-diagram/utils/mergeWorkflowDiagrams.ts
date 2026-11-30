@@ -1,8 +1,8 @@
-import {
-  type WorkflowDiagram,
-  type WorkflowDiagramNode,
-} from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 import { isDefined } from 'twenty-shared/utils';
+import type {
+  WorkflowDiagram,
+  WorkflowDiagramNode,
+} from '@/workflow/workflow-diagram/types/WorkflowDiagram';
 
 const BASE_PROPERTIES_TO_PRESERVE: Array<keyof WorkflowDiagramNode> = [
   'selected',

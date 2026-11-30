@@ -1,9 +1,8 @@
+import * as stylex from '@stylexjs/stylex';
 import { type ReactNode, useState } from 'react';
 import { IconChevronDown, IconChevronUp } from 'twenty-ui/icon';
 import { Text } from 'twenty-ui/primitives/typography';
 import { useTheme } from 'twenty-ui/theme';
-import { TableBody } from './TableBody';
-import * as stylex from '@stylexjs/stylex';
 import {
   animationDuration,
   backgroundTransparent,
@@ -12,6 +11,7 @@ import {
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { TableBody } from './TableBody';
 
 type TableSectionProps = {
   children: ReactNode;

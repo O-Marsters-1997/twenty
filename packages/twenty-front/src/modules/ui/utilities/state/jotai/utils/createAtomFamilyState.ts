@@ -2,8 +2,8 @@ import { atom } from 'jotai';
 import { atomWithStorage } from 'jotai/utils';
 import { isDefined } from 'twenty-shared/utils';
 
-import { type FamilyState } from '@/ui/utilities/state/jotai/types/FamilyState';
-import { type JotaiSyncStorage } from '@/ui/utilities/state/jotai/types/JotaiSyncStorage';
+import type { FamilyState } from '@/ui/utilities/state/jotai/types/FamilyState';
+import type { JotaiSyncStorage } from '@/ui/utilities/state/jotai/types/JotaiSyncStorage';
 import { registerRoutedFlowStateScopeRelease } from '@/ui/utilities/state/jotai/utils/routedFlowStateScopeRegistry';
 
 export const createAtomFamilyState = <ValueType, FamilyKey>({

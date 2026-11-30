@@ -1,16 +1,15 @@
-import { Controller, useFormContext } from 'react-hook-form';
-
-import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
-import { SettingsOptionCardContentSelect } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSelect';
-import { type SettingsDataModelFieldLinksVariantFormValues } from '@/settings/data-model/fields/forms/utils/settingsDataModelFieldLinksVariantSchema';
-import { Select } from '@/ui/input/components/Select';
 import { useLingui } from '@lingui/react/macro';
-import {
-  type FieldLinksVariant,
-  type FieldMetadataSettings,
-  type FieldMetadataType,
+import { Controller, useFormContext } from 'react-hook-form';
+import type {
+  FieldLinksVariant,
+  FieldMetadataSettings,
+  FieldMetadataType,
 } from 'twenty-shared/types';
 import { IconWorld } from 'twenty-ui/icon';
+import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
+import { SettingsOptionCardContentSelect } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSelect';
+import type { SettingsDataModelFieldLinksVariantFormValues } from '@/settings/data-model/fields/forms/utils/settingsDataModelFieldLinksVariantSchema';
+import { Select } from '@/ui/input/components/Select';
 
 type SettingsDataModelFieldLinksVariantFormProps = {
   disabled?: boolean;

@@ -1,25 +1,25 @@
-import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
-import { InputHint } from '@/ui/input/components/internal/InputHint/InputHint';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import type { WorkflowCronTrigger } from '@/workflow/types/Workflow';
-import { calculateNextExecutionsForMinuteInterval } from '~/utils/cron-to-human/utils/calculateNextExecutionsForMinuteInterval';
-import { convertScheduleToCronExpression } from '@/workflow/workflow-trigger/utils/convertScheduleToCronExpression';
-import { normalizeCronExpression } from '~/utils/cron-to-human/utils/normalizeCronExpression';
-import { getTriggerScheduleDescription } from '@/workflow/workflow-trigger/utils/getTriggerScheduleDescription';
 import { t } from '@lingui/core/macro';
-import { CronExpressionParser } from 'cron-parser';
-import { dateLocaleState } from '@/localization/states/dateLocaleState';
-import { formatDateTimeString } from '@/object-record/record-field/ui/utils/formatDateTimeString';
 import * as stylex from '@stylexjs/stylex';
+import { CronExpressionParser } from 'cron-parser';
 import {
-  spacing,
   backgroundTransparent,
   borderColor,
   borderRadius,
   fontColor,
   fontSize,
   fontWeight,
+  spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { useDateTimeFormat } from '@/localization/hooks/useDateTimeFormat';
+import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import { formatDateTimeString } from '@/object-record/record-field/ui/utils/formatDateTimeString';
+import { InputHint } from '@/ui/input/components/internal/InputHint/InputHint';
+import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
+import type { WorkflowCronTrigger } from '@/workflow/types/Workflow';
+import { convertScheduleToCronExpression } from '@/workflow/workflow-trigger/utils/convertScheduleToCronExpression';
+import { getTriggerScheduleDescription } from '@/workflow/workflow-trigger/utils/getTriggerScheduleDescription';
+import { calculateNextExecutionsForMinuteInterval } from '~/utils/cron-to-human/utils/calculateNextExecutionsForMinuteInterval';
+import { normalizeCronExpression } from '~/utils/cron-to-human/utils/normalizeCronExpression';
 
 const getNextExecutions = (
   cronExpression: string,

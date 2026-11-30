@@ -1,7 +1,7 @@
 import { isGoogleCalendarEnabledState } from '@/client-config/states/isGoogleCalendarEnabledState';
 import { isGoogleMessagingEnabledState } from '@/client-config/states/isGoogleMessagingEnabledState';
 import { NATIVE_ACCOUNT_APPS } from '@/settings/app-preferences/constants/NativeAccountApps';
-import { type NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
+import type { NativeAccountApp } from '@/settings/app-preferences/types/NativeAccountApp';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 
 export const useEnabledNativeAccountApps = () => {

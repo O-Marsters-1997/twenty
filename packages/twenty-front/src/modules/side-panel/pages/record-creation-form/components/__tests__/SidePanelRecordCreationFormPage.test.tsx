@@ -3,7 +3,7 @@ import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { Provider as JotaiProvider } from 'jotai';
-import { type createElement, type Fragment, type ReactNode } from 'react';
+import type { createElement, Fragment, ReactNode } from 'react';
 import { MemoryRouter } from 'react-router-dom';
 
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';

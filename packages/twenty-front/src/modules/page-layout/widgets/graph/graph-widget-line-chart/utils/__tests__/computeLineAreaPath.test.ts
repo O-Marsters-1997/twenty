@@ -1,4 +1,4 @@
-import { type ComputedSeries, type LineSeries } from '@nivo/line';
+import type { ComputedSeries, LineSeries } from '@nivo/line';
 
 vi.mock('d3-shape', () => {
   const createAreaGenerator = () => {

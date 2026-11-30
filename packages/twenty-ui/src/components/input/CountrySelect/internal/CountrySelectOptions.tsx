@@ -1,15 +1,13 @@
 import { isNonEmptyArray, isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { useState } from 'react';
-
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
 import { IconCircleOff } from '@ui/icon';
-import { normalizeSearchText } from '@ui/utilities/utils/normalizeSearchText';
-
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
+import { normalizeSearchText } from '@ui/utilities/utils/normalizeSearchText';
+import { useState } from 'react';
 
 import { countrySelectStyles } from '../CountrySelect.stylex';
-import { type CountryChoice } from '../types/CountryChoice';
+import type { CountryChoice } from '../types/CountryChoice';
 
 type CountrySelectOptionsProps = {
   countries: readonly CountryChoice[];

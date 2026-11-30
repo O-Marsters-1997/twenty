@@ -1,20 +1,19 @@
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
 import { Trans } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined, isFieldValueRestricted } from 'twenty-shared/utils';
 import { OverflowingTextWithTooltip } from 'twenty-ui/primitives/typography';
-
-import { type EmailThreadMessage } from '@/activities/emails/types/EmailThreadMessage';
-import { EventCardMessageForbidden } from '@/activities/timeline-activities/rows/message/components/EventCardMessageForbidden';
-import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
-import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
-import * as stylex from '@stylexjs/stylex';
 import {
   fontColor,
   fontSize,
   fontWeight,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import type { EmailThreadMessage } from '@/activities/emails/types/EmailThreadMessage';
+import { EventCardMessageForbidden } from '@/activities/timeline-activities/rows/message/components/EventCardMessageForbidden';
+import { useFindOneRecord } from '@/object-record/hooks/useFindOneRecord';
+import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
 
 const styles = stylex.create({
   eventCardMessageContainer: {

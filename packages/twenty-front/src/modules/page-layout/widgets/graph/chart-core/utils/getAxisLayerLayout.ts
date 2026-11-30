@@ -1,9 +1,9 @@
+import type { AxisLayerConfig } from '@/page-layout/widgets/graph/chart-core/types/AxisLayerConfig';
 import { computeBandScale } from '@/page-layout/widgets/graph/chart-core/utils/computeBandScale';
 import { computeBottomTickPosition } from '@/page-layout/widgets/graph/chart-core/utils/computeBottomTickPosition';
 import { computeLeftTickPosition } from '@/page-layout/widgets/graph/chart-core/utils/computeLeftTickPosition';
 import { getChartInnerDimensions } from '@/page-layout/widgets/graph/chart-core/utils/getChartInnerDimensions';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
-import { type AxisLayerConfig } from '@/page-layout/widgets/graph/chart-core/types/AxisLayerConfig';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 
 type GetAxisLayerLayoutParams = {
   bottomAxisTickRotation: number;

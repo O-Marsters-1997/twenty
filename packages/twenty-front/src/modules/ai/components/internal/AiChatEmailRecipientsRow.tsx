@@ -1,13 +1,12 @@
 import { useLingui } from '@lingui/react/macro';
+import * as stylex from '@stylexjs/stylex';
 import { type KeyboardEvent, useState } from 'react';
 import { LightIconButton } from 'twenty-ui/components/input';
 import { IconX } from 'twenty-ui/icon';
 import { Chip } from 'twenty-ui/primitives/data-display';
-
-import { type EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
-import { parseEmailRecipients } from '@/activities/emails/recipients/utils/parseEmailRecipients';
-import * as stylex from '@stylexjs/stylex';
 import { fontColor, fontSize, spacing } from 'twenty-ui/theme/tokens.stylex';
+import type { EmailRecipient } from '@/activities/emails/recipients/types/EmailRecipient';
+import { parseEmailRecipients } from '@/activities/emails/recipients/utils/parseEmailRecipients';
 
 const styles = stylex.create({
   row: {

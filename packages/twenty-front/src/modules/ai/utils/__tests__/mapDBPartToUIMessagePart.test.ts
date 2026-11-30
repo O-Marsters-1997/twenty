@@ -1,6 +1,5 @@
-import { type AgentMessagePart } from '~/generated-metadata/graphql';
-
 import { mapDBPartToUIMessagePart } from '@/ai/utils/mapDBPartToUIMessagePart';
+import type { AgentMessagePart } from '~/generated-metadata/graphql';
 
 describe('mapDBPartToUIMessagePart', () => {
   it('preserves OpenAI encrypted reasoning metadata', () => {

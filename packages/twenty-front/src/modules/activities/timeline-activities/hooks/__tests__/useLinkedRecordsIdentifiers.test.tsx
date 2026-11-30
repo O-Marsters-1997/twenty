@@ -1,8 +1,8 @@
 import { renderHook } from '@testing-library/react';
 
 import { useLinkedRecordsIdentifiers } from '@/activities/timeline-activities/hooks/useLinkedRecordsIdentifiers';
-import { type TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
 const linkedRecordsResult = {
   notes: [{ id: 'note-id', __typename: 'Note', title: 'Quarterly plan' }],

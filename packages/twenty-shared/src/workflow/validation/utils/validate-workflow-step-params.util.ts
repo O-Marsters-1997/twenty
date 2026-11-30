@@ -1,15 +1,15 @@
 import { isNonEmptyString } from '@sniptt/guards';
-import { workflowActionSchema } from '@/workflow/schemas/workflow-action-schema';
-import { workflowTriggerSchema } from '@/workflow/schemas/workflow-trigger-schema';
+import type { z } from 'zod';
 import { isDefined } from '@/utils';
 import { parseJson } from '@/utils/parseJson';
 import { parseEmailDocument } from '@/utils/tiptap/parse-email-document';
+import { workflowActionSchema } from '@/workflow/schemas/workflow-action-schema';
+import { workflowTriggerSchema } from '@/workflow/schemas/workflow-trigger-schema';
 import { WorkflowActionType } from '@/workflow/types/WorkflowActionType';
-import {
-  type ValidatableWorkflow,
-  type WorkflowValidationIssue,
+import type {
+  ValidatableWorkflow,
+  WorkflowValidationIssue,
 } from '@/workflow/validation/types/WorkflowValidation';
-import { type z } from 'zod';
 
 const formatZodPath = (path: PropertyKey[]): string =>
   path.map((segment) => String(segment)).join('.');

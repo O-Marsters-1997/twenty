@@ -1,8 +1,8 @@
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
-import { type AvatarFallbackProps } from './AvatarFallbackProps';
-import { type AvatarImageProps } from './AvatarImageProps';
-import { type AvatarRootProps } from './AvatarRootProps';
+import type { AvatarFallbackProps } from './AvatarFallbackProps';
+import type { AvatarImageProps } from './AvatarImageProps';
+import type { AvatarRootProps } from './AvatarRootProps';
 
 export type AvatarProps = Omit<AvatarRootProps, 'children' | 'onClick'> & {
   src?: string | null;

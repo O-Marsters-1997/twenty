@@ -1,10 +1,10 @@
+import { type ReactNode, useMemo } from 'react';
+import { type Location, useRoutes } from 'react-router-dom';
 import { useWorkspaceRouteObjects } from '@/app/routing/components/WorkspaceRouteObjectsProvider';
 import { getWorkspaceRouteObjectsForSurface } from '@/app/routing/utils/getWorkspaceRouteObjectsForSurface';
 import { isWorkspaceLocationAvailableOnSurface } from '@/app/routing/utils/isWorkspaceLocationAvailableOnSurface';
 import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
 import { RoutedFlowStateScopeContext } from '@/ui/utilities/state/contexts/RoutedFlowStateScopeContext';
-import { type ReactNode, useMemo } from 'react';
-import { type Location, useRoutes } from 'react-router-dom';
 
 export const WorkspaceRoutes = ({
   location,

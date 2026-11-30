@@ -1,10 +1,10 @@
+import * as stylex from '@stylexjs/stylex';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import {
   FileUploadContext,
   type FileUploadOptions,
 } from '@/file-upload/contexts/FileUploadContext';
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   fileInput: {

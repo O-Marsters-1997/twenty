@@ -1,6 +1,6 @@
 import ts from 'typescript';
 
-import { convertCss, placeholderFor, type Placeholder } from './cssToStyles';
+import { convertCss, type Placeholder, placeholderFor } from './cssToStyles';
 import {
   CONSTANTS_MODULE,
   resolveTokenReference,

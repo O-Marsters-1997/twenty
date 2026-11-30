@@ -1,7 +1,6 @@
 import { renderHook } from '@testing-library/react';
-
-import { useResolveDefaultEmailRecipient } from '@/activities/emails/hooks/useResolveDefaultEmailRecipient';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
+import { useResolveDefaultEmailRecipient } from '@/activities/emails/hooks/useResolveDefaultEmailRecipient';
 
 const mockUseFindOneRecord = vi.fn();
 const mockUseFindManyRecords = vi.fn();

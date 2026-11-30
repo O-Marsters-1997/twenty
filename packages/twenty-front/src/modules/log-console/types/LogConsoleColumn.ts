@@ -1,7 +1,7 @@
-import { type MessageDescriptor } from '@lingui/core';
-import { type ReactNode } from 'react';
+import type { MessageDescriptor } from '@lingui/core';
+import type { ReactNode } from 'react';
 
-import { type EventLogRecord } from '~/generated-metadata/graphql';
+import type { EventLogRecord } from '~/generated-metadata/graphql';
 
 export type LogConsoleColumn = {
   id: string;

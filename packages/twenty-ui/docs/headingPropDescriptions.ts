@@ -1,4 +1,4 @@
-import { type HeadingProps } from '../src/primitives/typography/Heading/types/HeadingProps';
+import type { HeadingProps } from '../src/primitives/typography/Heading/types/HeadingProps';
 
 export const HEADING_PROP_DESCRIPTIONS = {
   level:

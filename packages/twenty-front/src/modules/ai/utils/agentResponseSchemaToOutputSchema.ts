@@ -1,5 +1,5 @@
-import { type AgentResponseSchema } from 'twenty-shared/ai';
-import { type BaseOutputSchemaV2 } from 'twenty-shared/workflow';
+import type { AgentResponseSchema } from 'twenty-shared/ai';
+import type { BaseOutputSchemaV2 } from 'twenty-shared/workflow';
 
 export const agentResponseSchemaToOutputSchema = (
   schema: AgentResponseSchema | undefined,

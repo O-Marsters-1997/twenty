@@ -1,5 +1,5 @@
 import { t } from '@lingui/core/macro';
-import { EditorContent, type Editor } from '@tiptap/react';
+import { type Editor, EditorContent } from '@tiptap/react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { useTextVariableEditor } from '@/object-record/record-field/ui/form-types/hooks/useTextVariableEditor';

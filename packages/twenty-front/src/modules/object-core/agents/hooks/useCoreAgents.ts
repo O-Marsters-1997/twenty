@@ -3,10 +3,10 @@ import { useMemo } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 
 import { CORE_AGENT_TABLE_COLUMNS } from '@/object-core/agents/constants/CoreAgentTableColumns';
-import { type CoreAgent } from '@/object-core/agents/types/CoreAgent';
+import type { CoreAgent } from '@/object-core/agents/types/CoreAgent';
 import { useSortedArray } from '@/ui/layout/table/hooks/useSortedArray';
-import { type TableFieldMetadata } from '@/ui/layout/table/types/TableFieldMetadata';
-import { type TableSortValue } from '@/ui/layout/table/types/TableSortValue';
+import type { TableFieldMetadata } from '@/ui/layout/table/types/TableFieldMetadata';
+import type { TableSortValue } from '@/ui/layout/table/types/TableSortValue';
 import { isAdvancedModeEnabledState } from '@/ui/navigation/navigation-drawer/states/isAdvancedModeEnabledState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { FindManyAgentsDocument } from '~/generated-metadata/graphql';

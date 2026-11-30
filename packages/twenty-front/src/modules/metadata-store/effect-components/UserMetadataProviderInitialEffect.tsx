@@ -1,5 +1,10 @@
+import { useQuery } from '@apollo/client/react';
+import { enUS } from 'date-fns/locale';
+import { useStore } from 'jotai';
+import { useCallback, useEffect, useState } from 'react';
+import { type APP_LOCALES, SOURCE_LOCALE } from 'twenty-shared/translations';
+import { isDefined } from 'twenty-shared/utils';
 import { useIsLogged } from '@/auth/hooks/useIsLogged';
-import { toOpenRecordInPreference } from '@/workspace-member/utils/toOpenRecordInPreference';
 import { availableWorkspacesState } from '@/auth/states/availableWorkspacesState';
 import { currentUserState } from '@/auth/states/currentUserState';
 import { currentUserWorkspaceState } from '@/auth/states/currentUserWorkspaceState';
@@ -8,24 +13,19 @@ import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMembe
 import { currentWorkspaceMembersState } from '@/auth/states/currentWorkspaceMembersState';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { isCurrentUserLoadedState } from '@/auth/states/isCurrentUserLoadedState';
+import type { CurrentUserWorkspaceObjectPermissions } from '@/auth/types/CurrentUserWorkspaceObjectPermissions';
 import { useInitializeFormatPreferences } from '@/localization/hooks/useInitializeFormatPreferences';
-import { getDateFnsLocale } from '@/ui/field/display/utils/getDateFnsLocale';
-import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
-import { enUS } from 'date-fns/locale';
-import { useStore } from 'jotai';
-import { useCallback, useEffect, useState } from 'react';
-import { type APP_LOCALES, SOURCE_LOCALE } from 'twenty-shared/translations';
-import { type CurrentUserWorkspaceObjectPermissions } from '@/auth/types/CurrentUserWorkspaceObjectPermissions';
-import { isDefined } from 'twenty-shared/utils';
-import { useQuery } from '@apollo/client/react';
-import {
-  type WorkspaceMember,
-  GetCurrentUserDocument,
-} from '~/generated-metadata/graphql';
 import { dateLocaleState } from '@/localization/states/dateLocaleState';
+import { getDateFnsLocale } from '@/ui/field/display/utils/getDateFnsLocale';
+import type { ColorScheme } from '@/ui/theme/types/ColorScheme';
+import type { UiScale } from '@/ui/theme/types/UiScale';
+import { useSetAtomState } from '@/ui/utilities/state/jotai/hooks/useSetAtomState';
+import { toOpenRecordInPreference } from '@/workspace-member/utils/toOpenRecordInPreference';
+import {
+  GetCurrentUserDocument,
+  type WorkspaceMember,
+} from '~/generated-metadata/graphql';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
-import { type ColorScheme } from '@/ui/theme/types/ColorScheme';
-import { type UiScale } from '@/ui/theme/types/UiScale';
 
 export const UserMetadataProviderInitialEffect = () => {
   const isLogged = useIsLogged();

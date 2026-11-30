@@ -1,8 +1,8 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
-import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
-import { PageContentSkeletonLoader } from '~/loading/components/PageContentSkeletonLoader';
 import * as stylex from '@stylexjs/stylex';
+import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
 import { borderColor, spacing } from 'twenty-ui/theme/tokens.stylex';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
+import { PageContentSkeletonLoader } from '~/loading/components/PageContentSkeletonLoader';
 
 const styles = stylex.create({
   secondaryBar: {

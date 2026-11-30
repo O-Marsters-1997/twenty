@@ -1,6 +1,6 @@
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
-import { type Field, type RelationType } from '~/generated-metadata/graphql';
+import type { Field, RelationType } from '~/generated-metadata/graphql';
 
 export type FieldMetadataItemRelation = {
   type: RelationType;

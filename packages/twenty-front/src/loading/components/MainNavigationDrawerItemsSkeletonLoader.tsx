@@ -1,6 +1,6 @@
-import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 import * as stylex from '@stylexjs/stylex';
 import { SKELETON_HEIGHT_SIZES } from 'twenty-ui/primitives/feedback';
+import { SkeletonLine } from '@/ui/feedback/skeleton/components/SkeletonLine';
 
 export const MainNavigationDrawerItemsSkeletonLoader = ({
   title,

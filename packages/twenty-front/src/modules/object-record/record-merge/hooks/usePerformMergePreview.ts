@@ -1,3 +1,5 @@
+import { useEffect, useState } from 'react';
+import { useToast } from 'twenty-ui/components/feedback';
 import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { getRecordFromRecordNode } from '@/object-record/cache/utils/getRecordFromRecordNode';
 import { useMergeManyRecords } from '@/object-record/hooks/useMergeManyRecords';
@@ -5,10 +7,8 @@ import { useMergeRecordsSelectedRecords } from '@/object-record/record-merge/hoo
 import { isMergeInProgressState } from '@/object-record/record-merge/states/mergeInProgressState';
 import { mergeSettingsState } from '@/object-record/record-merge/states/mergeSettingsState';
 import { useUpsertRecordsInStore } from '@/object-record/record-store/hooks/useUpsertRecordsInStore';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useEffect, useState } from 'react';
-import { useToast } from 'twenty-ui/components/feedback';
 
 type UseMergePreviewProps = {
   objectNameSingular: string;

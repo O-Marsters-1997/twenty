@@ -1,5 +1,5 @@
 import IconBrandMistralRaw from '@assets/icons/mistral.svg?react';
-import { type IconComponentProps } from '@ui/icon/types/IconComponent';
+import type { IconComponentProps } from '@ui/icon/types/IconComponent';
 import { useTheme } from '@ui/theme';
 
 type IconBrandMistralProps = Pick<IconComponentProps, 'size'>;

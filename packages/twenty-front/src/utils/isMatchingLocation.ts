@@ -1,6 +1,6 @@
-import { type Location } from 'react-router-dom';
+import type { Location } from 'react-router-dom';
 
-import { type AppBasePath } from 'twenty-shared/types';
+import type { AppBasePath } from 'twenty-shared/types';
 import { isMatchingPathname } from '~/utils/isMatchingPathname';
 
 export const isMatchingLocation = (

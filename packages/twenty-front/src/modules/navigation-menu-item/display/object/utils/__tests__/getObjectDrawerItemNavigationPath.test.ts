@@ -1,5 +1,5 @@
-import { getObjectDrawerItemNavigationPath } from '@/navigation-menu-item/display/object/utils/getObjectDrawerItemNavigationPath';
 import { NavigationMenuItemType } from 'twenty-shared/types';
+import { getObjectDrawerItemNavigationPath } from '@/navigation-menu-item/display/object/utils/getObjectDrawerItemNavigationPath';
 import {
   type NavigationMenuItem,
   ViewKey,

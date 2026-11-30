@@ -1,10 +1,10 @@
 import { isWidgetConfigurationOfType } from '@/side-panel/pages/page-layout/utils/isWidgetConfigurationOfType';
-import {
-  type BarChartConfiguration,
-  type GraphOrderBy,
-  type LineChartConfiguration,
-  type ObjectRecordGroupByDateGranularity,
-  type PieChartConfiguration,
+import type {
+  BarChartConfiguration,
+  GraphOrderBy,
+  LineChartConfiguration,
+  ObjectRecordGroupByDateGranularity,
+  PieChartConfiguration,
 } from '~/generated-metadata/graphql';
 
 export type NormalizedChartConfigurationFields = {

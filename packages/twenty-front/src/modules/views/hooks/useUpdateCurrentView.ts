@@ -1,22 +1,21 @@
+import { useMutation } from '@apollo/client/react';
 import { useStore } from 'jotai';
-import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-
+import { useCallback, useMemo } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { v4 } from 'uuid';
 import { useContextStoreObjectMetadataItemOrThrow } from '@/context-store/hooks/useContextStoreObjectMetadataItemOrThrow';
 import { contextStoreCurrentViewIdComponentState } from '@/context-store/states/contextStoreCurrentViewIdComponentState';
 import { useLoadRecordIndexStates } from '@/object-record/record-index/hooks/useLoadRecordIndexStates';
 import { recordIndexViewTypeState } from '@/object-record/record-index/states/recordIndexViewTypeState';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
+import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
 import { useCanPersistViewChanges } from '@/views/hooks/useCanPersistViewChanges';
 import { viewFromViewIdFamilySelector } from '@/views/states/selectors/viewFromViewIdFamilySelector';
-import { type GraphQLView } from '@/views/types/GraphQLView';
-import { type View } from '@/views/types/View';
-import { type ViewGroup } from '@/views/types/ViewGroup';
-import { type ViewType } from '@/views/types/ViewType';
+import type { GraphQLView } from '@/views/types/GraphQLView';
+import type { View } from '@/views/types/View';
+import type { ViewGroup } from '@/views/types/ViewGroup';
+import type { ViewType } from '@/views/types/ViewType';
 import { convertUpdateViewInputToGql } from '@/views/utils/convertUpdateViewInputToGql';
-import { useCallback, useMemo } from 'react';
-import { isDefined } from 'twenty-shared/utils';
-import { v4 } from 'uuid';
-import { useMutation } from '@apollo/client/react';
 import { UpdateViewDocument } from '~/generated-metadata/graphql';
 
 export const useUpdateCurrentView = () => {

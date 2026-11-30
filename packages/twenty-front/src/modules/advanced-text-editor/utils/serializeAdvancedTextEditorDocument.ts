@@ -1,4 +1,4 @@
-import { type Editor } from '@tiptap/core';
+import type { Editor } from '@tiptap/core';
 
 import { serializeJsonContentAsAdvancedTextEditorDocument } from '@/advanced-text-editor/utils/serializeJsonContentAsAdvancedTextEditorDocument';
 

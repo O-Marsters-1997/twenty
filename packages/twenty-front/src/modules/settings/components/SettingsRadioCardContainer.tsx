@@ -1,8 +1,8 @@
-import { RadioGroup } from 'twenty-ui/primitives/input';
-import { SettingsRadioCard } from '@/settings/components/SettingsRadioCard';
-import { type IconComponent } from 'twenty-ui/icon';
 import * as stylex from '@stylexjs/stylex';
+import type { IconComponent } from 'twenty-ui/icon';
+import { RadioGroup } from 'twenty-ui/primitives/input';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { SettingsRadioCard } from '@/settings/components/SettingsRadioCard';
 
 const styles = stylex.create({
   radioCardContainer: {

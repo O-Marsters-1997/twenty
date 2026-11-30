@@ -1,9 +1,9 @@
-import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { useMutation } from '@apollo/client/react';
 import { useToast } from 'twenty-ui/components/feedback';
+import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import {
-  type DeleteWorkspaceInvitationMutationVariables,
   DeleteWorkspaceInvitationDocument,
+  type DeleteWorkspaceInvitationMutationVariables,
   GetWorkspaceInvitationsDocument,
 } from '~/generated-metadata/graphql';
 

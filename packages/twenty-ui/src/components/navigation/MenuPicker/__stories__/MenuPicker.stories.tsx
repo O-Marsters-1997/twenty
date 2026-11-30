@@ -1,11 +1,10 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import * as stylex from '@stylexjs/stylex';
 import { MenuPicker } from '@ui/components/navigation/MenuPicker/MenuPicker';
 import { IconChartPie } from '@ui/icon';
 import { Heading } from '@ui/primitives/typography/Heading/Heading';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
-import { type ReactNode } from 'react';
-
-import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
 
 import { spacing } from '../../../../theme/tokens.stylex';
 

@@ -1,7 +1,6 @@
-import { type useRender } from '@base-ui/react/use-render';
-import { type ReactNode } from 'react';
-
-import { type SwitchProps } from '@ui/primitives/input/Switch/types/SwitchProps';
+import type { useRender } from '@base-ui/react/use-render';
+import type { SwitchProps } from '@ui/primitives/input/Switch/types/SwitchProps';
+import type { ReactNode } from 'react';
 
 export type SettingsRowProps = Omit<SwitchProps, 'children'> & {
   children: ReactNode;

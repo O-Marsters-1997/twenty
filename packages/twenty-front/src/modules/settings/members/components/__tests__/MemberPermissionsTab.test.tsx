@@ -9,7 +9,7 @@ import { ThemeProvider } from 'twenty-ui/theme';
 
 import { MemberPermissionsTab } from '@/settings/members/components/MemberPermissionsTab';
 import { settingsPersistedRoleFamilyState } from '@/settings/roles/states/settingsPersistedRoleFamilyState';
-import { type RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
+import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
 vi.mock('twenty-ui/components/feedback', async () => ({

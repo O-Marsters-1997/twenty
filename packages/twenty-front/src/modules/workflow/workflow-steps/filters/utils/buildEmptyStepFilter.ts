@@ -1,4 +1,4 @@
-import { ViewFilterOperand, type StepFilter } from 'twenty-shared/types';
+import { type StepFilter, ViewFilterOperand } from 'twenty-shared/types';
 import { v4 } from 'uuid';
 
 export const buildEmptyStepFilter = ({

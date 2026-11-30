@@ -1,14 +1,13 @@
+import * as stylex from '@stylexjs/stylex';
 import { useRef } from 'react';
-
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useIsPageLayoutInEditMode } from '@/page-layout/hooks/useIsPageLayoutInEditMode';
 import { pageLayoutEditingWidgetIdComponentState } from '@/page-layout/states/pageLayoutEditingWidgetIdComponentState';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { StandaloneRichTextEditorContent } from '@/page-layout/widgets/standalone-rich-text/components/StandaloneRichTextEditorContent';
 import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { type StandaloneRichTextConfiguration } from '~/generated-metadata/graphql';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
-import * as stylex from '@stylexjs/stylex';
+import type { StandaloneRichTextConfiguration } from '~/generated-metadata/graphql';
 
 type StandaloneRichTextWidgetProps = {
   widget: PageLayoutWidget;

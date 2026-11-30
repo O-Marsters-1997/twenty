@@ -1,7 +1,6 @@
 import { isNonEmptyString } from '@sniptt/guards';
-import { useCallback } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useCallback } from 'react';
 
 export const useRegisterDropdownLabelElement = (
   registerElementId: (id: string) => () => void,

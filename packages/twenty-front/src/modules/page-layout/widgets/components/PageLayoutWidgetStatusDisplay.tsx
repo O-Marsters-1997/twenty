@@ -1,8 +1,8 @@
-import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
+import * as stylex from '@stylexjs/stylex';
 import { Status } from 'twenty-ui/primitives/data-display';
 import { Tooltip } from 'twenty-ui/primitives/surfaces';
-import { type ThemeColor } from 'twenty-ui/theme';
-import * as stylex from '@stylexjs/stylex';
+import type { ThemeColor } from 'twenty-ui/theme';
+import { TooltipDelay } from '@/ui/layout/tooltip/constants/TooltipDelay';
 
 const styles = stylex.create({
   container: {

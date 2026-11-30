@@ -1,6 +1,5 @@
-import { useCallback } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useCallback } from 'react';
 
 export const useFocusedElementUnmountRef = (
   onFocusedElementUnmount: () => void,

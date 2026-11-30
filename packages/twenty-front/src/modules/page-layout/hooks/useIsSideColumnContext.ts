@@ -1,6 +1,6 @@
+import { useIsMobile } from 'twenty-ui/utilities';
 import { useIsInPinnedTab } from '@/page-layout/widgets/hooks/useIsInPinnedTab';
 import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
-import { useIsMobile } from 'twenty-ui/utilities';
 
 type UseIsSideColumnContextReturn = {
   isInPinnedTab: boolean;

@@ -1,6 +1,6 @@
-import { type ProposedToolCall, type RequestFormField } from 'twenty-shared/ai';
+import type { ProposedToolCall, RequestFormField } from 'twenty-shared/ai';
 
-import { type AgentChatPendingQuestion } from '@/ai/types/AgentChatPendingQuestion';
+import type { AgentChatPendingQuestion } from '@/ai/types/AgentChatPendingQuestion';
 
 export type AgentChatPendingToolCall =
   | AgentChatPendingQuestion

@@ -1,8 +1,8 @@
+import { isDefined } from 'twenty-shared/utils';
 import { useCoreWorkflowForShowPage } from '@/object-core/workflows/hooks/useCoreWorkflowForShowPage';
 import { useCoreWorkflowVersionContent } from '@/object-core/workflows/hooks/useCoreWorkflowVersionContent';
+import type { WorkflowWithCurrentVersion } from '@/workflow/types/Workflow';
 import { getWorkflowCurrentVersion } from '@/workflow/utils/getWorkflowCurrentVersion';
-import { type WorkflowWithCurrentVersion } from '@/workflow/types/Workflow';
-import { isDefined } from 'twenty-shared/utils';
 
 export const useWorkflowWithCurrentVersion = (
   workflowId: string | undefined,

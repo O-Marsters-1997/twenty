@@ -1,23 +1,22 @@
-import { Select } from '@/ui/input/components/Select';
-import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
+import { plural, t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import type { Nullable } from 'twenty-shared/types';
+import {
+  assertUnreachable,
+  isDefined,
+  type RelativeDateFilter,
+  type RelativeDateFilterDirection,
+  type RelativeDateFilterUnit,
+  relativeDateFilterSchema,
+} from 'twenty-shared/utils';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { RelativeDatePickerCalendarNavigation } from '@/ui/input/components/internal/date/components/RelativeDatePickerCalendarNavigation';
 import { RELATIVE_DATE_DIRECTION_SELECT_OPTIONS } from '@/ui/input/components/internal/date/constants/RelativeDateDirectionSelectOptions';
 import { RELATIVE_DATETIME_UNITS } from '@/ui/input/components/internal/date/constants/RelativeDateTimeUnits';
 import { RELATIVE_DATE_UNITS } from '@/ui/input/components/internal/date/constants/RelativeDateUnits';
-
-import { plural, t } from '@lingui/core/macro';
-import { useState } from 'react';
-import { type Nullable } from 'twenty-shared/types';
-import {
-  assertUnreachable,
-  isDefined,
-  relativeDateFilterSchema,
-  type RelativeDateFilter,
-  type RelativeDateFilterDirection,
-  type RelativeDateFilterUnit,
-} from 'twenty-shared/utils';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
+import { Select } from '@/ui/input/components/Select';
+import { SettingsTextInput } from '@/ui/input/components/SettingsTextInput';
 
 const styles = stylex.create({
   container: {

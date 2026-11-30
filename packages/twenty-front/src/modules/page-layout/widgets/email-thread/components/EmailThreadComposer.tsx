@@ -1,16 +1,6 @@
-import { useCallback, useMemo } from 'react';
-
-import { EmailComposerFields } from '@/activities/emails/components/EmailComposerFields';
-import { useEmailComposerState } from '@/activities/emails/hooks/useEmailComposerState';
-import { useAttachEmailFiles } from '@/activities/emails/hooks/useAttachEmailFiles';
-import { type ReplyContextReady } from '@/activities/emails/hooks/useReplyContext';
-import { type EmailDraftPrefill } from '@/activities/emails/types/EmailDraftPrefill';
-import { EmailThreadComposerFooterEffect } from '@/page-layout/widgets/email-thread/components/EmailThreadComposerFooterEffect';
-import { SIDE_PANEL_FOCUS_ID } from '@/side-panel/constants/SidePanelFocusId';
-import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
-import { type SidePanelFooterCommandMenuItem } from '@/ui/layout/side-panel/types/SidePanelFooterCommandMenuItem';
-import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { useCallback, useMemo } from 'react';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import {
@@ -19,13 +9,22 @@ import {
   IconSend,
   IconX,
 } from 'twenty-ui/icon';
-import * as stylex from '@stylexjs/stylex';
 import {
   backgroundTransparent,
   fontColor,
   fontSize,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { EmailComposerFields } from '@/activities/emails/components/EmailComposerFields';
+import { useAttachEmailFiles } from '@/activities/emails/hooks/useAttachEmailFiles';
+import { useEmailComposerState } from '@/activities/emails/hooks/useEmailComposerState';
+import type { ReplyContextReady } from '@/activities/emails/hooks/useReplyContext';
+import type { EmailDraftPrefill } from '@/activities/emails/types/EmailDraftPrefill';
+import { EmailThreadComposerFooterEffect } from '@/page-layout/widgets/email-thread/components/EmailThreadComposerFooterEffect';
+import { SIDE_PANEL_FOCUS_ID } from '@/side-panel/constants/SidePanelFocusId';
+import { useOpenRecordInSidePanel } from '@/side-panel/hooks/useOpenRecordInSidePanel';
+import type { SidePanelFooterCommandMenuItem } from '@/ui/layout/side-panel/types/SidePanelFooterCommandMenuItem';
+import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 
 const styles = stylex.create({
   replyBar: {

@@ -12,6 +12,5 @@ export const useUpdateEffect = (
     if (!isFirst) {
       return effect();
     }
-    // oxlint-disable-next-line react-hooks/exhaustive-deps
   }, deps);
 };

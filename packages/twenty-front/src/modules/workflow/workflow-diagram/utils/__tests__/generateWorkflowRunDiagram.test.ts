@@ -1,12 +1,9 @@
-import type { Mock } from 'vitest';
-import {
-  type WorkflowStep,
-  type WorkflowTrigger,
-} from '@/workflow/types/Workflow';
-import { generateWorkflowRunDiagram } from '@/workflow/workflow-diagram/utils/generateWorkflowRunDiagram';
 import { FieldMetadataType } from 'twenty-shared/types';
 import { StepStatus, type WorkflowRunStepInfos } from 'twenty-shared/workflow';
 import { v4 as uuidv4 } from 'uuid';
+import type { Mock } from 'vitest';
+import type { WorkflowStep, WorkflowTrigger } from '@/workflow/types/Workflow';
+import { generateWorkflowRunDiagram } from '@/workflow/workflow-diagram/utils/generateWorkflowRunDiagram';
 
 vi.mock('uuid', async () => ({
   ...(await vi.importActual('uuid')),

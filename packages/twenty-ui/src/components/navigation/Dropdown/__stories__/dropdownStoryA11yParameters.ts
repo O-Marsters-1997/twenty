@@ -1,4 +1,4 @@
-import { type Parameters } from '@storybook/react-vite';
+import type { Parameters } from '@storybook/react-vite';
 
 export const DROPDOWN_STORY_A11Y_PARAMETERS = {
   config: {

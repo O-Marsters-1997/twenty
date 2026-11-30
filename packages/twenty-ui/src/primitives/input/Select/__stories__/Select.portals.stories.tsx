@@ -1,16 +1,15 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '@ui/primitives/input/Button/Button';
+import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
+import { ComponentDecorator } from '@ui/testing';
+import { ThemeProvider } from '@ui/theme/ThemeProvider';
 import { useState } from 'react';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 
-import { DirectionProvider } from '@ui/primitives/layout/DirectionProvider/DirectionProvider';
-import { Button } from '@ui/primitives/input/Button/Button';
-import { ComponentDecorator } from '@ui/testing';
-import { ThemeProvider } from '@ui/theme/ThemeProvider';
-
 import { Select } from '../Select';
 import { SelectExample } from './SelectExample';
+import type { SelectExampleProps } from './SelectExampleProps';
 import { SelectPositioningExample } from './SelectPositioningExample';
-import { type SelectExampleProps } from './SelectExampleProps';
 import { waitForSelectPopup } from './waitForSelectPopup';
 
 const meta: Meta<typeof SelectExample> = {

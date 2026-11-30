@@ -1,8 +1,8 @@
-import { type ServerRouteTriggerSettings } from '@/application/serverRouteTriggerSettingsType';
-import { type SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
-import { type ToolTriggerSettings } from '@/application/toolTriggerSettingsType';
-import { type WorkflowActionTriggerSettings } from '@/application/workflowActionTriggerSettingsType';
-import { type HTTPMethod } from '@/types';
+import type { ServerRouteTriggerSettings } from '@/application/serverRouteTriggerSettingsType';
+import type { SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
+import type { ToolTriggerSettings } from '@/application/toolTriggerSettingsType';
+import type { WorkflowActionTriggerSettings } from '@/application/workflowActionTriggerSettingsType';
+import type { HTTPMethod } from '@/types';
 
 export type LogicFunctionManifest = SyncableEntityOptions & {
   name?: string;

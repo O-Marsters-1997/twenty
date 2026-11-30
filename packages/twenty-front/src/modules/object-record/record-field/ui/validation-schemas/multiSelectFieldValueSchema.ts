@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { type FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldMultiSelectValue } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 export const multiSelectFieldValueSchema = (
   options?: string[],

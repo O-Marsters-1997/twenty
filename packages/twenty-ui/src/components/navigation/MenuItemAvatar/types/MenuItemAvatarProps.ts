@@ -1,6 +1,6 @@
-import { type MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
-import { type AvatarProps } from '@ui/primitives/data-display/Avatar/types/AvatarProps';
-import { type MouseEvent, type ReactNode } from 'react';
+import type { MenuItemAccent } from '@ui/components/navigation/MenuItem/types/MenuItemAccent';
+import type { AvatarProps } from '@ui/primitives/data-display/Avatar/types/AvatarProps';
+import type { MouseEvent, ReactNode } from 'react';
 
 export type MenuItemAvatarProps = {
   accent?: MenuItemAccent;

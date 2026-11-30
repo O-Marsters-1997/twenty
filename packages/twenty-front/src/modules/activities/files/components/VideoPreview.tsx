@@ -1,7 +1,7 @@
-import { UnavailableFilePreview } from '@/activities/files/components/UnavailableFilePreview';
 import { Trans } from '@lingui/react/macro';
-import { useState } from 'react';
 import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import { UnavailableFilePreview } from '@/activities/files/components/UnavailableFilePreview';
 
 const styles = stylex.create({
   video: {

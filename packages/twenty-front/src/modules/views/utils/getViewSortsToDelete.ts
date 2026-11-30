@@ -1,4 +1,4 @@
-import { type ViewSort } from '@/views/types/ViewSort';
+import type { ViewSort } from '@/views/types/ViewSort';
 import { compareStrictlyExceptForNullAndUndefined } from '~/utils/compareStrictlyExceptForNullAndUndefined';
 
 const isSameSortTarget = (sortA: ViewSort, sortB: ViewSort): boolean =>

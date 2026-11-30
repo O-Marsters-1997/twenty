@@ -1,16 +1,15 @@
 import { useRender } from '@base-ui/react/use-render';
 import { isNonEmptyArray } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { useState } from 'react';
-
 import { Dropdown } from '@ui/components/navigation/Dropdown/Dropdown';
 import { OverflowingTextWithTooltip } from '@ui/primitives/typography/OverflowingTextWithTooltip/OverflowingTextWithTooltip';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useState } from 'react';
 
 import { currencyPickerStyles } from '../CurrencyPicker.stylex';
+import type { CurrencyPickerOptionsProps } from '../types/CurrencyPickerOptionsProps';
 import { getCurrencyPickerLabel } from './getCurrencyPickerLabel';
-import { type CurrencyPickerOptionsProps } from '../types/CurrencyPickerOptionsProps';
 
 export const CurrencyPickerOptions = ({
   currencies,

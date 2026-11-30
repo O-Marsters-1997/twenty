@@ -1,7 +1,7 @@
+import type { ReactNode } from 'react';
 import { DashboardPageLayoutEditModeProvider } from '@/page-layout/components/DashboardPageLayoutEditModeProvider';
 import { RecordPageLayoutEditModeProvider } from '@/page-layout/components/RecordPageLayoutEditModeProvider';
 import { PageLayoutEditModeProviderContext } from '@/page-layout/contexts/PageLayoutEditModeContext';
-import { type ReactNode } from 'react';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 type PageLayoutEditModeProviderProps = {

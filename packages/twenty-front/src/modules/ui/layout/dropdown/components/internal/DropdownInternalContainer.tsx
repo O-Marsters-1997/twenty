@@ -1,12 +1,20 @@
-import { StyledOverlayPortalLayer } from '@/ui/layout/overlay/components/StyledOverlayPortalLayer';
+import {
+  FloatingPortal,
+  type Placement,
+  type UseFloatingReturn,
+} from '@floating-ui/react';
+import * as stylex from '@stylexjs/stylex';
+import { useContext, useEffect } from 'react';
+import type { Keys } from 'react-hotkeys-hook';
+import { Key } from 'ts-key-enum';
 import { useCloseDropdown } from '@/ui/layout/dropdown/hooks/useCloseDropdown';
-
 import { activeDropdownFocusIdState } from '@/ui/layout/dropdown/states/activeDropdownFocusIdState';
 import { dropdownPlacementComponentState } from '@/ui/layout/dropdown/states/dropdownPlacementComponentState';
 import { dropdownMaxHeightComponentState } from '@/ui/layout/dropdown/states/internal/dropdownMaxHeightComponentState';
 import { dropdownMaxWidthComponentState } from '@/ui/layout/dropdown/states/internal/dropdownMaxWidthComponentState';
 import { isDropdownOpenComponentState } from '@/ui/layout/dropdown/states/isDropdownOpenComponentState';
 import { OverlayContainer } from '@/ui/layout/overlay/components/OverlayContainer';
+import { StyledOverlayPortalLayer } from '@/ui/layout/overlay/components/StyledOverlayPortalLayer';
 import { HotkeyEffect } from '@/ui/utilities/hotkey/components/HotkeyEffect';
 import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
 import { ClickOutsideListenerContext } from '@/ui/utilities/pointer-event/contexts/ClickOutsideListenerContext';
@@ -15,15 +23,6 @@ import { useListenClickOutside } from '@/ui/utilities/pointer-event/hooks/useLis
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSetAtomComponentState';
-import {
-  FloatingPortal,
-  type Placement,
-  type UseFloatingReturn,
-} from '@floating-ui/react';
-import { useContext, useEffect } from 'react';
-import { type Keys } from 'react-hotkeys-hook';
-import { Key } from 'ts-key-enum';
-import * as stylex from '@stylexjs/stylex';
 
 const styles = stylex.create({
   dropdownInsideContainer: {

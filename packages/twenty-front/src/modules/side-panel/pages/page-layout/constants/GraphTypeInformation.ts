@@ -1,10 +1,4 @@
-import { AGGREGATE_CHART_SETTINGS } from '@/side-panel/pages/page-layout/constants/AggregateChartSettings';
-import { LINE_CHART_SETTINGS } from '@/side-panel/pages/page-layout/constants/LineChartSettings';
-import { PIE_CHART_SETTINGS } from '@/side-panel/pages/page-layout/constants/PieChartSettings';
-import { type ChartSettingsGroup } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
-import { GraphType } from '@/side-panel/pages/page-layout/types/GraphType';
-import { getBarChartSettings } from '@/side-panel/pages/page-layout/utils/getBarChartSettings';
-import { type MessageDescriptor } from '@lingui/core';
+import type { MessageDescriptor } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
 import {
   IconChartBar,
@@ -14,6 +8,12 @@ import {
   type IconComponent,
   IconSum,
 } from 'twenty-ui/icon';
+import { AGGREGATE_CHART_SETTINGS } from '@/side-panel/pages/page-layout/constants/AggregateChartSettings';
+import { LINE_CHART_SETTINGS } from '@/side-panel/pages/page-layout/constants/LineChartSettings';
+import { PIE_CHART_SETTINGS } from '@/side-panel/pages/page-layout/constants/PieChartSettings';
+import type { ChartSettingsGroup } from '@/side-panel/pages/page-layout/types/ChartSettingsGroup';
+import { GraphType } from '@/side-panel/pages/page-layout/types/GraphType';
+import { getBarChartSettings } from '@/side-panel/pages/page-layout/utils/getBarChartSettings';
 import { BarChartLayout } from '~/generated-metadata/graphql';
 
 export const GRAPH_TYPE_INFORMATION: Record<

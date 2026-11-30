@@ -1,6 +1,6 @@
-import { encodeCursor } from '@/apollo/utils/encodeCursor';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { Buffer } from 'node:buffer';
+import { encodeCursor } from '@/apollo/utils/encodeCursor';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 describe('encodeCursor', () => {
   it('should create a cursor with id only', () => {
@@ -69,8 +69,9 @@ describe('encodeCursor', () => {
     vi.resetModules();
     vi.doMock('buffer', async () => await vi.importActual('buffer/'));
 
-    const { encodeCursor: encodeCursorWithPolyfill } =
-      await import('@/apollo/utils/encodeCursor');
+    const { encodeCursor: encodeCursorWithPolyfill } = await import(
+      '@/apollo/utils/encodeCursor'
+    );
     const record: ObjectRecord = {
       __typename: 'ObjectRecord',
       id: '123',

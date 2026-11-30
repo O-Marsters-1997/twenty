@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type TintedIconTile } from '../src/components/data-display/TintedIconTile/TintedIconTile';
+import type { TintedIconTile } from '../src/components/data-display/TintedIconTile/TintedIconTile';
 
 export const TINTED_ICON_TILE_PROP_DESCRIPTIONS = {
   icon: 'Decorative icon content. The caller controls its dimensions and stroke.',

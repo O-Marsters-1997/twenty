@@ -1,6 +1,6 @@
-import {
-  type WorkflowActionType,
-  type WorkflowRunStepStatus,
+import type {
+  WorkflowActionType,
+  WorkflowRunStepStatus,
 } from '@/workflow/types/Workflow';
 
 export const getShouldFocusNodeTab = ({

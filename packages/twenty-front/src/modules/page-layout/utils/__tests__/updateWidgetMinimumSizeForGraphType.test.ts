@@ -1,8 +1,8 @@
+import type { ResponsiveLayouts } from 'react-grid-layout';
 import type { Mock } from 'vitest';
 import { getWidgetSize } from '@/page-layout/utils/getWidgetSize';
 import { updateLayoutItemConstraints } from '@/page-layout/utils/updateLayoutItemConstraints';
 import { updateWidgetMinimumSizeForGraphType } from '@/page-layout/utils/updateWidgetMinimumSizeForGraphType';
-import { type ResponsiveLayouts } from 'react-grid-layout';
 import { WidgetConfigurationType } from '~/generated-metadata/graphql';
 
 vi.mock('../getWidgetSize');

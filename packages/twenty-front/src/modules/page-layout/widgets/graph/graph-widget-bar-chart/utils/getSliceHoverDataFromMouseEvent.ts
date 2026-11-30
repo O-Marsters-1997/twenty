@@ -1,9 +1,9 @@
+import type { MouseEvent } from 'react';
 import { getPointerPosition } from '@/page-layout/widgets/graph/chart-core/utils/getPointerPosition';
-import { type BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
-import { type BarChartSliceHoverData } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSliceHoverData';
+import type { BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
+import type { BarChartSliceHoverData } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSliceHoverData';
 import { getSliceHoverDataFromPointerPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/getSliceHoverDataFromPointerPosition';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
-import { type MouseEvent } from 'react';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 
 type GetSliceHoverDataFromMouseEventParams = {
   event: MouseEvent<HTMLDivElement>;

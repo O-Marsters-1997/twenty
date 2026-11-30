@@ -1,4 +1,4 @@
-import { type InputSchemaProperty } from 'twenty-shared/workflow';
+import type { InputSchemaProperty } from 'twenty-shared/workflow';
 
 export type ToolArgumentField = {
   name: string;

@@ -1,26 +1,25 @@
 import { isNull, isUndefined } from '@sniptt/guards';
-
-import { type CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { getMorphRelationFromFieldMetadataAndGqlField } from '@/object-record/cache/utils/getMorphRelationFromFieldMetadataAndGqlField';
-import {
-  getRecordFromCache,
-  type GetRecordFromCacheArgs,
-} from '@/object-record/cache/utils/getRecordFromCache';
-import { type FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
-import { isFieldActor } from '@/object-record/record-field/ui/types/guards/isFieldActor';
-import { isFieldMorphRelation } from '@/object-record/record-field/ui/types/guards/isFieldMorphRelation';
-import { isFieldRelation } from '@/object-record/record-field/ui/types/guards/isFieldRelation';
-import { isFieldUuid } from '@/object-record/record-field/ui/types/guards/isFieldUuid';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { buildOptimisticActorFieldValueFromCurrentWorkspaceMember } from '@/object-record/utils/buildOptimisticActorFieldValueFromCurrentWorkspaceMember';
-import { getForeignKeyNameFromRelationFieldName } from '@/object-record/utils/getForeignKeyNameFromRelationFieldName';
-import { getUnknownRecordInputFields } from '@/object-record/utils/getUnknownRecordInputFields';
 import {
   computeMorphRelationGqlFieldName,
   computeRelationGqlFieldJoinColumnName,
   isDefined,
 } from 'twenty-shared/utils';
+import type { CurrentWorkspaceMember } from '@/auth/states/currentWorkspaceMemberState';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { getMorphRelationFromFieldMetadataAndGqlField } from '@/object-record/cache/utils/getMorphRelationFromFieldMetadataAndGqlField';
+import {
+  type GetRecordFromCacheArgs,
+  getRecordFromCache,
+} from '@/object-record/cache/utils/getRecordFromCache';
+import type { FieldActorValue } from '@/object-record/record-field/ui/types/FieldMetadata';
+import { isFieldActor } from '@/object-record/record-field/ui/types/guards/isFieldActor';
+import { isFieldMorphRelation } from '@/object-record/record-field/ui/types/guards/isFieldMorphRelation';
+import { isFieldRelation } from '@/object-record/record-field/ui/types/guards/isFieldRelation';
+import { isFieldUuid } from '@/object-record/record-field/ui/types/guards/isFieldUuid';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
+import { buildOptimisticActorFieldValueFromCurrentWorkspaceMember } from '@/object-record/utils/buildOptimisticActorFieldValueFromCurrentWorkspaceMember';
+import { getForeignKeyNameFromRelationFieldName } from '@/object-record/utils/getForeignKeyNameFromRelationFieldName';
+import { getUnknownRecordInputFields } from '@/object-record/utils/getUnknownRecordInputFields';
 import { FieldMetadataType, RelationType } from '~/generated-metadata/graphql';
 
 type ComputeOptimisticCacheRecordInputArgs = {

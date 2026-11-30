@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import {
-  type ProposeToolCallToolResult,
-  type ProposedToolCall,
-  type ToolCallApprovalResponse,
+import type {
+  ProposedToolCall,
+  ProposeToolCallToolResult,
+  ToolCallApprovalResponse,
 } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
 

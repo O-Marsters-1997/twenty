@@ -1,12 +1,12 @@
-import {
-  type ImportedStructuredRow,
-  type SpreadsheetImportField,
-  type SpreadsheetImportInfo,
-  type SpreadsheetImportRowHook,
-  type SpreadsheetImportTableHook,
+import { FieldMetadataType } from 'twenty-shared/types';
+import type {
+  ImportedStructuredRow,
+  SpreadsheetImportField,
+  SpreadsheetImportInfo,
+  SpreadsheetImportRowHook,
+  SpreadsheetImportTableHook,
 } from '@/spreadsheet-import/types';
 import { addErrorsAndRunHooks } from '@/spreadsheet-import/utils/dataMutations';
-import { FieldMetadataType } from 'twenty-shared/types';
 
 describe('addErrorsAndRunHooks', () => {
   const requiredField = {

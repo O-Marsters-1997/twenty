@@ -1,7 +1,6 @@
-import type { Mock } from 'vitest';
 import { act, renderHook } from '@testing-library/react';
-
 import { CoreObjectNameSingular } from 'twenty-shared/types';
+import type { Mock } from 'vitest';
 import {
   query,
   responseData,

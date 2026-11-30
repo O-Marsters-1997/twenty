@@ -1,6 +1,6 @@
-import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
+import type { Mock } from 'vitest';
 
 import { useActivities } from '@/activities/hooks/useActivities';
 import { useTasks } from '@/activities/tasks/hooks/useTasks';

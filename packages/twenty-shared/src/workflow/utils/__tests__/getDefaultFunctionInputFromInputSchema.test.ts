@@ -1,4 +1,4 @@
-import { type InputJsonSchema } from '@/logic-function';
+import type { InputJsonSchema } from '@/logic-function';
 import { getFunctionInputFromInputSchema, type InputSchema } from '@/workflow';
 
 describe('getDefaultFunctionInputFromInputSchema', () => {

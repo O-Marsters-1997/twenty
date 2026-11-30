@@ -1,6 +1,6 @@
-import { type BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
-import { type ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
+import type { BarChartSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartSlice';
 import { findAnchorBarInSlice } from '@/page-layout/widgets/graph/graph-widget-bar-chart/utils/findAnchorBarInSlice';
+import type { ChartMargins } from '@/page-layout/widgets/graph/types/ChartMargins';
 
 type ComputeSliceTooltipPositionParams = {
   slice: BarChartSlice;

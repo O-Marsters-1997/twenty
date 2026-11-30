@@ -2,10 +2,10 @@ import { Checkbox as CheckboxPrimitive } from '@base-ui/react/checkbox';
 import * as stylex from '@stylexjs/stylex';
 
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 
 import { checkboxIndicatorMarker } from '../Checkbox.stylex';
-import { type CheckboxIndicatorProps } from '../types/CheckboxIndicatorProps';
+import type { CheckboxIndicatorProps } from '../types/CheckboxIndicatorProps';
 
 export const CheckboxIndicator = ({
   className,

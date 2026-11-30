@@ -1,14 +1,14 @@
+import { useStore } from 'jotai';
+import { useCallback } from 'react';
 import {
-  FieldInputEventContext,
   type FieldInputClickOutsideEvent,
   type FieldInputEvent,
+  FieldInputEventContext,
 } from '@/object-record/record-field/ui/contexts/FieldInputEventContext';
 import { usePersistFieldFromFieldInputContext } from '@/object-record/record-field/ui/hooks/usePersistFieldFromFieldInputContext';
 import { RecordFieldComponentInstanceContext } from '@/object-record/record-field/ui/states/contexts/RecordFieldComponentInstanceContext';
 import { currentFocusIdSelector } from '@/ui/utilities/focus/states/currentFocusIdSelector';
 import { useAvailableComponentInstanceId } from '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceId';
-import { useStore } from 'jotai';
-import { useCallback } from 'react';
 
 type FieldInputEventContextProviderProps = {
   children: React.ReactNode;

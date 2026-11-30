@@ -1,5 +1,5 @@
 import { BAR_CHART_CONSTANTS } from '@/page-layout/widgets/graph/graph-widget-bar-chart/constants/BarChartConstants';
-import { type BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
+import type { BarPosition } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarPosition';
 
 const getBarKey = (bar: BarPosition) => `${bar.indexValue}::${bar.seriesId}`;
 
@@ -9,7 +9,7 @@ const buildBarMap = (bars: BarPosition[]) =>
 const lerp = (from: number, to: number, t: number) => from + (to - from) * t;
 
 const easeOutCubic = (t: number) =>
-  1 - Math.pow(1 - t, BAR_CHART_CONSTANTS.ANIMATION_EASING_EXPONENT);
+  1 - (1 - t) ** BAR_CHART_CONSTANTS.ANIMATION_EASING_EXPONENT;
 
 export const interpolateBars = (
   sourceBars: BarPosition[],

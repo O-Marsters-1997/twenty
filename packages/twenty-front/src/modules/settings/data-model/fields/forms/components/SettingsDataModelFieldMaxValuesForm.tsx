@@ -1,18 +1,17 @@
-import { Controller, useFormContext } from 'react-hook-form';
-
-import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
-import { SettingsOptionCardContentCounter } from '@/settings/components/SettingsOptions/SettingsOptionCardContentCounter';
-import { type SettingsDataModelFieldMaxValuesFormValues } from '@/settings/data-model/fields/forms/utils/settingsDataModelFieldMaxValuesSchema';
 import { useLingui } from '@lingui/react/macro';
+import { Controller, useFormContext } from 'react-hook-form';
 import {
   MULTI_ITEM_FIELD_DEFAULT_MAX_VALUES,
   MULTI_ITEM_FIELD_MIN_MAX_VALUES,
 } from 'twenty-shared/constants';
 import {
-  FieldMetadataType,
   type FieldMetadataMultiItemSettings,
+  FieldMetadataType,
 } from 'twenty-shared/types';
 import { IconNumber } from 'twenty-ui/icon';
+import { useFieldMetadataItemById } from '@/object-metadata/hooks/useFieldMetadataItemById';
+import { SettingsOptionCardContentCounter } from '@/settings/components/SettingsOptions/SettingsOptionCardContentCounter';
+import type { SettingsDataModelFieldMaxValuesFormValues } from '@/settings/data-model/fields/forms/utils/settingsDataModelFieldMaxValuesSchema';
 
 type SettingsDataModelFieldMaxValuesFormProps = {
   disabled?: boolean;

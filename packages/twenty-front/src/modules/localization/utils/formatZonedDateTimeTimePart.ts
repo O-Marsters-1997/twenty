@@ -1,5 +1,5 @@
+import type { Temporal } from 'temporal-polyfill';
 import { detectTimeFormat } from '@/localization/utils/detection/detectTimeFormat';
-import { type Temporal } from 'temporal-polyfill';
 import { WorkspaceMemberTimeFormatEnum } from '~/generated-metadata/graphql';
 
 export const formatZonedDateTimeTimePart = (

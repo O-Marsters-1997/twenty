@@ -1,6 +1,6 @@
-import { type RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
-import { WidgetCardHeaderActionButton } from '@/page-layout/widgets/widget-card/components/WidgetCardHeaderActionButton';
 import { IconPlus } from 'twenty-ui/icon';
+import type { RelatedRecordActionBinding } from '@/activities/types/RelatedRecordAction';
+import { WidgetCardHeaderActionButton } from '@/page-layout/widgets/widget-card/components/WidgetCardHeaderActionButton';
 
 type WidgetActionRelatedRecordProps = {
   binding: RelatedRecordActionBinding;

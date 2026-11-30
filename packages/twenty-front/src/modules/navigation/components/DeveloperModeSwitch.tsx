@@ -1,8 +1,4 @@
 import * as stylex from '@stylexjs/stylex';
-import { DeveloperModeSwitchLabel } from '@/navigation/components/DeveloperModeSwitchLabel';
-import { DeveloperModeTypingEffect } from '@/navigation/components/DeveloperModeTypingEffect';
-import { useDeveloperModeTypingSequence } from '@/navigation/hooks/useDeveloperModeTypingSequence';
-import { NAVIGATION_DRAWER_COLLAPSED_BUTTON_SIZE } from '@/ui/navigation/navigation-drawer/constants/NavigationDrawerCollapsedButtonSize';
 import { useId } from 'react';
 import { isDefined } from 'twenty-shared/utils';
 import { IconCode } from 'twenty-ui/icon';
@@ -13,6 +9,10 @@ import {
   borderRadius,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { DeveloperModeSwitchLabel } from '@/navigation/components/DeveloperModeSwitchLabel';
+import { DeveloperModeTypingEffect } from '@/navigation/components/DeveloperModeTypingEffect';
+import { useDeveloperModeTypingSequence } from '@/navigation/hooks/useDeveloperModeTypingSequence';
+import { NAVIGATION_DRAWER_COLLAPSED_BUTTON_SIZE } from '@/ui/navigation/navigation-drawer/constants/NavigationDrawerCollapsedButtonSize';
 
 const styles = stylex.create({
   container: {

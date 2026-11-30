@@ -1,9 +1,9 @@
+import type { JSONContent } from '@tiptap/core';
+import type { ReactNode } from 'react';
 import { Text } from 'react-email';
-import { type JSONContent } from '@tiptap/core';
-import { type ReactNode } from 'react';
 import { mappedNodeContent } from 'src/utils/email-renderer/renderers/render-node';
 import { blockStyle } from 'src/utils/email-renderer/utils/block-style';
-import { type InheritedTypography } from 'src/utils/email-renderer/utils/inherited-typography';
+import type { InheritedTypography } from 'src/utils/email-renderer/utils/inherited-typography';
 
 export const paragraph = (
   node: JSONContent,

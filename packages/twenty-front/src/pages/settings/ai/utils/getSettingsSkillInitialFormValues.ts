@@ -1,7 +1,7 @@
 import { isDefined } from 'twenty-shared/utils';
-import { type FindOneSkillQuery } from '~/generated-metadata/graphql';
 import { computeMetadataNameFromLabel } from '@/object-metadata/utils/computeMetadataNameFromLabel';
-import { type SettingsSkillFormValues } from '~/pages/settings/ai/types/SettingsSkillFormValues';
+import type { FindOneSkillQuery } from '~/generated-metadata/graphql';
+import type { SettingsSkillFormValues } from '~/pages/settings/ai/types/SettingsSkillFormValues';
 
 export const getSettingsSkillInitialFormValues = (
   skill?: FindOneSkillQuery['skill'],

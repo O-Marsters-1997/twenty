@@ -1,4 +1,4 @@
-import { type RulesLogic } from 'json-logic-js';
+import type { RulesLogic } from 'json-logic-js';
 
 import { evaluateWidgetVisibility } from '@/page-layout/utils/evaluateWidgetVisibility';
 

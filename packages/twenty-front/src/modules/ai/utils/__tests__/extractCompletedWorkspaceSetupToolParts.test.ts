@@ -1,5 +1,5 @@
+import type { ExtendedUIMessagePart } from 'twenty-shared/ai';
 import { extractCompletedWorkspaceSetupToolParts } from '@/ai/utils/extractCompletedWorkspaceSetupToolParts';
-import { type ExtendedUIMessagePart } from 'twenty-shared/ai';
 
 const completedPart = {
   type: 'tool-complete_workspace_setup',

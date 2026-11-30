@@ -1,3 +1,5 @@
+import { useContext } from 'react';
+import { isDefined } from 'twenty-shared/utils';
 import { RecordBoardContext } from '@/object-record/record-board/contexts/RecordBoardContext';
 import { RecordBoardCardCellHoveredPortalContent } from '@/object-record/record-board/record-board-card/anchored-portal/components/RecordBoardCardCellHoveredPortalContent';
 import { RecordBoardCardInputContextProvider } from '@/object-record/record-board/record-board-card/anchored-portal/components/RecordBoardCardInputContextProvider';
@@ -5,8 +7,6 @@ import { RECORD_BOARD_CARD_INPUT_ID_PREFIX } from '@/object-record/record-board/
 import { RecordBoardCardContext } from '@/object-record/record-board/record-board-card/contexts/RecordBoardCardContext';
 import { useRecordBoardCardMetadataFromPosition } from '@/object-record/record-board/record-board-card/hooks/useRecordBoardCardMetadataFromPosition';
 import { RecordInlineCellAnchoredPortal } from '@/object-record/record-inline-cell/components/RecordInlineCellAnchoredPortal';
-import { useContext } from 'react';
-import { isDefined } from 'twenty-shared/utils';
 
 export const RecordBoardCardCellHoveredPortal = () => {
   const { objectMetadataItem } = useContext(RecordBoardContext);

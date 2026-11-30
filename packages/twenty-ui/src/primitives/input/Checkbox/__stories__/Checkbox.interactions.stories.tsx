@@ -1,12 +1,11 @@
 import { CheckboxGroup } from '@base-ui/react/checkbox-group';
 import { DirectionProvider } from '@base-ui/react/direction-provider';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Checkbox } from '@ui/primitives/input/Checkbox/Checkbox';
+import type { CheckboxProps } from '@ui/primitives/input/Checkbox/types/CheckboxProps';
+import { ComponentDecorator } from '@ui/testing';
 import { useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
-
-import { Checkbox } from '@ui/primitives/input/Checkbox/Checkbox';
-import { type CheckboxProps } from '@ui/primitives/input/Checkbox/types/CheckboxProps';
-import { ComponentDecorator } from '@ui/testing';
 
 const meta: Meta<typeof Checkbox> = {
   title: 'UI/Input/Checkbox/Interactions',

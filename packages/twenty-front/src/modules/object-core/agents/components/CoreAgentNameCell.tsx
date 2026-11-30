@@ -1,8 +1,7 @@
 import { isNonEmptyString } from '@sniptt/guards';
 import { useIcons } from 'twenty-ui/icon';
-
+import type { CoreAgent } from '@/object-core/agents/types/CoreAgent';
 import { CoreObjectNameCell } from '@/object-core/components/cells/CoreObjectNameCell';
-import { type CoreAgent } from '@/object-core/agents/types/CoreAgent';
 
 type CoreAgentNameCellProps = {
   agent: Pick<CoreAgent, 'id' | 'label' | 'icon'>;

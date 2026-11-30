@@ -10,7 +10,7 @@ import { mergeAgentChatThreadParticipants } from '@/ai/utils/mergeAgentChatThrea
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { dispatchObjectRecordOperationBrowserEvent } from '@/browser-event/utils/dispatchObjectRecordOperationBrowserEvent';
 import { objectMetadataItemFamilySelector } from '@/object-metadata/states/objectMetadataItemFamilySelector';
-import { type AgentChatThreadParticipantFieldsFragment } from '~/generated-metadata/graphql';
+import type { AgentChatThreadParticipantFieldsFragment } from '~/generated-metadata/graphql';
 
 const PARTICIPANT_OBJECT_METADATA_ITEM = {
   id: 'participant-object-metadata-id',

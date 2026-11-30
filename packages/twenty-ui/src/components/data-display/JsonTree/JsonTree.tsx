@@ -5,7 +5,7 @@ import { JsonNestedNode } from './internal/JsonNestedNode';
 import { JsonNode } from './internal/JsonNode';
 import { JsonTreeContextProvider } from './internal/JsonTreeContextProvider';
 import { isTwoFirstDepths } from './internal/utils/isTwoFirstDepths';
-import { type JsonTreeProps } from './types/JsonTreeProps';
+import type { JsonTreeProps } from './types/JsonTreeProps';
 
 export const JsonTree = ({
   value,

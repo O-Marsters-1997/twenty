@@ -1,9 +1,8 @@
-import { Breadcrumb } from '@/ui/navigation/bread-crumb/components/Breadcrumb';
 import { setupI18n } from '@lingui/core';
 import { msg } from '@lingui/core/macro';
 import { I18nProvider } from '@lingui/react';
 import { Trans } from '@lingui/react/macro';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { MemoryRouter, useLocation } from 'react-router-dom';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
 import { Text } from 'twenty-ui/primitives/typography';
@@ -12,6 +11,7 @@ import {
   overrideMediaQueryMatches,
 } from 'twenty-ui/testing';
 import { MOBILE_MEDIA_QUERY } from 'twenty-ui/utilities';
+import { Breadcrumb } from '@/ui/navigation/bread-crumb/components/Breadcrumb';
 import { messages as frenchMessages } from '~/locales/generated/fr-FR';
 
 const frenchI18n = setupI18n({

@@ -1,8 +1,8 @@
+import { useStore } from 'jotai';
+import { useContext } from 'react';
 import { AdvancedFilterContext } from '@/object-record/advanced-filter/states/context/AdvancedFilterContext';
 import { currentRecordFilterGroupsComponentState } from '@/object-record/record-filter-group/states/currentRecordFilterGroupsComponentState';
 import { useAtomComponentStateCallbackState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateCallbackState';
-import { useStore } from 'jotai';
-import { useContext } from 'react';
 
 export const useRemoveRecordFilterGroup = () => {
   const currentRecordFilterGroups = useAtomComponentStateCallbackState(

@@ -1,3 +1,12 @@
+import { t } from '@lingui/core/macro';
+import { CoreObjectNameSingular, SidePanelPages } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import {
+  IconAlignBoxLeftTop,
+  IconChartPie,
+  IconFrame,
+  IconTable,
+} from 'twenty-ui/icon';
 import { CommandMenuItem } from '@/command-menu/components/CommandMenuItem';
 import { useReadableObjectMetadataItems } from '@/object-metadata/hooks/useReadableObjectMetadataItems';
 import { useCreatePageLayoutGraphWidget } from '@/page-layout/hooks/useCreatePageLayoutGraphWidget';
@@ -17,15 +26,6 @@ import { isExistingWidgetMissingOrDifferentType } from '@/side-panel/pages/page-
 import { SelectableListItem } from '@/ui/layout/selectable-list/components/SelectableListItem';
 import { useAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useAtomComponentState';
 import { useAtomComponentStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue';
-import { t } from '@lingui/core/macro';
-import { CoreObjectNameSingular, SidePanelPages } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import {
-  IconAlignBoxLeftTop,
-  IconChartPie,
-  IconFrame,
-  IconTable,
-} from 'twenty-ui/icon';
 import {
   PageLayoutType,
   WidgetConfigurationType,

@@ -1,9 +1,9 @@
-import {
-  type WorkflowIteratorAction,
-  type WorkflowStep,
-} from '@/workflow/types/Workflow';
 import { isNonEmptyArray } from '@sniptt/guards';
 import { isDefined } from 'twenty-shared/utils';
+import type {
+  WorkflowIteratorAction,
+  WorkflowStep,
+} from '@/workflow/types/Workflow';
 
 export const isLastStepOfLoop = ({
   iterator,

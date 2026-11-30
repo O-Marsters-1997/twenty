@@ -1,6 +1,6 @@
 import { FieldMetadataType, ViewFilterOperand } from '@/types';
+import type { RecordFilter } from '@/utils';
 import { getEmptyRecordGqlOperationFilter } from '@/utils/filter/utils/getEmptyRecordGqlOperationFilter';
-import { type RecordFilter } from '@/utils';
 
 const makeParams = (
   fieldType: FieldMetadataType,

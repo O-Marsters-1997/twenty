@@ -1,12 +1,9 @@
-import { type ComponentType } from 'react';
-
-import { SettingsListSkeletonCard } from '@/settings/components/SettingsListSkeletonCard';
+import * as stylex from '@stylexjs/stylex';
+import type { ComponentType } from 'react';
 
 import { type IconComponent, IconPlus } from 'twenty-ui/icon';
 import { Card } from 'twenty-ui/primitives/surfaces';
 import { useTheme } from 'twenty-ui/theme';
-import { SettingsListItemCardContent } from './SettingsListItemCardContent';
-import * as stylex from '@stylexjs/stylex';
 import {
   background,
   backgroundTransparent,
@@ -14,6 +11,8 @@ import {
   fontColor,
   spacing,
 } from 'twenty-ui/theme/tokens.stylex';
+import { SettingsListSkeletonCard } from '@/settings/components/SettingsListSkeletonCard';
+import { SettingsListItemCardContent } from './SettingsListItemCardContent';
 
 const styles = stylex.create({
   footer: {

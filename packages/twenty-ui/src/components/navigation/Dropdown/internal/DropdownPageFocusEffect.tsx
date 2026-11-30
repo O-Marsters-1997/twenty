@@ -1,6 +1,5 @@
-import { type RefObject, useLayoutEffect } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { type RefObject, useLayoutEffect } from 'react';
 
 import { getDropdownFocusTarget } from './getDropdownFocusTarget';
 import { useDropdownContext } from './useDropdownContext';

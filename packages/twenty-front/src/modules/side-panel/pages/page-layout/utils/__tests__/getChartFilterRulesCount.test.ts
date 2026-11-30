@@ -1,4 +1,4 @@
-import { type ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
+import type { ChartFilters } from '@/side-panel/pages/page-layout/types/ChartFilters';
 import { getChartFilterRulesCount } from '@/side-panel/pages/page-layout/utils/getChartFilterRulesCount';
 
 describe('getChartFilterRulesCount', () => {

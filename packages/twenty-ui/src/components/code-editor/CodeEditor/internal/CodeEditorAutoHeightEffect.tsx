@@ -1,7 +1,6 @@
-import { type editor } from 'monaco-editor';
-import { type Dispatch, type SetStateAction, useEffect } from 'react';
-
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import type { editor } from 'monaco-editor';
+import { type Dispatch, type SetStateAction, useEffect } from 'react';
 
 type CodeEditorAutoHeightEffectProps = {
   shouldAutoHeight: boolean;

@@ -1,26 +1,25 @@
-import { useState } from 'react';
-import { type ReadonlyDeep } from 'type-fest';
+import { useLingui } from '@lingui/react/macro';
 import * as stylex from '@stylexjs/stylex';
+import { useState } from 'react';
+import { isDefined } from 'twenty-shared/utils';
+import { Dropdown, MenuItem } from 'twenty-ui/components/navigation';
+import { IconChevronDown } from 'twenty-ui/icon';
+import type { SelectOption } from 'twenty-ui/primitives/input';
 import {
   backgroundTransparent,
   borderColor,
   borderRadius,
 } from 'twenty-ui/theme/tokens.stylex';
-
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { ReadonlyDeep } from 'type-fest';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { MatchColumnSelectFieldSelectDropdownContent } from '@/spreadsheet-import/components/MatchColumnSelectFieldSelectDropdownContent';
 import { MatchColumnSelectSubFieldSelectDropdownContent } from '@/spreadsheet-import/components/MatchColumnSelectSubFieldSelectDropdownContent';
 import { DO_NOT_IMPORT_OPTION_KEY } from '@/spreadsheet-import/constants/DoNotImportOptionKey';
-import { type SpreadsheetImportFieldOption } from '@/spreadsheet-import/types/SpreadsheetImportFieldOption';
+import type { SpreadsheetImportFieldOption } from '@/spreadsheet-import/types/SpreadsheetImportFieldOption';
 import { hasNestedFields } from '@/spreadsheet-import/utils/spreadsheetImportHasNestedFields';
 import { DropdownContent } from '@/ui/layout/dropdown/components/DropdownContent';
 import { DropdownRoot } from '@/ui/layout/dropdown/components/DropdownRoot';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { useLingui } from '@lingui/react/macro';
-import { isDefined } from 'twenty-shared/utils';
-import { Dropdown, MenuItem } from 'twenty-ui/components/navigation';
-import { IconChevronDown } from 'twenty-ui/icon';
-import { type SelectOption } from 'twenty-ui/primitives/input';
 
 type MatchColumnToFieldSelectProps = {
   columnIndex: string;

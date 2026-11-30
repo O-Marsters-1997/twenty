@@ -1,10 +1,9 @@
-import { type ApolloCache } from '@apollo/client';
-
+import type { ApolloCache } from '@apollo/client';
+import type { ObjectPermissions } from 'twenty-shared/types';
 import { triggerDestroyRecordsOptimisticEffect } from '@/apollo/optimistic-effect/utils/triggerDestroyRecordsOptimisticEffect';
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { getObjectTypename } from '@/object-record/cache/utils/getObjectTypename';
-import { type ObjectRecord } from '@/object-record/types/ObjectRecord';
-import { type ObjectPermissions } from 'twenty-shared/types';
+import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
 export const deleteRecordFromCache = ({
   objectMetadataItem,

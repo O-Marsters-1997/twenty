@@ -1,7 +1,7 @@
-import { GMAIL_COMPOSE_SCOPE } from '@/accounts/constants/GmailComposeScope';
-import { type ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 import { ConnectedAccountProvider } from 'twenty-shared/types';
 import { assertUnreachable, isDefined } from 'twenty-shared/utils';
+import { GMAIL_COMPOSE_SCOPE } from '@/accounts/constants/GmailComposeScope';
+import type { ConnectedAccount } from '@/accounts/types/ConnectedAccount';
 
 export const getMissingDraftEmailScopes = (
   connectedAccount: Pick<ConnectedAccount, 'provider' | 'scopes'>,

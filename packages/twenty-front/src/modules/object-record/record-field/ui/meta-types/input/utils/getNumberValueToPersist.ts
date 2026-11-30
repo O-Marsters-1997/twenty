@@ -1,6 +1,6 @@
 import { isNull } from '@sniptt/guards';
 
-import { type FieldNumberVariant } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldNumberVariant } from '@/object-record/record-field/ui/types/FieldMetadata';
 import {
   canBeCastAsNumberOrNull,
   castAsNumberOrNull,

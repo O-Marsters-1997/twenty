@@ -1,4 +1,4 @@
-import { type WorkflowAction } from '@/workflow/types/Workflow';
+import type { WorkflowAction } from '@/workflow/types/Workflow';
 import { wouldReconnectWorkflowEdgeCreateCycle } from '@/workflow/workflow-diagram/utils/wouldReconnectWorkflowEdgeCreateCycle';
 
 const createAction = (id: string, nextStepIds: string[]): WorkflowAction => ({

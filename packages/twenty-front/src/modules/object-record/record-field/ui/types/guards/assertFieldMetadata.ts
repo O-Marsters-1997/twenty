@@ -1,38 +1,37 @@
-import { type FieldMetadataType } from '~/generated-metadata/graphql';
-
-import { type FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
-import {
-  type FieldActorMetadata,
-  type FieldAddressMetadata,
-  type FieldArrayMetadata,
-  type FieldBooleanMetadata,
-  type FieldCurrencyMetadata,
-  type FieldDateMetadata,
-  type FieldDateTimeMetadata,
-  type FieldEmailMetadata,
-  type FieldEmailsMetadata,
-  type FieldFilesMetadata,
-  type FieldFullNameMetadata,
-  type FieldLinkMetadata,
-  type FieldLinksMetadata,
-  type FieldMetadata,
-  type FieldMorphRelationMetadata,
-  type FieldMultiSelectMetadata,
-  type FieldNumberMetadata,
-  type FieldPhoneMetadata,
-  type FieldPhonesMetadata,
-  type FieldRatingMetadata,
-  type FieldRawJsonMetadata,
-  type FieldRelationMetadata,
-  type FieldRichTextMetadata,
-  type FieldSelectMetadata,
-  type FieldTextMetadata,
-  type FieldUuidMetadata,
+import type { FieldDefinition } from '@/object-record/record-field/ui/types/FieldDefinition';
+import type {
+  FieldActorMetadata,
+  FieldAddressMetadata,
+  FieldArrayMetadata,
+  FieldBooleanMetadata,
+  FieldCurrencyMetadata,
+  FieldDateMetadata,
+  FieldDateTimeMetadata,
+  FieldEmailMetadata,
+  FieldEmailsMetadata,
+  FieldFilesMetadata,
+  FieldFullNameMetadata,
+  FieldLinkMetadata,
+  FieldLinksMetadata,
+  FieldMetadata,
+  FieldMorphRelationMetadata,
+  FieldMultiSelectMetadata,
+  FieldNumberMetadata,
+  FieldPhoneMetadata,
+  FieldPhonesMetadata,
+  FieldRatingMetadata,
+  FieldRawJsonMetadata,
+  FieldRelationMetadata,
+  FieldRichTextMetadata,
+  FieldSelectMetadata,
+  FieldTextMetadata,
+  FieldUuidMetadata,
 } from '@/object-record/record-field/ui/types/FieldMetadata';
+import type { FieldMetadataType } from '~/generated-metadata/graphql';
 
 type AssertFieldMetadataFunction = <
   E extends FieldMetadataType,
-  T extends (E extends 'BOOLEAN'
+  T extends E extends 'BOOLEAN'
     ? FieldBooleanMetadata
     : E extends 'CURRENCY'
       ? FieldCurrencyMetadata
@@ -82,7 +81,7 @@ type AssertFieldMetadataFunction = <
                                                   ? FieldArrayMetadata
                                                   : E extends 'PHONES'
                                                     ? FieldPhonesMetadata
-                                                    : never),
+                                                    : never,
 >(
   fieldType: E,
   fieldTypeGuard: (

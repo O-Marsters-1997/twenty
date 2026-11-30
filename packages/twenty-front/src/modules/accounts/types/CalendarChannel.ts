@@ -1,9 +1,9 @@
-import {
-  type CalendarChannelContactAutoCreationPolicy,
-  type CalendarChannelSyncStage,
-  type CalendarChannelSyncStatus,
+import type {
+  CalendarChannelContactAutoCreationPolicy,
+  CalendarChannelSyncStage,
+  CalendarChannelSyncStatus,
 } from 'twenty-shared/types';
-import { type CalendarChannelVisibility } from '~/generated-metadata/graphql';
+import type { CalendarChannelVisibility } from '~/generated-metadata/graphql';
 
 export type CalendarChannel = {
   id: string;

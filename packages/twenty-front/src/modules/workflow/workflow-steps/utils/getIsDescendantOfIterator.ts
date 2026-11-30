@@ -1,6 +1,6 @@
-import { type WorkflowStep } from '@/workflow/types/Workflow';
-import { isLastStepOfLoop } from '@/workflow/workflow-diagram/utils/isLastStepOfLoop';
 import { TRIGGER_STEP_ID } from 'twenty-shared/workflow';
+import type { WorkflowStep } from '@/workflow/types/Workflow';
+import { isLastStepOfLoop } from '@/workflow/workflow-diagram/utils/isLastStepOfLoop';
 
 const isParentStep = ({
   currentStep,

@@ -1,8 +1,8 @@
 /* @license Enterprise */
 
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { FieldMetadataType } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 import { RelationType } from '~/generated-metadata/graphql';
 
 export const getComparableWorkspaceMemberRelationFields = ({

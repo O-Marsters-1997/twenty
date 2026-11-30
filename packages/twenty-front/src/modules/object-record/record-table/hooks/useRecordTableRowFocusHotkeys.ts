@@ -1,7 +1,7 @@
+import { Key } from 'ts-key-enum';
 import { useRecordTableContextOrThrow } from '@/object-record/record-table/contexts/RecordTableContext';
 import { useRecordTableMoveFocusedRow } from '@/object-record/record-table/hooks/useRecordTableMoveFocusedRow';
 import { useHotkeysOnFocusedElement } from '@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement';
-import { Key } from 'ts-key-enum';
 
 export const useRecordTableRowFocusHotkeys = ({
   focusId,

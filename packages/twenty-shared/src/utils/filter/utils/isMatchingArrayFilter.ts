@@ -1,4 +1,4 @@
-import { type ArrayFilter } from '@/types';
+import type { ArrayFilter } from '@/types';
 import { isNonEmptyArray } from '@/utils/array/isNonEmptyArray';
 import { convertLikePatternToRegexOrThrow } from '@/utils/filter/utils/convertLikePatternToRegexOrThrow';
 

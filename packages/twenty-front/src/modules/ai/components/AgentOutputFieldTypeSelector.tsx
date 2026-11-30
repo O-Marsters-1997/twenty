@@ -1,7 +1,7 @@
+import { t } from '@lingui/core/macro';
+import type { AgentResponseFieldType } from 'twenty-shared/ai';
 import { OUTPUT_FIELD_TYPE_OPTIONS } from '@/ai/constants/OutputFieldTypeOptions';
 import { Select } from '@/ui/input/components/Select';
-import { t } from '@lingui/core/macro';
-import { type AgentResponseFieldType } from 'twenty-shared/ai';
 
 type AgentOutputFieldTypeSelectorProps = {
   value?: AgentResponseFieldType;

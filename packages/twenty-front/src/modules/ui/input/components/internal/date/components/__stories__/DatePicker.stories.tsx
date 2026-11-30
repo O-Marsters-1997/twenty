@@ -1,9 +1,9 @@
-import { DatePicker } from '@/ui/input/components/internal/date/components/DatePicker';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
-import { type RelativeDateFilter } from 'twenty-shared/utils';
+import type { RelativeDateFilter } from 'twenty-shared/utils';
 import { ComponentDecorator } from 'twenty-ui/testing';
+import { DatePicker } from '@/ui/input/components/internal/date/components/DatePicker';
 
 const INITIAL_PLAIN_DATE = '2023-01-01';
 

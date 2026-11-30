@@ -1,14 +1,11 @@
+import { useCallback, useMemo } from 'react';
 import { SEARCH_QUERY } from '@/command-menu/graphql/queries/search';
+import type { MentionSearchResult } from '@/mention/types/MentionSearchResult';
 import { useApolloCoreClient } from '@/object-metadata/hooks/useApolloCoreClient';
 import { useFilteredObjectMetadataItems } from '@/object-metadata/hooks/useFilteredObjectMetadataItems';
 import { filterReadableActiveObjectMetadataItems } from '@/object-metadata/utils/filterReadableActiveObjectMetadataItems';
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
-import { useCallback, useMemo } from 'react';
-import {
-  type SearchQuery,
-  type SearchQueryVariables,
-} from '~/generated/graphql';
-import type { MentionSearchResult } from '@/mention/types/MentionSearchResult';
+import type { SearchQuery, SearchQueryVariables } from '~/generated/graphql';
 
 const MENTION_SEARCH_LIMIT = 50;
 

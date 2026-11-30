@@ -1,12 +1,12 @@
 import * as stylex from '@stylexjs/stylex';
+import type { MouseEvent } from 'react';
+import { CANVAS_THEME_DEFAULTS, resolveCanvasTheme } from 'twenty-shared/utils';
 import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { AdvancedTextEditor } from '@/advanced-text-editor/components/AdvancedTextEditor';
 import { AdvancedTextEditorBlockHandle } from '@/advanced-text-editor/components/AdvancedTextEditorBlockHandle';
-import { useOpenEmailBlockStyleInSidePanel } from '@/side-panel/hooks/useOpenEmailBlockStyleInSidePanel';
 import { useLiveEditorState } from '@/advanced-text-editor/hooks/useLiveEditorState';
-import { type AdvancedTextEditorComponentProps } from '@/advanced-text-editor/types/AdvancedTextEditorComponentProps';
-import { type MouseEvent } from 'react';
-import { CANVAS_THEME_DEFAULTS, resolveCanvasTheme } from 'twenty-shared/utils';
+import type { AdvancedTextEditorComponentProps } from '@/advanced-text-editor/types/AdvancedTextEditorComponentProps';
+import { useOpenEmailBlockStyleInSidePanel } from '@/side-panel/hooks/useOpenEmailBlockStyleInSidePanel';
 import '~/third-party-styles/email-editor-canvas.css';
 
 const styles = stylex.create({

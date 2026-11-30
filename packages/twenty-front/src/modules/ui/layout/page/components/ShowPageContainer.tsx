@@ -1,9 +1,8 @@
-import { type ReactNode } from 'react';
-
+import * as stylex from '@stylexjs/stylex';
+import type { ReactNode } from 'react';
+import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 import { useIsMobile } from 'twenty-ui/utilities';
 import { ScrollWrapper } from '@/ui/utilities/scroll/components/ScrollWrapper';
-import * as stylex from '@stylexjs/stylex';
-import { background, spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   outer: {

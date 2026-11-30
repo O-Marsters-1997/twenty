@@ -1,9 +1,8 @@
 import { useMutation } from '@apollo/client/react';
 import { useCallback } from 'react';
 import { type AppPath, ConnectedAccountProvider } from 'twenty-shared/types';
-
-import { useRedirect } from '@/domain-manager/hooks/useRedirect';
 import { CustomError } from 'twenty-shared/utils';
+import { useRedirect } from '@/domain-manager/hooks/useRedirect';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
 import {
   type CalendarChannelVisibility,

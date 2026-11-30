@@ -1,5 +1,5 @@
+import type { NodeViewProps } from '@tiptap/react';
 import { VariableChip } from '@/advanced-text-editor/extensions/variable-tag/VariableChip';
-import { type NodeViewProps } from '@tiptap/react';
 
 type CampaignVariableChipProps = NodeViewProps;
 

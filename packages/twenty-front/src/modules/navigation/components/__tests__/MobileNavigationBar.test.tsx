@@ -1,12 +1,12 @@
-import { MobileNavigationBar } from '@/navigation/components/MobileNavigationBar';
-import { useMobileNavigationBarItems } from '@/navigation/hooks/useMobileNavigationBarItems';
-import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createStore, Provider } from 'jotai';
 import { MemoryRouter } from 'react-router-dom';
 import { IconHome, IconSearch } from 'twenty-ui/icon';
 import { Button } from 'twenty-ui/primitives/input';
+import { MobileNavigationBar } from '@/navigation/components/MobileNavigationBar';
+import { useMobileNavigationBarItems } from '@/navigation/hooks/useMobileNavigationBarItems';
+import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
 
 vi.mock('@/navigation/hooks/useMobileNavigationBarItems');
 

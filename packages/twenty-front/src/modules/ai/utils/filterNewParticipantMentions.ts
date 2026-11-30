@@ -1,5 +1,5 @@
-import { type AgentChatParticipantMention } from '@/ai/types/AgentChatParticipantMention';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatParticipantMention } from '@/ai/types/AgentChatParticipantMention';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 
 export const filterNewParticipantMentions = ({
   participantMentions,

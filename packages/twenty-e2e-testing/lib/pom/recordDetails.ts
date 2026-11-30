@@ -1,4 +1,4 @@
-import { Locator, Page } from '@playwright/test';
+import type { Locator, Page } from '@playwright/test';
 
 export class RecordDetails {
   // TODO: add missing components in tasks, notes, files, emails, calendar tabs

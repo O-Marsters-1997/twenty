@@ -1,4 +1,4 @@
-import { Locator, Page } from '@playwright/test';
+import type { Locator, Page } from '@playwright/test';
 import { selectAllByKeyboard } from './keyboardShortcuts';
 
 // https://github.com/microsoft/playwright/issues/14126

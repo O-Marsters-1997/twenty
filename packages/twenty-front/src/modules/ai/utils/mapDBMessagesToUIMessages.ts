@@ -1,8 +1,8 @@
-import { mapDBPartToUIMessagePart } from '@/ai/utils/mapDBPartToUIMessagePart';
-import { AGENT_MESSAGE_ROLE } from '@/ai/constants/AgentMessageRole';
-import { type ExtendedUIMessage } from 'twenty-shared/ai';
+import type { ExtendedUIMessage } from 'twenty-shared/ai';
 import { isDefined } from 'twenty-shared/utils';
-import { type AgentMessage } from '~/generated-metadata/graphql';
+import { AGENT_MESSAGE_ROLE } from '@/ai/constants/AgentMessageRole';
+import { mapDBPartToUIMessagePart } from '@/ai/utils/mapDBPartToUIMessagePart';
+import type { AgentMessage } from '~/generated-metadata/graphql';
 
 export const mapDBMessagesToUIMessages = (
   dbMessages: AgentMessage[],

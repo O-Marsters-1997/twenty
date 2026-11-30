@@ -1,13 +1,11 @@
 import { t } from '@lingui/core/macro';
-import { Dialog } from 'twenty-ui/primitives/surfaces';
-import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
-
-import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
-
-import { SpreadSheetImportModalCloseButton } from './SpreadSheetImportModalCloseButton';
 import * as stylex from '@stylexjs/stylex';
-import { modalSize } from 'twenty-ui/theme/tokens.stylex';
+import { Dialog } from 'twenty-ui/primitives/surfaces';
 import { media } from 'twenty-ui/theme/constants.stylex';
+import { modalSize } from 'twenty-ui/theme/tokens.stylex';
+import { useSpreadsheetImportInternal } from '@/spreadsheet-import/hooks/useSpreadsheetImportInternal';
+import { DialogInstance } from '@/ui/layout/dialog/components/DialogInstance';
+import { SpreadSheetImportModalCloseButton } from './SpreadSheetImportModalCloseButton';
 
 type SpreadSheetImportModalWrapperProps = {
   children: React.ReactNode;

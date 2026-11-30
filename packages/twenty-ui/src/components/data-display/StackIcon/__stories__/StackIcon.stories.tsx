@@ -1,10 +1,9 @@
-import { type Meta, type StoryObj } from '@storybook/react-vite';
-import { expect, within } from 'storybook/test';
-
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconBuildingSkyscraper } from '@ui/icon';
 import { Avatar } from '@ui/primitives/data-display/Avatar/Avatar';
 import { Text } from '@ui/primitives/typography/Text/Text';
 import { A11Y_DEFER_COLOR_CONTRAST, ComponentDecorator } from '@ui/testing';
+import { expect, within } from 'storybook/test';
 
 import { StackIcon } from '../StackIcon';
 

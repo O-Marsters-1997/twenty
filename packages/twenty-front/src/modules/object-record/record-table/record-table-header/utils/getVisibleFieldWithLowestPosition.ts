@@ -1,4 +1,4 @@
-import { type RecordField } from '@/object-record/record-field/types/RecordField';
+import type { RecordField } from '@/object-record/record-field/types/RecordField';
 
 export const getVisibleFieldWithLowestPosition = (
   visibleRecordFields: RecordField[],

@@ -1,13 +1,12 @@
 import { useMergedRefs } from '@base-ui/utils/useMergedRefs';
-import { useCallback, useId, useRef, useState } from 'react';
-
 import { Button } from '@ui/primitives/input/Button/Button';
 import { Card } from '@ui/primitives/surfaces/Card/Card';
 import { Text } from '@ui/primitives/typography/Text/Text';
+import { useCallback, useId, useRef, useState } from 'react';
 
 import { RESIZE_HANDLE_DEFAULTS } from '../internal/ResizeHandleDefaults.constant';
 import { ResizeHandle } from '../ResizeHandle';
-import { type ResizeHandleProps } from '../types/ResizeHandleProps';
+import type { ResizeHandleProps } from '../types/ResizeHandleProps';
 
 export const ResizeHandlePanelDemo = ({
   edge = 'right',

@@ -1,5 +1,5 @@
-import { type FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
-import { type SpreadsheetImportFields } from '@/spreadsheet-import/types';
+import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
+import type { SpreadsheetImportFields } from '@/spreadsheet-import/types';
 
 export const spreadsheetImportFilterImportableFieldMetadataItems = ({
   fieldMetadataItems,

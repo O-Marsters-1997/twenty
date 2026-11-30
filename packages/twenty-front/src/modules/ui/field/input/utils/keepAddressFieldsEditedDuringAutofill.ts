@@ -1,6 +1,6 @@
 import { isUndefined } from '@sniptt/guards';
 
-import { type FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
+import type { FieldAddressDraftValue } from '@/object-record/record-field/ui/types/FieldInputDraftValue';
 
 export const keepAddressFieldsEditedDuringAutofill = ({
   autofilledAddress,

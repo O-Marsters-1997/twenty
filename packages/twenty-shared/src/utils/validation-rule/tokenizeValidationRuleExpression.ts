@@ -1,4 +1,4 @@
-import { type ValidationRuleExpressionToken } from '@/types/ValidationRuleExpressionToken';
+import type { ValidationRuleExpressionToken } from '@/types/ValidationRuleExpressionToken';
 import { isDefined } from '@/utils/validation/isDefined';
 
 const PATH_PATTERN = /^[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/;

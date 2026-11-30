@@ -2,7 +2,7 @@ import { SidePanelPages } from 'twenty-shared/types';
 import { IconDotsVertical } from 'twenty-ui/icon';
 
 import { isSidePanelItemShowingAiChat } from '@/ai/utils/isSidePanelItemShowingAiChat';
-import { type SidePanelNavigationStackItem } from '@/side-panel/states/sidePanelNavigationStackState';
+import type { SidePanelNavigationStackItem } from '@/side-panel/states/sidePanelNavigationStackState';
 
 const buildRoutedPage = (pathname: string): SidePanelNavigationStackItem => ({
   page: SidePanelPages.RoutedPage,

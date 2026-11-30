@@ -1,12 +1,12 @@
-import { type SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
-import {
-  type PageLayoutTabLayoutMode,
-  type PageLayoutType,
-  type PageLayoutWidgetConditionalDisplay,
-  type PageLayoutWidgetPosition,
-  type PageLayoutWidgetUniversalConfiguration,
-  type PageLayoutWidgetVerticalListHeightBehavior,
-  type WidgetType,
+import type { SyncableEntityOptions } from '@/application/syncableEntityOptionsType';
+import type {
+  PageLayoutTabLayoutMode,
+  PageLayoutType,
+  PageLayoutWidgetConditionalDisplay,
+  PageLayoutWidgetPosition,
+  PageLayoutWidgetUniversalConfiguration,
+  PageLayoutWidgetVerticalListHeightBehavior,
+  WidgetType,
 } from '@/types';
 
 export type PageLayoutWidgetManifest = SyncableEntityOptions & {

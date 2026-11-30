@@ -1,5 +1,4 @@
-import { ActivityRow } from '@/activities/components/ActivityRow';
-import { type Meta, type StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { isDefined } from 'twenty-shared/utils';
 import { Checkbox } from 'twenty-ui/primitives/input';
@@ -7,6 +6,7 @@ import {
   OverflowingTextWithTooltip,
   Text,
 } from 'twenty-ui/primitives/typography';
+import { ActivityRow } from '@/activities/components/ActivityRow';
 
 const meta: Meta<typeof ActivityRow> = {
   title: 'Modules/Activities/ActivityRow',

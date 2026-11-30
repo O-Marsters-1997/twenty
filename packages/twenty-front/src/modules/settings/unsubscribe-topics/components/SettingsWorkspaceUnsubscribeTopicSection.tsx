@@ -1,16 +1,15 @@
 import { useLingui } from '@lingui/react/macro';
-
+import * as stylex from '@stylexjs/stylex';
+import { SettingsPath } from 'twenty-shared/types';
+import { Status } from 'twenty-ui/primitives/data-display';
+import { fontColor } from 'twenty-ui/theme/tokens.stylex';
 import { useUnsubscribeTopics } from '@/activities/emails/hooks/useUnsubscribeTopics';
 import { SettingsTableListSection } from '@/settings/components/SettingsTableListSection';
-import { SettingsPath } from 'twenty-shared/types';
 import {
   type UnsubscribeTopicsQuery,
   UnsubscribeTopicVisibility,
 } from '~/generated-metadata/graphql';
-import { Status } from 'twenty-ui/primitives/data-display';
 import { useNavigateSettings } from '~/hooks/useNavigateSettings';
-import * as stylex from '@stylexjs/stylex';
-import { fontColor } from 'twenty-ui/theme/tokens.stylex';
 
 const styles = stylex.create({
   topicName: {

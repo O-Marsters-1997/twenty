@@ -1,9 +1,9 @@
-import { type ReactNode } from 'react';
+import type { JSONContent } from '@tiptap/core';
+import type { ReactNode } from 'react';
 import { Body, Container, Head, Html, Tailwind } from 'react-email';
-import { type JSONContent } from '@tiptap/core';
-import { type CanvasTheme, resolveCanvasTheme } from 'twenty-shared/utils';
 import { EMAIL_TAILWIND_CONFIG } from 'src/tailwind.config';
 import { mappedNodeContent } from 'src/utils/email-renderer/renderers/render-node';
+import { type CanvasTheme, resolveCanvasTheme } from 'twenty-shared/utils';
 
 const BASE_STYLE_RESET = `blockquote,h1,h2,h3,img,li,ol,p,ul{margin-top:0;margin-bottom:0}`;
 

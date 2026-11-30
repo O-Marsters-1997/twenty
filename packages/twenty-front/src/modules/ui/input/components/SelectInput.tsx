@@ -4,10 +4,10 @@ import { createElement, useState } from 'react';
 import { isDefined, isNonEmptyArray } from 'twenty-shared/utils';
 import { Dropdown } from 'twenty-ui/components/navigation';
 import { Tag } from 'twenty-ui/primitives/data-display';
-import { type SelectOption } from 'twenty-ui/primitives/input';
+import type { SelectOption } from 'twenty-ui/primitives/input';
+import { normalizeSearchText } from 'twenty-ui/utilities';
 import { AddSelectOptionDropdownSection } from '@/ui/input/components/AddSelectOptionDropdownSection';
 import { filterSelectOptionsBySearch } from '@/ui/input/utils/filterSelectOptionsBySearch';
-import { normalizeSearchText } from 'twenty-ui/utilities';
 
 type SelectInputProps = {
   onOptionSelected: (selectedOption: SelectOption) => void;

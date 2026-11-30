@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type ProgressBar } from '../src/primitives/feedback/ProgressBar/ProgressBar';
+import type { ProgressBar } from '../src/primitives/feedback/ProgressBar/ProgressBar';
 
 export const PROGRESS_BAR_PROP_DESCRIPTIONS = {
   value:

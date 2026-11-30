@@ -1,6 +1,6 @@
-import { type ComponentProps } from 'react';
+import type { ComponentProps } from 'react';
 
-import { type IllustrationIconWrapper } from '../src/icon/components/IllustrationIconWrapper';
+import type { IllustrationIconWrapper } from '../src/icon/components/IllustrationIconWrapper';
 
 export const ILLUSTRATION_ICON_WRAPPER_PROP_DESCRIPTIONS = {
   children: 'Illustration content to center inside the wrapper.',

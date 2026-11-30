@@ -1,8 +1,8 @@
-import type { Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
-import { useActivities } from '@/activities/hooks/useActivities';
-import { type Task } from '@/activities/types/Task';
 import { CoreObjectNameSingular } from 'twenty-shared/types';
+import type { Mock } from 'vitest';
+import { useActivities } from '@/activities/hooks/useActivities';
+import type { Task } from '@/activities/types/Task';
 
 vi.mock('@/activities/hooks/useActivityTargetsForTargetableObjects', () => ({
   useActivityTargetsForTargetableObjects: vi.fn(),

@@ -1,12 +1,8 @@
 import { type DocumentNode, parse } from 'graphql';
-
-import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { mapObjectMetadataToGraphQLQuery } from '@/object-metadata/utils/mapObjectMetadataToGraphQLQuery';
-import {
-  type ObjectPermissions,
-  type RecordGqlFields,
-} from 'twenty-shared/types';
+import type { ObjectPermissions, RecordGqlFields } from 'twenty-shared/types';
 import { capitalize, isDefined } from 'twenty-shared/utils';
+import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
+import { mapObjectMetadataToGraphQLQuery } from '@/object-metadata/utils/mapObjectMetadataToGraphQLQuery';
 
 type GenerateRecordCacheFragmentArgs = {
   objectMetadataItems: EnrichedObjectMetadataItem[];

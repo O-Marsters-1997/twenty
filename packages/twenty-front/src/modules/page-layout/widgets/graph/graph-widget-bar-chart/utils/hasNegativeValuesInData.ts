@@ -1,5 +1,5 @@
-import { type BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
 import { isNumber } from '@sniptt/guards';
+import type { BarChartDatum } from '@/page-layout/widgets/graph/graph-widget-bar-chart/types/BarChartDatum';
 
 export const hasNegativeValuesInData = (
   data: BarChartDatum[],

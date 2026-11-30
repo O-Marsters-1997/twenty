@@ -1,6 +1,6 @@
-import { usePageLayoutRenderableTabs } from '@/page-layout/hooks/usePageLayoutRenderableTabs';
-import { type PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import { renderHook } from '@testing-library/react';
+import { usePageLayoutRenderableTabs } from '@/page-layout/hooks/usePageLayoutRenderableTabs';
+import type { PageLayoutTab } from '@/page-layout/types/PageLayoutTab';
 import { PageLayoutType } from '~/generated-metadata/graphql';
 
 let mockIsMobile = false;

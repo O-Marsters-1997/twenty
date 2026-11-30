@@ -1,4 +1,8 @@
-import { type BlocklistItem } from '@/accounts/types/BlocklistItem';
+import { useLingui } from '@lingui/react/macro';
+import { BlocklistScope, CoreObjectNameSingular } from 'twenty-shared/types';
+import { isDefined } from 'twenty-shared/utils';
+import { Section } from 'twenty-ui/components/layout';
+import type { BlocklistItem } from '@/accounts/types/BlocklistItem';
 import { currentWorkspaceMemberState } from '@/auth/states/currentWorkspaceMemberState';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { useCreateManyRecords } from '@/object-record/hooks/useCreateManyRecords';
@@ -7,10 +11,6 @@ import { useFindManyRecords } from '@/object-record/hooks/useFindManyRecords';
 import { SettingsAccountsBlocklistInput } from '@/settings/accounts/components/SettingsAccountsBlocklistInput';
 import { SettingsAccountsBlocklistTable } from '@/settings/accounts/components/SettingsAccountsBlocklistTable';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-import { useLingui } from '@lingui/react/macro';
-import { BlocklistScope, CoreObjectNameSingular } from 'twenty-shared/types';
-import { isDefined } from 'twenty-shared/utils';
-import { Section } from 'twenty-ui/components/layout';
 
 export const SettingsAccountsBlocklistSection = () => {
   const { t } = useLingui();

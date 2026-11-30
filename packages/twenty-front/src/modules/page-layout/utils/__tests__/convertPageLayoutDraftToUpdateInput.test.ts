@@ -1,12 +1,12 @@
 import { DEFAULT_WIDGET_SIZE } from 'twenty-shared/constants';
 
-import { type DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
-import { type PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
+import type { DraftPageLayout } from '@/page-layout/types/DraftPageLayout';
+import type { PageLayoutWidget } from '@/page-layout/types/PageLayoutWidget';
 import { convertPageLayoutDraftToUpdateInput } from '@/page-layout/utils/convertPageLayoutDraftToUpdateInput';
 import {
   PageLayoutTabLayoutMode,
-  PageLayoutWidgetVerticalListHeightBehavior,
   PageLayoutType,
+  PageLayoutWidgetVerticalListHeightBehavior,
   WidgetType,
 } from '~/generated-metadata/graphql';
 

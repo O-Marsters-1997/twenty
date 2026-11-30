@@ -1,12 +1,11 @@
 import { useRender } from '@base-ui/react/use-render';
 import { isNonEmptyString } from '@sniptt/guards';
 import * as stylex from '@stylexjs/stylex';
-import { useId } from 'react';
-
 import { ProgressRing } from '@ui/primitives/feedback/ProgressRing/ProgressRing';
 import { mergeStylexProps } from '@ui/utilities/internal/mergeStylexProps';
-import { type WithXstyle } from '@ui/utilities/types/WithXstyle';
+import type { WithXstyle } from '@ui/utilities/types/WithXstyle';
 import { isDefined } from '@ui/utilities/utils/isDefined';
+import { useId } from 'react';
 
 import {
   fontColor,
@@ -14,7 +13,7 @@ import {
   fontWeight,
   spacing,
 } from '../../../theme/tokens.stylex';
-import { type MetricRowProps } from './types/MetricRowProps';
+import type { MetricRowProps } from './types/MetricRowProps';
 
 export const MetricRow = ({
   children,

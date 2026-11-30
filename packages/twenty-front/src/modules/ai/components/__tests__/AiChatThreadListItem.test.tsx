@@ -2,12 +2,12 @@ import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { type ComponentProps } from 'react';
 import { Provider as JotaiProvider } from 'jotai';
+import type { ComponentProps } from 'react';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
 
 import { AiChatThreadListItem } from '@/ai/components/AiChatThreadListItem';
-import { type AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
+import type { AgentChatThreadRecord } from '@/ai/types/AgentChatThreadRecord';
 import {
   jotaiStore,
   resetJotaiStore,

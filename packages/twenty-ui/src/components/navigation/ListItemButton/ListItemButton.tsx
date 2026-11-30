@@ -2,7 +2,7 @@ import { Button as ButtonPrimitive } from '@base-ui/react/button';
 
 import { ListItem } from '@ui/primitives/navigation/ListItem/ListItem';
 
-import { type ListItemButtonProps } from './types/ListItemButtonProps';
+import type { ListItemButtonProps } from './types/ListItemButtonProps';
 
 export const ListItemButton = ({
   color,

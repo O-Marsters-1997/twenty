@@ -4,12 +4,12 @@ import {
   EMAIL_DOCUMENT_MARK_CATALOG,
   isEmailDocumentMarkType,
 } from './email-document-mark-catalog';
-import { type EmailDocumentNode } from './email-document-node';
+import type { EmailDocumentNode } from './email-document-node';
 import {
   EMAIL_DOCUMENT_NODE_CATALOG,
   isEmailDocumentNodeType,
 } from './email-document-node-catalog';
-import { type EmailDocumentStringContext } from './email-document-string-context';
+import type { EmailDocumentStringContext } from './email-document-string-context';
 
 type StringTransformer = (
   value: string,

@@ -1,11 +1,11 @@
+import { t } from '@lingui/core/macro';
+import * as stylex from '@stylexjs/stylex';
+import { OTPInput } from 'input-otp';
+import { useState } from 'react';
+import { spacing } from 'twenty-ui/theme/tokens.stylex';
 import { TwoFactorAuthenticationVerificationCodeDash } from '@/settings/two-factor-authentication/components/TwoFactorAuthenticationVerificationCodeDash';
 import { TwoFactorAuthenticationVerificationCodeSlot } from '@/settings/two-factor-authentication/components/TwoFactorAuthenticationVerificationCodeSlot';
 import { ConfirmationDialog } from '@/ui/layout/dialog/components/ConfirmationDialog';
-import { t } from '@lingui/core/macro';
-import { OTPInput } from 'input-otp';
-import { useState } from 'react';
-import * as stylex from '@stylexjs/stylex';
-import { spacing } from 'twenty-ui/theme/tokens.stylex';
 
 const OTP_LENGTH = 6;
 

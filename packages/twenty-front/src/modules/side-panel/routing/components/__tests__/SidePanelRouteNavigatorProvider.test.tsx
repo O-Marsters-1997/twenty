@@ -1,4 +1,3 @@
-/* oxlint-disable twenty/no-navigate-prefer-link */
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { createStore, Provider as JotaiProvider } from 'jotai';
 import { useState } from 'react';
@@ -15,7 +14,7 @@ import { AppPath, SettingsPath, SidePanelPages } from 'twenty-shared/types';
 import { IconSettings } from 'twenty-ui/icon';
 
 import { WorkspaceRouteObjectsContext } from '@/app/routing/components/WorkspaceRouteObjectsProvider';
-import { type WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
+import type { WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObject';
 import { SidePanelRouteNavigatorProvider } from '@/side-panel/routing/components/SidePanelRouteNavigatorProvider';
 import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
 import { WorkspaceSurfaceContext } from '@/ui/layout/contexts/WorkspaceSurfaceContext';
