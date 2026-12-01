@@ -41,11 +41,14 @@ jobs:
           set -o pipefail
           everything=false
           affected=
+          non_test=true
           if [ "$GITHUB_EVENT_NAME" = push ]; then
             everything=true
           else
             outside_projects='^(\.github|\.moon|scripts|packages/twenty-docker)/|^(package\.json|bun\.lock|knip\.json|tsconfig\.base\.json|biome\.json|bunfig\.toml)$'
             everything=$(npx moon query changed-files | jq --arg pattern "$outside_projects" '[.files[] | select(test($pattern))] | length > 0')
+            test_only='\.(test|spec)\.tsx?$|\.stories\.tsx$|_test\.go$'
+            non_test=$(npx moon query changed-files | jq --arg pattern "$test_only" '[.files[] | select(test($pattern) | not)] | length > 0')
             affected=$(npx moon query projects --affected --downstream deep | jq -r '.projects[].id')
           fi
           emit() {
@@ -66,7 +69,11 @@ jobs:
           emit emails twenty-emails
           emit utils twenty-utils
           emit knip twenty-front
-          emit e2e twenty-server-go twenty-front twenty-e2e-testing
+          if [ "$non_test" = true ]; then
+            emit e2e twenty-server-go twenty-front twenty-e2e-testing
+          else
+            echo "e2e=false" >> "$GITHUB_OUTPUT"
+          fi
 
   go:
     needs: changes
@@ -202,44 +209,75 @@ jobs:
   e2e:
     needs: changes
     if: needs.changes.outputs.e2e == 'true'
-    timeout-minutes: 45
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     env:
-      TAG: ci
+      NODE_OPTIONS: '--max-old-space-size=6144'
+      PG_DATABASE_URL: postgres://postgres:postgres@localhost:5432/default
       SERVER_URL: http://localhost:3000
       APP_SECRET: e2e-only-secret-not-for-production
       FRONTEND_BASE_URL: http://localhost:3000
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: default
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           fetch-depth: 0
           filter: blob:none
-      - uses: ./.github/actions/bun-install
-      - uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3
-      - name: Build the Go-only image
-        uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6
+      - uses: actions/setup-go@v5
         with:
-          context: .
-          file: packages/twenty-docker/twenty/Dockerfile
-          tags: twentycrm/twenty:ci
-          load: true
-          cache-from: type=gha
-          cache-to: type=gha,mode=max
-      - name: Start compose
-        working-directory: packages/twenty-docker
-        run: docker compose up -d --wait --wait-timeout 300
+          go-version-file: packages/twenty-server-go/go.mod
+          cache-dependency-path: packages/twenty-server-go/go.sum
+      - uses: ./.github/actions/bun-install
+      - uses: ./.github/actions/moon-cache
+        with:
+          key-prefix: moon-e2e
+      - name: Build the Go binary and the front
+        run: npx moon run twenty-server-go:build twenty-front:build
+      - name: Resolve the Playwright version
+        id: playwright
+        working-directory: packages/twenty-e2e-testing
+        run: echo "version=$(node -p "require('playwright/package.json').version")" >> "$GITHUB_OUTPUT"
+      - name: Restore Playwright browsers
+        id: browsers
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}
+          path: ~/.cache/ms-playwright
       - name: Install Playwright
         working-directory: packages/twenty-e2e-testing
         run: |
           cp .env.example .env
-          bunx playwright install --with-deps chromium
+          if [ "${{ steps.browsers.outputs.cache-hit }}" = true ]; then
+            bunx playwright install-deps chromium
+          else
+            bunx playwright install --with-deps chromium
+          fi
+      - name: Migrate and start the API
+        working-directory: packages/twenty-server-go
+        env:
+          FRONT_DIR: ${{ github.workspace }}/packages/twenty-front/build
+        run: |
+          go run ./cmd/migrate up
+          ./bin/api > "$RUNNER_TEMP/api.log" 2>&1 &
+          curl -sf --retry 30 --retry-delay 1 --retry-connrefused http://localhost:3000/healthz
       - name: Run the login page smoke test
         working-directory: packages/twenty-e2e-testing
         run: bunx playwright test --project=smoke
-      - name: Compose logs
+      - name: API logs
         if: failure()
-        working-directory: packages/twenty-docker
-        run: docker compose logs
+        run: cat "$RUNNER_TEMP/api.log"
       - name: Upload Playwright results
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
