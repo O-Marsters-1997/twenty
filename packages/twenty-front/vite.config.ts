@@ -146,6 +146,15 @@ export default defineConfig(({ mode }) => {
       sourcemap: VITE_BUILD_SOURCEMAP === 'true' ? 'hidden' : false,
       chunkSizeWarningLimit: CHUNK_SIZE_WARNING_LIMIT,
       rollupOptions: {
+        treeshake: {
+          manualPureFunctions: [
+            'stylex.when.ancestor',
+            'stylex.when.descendant',
+            'stylex.when.siblingBefore',
+            'stylex.when.siblingAfter',
+            'stylex.when.anySibling',
+          ],
+        },
         //  Don't use manual chunks as it causes many issue
         // including this one we wasted a lot of time on:
         // https://github.com/rollup/rollup/issues/2793

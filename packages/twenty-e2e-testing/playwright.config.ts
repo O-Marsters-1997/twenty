@@ -37,6 +37,10 @@ export default defineConfig({
   ],
   projects: [
     {
+      name: 'smoke',
+      testMatch: /.*\.smoke\.ts/,
+    },
+    {
       name: 'setup',
       testMatch: /.*\.setup\.ts/,
     },
