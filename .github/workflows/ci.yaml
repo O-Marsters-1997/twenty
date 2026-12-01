@@ -27,6 +27,7 @@ jobs:
       emails: ${{ steps.affected.outputs.emails }}
       utils: ${{ steps.affected.outputs.utils }}
       knip: ${{ steps.affected.outputs.knip }}
+      e2e: ${{ steps.affected.outputs.e2e }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
@@ -43,7 +44,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = push ]; then
             everything=true
           else
-            outside_projects='^(\.github|\.moon|scripts)/|^(package\.json|bun\.lock|knip\.json|tsconfig\.base\.json|biome\.json|bunfig\.toml)$'
+            outside_projects='^(\.github|\.moon|scripts|packages/twenty-docker)/|^(package\.json|bun\.lock|knip\.json|tsconfig\.base\.json|biome\.json|bunfig\.toml)$'
             everything=$(npx moon query changed-files | jq --arg pattern "$outside_projects" '[.files[] | select(test($pattern))] | length > 0')
             affected=$(npx moon query projects --affected --downstream deep | jq -r '.projects[].id')
           fi
@@ -65,6 +66,7 @@ jobs:
           emit emails twenty-emails
           emit utils twenty-utils
           emit knip twenty-front
+          emit e2e twenty-server-go twenty-front twenty-e2e-testing
 
   go:
     needs: changes
@@ -197,11 +199,54 @@ jobs:
           key-prefix: moon-knip
       - run: npx moon run twenty-front:knip twenty-ui:knip --concurrency 1
 
+  e2e:
+    needs: changes
+    if: needs.changes.outputs.e2e == 'true'
+    timeout-minutes: 45
+    runs-on: ubuntu-latest
+    env:
+      TAG: ci
+      SERVER_URL: http://localhost:3000
+      APP_SECRET: e2e-only-secret-not-for-production
+      FRONTEND_BASE_URL: http://localhost:3000
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 0
+          filter: blob:none
+      - uses: ./.github/actions/bun-install
+      - name: Build the Go-only image
+        run: docker build -f packages/twenty-docker/twenty/Dockerfile -t twentycrm/twenty:ci .
+      - name: Start compose
+        working-directory: packages/twenty-docker
+        run: docker compose up -d --wait --wait-timeout 300
+      - name: Install Playwright
+        working-directory: packages/twenty-e2e-testing
+        run: |
+          cp .env.example .env
+          bunx playwright install --with-deps chromium
+      - name: Run the login e2e
+        working-directory: packages/twenty-e2e-testing
+        run: bunx playwright test --project=setup
+      - name: Compose logs
+        if: failure()
+        working-directory: packages/twenty-docker
+        run: docker compose logs
+      - name: Upload Playwright results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: playwright-results
+          path: |
+            packages/twenty-e2e-testing/run_results/
+            packages/twenty-e2e-testing/test-results/
+          retention-days: 7
+
   ci-status-check:
     if: always() && !cancelled()
     timeout-minutes: 5
     runs-on: ubuntu-latest
-    needs: [changes, go, front-static, front-test, ui, shared-emails-utils, knip]
+    needs: [changes, go, front-static, front-test, ui, shared-emails-utils, knip, e2e]
     steps:
       - name: Fail if any check failed
         if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
