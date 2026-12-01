@@ -2,6 +2,7 @@ package frontdoor
 
 import (
 	"bytes"
+	"context"
 	"encoding/json"
 	"errors"
 	"io"
@@ -21,6 +22,7 @@ type Handler struct {
 	verifier  auth.Verifier
 	goGraphQL http.Handler
 	logger    *slog.Logger
+	sessions  SessionAuthenticator
 
 	subscriber Subscriber
 	mcpTools   ai.Registry
@@ -35,6 +37,15 @@ func (h *Handler) WithPublicOperations(operations map[Endpoint][]string) *Handle
 			h.public[endpoint][name] = true
 		}
 	}
+	return h
+}
+
+type SessionAuthenticator interface {
+	Authenticate(ctx context.Context, r *http.Request) (auth.Principal, error)
+}
+
+func (h *Handler) WithSessions(sessions SessionAuthenticator) *Handler {
+	h.sessions = sessions
 	return h
 }
 
@@ -115,18 +126,19 @@ func blocksDataModel(requests []graphqlRequest) bool {
 }
 
 func (h *Handler) authenticate(w http.ResponseWriter, r *http.Request) (auth.Principal, bool) {
-	bearer, hasBearer := strings.CutPrefix(r.Header.Get("Authorization"), "Bearer ")
-	if !hasBearer {
-		h.writeGraphQLError(w, "Unauthorized", "UNAUTHENTICATED")
-		return auth.Principal{}, false
+	var principal auth.Principal
+	err := auth.ErrUnauthenticated
+	if bearer, hasBearer := strings.CutPrefix(r.Header.Get("Authorization"), "Bearer "); hasBearer {
+		principal, err = h.verifier.Verify(r.Context(), bearer)
+	} else if h.sessions != nil {
+		principal, err = h.sessions.Authenticate(r.Context(), r)
 	}
-	principal, err := h.verifier.Verify(r.Context(), bearer)
 	switch {
 	case errors.Is(err, auth.ErrUnauthenticated):
 		h.writeGraphQLError(w, "Unauthorized", "UNAUTHENTICATED")
 		return auth.Principal{}, false
 	case err != nil:
-		h.logger.Error("verify access token", "err", err)
+		h.logger.Error("authenticate request", "err", err)
 		h.writeGraphQLError(w, "Internal server error", "INTERNAL_SERVER_ERROR")
 		return auth.Principal{}, false
 	}

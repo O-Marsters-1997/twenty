@@ -549,7 +549,11 @@ func (i *PGIssuer) parseSigned(ctx context.Context, token string, into jwt.Claim
 	return err
 }
 
-func resolvePrincipal(ctx context.Context, tx pgx.Tx, userID, workspaceID string, provider AuthProvider) (Principal, error) {
+type rowQuerier interface {
+	QueryRow(ctx context.Context, sql string, args ...any) pgx.Row
+}
+
+func resolvePrincipal(ctx context.Context, tx rowQuerier, userID, workspaceID string, provider AuthProvider) (Principal, error) {
 	principal := Principal{UserID: userID, WorkspaceID: workspaceID, AuthProvider: provider}
 	var status string
 	err := tx.QueryRow(ctx,
