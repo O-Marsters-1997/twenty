@@ -1,4 +1,6 @@
-jest.mock(
+import type * as ActualModule0 from 'react-router-dom';
+
+vi.mock(
   '@/onboarding/effect-components/WorkspaceSetupChatSidePanelEffect',
   () => ({
     WorkspaceSetupChatSidePanelEffect: () => null,
@@ -20,8 +22,9 @@ import { getWorkspaceRouteObjectsForSurface } from '@/app/routing/utils/getWorks
 const mockProviderStats = { current: 0, max: 0 };
 const mockSeenParams: Record<string, string | undefined>[] = [];
 
-jest.mock('@/context-store/components/RouteContextStoreProvider', () => {
-  const { useParams } = jest.requireActual('react-router-dom');
+vi.mock('@/context-store/components/RouteContextStoreProvider', async () => {
+  const { useParams } =
+    await vi.importActual<typeof ActualModule0>('react-router-dom');
 
   return {
     RouteContextStoreProvider: () => {
@@ -44,23 +47,23 @@ jest.mock('@/context-store/components/RouteContextStoreProvider', () => {
   };
 });
 
-jest.mock('@/side-panel/components/SidePanelForDesktop', () => ({
+vi.mock('@/side-panel/components/SidePanelForDesktop', () => ({
   SidePanelForDesktop: () => null,
 }));
 
-jest.mock('@/command-menu/components/CommandMenuForMobile', () => ({
+vi.mock('@/command-menu/components/CommandMenuForMobile', () => ({
   CommandMenuForMobile: () => null,
 }));
 
-jest.mock('@/log-console/components/LogConsole', () => ({
+vi.mock('@/log-console/components/LogConsole', () => ({
   LogConsole: () => null,
 }));
 
-jest.mock('@/side-panel/routing/components/SidePanelPathUrlSyncEffect', () => ({
+vi.mock('@/side-panel/routing/components/SidePanelPathUrlSyncEffect', () => ({
   SidePanelPathUrlSyncEffect: () => null,
 }));
 
-jest.mock('@/command-menu/hooks/useCommandMenuHotKeys', () => ({
+vi.mock('@/command-menu/hooks/useCommandMenuHotKeys', () => ({
   useCommandMenuHotKeys: () => {},
 }));
 

@@ -37,20 +37,20 @@ import {
 let capturedResizeHandleProps: ResizeHandleProps | undefined;
 let mockShouldReduceMotion = false;
 
-jest.mock('framer-motion', () => ({
-  ...jest.requireActual('framer-motion'),
+vi.mock('framer-motion', async () => ({
+  ...(await vi.importActual('framer-motion')),
   useReducedMotion: () => mockShouldReduceMotion,
 }));
 
-jest.mock('twenty-ui/primitives/layout', () => ({
-  ...jest.requireActual('twenty-ui/primitives/layout'),
+vi.mock('twenty-ui/primitives/layout', async () => ({
+  ...(await vi.importActual('twenty-ui/primitives/layout')),
   ResizeHandle: (props: ResizeHandleProps) => {
     capturedResizeHandleProps = props;
     return null;
   },
 }));
 
-jest.mock('@/log-console/components/LogConsoleDetailPanel', () => ({
+vi.mock('@/log-console/components/LogConsoleDetailPanel', () => ({
   LogConsoleDetailPanel: () => null,
 }));
 

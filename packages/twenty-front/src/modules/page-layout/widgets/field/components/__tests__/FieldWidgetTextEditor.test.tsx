@@ -6,15 +6,15 @@ import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 import { FieldWidgetTextEditor } from '@/page-layout/widgets/field/components/FieldWidgetTextEditor';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
 
-const mockUpdateOneRecord = jest.fn();
+const mockUpdateOneRecord = vi.fn();
 
-jest.mock('@/object-record/hooks/useUpdateOneRecord', () => ({
+vi.mock('@/object-record/hooks/useUpdateOneRecord', () => ({
   useUpdateOneRecord: () => ({
     updateOneRecord: mockUpdateOneRecord,
   }),
 }));
 
-jest.mock('@/object-record/read-only/hooks/useIsRecordFieldReadOnly', () => ({
+vi.mock('@/object-record/read-only/hooks/useIsRecordFieldReadOnly', () => ({
   useIsRecordFieldReadOnly: () => false,
 }));
 

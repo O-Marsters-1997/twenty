@@ -4,17 +4,14 @@ import type { PieChartDataItemWithColor } from '@/page-layout/widgets/graph/grap
 import type { PieChartEnrichedData } from '@/page-layout/widgets/graph/graph-widget-pie-chart/types/PieChartEnrichedData';
 import type { GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
 
-const mockUseAtomComponentStateValue = jest.fn();
-jest.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({
-    useAtomComponentStateValue: () => mockUseAtomComponentStateValue(),
-  }),
-);
+const mockUseAtomComponentStateValue = vi.fn();
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: () => mockUseAtomComponentStateValue(),
+}));
 
 describe('usePieChartData', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockUseAtomComponentStateValue.mockReturnValue([]);
   });
 

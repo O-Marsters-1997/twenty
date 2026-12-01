@@ -24,7 +24,7 @@
       "@/*": ["./src/modules/*"],
       "~/*": ["./src/*"]
     },
-    "types": ["node", "jest"],
+    "types": ["node", "vitest/globals"],
     "plugins": [
       {
         "name": "@styled/typescript-styled-plugin",
@@ -44,7 +44,6 @@
     ".storybook/*.ts",
     ".storybook/*.tsx",
     "lingui.config.ts",
-    "jest.config.mjs",
     "vite.config.ts",
     "vitest.config.ts",
     "setupTests.ts"

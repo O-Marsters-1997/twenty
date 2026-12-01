@@ -10,7 +10,7 @@ import { focusStackState } from '@/ui/utilities/focus/states/focusStackState';
 
 const renderCountrySelect = () => {
   const store = createStore();
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   const { unmount } = render(
     <JotaiProvider store={store}>
       <CountrySelect

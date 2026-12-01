@@ -5,22 +5,22 @@ import { AI_CHAT_SURFACE } from '@/ai/constants/AiChatSurface';
 import { AiChatSurfaceContext } from '@/ai/contexts/AiChatSurfaceContext';
 import type { AiChatSurface } from '@/ai/types/AiChatSurface';
 
-const mockUseAtomStateValue = jest.fn();
-const mockUseIsWorkspaceSetupChat = jest.fn(() => false);
+const mockUseAtomStateValue = vi.fn();
+const mockUseIsWorkspaceSetupChat = vi.fn(() => false);
 
-jest.mock('@/ai/hooks/useIsWorkspaceSetupChat', () => ({
+vi.mock('@/ai/hooks/useIsWorkspaceSetupChat', () => ({
   useIsWorkspaceSetupChat: () => mockUseIsWorkspaceSetupChat(),
 }));
 
-jest.mock('@/onboarding/components/WorkspaceSetupChatPreamble', () => ({
+vi.mock('@/onboarding/components/WorkspaceSetupChatPreamble', () => ({
   WorkspaceSetupChatPreamble: () => <div data-testid="preamble" />,
 }));
 
-jest.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', () => ({
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', () => ({
   useAtomStateValue: () => mockUseAtomStateValue(),
 }));
 
-jest.mock('@/ui/utilities/scroll/components/ScrollWrapper', () => ({
+vi.mock('@/ui/utilities/scroll/components/ScrollWrapper', () => ({
   ScrollWrapper: ({
     children,
     componentInstanceId,
@@ -37,37 +37,37 @@ jest.mock('@/ui/utilities/scroll/components/ScrollWrapper', () => ({
   ),
 }));
 
-jest.mock('@/ai/components/AiChatNonLastMessageIdsList', () => ({
+vi.mock('@/ai/components/AiChatNonLastMessageIdsList', () => ({
   AiChatNonLastMessageIdsList: () => null,
 }));
-jest.mock('@/ai/components/AiChatLastMessageWithStreamingState', () => ({
+vi.mock('@/ai/components/AiChatLastMessageWithStreamingState', () => ({
   AiChatLastMessageWithStreamingState: () => null,
 }));
-jest.mock('@/ai/components/AiChatPendingResponseIndicator', () => ({
+vi.mock('@/ai/components/AiChatPendingResponseIndicator', () => ({
   AiChatPendingResponseIndicator: () => null,
 }));
-jest.mock('@/ai/components/AiChatThreadInboxStateNotice', () => ({
+vi.mock('@/ai/components/AiChatThreadInboxStateNotice', () => ({
   AiChatThreadInboxStateNotice: () => null,
 }));
-jest.mock('@/ai/components/AiChatErrorUnderMessageList', () => ({
+vi.mock('@/ai/components/AiChatErrorUnderMessageList', () => ({
   AiChatErrorUnderMessageList: () => null,
 }));
-jest.mock('@/ai/components/AiChatScrollToBottomButton', () => ({
+vi.mock('@/ai/components/AiChatScrollToBottomButton', () => ({
   AiChatScrollToBottomButton: () => null,
 }));
-jest.mock(
+vi.mock(
   '@/ai/components/AgentChatScrollToBottomOnDisplayedThreadChangeLayoutEffect',
   () => ({
     AgentChatScrollToBottomOnDisplayedThreadChangeLayoutEffect: () => null,
   }),
 );
-jest.mock('@/ai/components/AgentChatStreamingAutoScrollEffect', () => ({
+vi.mock('@/ai/components/AgentChatStreamingAutoScrollEffect', () => ({
   AgentChatStreamingAutoScrollEffect: () => null,
 }));
 
 describe('AiChatTabMessageList', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockUseIsWorkspaceSetupChat.mockReturnValue(false);
   });
 

@@ -1,21 +1,18 @@
 import { act, renderHook } from '@testing-library/react';
+import type { Mock } from 'vitest';
 
 import { useAiChatThreadRename } from '@/ai/hooks/useAiChatThreadRename';
 import { useUpdateOneRecord } from '@/object-record/hooks/useUpdateOneRecord';
 import type { AgentChatThread } from '~/generated-metadata/graphql';
 
-jest.mock('@/object-record/hooks/useUpdateOneRecord', () => ({
-  useUpdateOneRecord: jest.fn(),
+vi.mock('@/object-record/hooks/useUpdateOneRecord', () => ({
+  useUpdateOneRecord: vi.fn(),
 }));
-jest.mock('twenty-ui/components/feedback', () => ({
-  useToast: () => ({ enqueueToast: jest.fn() }),
+vi.mock('twenty-ui/components/feedback', () => ({
+  useToast: () => ({ enqueueToast: vi.fn() }),
 }));
 
-const expectRenamedTo = (
-  updateOneRecord: jest.Mock,
-  id: string,
-  title: string,
-) =>
+const expectRenamedTo = (updateOneRecord: Mock, id: string, title: string) =>
   expect(updateOneRecord).toHaveBeenCalledWith({
     objectNameSingular: 'agentChatThread',
     idToUpdate: id,
@@ -38,12 +35,12 @@ const buildThread = (
   }) as AgentChatThread;
 
 describe('useAiChatThreadRename', () => {
-  const updateOneRecord = jest.fn();
+  const updateOneRecord = vi.fn();
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     updateOneRecord.mockResolvedValue({});
-    (useUpdateOneRecord as jest.Mock).mockReturnValue({ updateOneRecord });
+    (useUpdateOneRecord as Mock).mockReturnValue({ updateOneRecord });
   });
 
   it('starts in non-renaming state with the current thread title as draft', () => {

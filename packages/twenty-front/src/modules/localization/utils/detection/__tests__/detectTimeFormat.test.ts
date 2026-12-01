@@ -2,8 +2,8 @@ import { detectTimeFormat } from '@/localization/utils/detection/detectTimeForma
 
 describe('detectTimeFormat', () => {
   it('should return HOUR_12 if the hour format is 12-hour', () => {
-    const mockResolvedOptions = jest.fn(() => ({ hour12: true }));
-    Intl.DateTimeFormat = jest.fn().mockImplementation(() => ({
+    const mockResolvedOptions = vi.fn(() => ({ hour12: true }));
+    Intl.DateTimeFormat = vi.fn().mockImplementation(() => ({
       resolvedOptions: mockResolvedOptions,
     })) as any;
 
@@ -14,8 +14,8 @@ describe('detectTimeFormat', () => {
   });
 
   it('should return HOUR_24 if the hour format is 24-hour', () => {
-    const mockResolvedOptions = jest.fn(() => ({ hour12: false }));
-    Intl.DateTimeFormat = jest.fn().mockImplementation(() => ({
+    const mockResolvedOptions = vi.fn(() => ({ hour12: false }));
+    Intl.DateTimeFormat = vi.fn().mockImplementation(() => ({
       resolvedOptions: mockResolvedOptions,
     })) as any;
 

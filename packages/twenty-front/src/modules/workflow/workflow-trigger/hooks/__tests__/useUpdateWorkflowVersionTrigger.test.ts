@@ -5,39 +5,39 @@ import type { WorkflowTrigger } from '@/workflow/types/Workflow';
 import { WorkflowVisualizerComponentInstanceContext } from '@/workflow/workflow-diagram/states/contexts/WorkflowVisualizerComponentInstanceContext';
 import { useUpdateWorkflowVersionTrigger } from '@/workflow/workflow-trigger/hooks/useUpdateWorkflowVersionTrigger';
 
-const mockMutate = jest.fn();
-const mockGetUpdatableWorkflowVersion = jest.fn();
-const mockMarkStepForRecomputation = jest.fn();
+const mockMutate = vi.fn();
+const mockGetUpdatableWorkflowVersion = vi.fn();
+const mockMarkStepForRecomputation = vi.fn();
 
-jest.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
+vi.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
   useApolloCoreClient: () => ({ cache: {} }),
 }));
 
-jest.mock(
+vi.mock(
   '@/object-core/workflows/versions/utils/invalidateCoreWorkflowVersions',
-  () => ({ invalidateCoreWorkflowVersions: jest.fn() }),
+  () => ({ invalidateCoreWorkflowVersions: vi.fn() }),
 );
 
-const mockEnqueueToast = jest.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
-jest.mock('@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow', () => ({
-  useGetUpdatableWorkflowVersionOrThrow: jest.fn(() => ({
+vi.mock('@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow', () => ({
+  useGetUpdatableWorkflowVersionOrThrow: vi.fn(() => ({
     getUpdatableWorkflowVersion: mockGetUpdatableWorkflowVersion,
   })),
 }));
 
-jest.mock('@/workflow/workflow-variables/hooks/useStepsOutputSchema', () => ({
-  useStepsOutputSchema: jest.fn(() => ({
+vi.mock('@/workflow/workflow-variables/hooks/useStepsOutputSchema', () => ({
+  useStepsOutputSchema: vi.fn(() => ({
     markStepForRecomputation: mockMarkStepForRecomputation,
   })),
 }));
 
-jest.mock('@apollo/client/react', () => ({
+vi.mock('@apollo/client/react', () => ({
   useMutation: () => [mockMutate],
 }));
 
@@ -60,7 +60,7 @@ describe('useUpdateWorkflowVersionTrigger', () => {
   };
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockMutate.mockResolvedValue({
       data: { updateWorkflowVersionTrigger: { trigger } },
     });

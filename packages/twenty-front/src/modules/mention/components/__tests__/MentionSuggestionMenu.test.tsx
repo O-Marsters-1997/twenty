@@ -51,7 +51,7 @@ describe('MentionSuggestionMenu', () => {
                 'Companies',
               ),
             ]}
-            onSelect={jest.fn()}
+            onSelect={vi.fn()}
             editor={editor}
             range={{ from: 0, to: 1 }}
           />
@@ -87,7 +87,7 @@ describe('MentionSuggestionMenu', () => {
               buildResult('Acme', CoreObjectNameSingular.Company, 'Accounts'),
               buildResult('Globex', 'account', 'Accounts'),
             ]}
-            onSelect={jest.fn()}
+            onSelect={vi.fn()}
             editor={editor}
             range={{ from: 0, to: 1 }}
           />

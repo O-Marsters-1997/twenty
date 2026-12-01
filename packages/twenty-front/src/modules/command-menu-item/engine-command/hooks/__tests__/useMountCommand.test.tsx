@@ -9,9 +9,9 @@ import {
   EngineComponentKey,
 } from '~/generated-metadata/graphql';
 
-const mockEnrichFn = jest.fn();
+const mockEnrichFn = vi.fn();
 
-jest.mock(
+vi.mock(
   '@/command-menu-item/engine-command/hooks/useEnrichHeadlessCommandContextApiWithWorkflowVersionTriggerInformation',
   () => ({
     useEnrichHeadlessCommandContextApiWithWorkflowVersionTriggerInformation:
@@ -35,7 +35,7 @@ const baseContextApi: HeadlessEngineCommandContextApi = {
   navigationTargetObjectMetadataId: null,
 };
 
-jest.mock(
+vi.mock(
   '@/command-menu-item/engine-command/utils/buildHeadlessCommandContextApi',
   () => ({
     buildHeadlessCommandContextApi: () => baseContextApi,
@@ -50,7 +50,7 @@ const getWrapper =
 
 describe('useMountCommand', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should mount with workflow enrichment when workflowVersionId and availabilityType are provided', async () => {

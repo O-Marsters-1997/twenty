@@ -104,7 +104,7 @@ describe('DropdownRoot', () => {
   it('updates focus and global shortcuts before notifying opening and dismissal', async () => {
     const user = userEvent.setup();
     const store = createTestStore();
-    const onOpenChange = jest.fn((open: boolean) => ({
+    const onOpenChange = vi.fn((open: boolean) => ({
       open,
       focusStack: store.get(focusStackState.atom),
       globalHotkeysConfig: store.get(currentGlobalHotkeysConfigSelector.atom),
@@ -170,7 +170,7 @@ describe('DropdownRoot', () => {
   it('keeps the dropdown open and its focus untouched when an outside press is prevented', async () => {
     const user = userEvent.setup();
     const store = createTestStore();
-    const clickOutsideControl = jest.fn();
+    const clickOutsideControl = vi.fn();
 
     render(
       <JotaiProvider store={store}>
@@ -303,7 +303,7 @@ describe('DropdownRoot', () => {
 
   it('opens and closes the declared dropdown through external hooks', async () => {
     const store = createTestStore();
-    const onOpenChange = jest.fn((open: boolean) => ({
+    const onOpenChange = vi.fn((open: boolean) => ({
       open,
       focusStack: store.get(focusStackState.atom),
       globalHotkeysConfig: store.get(currentGlobalHotkeysConfigSelector.atom),
@@ -404,8 +404,8 @@ describe('DropdownRoot', () => {
 
   it('uses the latest callback and stops notifying after unmount', async () => {
     const store = createTestStore();
-    const initialOnOpenChange = jest.fn();
-    const latestOnOpenChange = jest.fn();
+    const initialOnOpenChange = vi.fn();
+    const latestOnOpenChange = vi.fn();
     const { result } = renderHook(
       () => ({ ...useOpenDropdown(), ...useCloseDropdown() }),
       {

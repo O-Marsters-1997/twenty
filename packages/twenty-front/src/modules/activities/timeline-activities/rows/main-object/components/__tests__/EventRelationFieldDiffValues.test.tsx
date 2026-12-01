@@ -4,31 +4,32 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import type { ReactNode } from 'react';
 import { FieldMetadataType } from 'twenty-shared/types';
+import type { Mock } from 'vitest';
 
 import { EventRelationFieldDiffValues } from '@/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues';
 import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataItem';
 
-jest.mock('@/object-record/hooks/useFindManyRecords', () => ({
-  useFindManyRecords: jest.fn(),
+vi.mock('@/object-record/hooks/useFindManyRecords', () => ({
+  useFindManyRecords: vi.fn(),
 }));
 
-jest.mock('@/object-metadata/hooks/useObjectMetadataItem', () => ({
-  useObjectMetadataItem: jest.fn(),
+vi.mock('@/object-metadata/hooks/useObjectMetadataItem', () => ({
+  useObjectMetadataItem: vi.fn(),
 }));
 
 // getObjectRecordIdentifier depends on label-identifier metadata; mocking it to
 // echo the record name keeps these tests focused on the diff rendering logic.
-jest.mock('@/object-metadata/utils/getObjectRecordIdentifier', () => ({
-  getObjectRecordIdentifier: jest.fn(),
+vi.mock('@/object-metadata/utils/getObjectRecordIdentifier', () => ({
+  getObjectRecordIdentifier: vi.fn(),
 }));
 
-const { useFindManyRecords } = jest.requireMock(
+const { useFindManyRecords } = await vi.importMock<Record<string, Mock>>(
   '@/object-record/hooks/useFindManyRecords',
 );
-const { useObjectMetadataItem } = jest.requireMock(
+const { useObjectMetadataItem } = await vi.importMock<Record<string, Mock>>(
   '@/object-metadata/hooks/useObjectMetadataItem',
 );
-const { getObjectRecordIdentifier } = jest.requireMock(
+const { getObjectRecordIdentifier } = await vi.importMock<Record<string, Mock>>(
   '@/object-metadata/utils/getObjectRecordIdentifier',
 );
 
@@ -77,7 +78,7 @@ describe('EventRelationFieldDiffValues', () => {
   });
 
   afterEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   // Regression test: clearing a relation must show "Empty", not the stale

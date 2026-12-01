@@ -53,7 +53,7 @@ describe('generateRecordCacheFragment', () => {
   });
 
   it('should build distinct documents for different selections without warning', () => {
-    const consoleWarnSpy = jest
+    const consoleWarnSpy = vi
       .spyOn(console, 'warn')
       .mockImplementation(() => undefined);
 

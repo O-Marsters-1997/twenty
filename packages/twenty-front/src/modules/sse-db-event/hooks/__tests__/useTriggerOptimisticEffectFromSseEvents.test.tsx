@@ -10,46 +10,46 @@ import { DatabaseEventAction } from '~/generated-metadata/graphql';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
 import { setTestObjectMetadataItemsInMetadataStore } from '~/testing/utils/setTestObjectMetadataItemsInMetadataStore';
 
-jest.mock('@/object-record/hooks/useObjectPermissions', () => ({
+vi.mock('@/object-record/hooks/useObjectPermissions', () => ({
   useObjectPermissions: () => ({ objectPermissionsByObjectMetadataId: {} }),
 }));
 
-jest.mock(
+vi.mock(
   '@/object-record/hooks/useRefetchAggregateQueriesForObjectMetadataItem',
   () => ({
     useRefetchAggregateQueriesForObjectMetadataItem: () => ({
-      refetchAggregateQueriesForObjectMetadataItem: jest.fn(),
+      refetchAggregateQueriesForObjectMetadataItem: vi.fn(),
     }),
   }),
 );
 
-jest.mock('@/object-record/record-store/hooks/useUpsertRecordsInStore', () => ({
-  useUpsertRecordsInStore: () => ({ upsertRecordsInStore: jest.fn() }),
+vi.mock('@/object-record/record-store/hooks/useUpsertRecordsInStore', () => ({
+  useUpsertRecordsInStore: () => ({ upsertRecordsInStore: vi.fn() }),
 }));
 
-jest.mock(
+vi.mock(
   '@/sse-db-event/hooks/useTriggerOptimisticEffectFromSseUpdateEvents',
   () => ({
     useTriggerOptimisticEffectFromSseUpdateEvents: () => ({
-      triggerOptimisticEffectFromSseUpdateEvents: jest.fn(),
+      triggerOptimisticEffectFromSseUpdateEvents: vi.fn(),
     }),
   }),
 );
 
-jest.mock(
+vi.mock(
   '@/sse-db-event/hooks/useTriggerOptimisticEffectFromSseDeleteEvents',
   () => ({
     useTriggerOptimisticEffectFromSseDeleteEvents: () => ({
-      triggerOptimisticEffectFromSseDeleteEvents: jest.fn(),
+      triggerOptimisticEffectFromSseDeleteEvents: vi.fn(),
     }),
   }),
 );
 
-jest.mock(
+vi.mock(
   '@/sse-db-event/hooks/useTriggerOptimisticEffectFromSseRestoreEvents',
   () => ({
     useTriggerOptimisticEffectFromSseRestoreEvents: () => ({
-      triggerOptimisticEffectFromSseRestoreEvents: jest.fn(),
+      triggerOptimisticEffectFromSseRestoreEvents: vi.fn(),
     }),
   }),
 );

@@ -2,28 +2,29 @@ import { Editor } from '@tiptap/core';
 import { Document } from '@tiptap/extension-document';
 import { Paragraph } from '@tiptap/extension-paragraph';
 import { Text } from '@tiptap/extension-text';
+import type { Mock } from 'vitest';
 
 import { MentionSuggestion } from '@/mention/extensions/MentionSuggestion';
 import { MentionTag } from '@/mention/extensions/MentionTag';
 
 // Mock ReactNodeViewRenderer and ReactRenderer (DOM-dependent)
-jest.mock('@tiptap/react', () => ({
-  mergeAttributes: jest.requireActual('@tiptap/react').mergeAttributes,
+vi.mock('@tiptap/react', async () => ({
+  mergeAttributes: (await vi.importActual('@tiptap/react')).mergeAttributes,
   ReactNodeViewRenderer: () => () => ({}),
-  ReactRenderer: jest.fn().mockImplementation(() => ({
+  ReactRenderer: vi.fn().mockImplementation(() => ({
     element: document.createElement('div'),
     ref: null,
-    updateProps: jest.fn(),
-    destroy: jest.fn(),
+    updateProps: vi.fn(),
+    destroy: vi.fn(),
   })),
 }));
 
 describe('MentionSuggestion', () => {
   let editor: Editor;
-  let mockSearchFn: jest.Mock;
+  let mockSearchFn: Mock;
 
   beforeEach(() => {
-    mockSearchFn = jest.fn().mockResolvedValue([]);
+    mockSearchFn = vi.fn().mockResolvedValue([]);
 
     editor = new Editor({
       extensions: [

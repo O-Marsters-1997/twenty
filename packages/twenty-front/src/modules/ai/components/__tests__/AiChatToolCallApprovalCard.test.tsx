@@ -13,26 +13,23 @@ type RecordFieldsStubProps = {
   onChange: (fieldName: string, value: unknown) => void;
 };
 
-const answerAgentChatToolCall = jest.fn();
-jest.mock('@/ai/hooks/useAnswerAgentChatToolCall', () => ({
+const answerAgentChatToolCall = vi.fn();
+vi.mock('@/ai/hooks/useAnswerAgentChatToolCall', () => ({
   useAnswerAgentChatToolCall: () => ({ answerAgentChatToolCall }),
 }));
 
 // record fields need workspace metadata, so a stub stands in for them
-const mockRecordFields = jest.fn(
+const mockRecordFields = vi.fn(
   (_props: RecordFieldsStubProps): ReactNode => null,
 );
-jest.mock(
-  '@/ai/components/internal/AiChatToolCallApprovalRecordFields',
-  () => ({
-    AiChatToolCallApprovalRecordFields: (props: RecordFieldsStubProps) =>
-      mockRecordFields(props),
-  }),
-);
-jest.mock('@/ai/components/internal/AiChatToolCallApprovalRecord', () => ({
+vi.mock('@/ai/components/internal/AiChatToolCallApprovalRecordFields', () => ({
+  AiChatToolCallApprovalRecordFields: (props: RecordFieldsStubProps) =>
+    mockRecordFields(props),
+}));
+vi.mock('@/ai/components/internal/AiChatToolCallApprovalRecord', () => ({
   AiChatToolCallApprovalRecord: () => null,
 }));
-jest.mock('@/ai/components/internal/AiChatToolCallApprovalEmailCard', () => ({
+vi.mock('@/ai/components/internal/AiChatToolCallApprovalEmailCard', () => ({
   AiChatToolCallApprovalEmailCard: () => null,
 }));
 

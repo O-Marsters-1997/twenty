@@ -15,10 +15,10 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 
-const refreshAgentChatThreads = jest.fn();
-const subscribe = jest.fn();
-const disconnect = jest.fn();
-jest.mock('@/ai/hooks/useRefreshAgentChatThreads', () => ({
+const refreshAgentChatThreads = vi.fn();
+const subscribe = vi.fn();
+const disconnect = vi.fn();
+vi.mock('@/ai/hooks/useRefreshAgentChatThreads', () => ({
   useRefreshAgentChatThreads: () => ({ refreshAgentChatThreads }),
 }));
 const key = { threadId: 'thread' };
@@ -35,7 +35,7 @@ const denial = [
 
 describe('Shared conversation access revocation', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     subscribe.mockReturnValue(disconnect);
     jotaiStore.set(sseClientState.atom, { subscribe } as never);
@@ -73,7 +73,7 @@ describe('Shared conversation access revocation', () => {
   );
 
   it('refetches the conversation when one of its tool calls is resolved', () => {
-    const refetchListener = jest.fn();
+    const refetchListener = vi.fn();
     window.addEventListener(
       AGENT_CHAT_REFETCH_MESSAGES_EVENT_NAME,
       refetchListener,
@@ -201,8 +201,8 @@ describe('Shared conversation access revocation', () => {
 
 describe('Stream liveness', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
-    jest.useFakeTimers();
+    vi.clearAllMocks();
+    vi.useFakeTimers();
     resetJotaiStore();
     subscribe.mockReturnValue(disconnect);
     jotaiStore.set(sseClientState.atom, { subscribe } as never);
@@ -213,7 +213,7 @@ describe('Stream liveness', () => {
   });
 
   afterEach(() => {
-    jest.useRealTimers();
+    vi.useRealTimers();
   });
 
   it('reports a lost connection when resubscribing only yields the initial keepalive, then clears it once broadcasts arrive', () => {
@@ -229,7 +229,7 @@ describe('Stream liveness', () => {
     renderHook(() => useAgentChatSubscription('thread'), { wrapper: Wrapper });
 
     for (let index = 0; index < 15; index++) {
-      act(() => jest.advanceTimersByTime(2_000));
+      act(() => vi.advanceTimersByTime(2_000));
     }
 
     expect(subscribe).toHaveBeenCalledTimes(4);

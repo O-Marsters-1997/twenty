@@ -9,9 +9,9 @@ import {
   PageLayoutTestWrapper,
 } from './PageLayoutTestWrapper';
 
-const mockNavigatePageLayoutSidePanel = jest.fn();
+const mockNavigatePageLayoutSidePanel = vi.fn();
 
-jest.mock(
+vi.mock(
   '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel',
   () => ({
     useNavigatePageLayoutSidePanel: () => ({
@@ -22,7 +22,7 @@ jest.mock(
 
 describe('useOpenPageLayoutTabSettings', () => {
   beforeEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it.each([false, true])(

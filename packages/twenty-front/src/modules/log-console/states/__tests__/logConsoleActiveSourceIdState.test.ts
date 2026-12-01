@@ -1,5 +1,5 @@
 const loadLogConsoleActiveSourceId = async () => {
-  jest.resetModules();
+  vi.resetModules();
 
   const { logConsoleActiveSourceIdState } = await import(
     '@/log-console/states/logConsoleActiveSourceIdState'

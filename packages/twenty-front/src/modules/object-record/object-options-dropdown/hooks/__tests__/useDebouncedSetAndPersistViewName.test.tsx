@@ -9,9 +9,9 @@ import { ViewComponentInstanceContext } from '@/views/states/contexts/ViewCompon
 
 const DROPDOWN_ID = 'object-options-dropdown-id-test';
 
-const mockUpdateCurrentView = jest.fn();
+const mockUpdateCurrentView = vi.fn();
 
-jest.mock('@/views/hooks/useUpdateCurrentView', () => ({
+vi.mock('@/views/hooks/useUpdateCurrentView', () => ({
   useUpdateCurrentView: () => ({ updateCurrentView: mockUpdateCurrentView }),
 }));
 
@@ -50,7 +50,7 @@ const renderUseDebouncedSetAndPersistViewName = () => {
 
 describe('useDebouncedSetAndPersistViewName', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('waits for the debounce before persisting the name', () => {

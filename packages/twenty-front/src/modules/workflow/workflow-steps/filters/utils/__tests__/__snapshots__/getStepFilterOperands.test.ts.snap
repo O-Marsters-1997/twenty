@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`getStepFilterOperands ACTOR returns RELATION operands when subFieldName is workspaceMemberId 1`] = `
+exports[`getStepFilterOperands > ACTOR > returns RELATION operands when subFieldName is workspaceMemberId 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -9,7 +9,7 @@ exports[`getStepFilterOperands ACTOR returns RELATION operands when subFieldName
 ]
 `;
 
-exports[`getStepFilterOperands ACTOR returns SELECT operands when subFieldName is source 1`] = `
+exports[`getStepFilterOperands > ACTOR > returns SELECT operands when subFieldName is source 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -18,7 +18,7 @@ exports[`getStepFilterOperands ACTOR returns SELECT operands when subFieldName i
 ]
 `;
 
-exports[`getStepFilterOperands ACTOR returns TEXT operands when subFieldName is undefined 1`] = `
+exports[`getStepFilterOperands > ACTOR > returns TEXT operands when subFieldName is undefined 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -27,7 +27,7 @@ exports[`getStepFilterOperands ACTOR returns TEXT operands when subFieldName is 
 ]
 `;
 
-exports[`getStepFilterOperands ACTOR returns TEXT operands when subFieldName is unknown 1`] = `
+exports[`getStepFilterOperands > ACTOR > returns TEXT operands when subFieldName is unknown 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -36,7 +36,7 @@ exports[`getStepFilterOperands ACTOR returns TEXT operands when subFieldName is 
 ]
 `;
 
-exports[`getStepFilterOperands CURRENCY returns amountMicros operands when subFieldName is amountMicros 1`] = `
+exports[`getStepFilterOperands > CURRENCY > returns amountMicros operands when subFieldName is amountMicros 1`] = `
 [
   "GREATER_THAN_OR_EQUAL",
   "LESS_THAN_OR_EQUAL",
@@ -47,7 +47,7 @@ exports[`getStepFilterOperands CURRENCY returns amountMicros operands when subFi
 ]
 `;
 
-exports[`getStepFilterOperands CURRENCY returns amountMicros operands when subFieldName is undefined 1`] = `
+exports[`getStepFilterOperands > CURRENCY > returns amountMicros operands when subFieldName is undefined 1`] = `
 [
   "GREATER_THAN_OR_EQUAL",
   "LESS_THAN_OR_EQUAL",
@@ -58,7 +58,7 @@ exports[`getStepFilterOperands CURRENCY returns amountMicros operands when subFi
 ]
 `;
 
-exports[`getStepFilterOperands CURRENCY returns currencyCode operands when subFieldName is currencyCode 1`] = `
+exports[`getStepFilterOperands > CURRENCY > returns currencyCode operands when subFieldName is currencyCode 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -67,7 +67,7 @@ exports[`getStepFilterOperands CURRENCY returns currencyCode operands when subFi
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=ADDRESS 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=ADDRESS 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -76,7 +76,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=ADDR
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=ARRAY 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=ARRAY 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -85,13 +85,13 @@ exports[`getStepFilterOperands returns the expected operands for filterType=ARRA
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=BOOLEAN 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=BOOLEAN 1`] = `
 [
   "IS",
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=DATE 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=DATE 1`] = `
 [
   "IS",
   "IS_RELATIVE",
@@ -105,7 +105,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=DATE
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=DATE_TIME 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=DATE_TIME 1`] = `
 [
   "IS",
   "IS_RELATIVE",
@@ -119,7 +119,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=DATE
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=EMAILS 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=EMAILS 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -128,7 +128,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=EMAI
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=FULL_NAME 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=FULL_NAME 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -137,7 +137,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=FULL
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=LINKS 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=LINKS 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -146,7 +146,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=LINK
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=MULTI_SELECT 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=MULTI_SELECT 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -155,7 +155,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=MULT
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=NUMBER 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=NUMBER 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -166,7 +166,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=NUMB
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=NUMERIC 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=NUMERIC 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -177,7 +177,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=NUME
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=PHONES 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=PHONES 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -186,7 +186,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=PHON
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=RATING 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=RATING 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -197,7 +197,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=RATI
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=RAW_JSON 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=RAW_JSON 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -206,7 +206,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=RAW_
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=RELATION 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=RELATION 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -215,7 +215,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=RELA
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=SELECT 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=SELECT 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -224,7 +224,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=SELE
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=TEXT 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=TEXT 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -233,7 +233,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=TEXT
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=UNKNOWN_TYPE_FALLS_THROUGH 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=UNKNOWN_TYPE_FALLS_THROUGH 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -246,7 +246,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=UNKN
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=UUID 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=UUID 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -255,7 +255,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=UUID
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=array 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=array 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -264,13 +264,13 @@ exports[`getStepFilterOperands returns the expected operands for filterType=arra
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=boolean 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=boolean 1`] = `
 [
   "IS",
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=number 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=number 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -281,7 +281,7 @@ exports[`getStepFilterOperands returns the expected operands for filterType=numb
 ]
 `;
 
-exports[`getStepFilterOperands returns the expected operands for filterType=undefined 1`] = `
+exports[`getStepFilterOperands > returns the expected operands for filterType=undefined 1`] = `
 [
   "IS",
   "IS_NOT",

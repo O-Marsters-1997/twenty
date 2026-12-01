@@ -13,15 +13,15 @@ import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/st
 import { useExpandAskAiSidePanelPage } from '@/side-panel/pages/ask-ai/hooks/useExpandAskAiSidePanelPage';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
-const navigateMock = jest.fn();
-const closeSidePanelMenuMock = jest.fn();
+const navigateMock = vi.fn();
+const closeSidePanelMenuMock = vi.fn();
 
 const appNavigator: AppNavigator = {
   push: navigateMock,
   replace: navigateMock,
 };
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({ closeSidePanelMenu: closeSidePanelMenuMock }),
 }));
 
@@ -35,7 +35,7 @@ const Wrapper = ({ children }: { children: ReactNode }) => (
 
 describe('useNavigateToAiChatPage', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     jotaiStore.set(isLayoutCustomizationModeEnabledState.atom, false);
     window.history.pushState({}, '', '/objects/people');
   });

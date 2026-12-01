@@ -46,9 +46,9 @@ const FieldInputWithControls = ({
 };
 
 const renderFieldInputWithControls = () => {
-  const onEnter = jest.fn();
-  const onEscape = jest.fn();
-  const onCopyClick = jest.fn();
+  const onEnter = vi.fn();
+  const onEscape = vi.fn();
+  const onCopyClick = vi.fn();
   const BaseWrapper = getJestMetadataAndApolloMocksWrapper({
     onInitializeJotaiStore: (store) => {
       store.set(focusStackState.atom, [

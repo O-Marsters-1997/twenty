@@ -271,8 +271,8 @@ describe('computeOptimisticRecordFromInput', () => {
         cache,
         objectPermissionsByObjectMetadataId: {},
       }),
-    ).toThrowErrorMatchingInlineSnapshot(
-      `"Should never occur, encountered unknown fields unknwon, foo, bar in objectMetadataItem person"`,
+    ).toThrow(
+      'Should never occur, encountered unknown fields unknwon, foo, bar in objectMetadataItem person',
     );
   });
 

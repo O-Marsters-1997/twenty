@@ -7,52 +7,48 @@ import type { ProposedToolCall } from 'twenty-shared/ai';
 
 import { AiChatToolCallApprovalCard } from '@/ai/components/AiChatToolCallApprovalCard';
 
-const answerAgentChatToolCall = jest.fn();
-jest.mock('@/ai/hooks/useAnswerAgentChatToolCall', () => ({
+const answerAgentChatToolCall = vi.fn();
+vi.mock('@/ai/hooks/useAnswerAgentChatToolCall', () => ({
   useAnswerAgentChatToolCall: () => ({ answerAgentChatToolCall }),
 }));
 
-jest.mock(
-  '@/ai/components/internal/AiChatToolCallApprovalArgumentsCard',
-  () => ({ AiChatToolCallApprovalArgumentsCard: () => null }),
-);
-jest.mock(
+vi.mock('@/ai/components/internal/AiChatToolCallApprovalArgumentsCard', () => ({
+  AiChatToolCallApprovalArgumentsCard: () => null,
+}));
+vi.mock(
   '@/activities/emails/editor/constants/InlineEmailBodyEditorProfile',
   () => ({ INLINE_EMAIL_BODY_EDITOR_PROFILE: {} }),
 );
 
 // the rich editor is replaced by a textarea that writes its text as a one-paragraph document
-jest.mock(
-  '@/advanced-text-editor/components/FormAdvancedTextFieldInput',
-  () => ({
-    FormAdvancedTextFieldInput: ({
-      defaultValue,
-      onChange,
-    }: {
-      defaultValue: string;
-      onChange: (value: string) => void;
-    }) => (
-      <textarea
-        aria-label="Email body"
-        defaultValue={JSON.parse(defaultValue).content[0].content[0].text}
-        onChange={(event) =>
-          onChange(
-            JSON.stringify({
-              type: 'doc',
-              attrs: { schemaVersion: 1 },
-              content: [
-                {
-                  type: 'paragraph',
-                  content: [{ type: 'text', text: event.target.value }],
-                },
-              ],
-            }),
-          )
-        }
-      />
-    ),
-  }),
-);
+vi.mock('@/advanced-text-editor/components/FormAdvancedTextFieldInput', () => ({
+  FormAdvancedTextFieldInput: ({
+    defaultValue,
+    onChange,
+  }: {
+    defaultValue: string;
+    onChange: (value: string) => void;
+  }) => (
+    <textarea
+      aria-label="Email body"
+      defaultValue={JSON.parse(defaultValue).content[0].content[0].text}
+      onChange={(event) =>
+        onChange(
+          JSON.stringify({
+            type: 'doc',
+            attrs: { schemaVersion: 1 },
+            content: [
+              {
+                type: 'paragraph',
+                content: [{ type: 'text', text: event.target.value }],
+              },
+            ],
+          }),
+        )
+      }
+    />
+  ),
+}));
 
 const BODY = {
   type: 'doc',

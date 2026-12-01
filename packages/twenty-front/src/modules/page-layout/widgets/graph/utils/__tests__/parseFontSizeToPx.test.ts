@@ -17,7 +17,7 @@ describe('parseFontSizeToPx', () => {
   });
 
   it('parses rem/em using root font size', () => {
-    const computedStyleSpy = jest
+    const computedStyleSpy = vi
       .spyOn(window, 'getComputedStyle')
       .mockReturnValue({ fontSize: '20px' } as CSSStyleDeclaration);
 
@@ -33,7 +33,7 @@ describe('parseFontSizeToPx', () => {
   });
 
   it('falls back when root font size is invalid', () => {
-    const computedStyleSpy = jest
+    const computedStyleSpy = vi
       .spyOn(window, 'getComputedStyle')
       .mockReturnValue({ fontSize: 'oops' } as CSSStyleDeclaration);
 

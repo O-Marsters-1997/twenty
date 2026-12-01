@@ -1,14 +1,15 @@
 import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 import type { ReactNode } from 'react';
+import type { MockedFunction } from 'vitest';
 import { useNumberFormat } from '@/localization/hooks/useNumberFormat';
 import { workspaceMemberFormatPreferencesState } from '@/localization/states/workspaceMemberFormatPreferencesState';
 import { formatNumber as utilFormatNumber } from '@/localization/utils/formatNumber';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
-jest.mock('@/localization/utils/formatNumber');
+vi.mock('@/localization/utils/formatNumber');
 
-const mockUtilFormatNumber = utilFormatNumber as jest.MockedFunction<
+const mockUtilFormatNumber = utilFormatNumber as MockedFunction<
   typeof utilFormatNumber
 >;
 
@@ -18,7 +19,7 @@ const Wrapper = ({ children }: { children: ReactNode }) => (
 
 describe('useNumberFormat', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     jotaiStore.set(workspaceMemberFormatPreferencesState.atom, {
       timeZone: 'UTC',
       dateFormat: 'MM/dd/yyyy' as any,

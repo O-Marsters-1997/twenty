@@ -5,7 +5,7 @@ import { useRecordIndexExportParameters } from '@/object-record/record-index/exp
 import { getJestMetadataAndApolloMocksAndCommandMenuWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksAndCommandMenuWrapper';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
-jest.mock(
+vi.mock(
   '@/object-record/record-index/hooks/useFindManyRecordIndexTableParams',
   () => ({
     useFindManyRecordIndexTableParams: () => ({
@@ -15,7 +15,7 @@ jest.mock(
   }),
 );
 
-jest.mock(
+vi.mock(
   '@/object-record/object-options-dropdown/hooks/useObjectOptionsForBoard',
   () => ({
     useObjectOptionsForBoard: () => ({ hiddenBoardFields: [] }),

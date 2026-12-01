@@ -1,6 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 
+import { useCurrentRecordGroupId } from '@/object-record/record-group/hooks/useCurrentRecordGroupId';
 import { recordGroupDefinitionFamilyState } from '@/object-record/record-group/states/recordGroupDefinitionFamilyState';
 import { recordGroupIdsComponentState } from '@/object-record/record-group/states/recordGroupIdsComponentState';
 import { RecordGroupDefinitionType } from '@/object-record/record-group/types/RecordGroupDefinition';
@@ -23,48 +24,35 @@ const secondRecord: ObjectRecord = {
 
 let mockRecordsByGroupId: Record<string, ObjectRecord[]> = {};
 
-jest.mock(
-  '@/object-record/record-index/hooks/useRecordIndexTableQuery',
-  () => ({
-    useRecordIndexTableQuery: () => {
-      const { useCurrentRecordGroupId } = jest.requireActual(
-        '@/object-record/record-group/hooks/useCurrentRecordGroupId',
-      );
-
-      return {
-        records: mockRecordsByGroupId[useCurrentRecordGroupId()] ?? [],
-        loading: false,
-        hasNextPage: false,
-        fetchMoreRecords: jest.fn(),
-      };
-    },
+vi.mock('@/object-record/record-index/hooks/useRecordIndexTableQuery', () => ({
+  useRecordIndexTableQuery: () => ({
+    records: mockRecordsByGroupId[useCurrentRecordGroupId()] ?? [],
+    loading: false,
+    hasNextPage: false,
+    fetchMoreRecords: vi.fn(),
   }),
-);
+}));
 
-jest.mock('@/object-record/record-index/contexts/RecordIndexContext', () => ({
+vi.mock('@/object-record/record-index/contexts/RecordIndexContext', () => ({
   useRecordIndexContextOrThrow: () => ({
     objectNameSingular: 'opportunity',
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/object-record/record-list/components/RecordListRecordGroupSection',
   () => ({
-    RecordListRecordGroupSection: () => {
-      const { useCurrentRecordGroupId } = jest.requireActual(
-        '@/object-record/record-group/hooks/useCurrentRecordGroupId',
-      );
-
-      return <div>{`Group ${useCurrentRecordGroupId()}`}</div>;
-    },
+    RecordListRecordGroupSection: () => (
+      <div>{`Group ${useCurrentRecordGroupId()}`}</div>
+    ),
   }),
 );
 
-jest.mock('@/object-record/record-list/components/RecordListRecords', () => ({
+vi.mock('@/object-record/record-list/components/RecordListRecords', () => ({
   RecordListRecords: () => null,
 }));
 
-jest.mock(
+vi.mock(
   '@/object-record/record-index/components/RecordIndexGroupAggregatesDataLoader',
   () => ({
     RecordIndexGroupAggregatesDataLoader: () => null,

@@ -14,11 +14,11 @@ const SENDER = {
 
 describe('EmailThreadMessageSender', () => {
   beforeEach(() => {
-    jest.useFakeTimers().setSystemTime(NOW);
+    vi.useFakeTimers().setSystemTime(NOW);
   });
 
   afterEach(() => {
-    jest.useRealTimers();
+    vi.useRealTimers();
   });
 
   it('renders the sender without a timestamp when the message has no received date', () => {

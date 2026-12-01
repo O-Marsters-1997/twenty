@@ -7,10 +7,10 @@ import type { FieldMetadataItem } from '@/object-metadata/types/FieldMetadataIte
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
 import { useFieldListFieldMetadataItems } from '@/object-record/record-field-list/hooks/useFieldListFieldMetadataItems';
 
-jest.mock('@/object-metadata/hooks/useLabelIdentifierFieldMetadataItem');
-jest.mock('@/object-metadata/hooks/useObjectMetadataItem');
-jest.mock('@/object-metadata/hooks/useObjectMetadataItems');
-jest.mock('@/object-record/hooks/useObjectPermissions');
+vi.mock('@/object-metadata/hooks/useLabelIdentifierFieldMetadataItem');
+vi.mock('@/object-metadata/hooks/useObjectMetadataItem');
+vi.mock('@/object-metadata/hooks/useObjectMetadataItems');
+vi.mock('@/object-record/hooks/useObjectPermissions');
 
 const activityBodyField = {
   id: 'activity-body-field-id',
@@ -21,18 +21,18 @@ const activityBodyField = {
 
 describe('useFieldListFieldMetadataItems', () => {
   beforeEach(() => {
-    jest.mocked(useLabelIdentifierFieldMetadataItem).mockReturnValue({
+    vi.mocked(useLabelIdentifierFieldMetadataItem).mockReturnValue({
       labelIdentifierFieldMetadataItem: undefined,
     });
-    jest.mocked(useObjectMetadataItem).mockReturnValue({
+    vi.mocked(useObjectMetadataItem).mockReturnValue({
       objectMetadataItem: {
         readableFields: [activityBodyField],
       } as ReturnType<typeof useObjectMetadataItem>['objectMetadataItem'],
     });
-    jest.mocked(useObjectMetadataItems).mockReturnValue({
+    vi.mocked(useObjectMetadataItems).mockReturnValue({
       objectMetadataItems: [],
     });
-    jest.mocked(useObjectPermissions).mockReturnValue({
+    vi.mocked(useObjectPermissions).mockReturnValue({
       objectPermissionsByObjectMetadataId: {},
     });
   });

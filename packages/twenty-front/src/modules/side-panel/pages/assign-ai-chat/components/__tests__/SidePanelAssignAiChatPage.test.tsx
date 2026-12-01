@@ -21,14 +21,14 @@ import { messages } from '~/locales/generated/en';
 i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
-const assignAgentChatThreads = jest.fn();
-const closeSidePanelMenu = jest.fn();
+const assignAgentChatThreads = vi.fn();
+const closeSidePanelMenu = vi.fn();
 
-jest.mock('@/ai/hooks/useAssignAgentChatThreads', () => ({
+vi.mock('@/ai/hooks/useAssignAgentChatThreads', () => ({
   useAssignAgentChatThreads: () => ({ assignAgentChatThreads }),
 }));
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({ closeSidePanelMenu }),
 }));
 
@@ -67,7 +67,7 @@ const setThreads = (threads: { id: string; assigneeId: string | null }[]) => {
 
 describe('SidePanelAssignAiChatPage', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     jotaiStore.set(currentWorkspaceMemberState.atom, {
       id: 'jane',

@@ -12,30 +12,30 @@ import { settingsPersistedRoleFamilyState } from '@/settings/roles/states/settin
 import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
-  useToast: () => ({ enqueueToast: jest.fn() }),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
+  useToast: () => ({ enqueueToast: vi.fn() }),
 }));
 
-jest.mock('~/hooks/useNavigateSettings', () => ({
-  useNavigateSettings: () => jest.fn(),
+vi.mock('~/hooks/useNavigateSettings', () => ({
+  useNavigateSettings: () => vi.fn(),
 }));
 
-jest.mock('@/ui/input/components/Select', () => ({
+vi.mock('@/ui/input/components/Select', () => ({
   Select: () => null,
 }));
 
-jest.mock(
+vi.mock(
   '@/settings/roles/role-permissions/object-level-permissions/components/SettingsRolePermissionsObjectLevelSection',
   () => ({ SettingsRolePermissionsObjectLevelSection: () => null }),
 );
 
-jest.mock(
+vi.mock(
   '@/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsSettingsSection',
   () => ({ SettingsRolePermissionsSettingsSection: () => null }),
 );
 
-jest.mock(
+vi.mock(
   '@/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsToolSection',
   () => ({ SettingsRolePermissionsToolSection: () => null }),
 );

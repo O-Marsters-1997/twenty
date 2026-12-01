@@ -5,17 +5,17 @@ import { useRecordGroupVisibility } from '@/object-record/record-group/hooks/use
 import { recordIndexGroupLoadLimitComponentState } from '@/object-record/record-index/states/recordIndexGroupLoadLimitComponentState';
 import { ViewComponentInstanceContext } from '@/views/states/contexts/ViewComponentInstanceContext';
 
-const updateCurrentViewMock = jest.fn();
+const updateCurrentViewMock = vi.fn();
 
-jest.mock('@/views/hooks/useUpdateCurrentView', () => ({
+vi.mock('@/views/hooks/useUpdateCurrentView', () => ({
   useUpdateCurrentView: () => ({
     updateCurrentView: updateCurrentViewMock,
   }),
 }));
 
-jest.mock('@/views/hooks/useSaveCurrentViewGroups', () => ({
+vi.mock('@/views/hooks/useSaveCurrentViewGroups', () => ({
   useSaveCurrentViewGroups: () => ({
-    saveViewGroup: jest.fn(),
+    saveViewGroup: vi.fn(),
   }),
 }));
 
@@ -51,7 +51,7 @@ const createDeferredViewUpdate = () => {
 
 describe('useRecordGroupVisibility', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should keep the new group load limit when the view update succeeds', async () => {

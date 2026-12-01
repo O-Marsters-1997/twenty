@@ -1,4 +1,5 @@
 import { renderHook } from '@testing-library/react';
+import type * as ActualModule0 from 'jotai';
 import { createStore } from 'jotai';
 import type { ReactNode } from 'react';
 import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/states/isLayoutCustomizationModeEnabledState';
@@ -27,8 +28,8 @@ const view = constructViewFromRecordTableWidgetViewSnapshot(
   ),
 );
 
-jest.mock('@/views/states/selectors/viewsSelector', () => {
-  const { atom } = jest.requireActual('jotai');
+vi.mock('@/views/states/selectors/viewsSelector', async () => {
+  const { atom } = await vi.importActual<typeof ActualModule0>('jotai');
   return {
     viewsSelector: {
       type: 'Selector',

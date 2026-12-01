@@ -2,6 +2,7 @@ import { act, renderHook } from '@testing-library/react';
 import { createStore } from 'jotai';
 import type { ReactNode } from 'react';
 import { SidePanelPages } from 'twenty-shared/types';
+import type { Mock } from 'vitest';
 import {
   PAGE_LAYOUT_TEST_INSTANCE_ID,
   PageLayoutTestWrapper,
@@ -24,14 +25,12 @@ import {
   WidgetType,
 } from '~/generated-metadata/graphql';
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu');
-jest.mock(
-  '@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel',
-);
+vi.mock('@/side-panel/hooks/useSidePanelMenu');
+vi.mock('@/side-panel/pages/page-layout/hooks/useNavigatePageLayoutSidePanel');
 
 describe('useOpenWidgetSettingsInSidePanel', () => {
-  const mockCloseSidePanelMenu = jest.fn();
-  const mockNavigatePageLayoutSidePanel = jest.fn();
+  const mockCloseSidePanelMenu = vi.fn();
+  const mockNavigatePageLayoutSidePanel = vi.fn();
 
   const getDraftAtom = () =>
     pageLayoutDraftComponentState.atomFamily({
@@ -44,12 +43,12 @@ describe('useOpenWidgetSettingsInSidePanel', () => {
     });
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
 
-    (useSidePanelMenu as jest.Mock).mockReturnValue({
+    (useSidePanelMenu as Mock).mockReturnValue({
       closeSidePanelMenu: mockCloseSidePanelMenu,
     });
-    (useNavigatePageLayoutSidePanel as jest.Mock).mockReturnValue({
+    (useNavigatePageLayoutSidePanel as Mock).mockReturnValue({
       navigatePageLayoutSidePanel: mockNavigatePageLayoutSidePanel,
     });
   });

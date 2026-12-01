@@ -6,16 +6,16 @@ import { isKeyboardShortcutMenuOpenedState } from '@/keyboard-shortcut-menu/stat
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
-const mockPushFocusItemToFocusStack = jest.fn();
-const mockRemoveFocusItemFromFocusStackById = jest.fn();
+const mockPushFocusItemToFocusStack = vi.fn();
+const mockRemoveFocusItemFromFocusStackById = vi.fn();
 
-jest.mock('@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack', () => ({
+vi.mock('@/ui/utilities/focus/hooks/usePushFocusItemToFocusStack', () => ({
   usePushFocusItemToFocusStack: () => ({
     pushFocusItemToFocusStack: mockPushFocusItemToFocusStack,
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/ui/utilities/focus/hooks/useRemoveFocusItemFromFocusStackById',
   () => ({
     useRemoveFocusItemFromFocusStackById: () => ({
@@ -48,7 +48,7 @@ const renderHookConfig = () => {
 
 describe('useKeyboardShortcutMenu', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should toggle keyboard shortcut menu correctly', async () => {

@@ -57,8 +57,8 @@ describe('LinkChip', () => {
 
   it('activates an explicitly named icon-only link once per pointer or keyboard action', async () => {
     const user = userEvent.setup();
-    const onClick = jest.fn();
-    const onParentClick = jest.fn();
+    const onClick = vi.fn();
+    const onParentClick = vi.fn();
 
     render(
       <MemoryRouter>

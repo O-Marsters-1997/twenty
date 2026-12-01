@@ -9,33 +9,33 @@ import { CommandMenuItemContainerType } from '@/command-menu-item/types/CommandM
 import type { CommandMenuItemDefinition } from '@/command-menu-item/types/CommandMenuItemDefinition';
 import { EngineComponentKey } from '~/generated-metadata/graphql';
 
-const mockMountCommand = jest.fn();
+const mockMountCommand = vi.fn();
 
-jest.mock(
+vi.mock(
   '@/ui/utilities/state/component-state/hooks/useAvailableComponentInstanceIdOrThrow',
   () => ({
     useAvailableComponentInstanceIdOrThrow: () => 'context-store-instance-id',
   }),
 );
 
-jest.mock('@/workspace/hooks/useIsFeatureEnabled', () => ({
+vi.mock('@/workspace/hooks/useIsFeatureEnabled', () => ({
   useIsFeatureEnabled: () => false,
 }));
 
-jest.mock('@/command-menu-item/engine-command/hooks/useMountCommand', () => ({
+vi.mock('@/command-menu-item/engine-command/hooks/useMountCommand', () => ({
   useMountCommand: () => mockMountCommand,
 }));
 
-jest.mock('@/command-menu-item/hooks/useCloseCommandMenu', () => ({
-  useCloseCommandMenu: () => ({ closeCommandMenu: jest.fn() }),
+vi.mock('@/command-menu-item/hooks/useCloseCommandMenu', () => ({
+  useCloseCommandMenu: () => ({ closeCommandMenu: vi.fn() }),
 }));
 
-jest.mock(
+vi.mock(
   '@/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap',
   () => ({ ENGINE_COMPONENT_KEY_COMPONENT_MAP: {} }),
 );
 
-jest.mock(
+vi.mock(
   '@/command-menu-item/engine-command/record/components/ExportRecordsCommand',
   () => ({ ExportRecordsCommand: () => null }),
 );
@@ -63,7 +63,7 @@ const wrapper = ({ children }: { children: ReactNode }) => (
 
 describe('useCommandMenuItemClick', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('mounts the engine command of the clicked item', async () => {

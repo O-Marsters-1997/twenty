@@ -13,21 +13,21 @@ import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMeta
 const COMPANY_ID = '20202020-0000-4000-8000-000000000002';
 const NEW_CHAT_ID = '20202020-0000-4000-8000-0000000000dd';
 
-const switchToNewChat = jest.fn();
-const mockHasPermissionFlag = jest.fn(() => true);
+const switchToNewChat = vi.fn();
+const mockHasPermissionFlag = vi.fn(() => true);
 
-jest.mock('@/ai/hooks/useSwitchToNewAiChat', () => ({
+vi.mock('@/ai/hooks/useSwitchToNewAiChat', () => ({
   useSwitchToNewAiChat: () => ({ switchToNewChat }),
 }));
 
-jest.mock('@/ui/layout/contexts/useTargetRecord', () => ({
+vi.mock('@/ui/layout/contexts/useTargetRecord', () => ({
   useTargetRecord: () => ({
     id: COMPANY_ID,
     targetObjectNameSingular: 'company',
   }),
 }));
 
-jest.mock('@/settings/roles/hooks/useHasPermissionFlag', () => ({
+vi.mock('@/settings/roles/hooks/useHasPermissionFlag', () => ({
   useHasPermissionFlag: () => mockHasPermissionFlag(),
 }));
 
@@ -57,7 +57,7 @@ const readPersistedNewChatDraft = (): string =>
 
 describe('WidgetActionChatThreadCreate', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     localStorage.clear();
     mockHasPermissionFlag.mockReturnValue(true);
   });

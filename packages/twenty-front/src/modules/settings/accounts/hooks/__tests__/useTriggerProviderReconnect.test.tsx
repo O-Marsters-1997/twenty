@@ -7,17 +7,17 @@ import {
   MessageChannelVisibility,
 } from '~/generated-metadata/graphql';
 
-const mockTriggerApisOAuth = jest.fn();
+const mockTriggerApisOAuth = vi.fn();
 
-jest.mock('@/settings/accounts/hooks/useTriggerApiOAuth', () => ({
-  useTriggerApisOAuth: jest.fn().mockImplementation(() => ({
+vi.mock('@/settings/accounts/hooks/useTriggerApiOAuth', () => ({
+  useTriggerApisOAuth: vi.fn().mockImplementation(() => ({
     triggerApisOAuth: mockTriggerApisOAuth,
   })),
 }));
 
 describe('useTriggerProviderReconnect', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   describe('OAuth providers', () => {

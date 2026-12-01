@@ -1,23 +1,23 @@
 import { act, renderHook } from '@testing-library/react';
 import { useCreateDraftFromWorkflowVersion } from '@/workflow/hooks/useCreateDraftFromWorkflowVersion';
 
-const mockCoreMutation = jest.fn();
-const mockInvalidate = jest.fn();
+const mockCoreMutation = vi.fn();
+const mockInvalidate = vi.fn();
 
-jest.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
+vi.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
   useApolloCoreClient: () => ({}),
 }));
-jest.mock(
+vi.mock(
   '@/object-core/workflows/versions/utils/invalidateCoreWorkflowVersions',
   () => ({ invalidateCoreWorkflowVersions: () => mockInvalidate() }),
 );
-jest.mock('@apollo/client/react', () => ({
+vi.mock('@apollo/client/react', () => ({
   useMutation: () => [mockCoreMutation],
 }));
 
 describe('draft creation ID boundary', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockCoreMutation.mockResolvedValue({
       data: { createDraftFromWorkflowVersion: { id: 'returned-core-draft' } },
     });

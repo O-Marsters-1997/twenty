@@ -34,7 +34,7 @@ describe('EmailThreadMessage', () => {
       <EmailThreadMessage
         message={buildMessage({})}
         isExpanded
-        onDraftClick={jest.fn()}
+        onDraftClick={vi.fn()}
       />,
     );
 
@@ -50,7 +50,7 @@ describe('EmailThreadMessage', () => {
       <EmailThreadMessage
         message={buildMessage({ sender: undefined, messageParticipants: [] })}
         isExpanded
-        onDraftClick={jest.fn()}
+        onDraftClick={vi.fn()}
       />,
     );
 

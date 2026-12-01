@@ -102,7 +102,7 @@ const mock: MockedResponse = {
       limit: 30,
     },
   },
-  result: jest.fn(() => ({
+  result: vi.fn(() => ({
     data: {
       people: {
         ...defaultResponseData,
@@ -123,7 +123,7 @@ const mock: MockedResponse = {
 
 const firstPageMock: MockedResponse = {
   request: mock.request,
-  result: jest.fn(() => ({
+  result: vi.fn(() => ({
     data: {
       people: {
         pageInfo: {

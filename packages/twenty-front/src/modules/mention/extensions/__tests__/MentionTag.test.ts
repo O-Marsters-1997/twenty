@@ -7,8 +7,8 @@ import { MentionTag } from '@/mention/extensions/MentionTag';
 import { getMentionTagContent } from '@/mention/utils/getMentionTagContent';
 
 // Mock ReactNodeViewRenderer since we're testing in a non-DOM environment
-jest.mock('@tiptap/react', () => ({
-  mergeAttributes: jest.requireActual('@tiptap/react').mergeAttributes,
+vi.mock('@tiptap/react', async () => ({
+  mergeAttributes: (await vi.importActual('@tiptap/react')).mergeAttributes,
   ReactNodeViewRenderer: () => () => ({}),
 }));
 

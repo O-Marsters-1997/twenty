@@ -10,9 +10,9 @@ import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { getJestMetadataAndApolloMocksAndCommandMenuWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksAndCommandMenuWrapper';
 import { getTestEnrichedObjectMetadataItemsMock } from '~/testing/utils/getTestEnrichedObjectMetadataItemsMock';
 
-jest.mock('uuid', () => ({
-  ...jest.requireActual('uuid'),
-  v4: jest.fn().mockReturnValue('mocked-uuid'),
+vi.mock('uuid', async () => ({
+  ...(await vi.importActual('uuid')),
+  v4: vi.fn().mockReturnValue('mocked-uuid'),
 }));
 
 const personMockObjectMetadataItem =
@@ -55,7 +55,7 @@ const renderHooks = () => {
 
 describe('useNavigateSidePanel', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should navigate to the correct page', () => {

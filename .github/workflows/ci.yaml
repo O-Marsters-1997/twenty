@@ -43,7 +43,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = push ]; then
             everything=true
           else
-            outside_projects='^(\.github|\.moon|scripts)/|^(package\.json|bun\.lock|knip\.json|tsconfig\.base\.json|jest\.preset\.js|biome\.json|bunfig\.toml)$'
+            outside_projects='^(\.github|\.moon|scripts)/|^(package\.json|bun\.lock|knip\.json|tsconfig\.base\.json|biome\.json|bunfig\.toml)$'
             everything=$(npx moon query changed-files | jq --arg pattern "$outside_projects" '[.files[] | select(test($pattern))] | length > 0')
             affected=$(npx moon query projects --affected --downstream deep | jq -r '.projects[].id')
           fi
@@ -126,7 +126,7 @@ jobs:
         with:
           key-prefix: moon-front-test-${{ matrix.shard }}
       - run: npx moon run twenty-front:reset-env
-      - run: npx moon run twenty-front:test -- --ci --maxWorkers=1 --shard=${{ matrix.shard }}/3
+      - run: npx moon run twenty-front:test -- --maxWorkers=1 --shard=${{ matrix.shard }}/3
 
   ui:
     needs: changes

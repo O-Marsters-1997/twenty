@@ -13,32 +13,32 @@ import {
 import { mockCurrentWorkspace } from '~/testing/mock-data/users';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
-const mockSendInvitation = jest.fn();
-const mockSetNextOnboardingStatus = jest.fn();
+const mockSendInvitation = vi.fn();
+const mockSetNextOnboardingStatus = vi.fn();
 
-jest.mock('@/workspace-invitation/hooks/useCreateWorkspaceInvitation', () => ({
+vi.mock('@/workspace-invitation/hooks/useCreateWorkspaceInvitation', () => ({
   useCreateWorkspaceInvitation: () => ({
     sendInvitation: mockSendInvitation,
   }),
 }));
 
-jest.mock('@/onboarding/hooks/useSetNextOnboardingStatus', () => ({
+vi.mock('@/onboarding/hooks/useSetNextOnboardingStatus', () => ({
   useSetNextOnboardingStatus: () => mockSetNextOnboardingStatus,
 }));
 
-jest.mock('@apollo/client/react', () => ({
+vi.mock('@apollo/client/react', () => ({
   useQuery: () => ({ data: undefined, loading: false }),
 }));
 
-const mockEnqueueToast = jest.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
-jest.mock('@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement', () => ({
-  useHotkeysOnFocusedElement: jest.fn(),
+vi.mock('@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement', () => ({
+  useHotkeysOnFocusedElement: vi.fn(),
 }));
 
 dynamicActivate(SOURCE_LOCALE);
@@ -58,7 +58,7 @@ describe('useInviteTeam', () => {
     sessionStorage.clear();
     resetJotaiStore();
     jotaiStore.set(currentWorkspaceState.atom, mockCurrentWorkspace);
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockSendInvitation.mockResolvedValue({});
   });
 

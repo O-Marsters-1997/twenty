@@ -1,4 +1,5 @@
 import { render, screen } from '@testing-library/react';
+import type * as ActualModule0 from 'react';
 import { useContext } from 'react';
 import {
   ContextStorePageType,
@@ -19,7 +20,7 @@ import {
   EngineComponentKey,
 } from '~/generated-metadata/graphql';
 
-jest.mock(
+vi.mock(
   '@/command-menu-item/hooks/useGlobalRecordCreationCommandMenuItems',
   () => ({
     useGlobalRecordCreationCommandMenuItems: () => ({
@@ -28,26 +29,28 @@ jest.mock(
     }),
   }),
 );
-jest.mock('@/command-menu-item/hooks/useCoreWorkflowsWithCurrentVersions');
-jest.mock(
+vi.mock('@/command-menu-item/hooks/useCoreWorkflowsWithCurrentVersions');
+vi.mock(
   '@/layout-customization/hooks/useIsLayoutCustomizationAllowedOnCurrentPage',
   () => ({
     useIsLayoutCustomizationAllowedOnCurrentPage: () => false,
   }),
 );
-jest.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue');
-jest.mock('@/auth/states/currentWorkspaceState', () => ({
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue');
+vi.mock('@/auth/states/currentWorkspaceState', () => ({
   currentWorkspaceState: {},
 }));
-jest.mock('@/command-menu-item/states/commandMenuItemsSelector', () => ({
+vi.mock('@/command-menu-item/states/commandMenuItemsSelector', () => ({
   commandMenuItemsSelector: {},
 }));
-jest.mock('@/command-menu-item/edit/states/commandMenuItemsDraftState', () => ({
+vi.mock('@/command-menu-item/edit/states/commandMenuItemsDraftState', () => ({
   commandMenuItemsDraftState: {},
 }));
-jest.mock('@/page-layout/states/currentPageLayoutIdState', () => ({
+vi.mock('@/page-layout/states/currentPageLayoutIdState', async () => ({
   currentPageLayoutIdState: {},
-  PageLayoutIdContext: jest.requireActual('react').createContext(undefined),
+  PageLayoutIdContext: (
+    await vi.importActual<typeof ActualModule0>('react')
+  ).createContext(undefined),
 }));
 
 const REQUIRES_UPDATE =
@@ -90,14 +93,14 @@ const CommandButtons = () => {
 };
 
 const renderWorkflowCommands = (applicationId: string) => {
-  jest.mocked(useAtomStateValue).mockImplementation((state) => {
+  vi.mocked(useAtomStateValue).mockImplementation((state) => {
     if (state === commandMenuItemsSelector) {
       return COMMANDS;
     }
 
     return state === currentWorkspaceState ? CURRENT_WORKSPACE : null;
   });
-  jest.mocked(useCoreWorkflowsWithCurrentVersions).mockReturnValue([
+  vi.mocked(useCoreWorkflowsWithCurrentVersions).mockReturnValue([
     {
       __typename: 'Workflow',
       id: 'workflow',

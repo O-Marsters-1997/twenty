@@ -14,7 +14,6 @@ fileGroups:
     - "tsconfig*.json"
     - "*.config.{ts,mjs,cjs}"
     - "setupTests.ts"
-    - "jest-*.cjs"
 
 tasks:
   build:
@@ -56,13 +55,14 @@ tasks:
       cache: false
 
   test:
-    command: jest --config jest.config.mjs --silent --coverageReporters=text-summary --cacheDirectory=../../.cache/jest/packages/twenty-front --passWithNoTests
+    command: vitest run --project unit
     deps: ["^:build"]
     inputs:
       - "@group(sources)"
+      - "vitest.config.ts"
+      - "setupTests.ts"
       - "!src/**/*.stories.{ts,tsx}"
       - "!src/**/__stories__/**/*"
-      - "/jest.preset.js"
     options:
       cache: true
 

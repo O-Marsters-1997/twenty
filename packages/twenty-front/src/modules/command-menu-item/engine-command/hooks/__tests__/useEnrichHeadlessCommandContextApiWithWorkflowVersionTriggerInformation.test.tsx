@@ -12,7 +12,7 @@ import {
   EngineComponentKey,
 } from '~/generated-metadata/graphql';
 
-const mockCoreQuery = jest.fn();
+const mockCoreQuery = vi.fn();
 
 const getWrapper =
   (store = createStore()) =>
@@ -36,13 +36,13 @@ const buildBaseContextApi = (
   ...overrides,
 });
 
-jest.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
+vi.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
   useApolloCoreClient: () => ({ query: mockCoreQuery }),
 }));
 
 describe('useEnrichHeadlessCommandContextApiWithWorkflowVersionTriggerInformation', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockCoreQuery.mockReset();
   });
 

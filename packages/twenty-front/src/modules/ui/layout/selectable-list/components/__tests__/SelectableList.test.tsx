@@ -106,7 +106,7 @@ const renderMenu = ({
       },
     },
   ]);
-  const onEnter = jest.fn();
+  const onEnter = vi.fn();
   const renderResult = render(
     <StrictMode>
       <Provider store={store}>
@@ -144,7 +144,7 @@ describe('SelectableList preselection', () => {
   });
 
   it('keeps a focused nested action native while another row is highlighted', async () => {
-    const onAction = jest.fn();
+    const onAction = vi.fn();
     const { user, onEnter } = renderMenu({ onAction });
 
     await user.keyboard('{ArrowDown}');

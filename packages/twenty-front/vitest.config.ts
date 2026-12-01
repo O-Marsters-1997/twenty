@@ -70,6 +70,17 @@ export default defineConfig({
           hookTimeout: 5 * MINUTES_IN_MS,
         },
       },
+      {
+        extends: './vite.config.ts',
+        test: {
+          name: 'unit',
+          environment: 'jsdom',
+          globals: true,
+          setupFiles: ['./setupTests.ts'],
+          include: ['src/**/*.{spec,test}.{ts,tsx}'],
+          env: { TZ: 'GMT' },
+        },
+      },
     ],
   },
 });

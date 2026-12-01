@@ -78,25 +78,25 @@ const LINKS = [
   }),
 ];
 
-const refetch = jest.fn(() => Promise.resolve());
-const useFindManyRecords = jest.fn((_params: unknown) => ({
+const refetch = vi.fn(() => Promise.resolve());
+const useFindManyRecords = vi.fn((_params: unknown) => ({
   records: LINKS,
   loading: false,
   error: undefined,
   refetch,
 }));
-const useListenToEventsForQuery = jest.fn();
+const useListenToEventsForQuery = vi.fn();
 
-jest.mock('@/object-record/hooks/useFindManyRecords', () => ({
+vi.mock('@/object-record/hooks/useFindManyRecords', () => ({
   useFindManyRecords: (params: unknown) => useFindManyRecords(params),
 }));
 
-jest.mock('@/sse-db-event/hooks/useListenToEventsForQuery', () => ({
+vi.mock('@/sse-db-event/hooks/useListenToEventsForQuery', () => ({
   useListenToEventsForQuery: (params: unknown) =>
     useListenToEventsForQuery(params),
 }));
 
-jest.mock('@/object-metadata/hooks/useObjectMetadataItems', () => ({
+vi.mock('@/object-metadata/hooks/useObjectMetadataItems', () => ({
   useObjectMetadataItems: () => ({
     objectMetadataItems: [
       companyObjectMetadataItem,
@@ -108,7 +108,7 @@ jest.mock('@/object-metadata/hooks/useObjectMetadataItems', () => ({
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/object-record/record-field/ui/hooks/useObjectMorphJunctionConfig',
   () => ({
     useObjectMorphJunctionConfig: () => ({
@@ -139,7 +139,7 @@ const LINKS_FILTER = { or: [{ companyId: { eq: COMPANY_ID } }] };
 
 describe('useChatThreadsForRecord', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it("reads the links on the leg of the record's object and listens for new ones", () => {

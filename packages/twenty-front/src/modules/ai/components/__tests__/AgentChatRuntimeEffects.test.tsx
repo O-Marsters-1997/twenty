@@ -7,15 +7,15 @@ import { agentChatUISessionStartTimeState } from '@/ai/states/agentChatUISession
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
-jest.mock('@/ai/components/AgentChatMessagesFetchEffect', () => ({
+vi.mock('@/ai/components/AgentChatMessagesFetchEffect', () => ({
   AgentChatMessagesFetchEffect: () => null,
 }));
-jest.mock('@/ai/components/AgentChatStreamSubscriptionEffect', () => ({
+vi.mock('@/ai/components/AgentChatStreamSubscriptionEffect', () => ({
   AgentChatStreamSubscriptionEffect: () => (
     <div data-testid="stream-subscription" />
   ),
 }));
-jest.mock('@/ai/components/AgentChatPrepromptEffect', () => ({
+vi.mock('@/ai/components/AgentChatPrepromptEffect', () => ({
   AgentChatPrepromptEffect: () => null,
 }));
 

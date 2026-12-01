@@ -62,25 +62,25 @@ const COMPANY_OBJECT = {
   ],
 };
 
-const settleRecordCreationDraft = jest.fn();
-const openRecordCreationFormSettingsInSidePanel = jest.fn();
-const mockHasPermissionFlag = jest.fn();
-const mockEnqueueToast = jest.fn();
+const settleRecordCreationDraft = vi.fn();
+const openRecordCreationFormSettingsInSidePanel = vi.fn();
+const mockHasPermissionFlag = vi.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
-jest.mock('@/object-metadata/hooks/useObjectMetadataItemById', () => ({
+vi.mock('@/object-metadata/hooks/useObjectMetadataItemById', () => ({
   useObjectMetadataItemById: () => ({ objectMetadataItem: COMPANY_OBJECT }),
 }));
 
-jest.mock('@/object-metadata/hooks/useObjectMetadataItems', () => ({
+vi.mock('@/object-metadata/hooks/useObjectMetadataItems', () => ({
   useObjectMetadataItems: () => ({ objectMetadataItems: [COMPANY_OBJECT] }),
 }));
 
-jest.mock('@/object-record/hooks/useObjectPermissionsForObject', () => ({
+vi.mock('@/object-record/hooks/useObjectPermissionsForObject', () => ({
   useObjectPermissionsForObject: () => ({
     restrictedFields: {
       'field-secret': { canRead: true, canUpdate: false },
@@ -89,18 +89,18 @@ jest.mock('@/object-record/hooks/useObjectPermissionsForObject', () => ({
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/object-record/record-form/hooks/useRecordCreationFormSettle',
   () => ({
     useRecordCreationFormSettle: () => ({ settleRecordCreationDraft }),
   }),
 );
 
-jest.mock('@/settings/roles/hooks/useHasPermissionFlag', () => ({
+vi.mock('@/settings/roles/hooks/useHasPermissionFlag', () => ({
   useHasPermissionFlag: () => mockHasPermissionFlag(),
 }));
 
-jest.mock(
+vi.mock(
   '@/side-panel/hooks/useOpenRecordCreationFormSettingsInSidePanel',
   () => ({
     useOpenRecordCreationFormSettingsInSidePanel: () => ({
@@ -109,54 +109,48 @@ jest.mock(
   }),
 );
 
-jest.mock('@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement', () => ({
+vi.mock('@/ui/utilities/hotkey/hooks/useHotkeysOnFocusedElement', () => ({
   useHotkeysOnFocusedElement: () => undefined,
 }));
 
-jest.mock(
-  '@/object-record/record-form/components/RecordFormFieldInputs',
-  () => {
-    const ReactForMock = require('react') as {
-      createElement: typeof createElement;
-      Fragment: typeof Fragment;
-    };
+vi.mock('@/object-record/record-form/components/RecordFormFieldInputs', () => {
+  const ReactForMock = require('react') as {
+    createElement: typeof createElement;
+    Fragment: typeof Fragment;
+  };
 
-    return {
-      RecordFormFieldInputs: ({
-        fieldMetadataItems,
-        draftRecord,
-        onFieldValueChange,
-      }: {
-        fieldMetadataItems: { id: string; name: string; label: string }[];
-        draftRecord: Record<string, unknown>;
-        onFieldValueChange: (gqlFieldName: string, value: string) => void;
-      }) =>
-        ReactForMock.createElement(
-          ReactForMock.Fragment,
-          null,
-          fieldMetadataItems.map((fieldMetadataItem) =>
-            ReactForMock.createElement(
-              'div',
-              {
-                key: fieldMetadataItem.id,
-                role: 'group',
-                'aria-label': `${fieldMetadataItem.label} field`,
-              },
-              ReactForMock.createElement('input', {
-                'aria-label': fieldMetadataItem.label,
-                value: (draftRecord[fieldMetadataItem.name] as string) ?? '',
-                onChange: (event: { target: { value: string } }) =>
-                  onFieldValueChange(
-                    fieldMetadataItem.name,
-                    event.target.value,
-                  ),
-              }),
-            ),
+  return {
+    RecordFormFieldInputs: ({
+      fieldMetadataItems,
+      draftRecord,
+      onFieldValueChange,
+    }: {
+      fieldMetadataItems: { id: string; name: string; label: string }[];
+      draftRecord: Record<string, unknown>;
+      onFieldValueChange: (gqlFieldName: string, value: string) => void;
+    }) =>
+      ReactForMock.createElement(
+        ReactForMock.Fragment,
+        null,
+        fieldMetadataItems.map((fieldMetadataItem) =>
+          ReactForMock.createElement(
+            'div',
+            {
+              key: fieldMetadataItem.id,
+              role: 'group',
+              'aria-label': `${fieldMetadataItem.label} field`,
+            },
+            ReactForMock.createElement('input', {
+              'aria-label': fieldMetadataItem.label,
+              value: (draftRecord[fieldMetadataItem.name] as string) ?? '',
+              onChange: (event: { target: { value: string } }) =>
+                onFieldValueChange(fieldMetadataItem.name, event.target.value),
+            }),
           ),
         ),
-    };
-  },
-);
+      ),
+  };
+});
 
 const buildFormFieldWidget = (
   fieldMetadataId: string,
@@ -235,7 +229,7 @@ const renderPage = () =>
 
 describe('SidePanelRecordCreationFormPage', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     settleRecordCreationDraft.mockResolvedValue({});
     mockHasPermissionFlag.mockReturnValue(true);

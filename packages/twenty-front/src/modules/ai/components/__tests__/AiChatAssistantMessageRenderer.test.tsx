@@ -4,7 +4,7 @@ import { ThemeProvider } from 'twenty-ui/theme';
 
 import { AiChatAssistantMessageRenderer } from '@/ai/components/AiChatAssistantMessageRenderer';
 
-jest.mock('@/ai/components/ThinkingStepsDisplay', () => ({
+vi.mock('@/ai/components/ThinkingStepsDisplay', () => ({
   ThinkingStepsDisplay: ({
     hasAssistantTextResponseStarted,
     parts,
@@ -22,7 +22,7 @@ jest.mock('@/ai/components/ThinkingStepsDisplay', () => ({
   ),
 }));
 
-jest.mock('@/ai/components/LazyMarkdownRenderer', () => ({
+vi.mock('@/ai/components/LazyMarkdownRenderer', () => ({
   LazyMarkdownContent: ({ text }: { text: string }) => (
     <div data-testid="markdown-renderer">{text}</div>
   ),

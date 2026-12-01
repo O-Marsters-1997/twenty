@@ -1,26 +1,27 @@
 import { renderHook } from '@testing-library/react';
 import { createStore, Provider as JotaiProvider } from 'jotai';
 import type { ReactNode } from 'react';
+import type { Mock } from 'vitest';
 
 import { useEnterLayoutCustomizationMode } from '@/layout-customization/hooks/useEnterLayoutCustomizationMode';
 import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/states/isLayoutCustomizationModeEnabledState';
 import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { useHasPermissionFlag } from '@/settings/roles/hooks/useHasPermissionFlag';
 
-jest.mock('@/settings/roles/hooks/useHasPermissionFlag');
-jest.mock('@/side-panel/hooks/useNavigateSidePanel', () => ({
+vi.mock('@/settings/roles/hooks/useHasPermissionFlag');
+vi.mock('@/side-panel/hooks/useNavigateSidePanel', () => ({
   useNavigateSidePanel: () => ({
-    navigateSidePanel: jest.fn(),
+    navigateSidePanel: vi.fn(),
   }),
 }));
-const mockEnqueueToast = jest.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
-const mockUseHasPermissionFlag = useHasPermissionFlag as jest.Mock;
+const mockUseHasPermissionFlag = useHasPermissionFlag as Mock;
 
 const getWrapper =
   (store = createStore()) =>
@@ -30,7 +31,7 @@ const getWrapper =
 
 describe('useEnterLayoutCustomizationMode', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should return false and not enable customization mode when user lacks LAYOUTS permission', () => {

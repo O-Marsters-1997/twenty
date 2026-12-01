@@ -1,4 +1,4 @@
-import { Buffer } from 'buffer';
+import { Buffer } from 'node:buffer';
 import { encodeCursor } from '@/apollo/utils/encodeCursor';
 import type { ObjectRecord } from '@/object-record/types/ObjectRecord';
 
@@ -65,10 +65,9 @@ describe('encodeCursor', () => {
     expect(encodeCursor(record)).toMatch(/^[A-Za-z0-9_-]+$/);
   });
 
-  // Jest resolves 'buffer' to Node's builtin; the browser polyfill throws on 'base64url'.
   it('should only use encodings the browser Buffer polyfill implements', async () => {
-    jest.resetModules();
-    jest.doMock('buffer', () => jest.requireActual('buffer/'));
+    vi.resetModules();
+    vi.doMock('buffer', async () => await vi.importActual('buffer/'));
 
     const { encodeCursor: encodeCursorWithPolyfill } = await import(
       '@/apollo/utils/encodeCursor'
@@ -81,8 +80,8 @@ describe('encodeCursor', () => {
 
     expect(encodeCursorWithPolyfill(record)).toBe(encodeCursor(record));
 
-    jest.dontMock('buffer');
-    jest.resetModules();
+    vi.doUnmock('buffer');
+    vi.resetModules();
   });
 
   it('should throw an error if record does not have an id', () => {

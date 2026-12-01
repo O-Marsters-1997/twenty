@@ -9,8 +9,8 @@ import { useHandleSseClientConnectionRetry } from '@/sse-db-event/hooks/useHandl
 import { shouldDestroyEventStreamState } from '@/sse-db-event/states/shouldDestroyEventStreamState';
 import { sseClientState } from '@/sse-db-event/states/sseClientState';
 
-jest.mock('~/utils/sleep', () => ({
-  sleep: jest.fn().mockResolvedValue(undefined),
+vi.mock('~/utils/sleep', () => ({
+  sleep: vi.fn().mockResolvedValue(undefined),
 }));
 
 const buildSseClient = (dispose: () => void): Client => ({
@@ -25,7 +25,7 @@ const setupStore = ({
   isCookieAuthActive: boolean;
 }) => {
   const store = createStore();
-  const dispose = jest.fn();
+  const dispose = vi.fn();
 
   store.set(sseClientState.atom, buildSseClient(dispose));
   store.set(shouldDestroyEventStreamState.atom, false);
@@ -47,7 +47,7 @@ const wasStreamDestroyed = (store: ReturnType<typeof createStore>) =>
 
 describe('useHandleSseClientConnectionRetry', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should stop retrying when a cookie-mode client has been signed out', async () => {

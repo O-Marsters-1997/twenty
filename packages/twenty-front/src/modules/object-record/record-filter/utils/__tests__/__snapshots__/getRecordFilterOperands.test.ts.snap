@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`getRecordFilterOperands ACTOR returns ACTOR (text-like) operands when subFieldName is undefined 1`] = `
+exports[`getRecordFilterOperands > ACTOR > returns ACTOR (text-like) operands when subFieldName is undefined 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -9,7 +9,7 @@ exports[`getRecordFilterOperands ACTOR returns ACTOR (text-like) operands when s
 ]
 `;
 
-exports[`getRecordFilterOperands ACTOR returns IS/IS_NOT operands when subFieldName is source (actor source subField) 1`] = `
+exports[`getRecordFilterOperands > ACTOR > returns IS/IS_NOT operands when subFieldName is source (actor source subField) 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -18,7 +18,7 @@ exports[`getRecordFilterOperands ACTOR returns IS/IS_NOT operands when subFieldN
 ]
 `;
 
-exports[`getRecordFilterOperands ACTOR returns IS/IS_NOT operands when subFieldName is workspaceMemberId (actor wsMember subField) 1`] = `
+exports[`getRecordFilterOperands > ACTOR > returns IS/IS_NOT operands when subFieldName is workspaceMemberId (actor wsMember subField) 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -27,7 +27,7 @@ exports[`getRecordFilterOperands ACTOR returns IS/IS_NOT operands when subFieldN
 ]
 `;
 
-exports[`getRecordFilterOperands CURRENCY returns amountMicros operands when subFieldName is amountMicros 1`] = `
+exports[`getRecordFilterOperands > CURRENCY > returns amountMicros operands when subFieldName is amountMicros 1`] = `
 [
   "GREATER_THAN_OR_EQUAL",
   "LESS_THAN_OR_EQUAL",
@@ -38,7 +38,7 @@ exports[`getRecordFilterOperands CURRENCY returns amountMicros operands when sub
 ]
 `;
 
-exports[`getRecordFilterOperands CURRENCY returns amountMicros operands when subFieldName is undefined 1`] = `
+exports[`getRecordFilterOperands > CURRENCY > returns amountMicros operands when subFieldName is undefined 1`] = `
 [
   "GREATER_THAN_OR_EQUAL",
   "LESS_THAN_OR_EQUAL",
@@ -49,7 +49,7 @@ exports[`getRecordFilterOperands CURRENCY returns amountMicros operands when sub
 ]
 `;
 
-exports[`getRecordFilterOperands CURRENCY returns currencyCode operands when subFieldName is currencyCode 1`] = `
+exports[`getRecordFilterOperands > CURRENCY > returns currencyCode operands when subFieldName is currencyCode 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -58,7 +58,7 @@ exports[`getRecordFilterOperands CURRENCY returns currencyCode operands when sub
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=ADDRESS 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=ADDRESS 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -67,7 +67,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=AD
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=ARRAY 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=ARRAY 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -76,13 +76,13 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=AR
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=BOOLEAN 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=BOOLEAN 1`] = `
 [
   "IS",
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=DATE 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=DATE 1`] = `
 [
   "IS",
   "IS_RELATIVE",
@@ -96,7 +96,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=DA
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=DATE_TIME 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=DATE_TIME 1`] = `
 [
   "IS",
   "IS_RELATIVE",
@@ -110,7 +110,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=DA
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=EMAILS 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=EMAILS 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -119,7 +119,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=EM
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=FILES 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=FILES 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -128,7 +128,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=FI
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=FULL_NAME 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=FULL_NAME 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -137,7 +137,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=FU
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=LINKS 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=LINKS 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -146,7 +146,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=LI
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=MULTI_SELECT 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=MULTI_SELECT 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -155,7 +155,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=MU
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=NUMBER 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=NUMBER 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -166,7 +166,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=NU
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=PHONES 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=PHONES 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -175,7 +175,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=PH
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=RATING 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=RATING 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -186,7 +186,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=RA
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=RAW_JSON 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=RAW_JSON 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -195,7 +195,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=RA
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=RELATION 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=RELATION 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -204,7 +204,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=RE
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=SELECT 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=SELECT 1`] = `
 [
   "IS",
   "IS_NOT",
@@ -213,7 +213,7 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=SE
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=TEXT 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=TEXT 1`] = `
 [
   "CONTAINS",
   "DOES_NOT_CONTAIN",
@@ -222,13 +222,13 @@ exports[`getRecordFilterOperands returns the expected operands for filterType=TE
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=TS_VECTOR 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=TS_VECTOR 1`] = `
 [
   "VECTOR_SEARCH",
 ]
 `;
 
-exports[`getRecordFilterOperands returns the expected operands for filterType=UUID 1`] = `
+exports[`getRecordFilterOperands > returns the expected operands for filterType=UUID 1`] = `
 [
   "IS",
   "IS_NOT",

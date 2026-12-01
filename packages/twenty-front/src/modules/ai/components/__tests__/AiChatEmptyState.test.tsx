@@ -13,7 +13,7 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 
-jest.mock('@/ai/components/suggested-prompts/AiChatSuggestedPrompts', () => ({
+vi.mock('@/ai/components/suggested-prompts/AiChatSuggestedPrompts', () => ({
   AiChatSuggestedPrompts: () => <div data-testid="suggested-prompts" />,
 }));
 
@@ -25,7 +25,7 @@ const Wrapper = ({ children }: { children: ReactNode }) => (
 
 describe('AiChatEmptyState', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     jotaiStore.set(newAiChatThreadIdState.atom, THREAD_ID);
     jotaiStore.set(currentAiChatThreadState.atom, THREAD_ID);

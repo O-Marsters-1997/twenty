@@ -55,7 +55,7 @@ describe('CommandMenuButton', () => {
 });
 
 it('shows a disabled percentage button during export and restores the action afterward', async () => {
-  const onClick = jest.fn();
+  const onClick = vi.fn();
   const command = {
     key: 'export',
     label: 'Export',

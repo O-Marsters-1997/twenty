@@ -13,7 +13,7 @@ import {
 } from '@/ui/utilities/state/jotai/jotaiStore';
 import { messages } from '~/locales/generated/en';
 
-jest.mock('@/onboarding/components/WelcomeOverlay/WelcomePersonChip', () => ({
+vi.mock('@/onboarding/components/WelcomeOverlay/WelcomePersonChip', () => ({
   WelcomePersonChip: () => <span data-testid="person-chip" />,
 }));
 

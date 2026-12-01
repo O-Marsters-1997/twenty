@@ -6,10 +6,10 @@ import { shouldContinueAiChatInSidePanelState } from '@/ai/states/shouldContinue
 import { shouldOpenAiChatAfterOnboardingState } from '@/onboarding/states/shouldOpenAiChatAfterOnboardingState';
 import { SidePanelAskAiHandoffEffect } from '@/side-panel/components/SidePanelAskAiHandoffEffect';
 
-const openAskAiPage = jest.fn();
-const onContinueChatFromFullWidth = jest.fn();
+const openAskAiPage = vi.fn();
+const onContinueChatFromFullWidth = vi.fn();
 
-jest.mock('@/side-panel/hooks/useOpenAskAiPageInSidePanel', () => ({
+vi.mock('@/side-panel/hooks/useOpenAskAiPageInSidePanel', () => ({
   useOpenAskAiPageInSidePanel: () => ({ openAskAiPage }),
 }));
 

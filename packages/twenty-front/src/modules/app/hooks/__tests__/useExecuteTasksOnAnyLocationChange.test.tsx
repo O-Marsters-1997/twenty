@@ -14,9 +14,9 @@ import {
 import type { PageLayout } from '@/page-layout/types/PageLayout';
 import { toDraftPageLayout } from '@/page-layout/utils/toDraftPageLayout';
 
-const mockCloseAnyOpenDropdown = jest.fn();
+const mockCloseAnyOpenDropdown = vi.fn();
 
-jest.mock('@/ui/layout/dropdown/hooks/useCloseAnyOpenDropdown', () => ({
+vi.mock('@/ui/layout/dropdown/hooks/useCloseAnyOpenDropdown', () => ({
   useCloseAnyOpenDropdown: () => ({
     closeAnyOpenDropdown: mockCloseAnyOpenDropdown,
   }),
@@ -32,7 +32,7 @@ const getWrapper =
 
 describe('useExecuteTasksOnAnyLocationChange', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should reset page layout edit state when layout customization is inactive', () => {

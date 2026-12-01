@@ -6,7 +6,7 @@ import { useSearchableObjectNameSingulars } from '@/side-panel/hooks/useSearchab
 import { sidePanelShowHiddenObjectsState } from '@/side-panel/states/sidePanelShowHiddenObjectsState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
-jest.mock('@/object-metadata/hooks/useReadableObjectMetadataItems', () => ({
+vi.mock('@/object-metadata/hooks/useReadableObjectMetadataItems', () => ({
   useReadableObjectMetadataItems: () => ({
     readableObjectMetadataItems: [
       { nameSingular: 'company', isSearchable: true },

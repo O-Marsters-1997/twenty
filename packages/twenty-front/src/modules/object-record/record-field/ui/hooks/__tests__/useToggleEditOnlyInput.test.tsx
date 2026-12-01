@@ -36,7 +36,7 @@ const mocks: MockedResponse[] = [
         input: { idealCustomerProfile: true },
       },
     },
-    result: jest.fn(() => ({
+    result: vi.fn(() => ({
       data: {
         updateCompany: {
           ...generateMockRecordNode({

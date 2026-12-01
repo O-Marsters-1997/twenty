@@ -12,16 +12,13 @@ import {
 import type { PageLayout } from '@/page-layout/types/PageLayout';
 import { PageLayoutType, WidgetType } from '~/generated-metadata/graphql';
 
-const mockExitLayoutCustomizationMode = jest.fn();
+const mockExitLayoutCustomizationMode = vi.fn();
 
-jest.mock(
-  '@/layout-customization/hooks/useExitLayoutCustomizationMode',
-  () => ({
-    useExitLayoutCustomizationMode: () => ({
-      exitLayoutCustomizationMode: mockExitLayoutCustomizationMode,
-    }),
+vi.mock('@/layout-customization/hooks/useExitLayoutCustomizationMode', () => ({
+  useExitLayoutCustomizationMode: () => ({
+    exitLayoutCustomizationMode: mockExitLayoutCustomizationMode,
   }),
-);
+}));
 
 const PAGE_LAYOUT_ID = 'page-layout-id';
 
@@ -33,7 +30,7 @@ const getWrapper =
 
 describe('useCancelLayoutCustomization', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('restores the persisted order in the draft', () => {

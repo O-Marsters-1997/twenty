@@ -11,17 +11,17 @@ import {
 } from '@/ui/utilities/state/jotai/jotaiStore';
 import { sleep } from '~/utils/sleep';
 
-const openRecordTarget = jest.fn();
-const openViewTarget = jest.fn();
-const processWorkspaceSetupCompletion = jest.fn();
+const openRecordTarget = vi.fn();
+const openViewTarget = vi.fn();
+const processWorkspaceSetupCompletion = vi.fn();
 
-jest.mock('@/ai/hooks/useChatTargetNavigation', () => ({
+vi.mock('@/ai/hooks/useChatTargetNavigation', () => ({
   useChatTargetNavigation: () => ({ openRecordTarget, openViewTarget }),
 }));
 
-jest.mock('~/utils/sleep', () => ({ sleep: jest.fn() }));
+vi.mock('~/utils/sleep', () => ({ sleep: vi.fn() }));
 
-jest.mock('@/ai/hooks/useProcessWorkspaceSetupCompletion', () => ({
+vi.mock('@/ai/hooks/useProcessWorkspaceSetupCompletion', () => ({
   useProcessWorkspaceSetupCompletion: () => ({
     processWorkspaceSetupCompletion,
   }),
@@ -53,7 +53,7 @@ const renderUpdateStreamingPartsWithDiff = () => {
 describe('useUpdateStreamingPartsWithDiff', () => {
   beforeEach(() => {
     resetJotaiStore();
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     jotaiStore.set(
       agentChatUISessionStartTimeState.atom,
       Temporal.Instant.from(SESSION_START),

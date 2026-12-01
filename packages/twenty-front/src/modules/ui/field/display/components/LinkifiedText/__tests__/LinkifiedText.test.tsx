@@ -5,7 +5,7 @@ import { LinkifiedText } from '@/ui/field/display/components/LinkifiedText/Linki
 
 it('keeps field URL navigation explicit and separate from its row action', async () => {
   const user = userEvent.setup();
-  const onClick = jest.fn();
+  const onClick = vi.fn();
 
   render(
     <div onClick={onClick}>

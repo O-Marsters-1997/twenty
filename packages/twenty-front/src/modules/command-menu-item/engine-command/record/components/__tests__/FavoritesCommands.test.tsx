@@ -8,10 +8,10 @@ import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMeta
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
 const mockObjectMetadataItem = getMockObjectMetadataItemOrThrow('person');
-const mockCreateManyNavigationMenuItems = jest.fn();
-const mockDeleteManyNavigationMenuItems = jest.fn();
+const mockCreateManyNavigationMenuItems = vi.fn();
+const mockDeleteManyNavigationMenuItems = vi.fn();
 
-jest.mock(
+vi.mock(
   '@/command-menu-item/engine-command/hooks/useHeadlessCommandContextApi',
   () => ({
     useHeadlessCommandContextApi: () => ({
@@ -25,7 +25,7 @@ jest.mock(
   }),
 );
 
-jest.mock(
+vi.mock(
   '@/navigation-menu-item/common/hooks/useCreateManyNavigationMenuItems',
   () => ({
     useCreateManyNavigationMenuItems: () => ({
@@ -34,7 +34,7 @@ jest.mock(
   }),
 );
 
-jest.mock(
+vi.mock(
   '@/navigation-menu-item/common/hooks/useDeleteManyNavigationMenuItems',
   () => ({
     useDeleteManyNavigationMenuItems: () => ({
@@ -43,7 +43,7 @@ jest.mock(
   }),
 );
 
-jest.mock(
+vi.mock(
   '@/navigation-menu-item/display/hooks/useNavigationMenuItemsData',
   () => ({
     useNavigationMenuItemsData: () => ({
@@ -92,7 +92,7 @@ const renderCommand = (command: ReactNode) => {
 };
 
 beforeEach(() => {
-  jest.clearAllMocks();
+  vi.clearAllMocks();
 });
 
 it('adds every selected record that is not a favorite yet', async () => {
