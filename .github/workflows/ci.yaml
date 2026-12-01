@@ -134,7 +134,7 @@ jobs:
   static:
     needs: changes
     if: needs.changes.outputs.front == 'true' || needs.changes.outputs.ui == 'true' || needs.changes.outputs.shared == 'true' || needs.changes.outputs.emails == 'true' || needs.changes.outputs.utils == 'true' || needs.changes.outputs.knip == 'true'
-    timeout-minutes: 30
+    timeout-minutes: 60
     runs-on: ubuntu-latest
     env:
       NODE_OPTIONS: '--max-old-space-size=6144'
