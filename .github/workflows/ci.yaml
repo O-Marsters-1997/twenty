@@ -225,9 +225,9 @@ jobs:
         run: |
           cp .env.example .env
           bunx playwright install --with-deps chromium
-      - name: Run the login e2e
+      - name: Run the login page smoke test
         working-directory: packages/twenty-e2e-testing
-        run: bunx playwright test --project=setup
+        run: bunx playwright test --project=smoke
       - name: Compose logs
         if: failure()
         working-directory: packages/twenty-docker
