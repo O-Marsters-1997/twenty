@@ -1,7 +1,7 @@
 import { expect, test } from '../lib/fixtures/screenshot';
 import { deleteCoreWorkflows } from '../lib/requests/delete-core-workflows';
 
-test('Create workflow', async ({ page }) => {
+test('Create workflow', { tag: '@workflows' }, async ({ page }) => {
   await page.goto(process.env.LINK);
 
   const workflowsFolder = page.getByRole('button', { name: 'Workflows' });

@@ -65,7 +65,7 @@ const query = `query FindOnePerson($objectRecordId: UUID!) {
   }
 }`;
 
-test('Create and update record', async ({ page }) => {
+test('Create and update record', { tag: '@records' }, async ({ page }) => {
   await page.goto('/objects/people');
   await page.getByRole('button', { name: 'Create Person' }).click();
 

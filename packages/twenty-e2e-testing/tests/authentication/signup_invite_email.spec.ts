@@ -7,7 +7,7 @@ import { expect, test } from './fixture';
 
 test.use({ storageState: { cookies: [], origins: [] } });
 
-test('Sign up with invite link via email', async ({
+test('Sign up with invite link via email', { tag: '@auth' }, async ({
   browser,
   page,
   loginPage,
