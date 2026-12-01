@@ -128,7 +128,7 @@ jobs:
         with:
           key-prefix: moon-front-test-${{ matrix.shard }}
       - run: npx moon run twenty-front:reset-env
-      - run: npx moon run twenty-front:test -- --maxWorkers=1 --shard=${{ matrix.shard }}/4
+      - run: npx moon run twenty-front:test -- --shard=${{ matrix.shard }}/4
 
   ui:
     needs: changes
@@ -215,8 +215,16 @@ jobs:
           fetch-depth: 0
           filter: blob:none
       - uses: ./.github/actions/bun-install
+      - uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3
       - name: Build the Go-only image
-        run: docker build -f packages/twenty-docker/twenty/Dockerfile -t twentycrm/twenty:ci .
+        uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6
+        with:
+          context: .
+          file: packages/twenty-docker/twenty/Dockerfile
+          tags: twentycrm/twenty:ci
+          load: true
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
       - name: Start compose
         working-directory: packages/twenty-docker
         run: docker compose up -d --wait --wait-timeout 300
