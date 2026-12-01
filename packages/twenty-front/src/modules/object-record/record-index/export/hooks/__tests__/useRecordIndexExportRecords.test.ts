@@ -1,5 +1,6 @@
 import { saveAs } from 'file-saver';
 import { CSV_INJECTION_PREVENTION_ZWJ } from 'twenty-shared/constants';
+import type { MockedFunction } from 'vitest';
 import type { FieldMetadata } from '@/object-record/record-field/ui/types/FieldMetadata';
 
 import {
@@ -10,11 +11,11 @@ import {
 import type { ColumnDefinition } from '@/object-record/record-table/types/ColumnDefinition';
 import { FieldMetadataType, RelationType } from '~/generated-metadata/graphql';
 
-jest.mock('file-saver', () => ({
-  saveAs: jest.fn(),
+vi.mock('file-saver', () => ({
+  saveAs: vi.fn(),
 }));
 
-jest.useFakeTimers();
+vi.useFakeTimers();
 
 describe('generateCsv', () => {
   it('generates a csv with formatted headers', async () => {
@@ -444,19 +445,14 @@ describe('generateCsv', () => {
 });
 
 describe('csvDownloader', () => {
-  const mockSaveAs = saveAs as jest.MockedFunction<typeof saveAs>;
+  const mockSaveAs = saveAs as MockedFunction<typeof saveAs>;
 
   beforeEach(() => {
     mockSaveAs.mockClear();
   });
 
   const readBlob = async (blob: Blob): Promise<ArrayBuffer> =>
-    new Promise<ArrayBuffer>((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onload = () => resolve(reader.result as ArrayBuffer);
-      reader.onerror = reject;
-      reader.readAsArrayBuffer(blob);
-    });
+    blob.arrayBuffer();
 
   const columns: Pick<
     ColumnDefinition<FieldMetadata>,

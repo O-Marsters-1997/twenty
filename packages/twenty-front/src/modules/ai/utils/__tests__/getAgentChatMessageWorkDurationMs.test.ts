@@ -4,11 +4,11 @@ const STARTED_AT = '2026-01-01T10:00:00.000Z';
 
 describe('getAgentChatMessageWorkDurationMs', () => {
   beforeEach(() => {
-    jest.useFakeTimers().setSystemTime(new Date('2026-01-01T10:00:30.000Z'));
+    vi.useFakeTimers().setSystemTime(new Date('2026-01-01T10:00:30.000Z'));
   });
 
   afterEach(() => {
-    jest.useRealTimers();
+    vi.useRealTimers();
   });
 
   it('returns the time between start and finish', () => {

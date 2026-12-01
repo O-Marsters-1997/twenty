@@ -5,6 +5,7 @@ import { act, renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 import { createElement, type ReactNode } from 'react';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
+import type { Mock } from 'vitest';
 import { useHandleResetPassword } from '@/auth/sign-in-up/hooks/useHandleResetPassword';
 import { workspacePublicDataState } from '@/auth/states/workspacePublicDataState';
 import { useReadCaptchaToken } from '@/captcha/hooks/useReadCaptchaToken';
@@ -13,15 +14,15 @@ import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import type { PublicWorkspaceData } from '~/generated-metadata/graphql';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
-const mockEnqueueToast = jest.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
-jest.mock('@apollo/client/react');
-jest.mock('@/captcha/hooks/useReadCaptchaToken');
-jest.mock('@/client-config/hooks/useCaptcha');
+vi.mock('@apollo/client/react');
+vi.mock('@/captcha/hooks/useReadCaptchaToken');
+vi.mock('@/client-config/hooks/useCaptcha');
 
 dynamicActivate(SOURCE_LOCALE);
 
@@ -56,16 +57,16 @@ const renderHooksWithoutWorkspace = () => {
 };
 
 describe('useHandleResetPassword', () => {
-  const emailPasswordResetLinkMock = jest.fn();
+  const emailPasswordResetLinkMock = vi.fn();
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
 
-    (useMutation as unknown as jest.Mock).mockReturnValue([
+    (useMutation as unknown as Mock).mockReturnValue([
       emailPasswordResetLinkMock,
     ]);
-    (useCaptcha as jest.Mock).mockReturnValue({ isCaptchaReady: true });
-    (useReadCaptchaToken as jest.Mock).mockReturnValue({
+    (useCaptcha as Mock).mockReturnValue({ isCaptchaReady: true });
+    (useReadCaptchaToken as Mock).mockReturnValue({
       readCaptchaToken: () => 'mock-captcha-token',
     });
   });
@@ -124,7 +125,7 @@ describe('useHandleResetPassword', () => {
   });
 
   it('should show error message if captcha is not ready', async () => {
-    (useCaptcha as jest.Mock).mockReturnValue({ isCaptchaReady: false });
+    (useCaptcha as Mock).mockReturnValue({ isCaptchaReady: false });
 
     const { result } = renderHooks();
     await act(() => result.current.handleResetPassword('test@example.com')());

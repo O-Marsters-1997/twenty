@@ -4,17 +4,14 @@ import type { LineChartEnrichedSeries } from '@/page-layout/widgets/graph/graph-
 import type { LineChartSeriesWithColor } from '@/page-layout/widgets/graph/graph-widget-line-chart/types/LineChartSeriesWithColor';
 import type { GraphColorRegistry } from '@/page-layout/widgets/graph/types/GraphColorRegistry';
 
-const mockUseAtomComponentStateValue = jest.fn();
-jest.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({
-    useAtomComponentStateValue: () => mockUseAtomComponentStateValue(),
-  }),
-);
+const mockUseAtomComponentStateValue = vi.fn();
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: () => mockUseAtomComponentStateValue(),
+}));
 
 describe('useLineChartData', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockUseAtomComponentStateValue.mockReturnValue([]);
   });
 

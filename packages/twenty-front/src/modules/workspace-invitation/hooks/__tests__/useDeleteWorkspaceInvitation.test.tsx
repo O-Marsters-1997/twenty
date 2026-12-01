@@ -3,10 +3,10 @@ import { useDeleteWorkspaceInvitation } from '@/workspace-invitation/hooks/useDe
 import { GetWorkspaceInvitationsDocument } from '~/generated-metadata/graphql';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 
-const mutationCallSpy = jest.fn();
+const mutationCallSpy = vi.fn();
 
-jest.mock('@apollo/client/react', () => ({
-  ...jest.requireActual('@apollo/client/react'),
+vi.mock('@apollo/client/react', async () => ({
+  ...(await vi.importActual('@apollo/client/react')),
   useMutation: () => [mutationCallSpy],
 }));
 
@@ -16,7 +16,7 @@ const Wrapper = getJestMetadataAndApolloMocksWrapper({
 
 describe('useDeleteWorkspaceInvitation', () => {
   afterEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('Delete Workspace Invitation', async () => {

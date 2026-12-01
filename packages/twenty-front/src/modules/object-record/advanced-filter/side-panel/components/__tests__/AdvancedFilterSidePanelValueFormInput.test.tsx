@@ -14,11 +14,11 @@ import { useSetAtomComponentState } from '@/ui/utilities/state/jotai/hooks/useSe
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
-jest.mock('@/object-record/record-field/ui/components/FormFieldInput', () => ({
+vi.mock('@/object-record/record-field/ui/components/FormFieldInput', () => ({
   FormFieldInput: () => <div data-testid="form-field-input" />,
 }));
 
-jest.mock(
+vi.mock(
   '@/object-record/record-field/ui/form-types/components/FormMultiSelectFieldInput',
   () => ({
     FormMultiSelectFieldInput: ({
@@ -29,7 +29,7 @@ jest.mock(
   }),
 );
 
-jest.mock(
+vi.mock(
   '@/object-record/record-field/ui/form-types/components/FormWorkspaceMemberFilterValueInput',
   () => ({
     FormWorkspaceMemberFilterValueInput: () => (

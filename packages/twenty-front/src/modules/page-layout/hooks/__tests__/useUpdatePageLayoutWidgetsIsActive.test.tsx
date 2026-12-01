@@ -8,17 +8,17 @@ import { metadataStoreState } from '@/metadata-store/states/metadataStoreState';
 import { UPDATE_PAGE_LAYOUT_WIDGET_IS_ACTIVE } from '@/page-layout/graphql/mutations/updatePageLayoutWidgetIsActive';
 import { useUpdatePageLayoutWidgetsIsActive } from '@/page-layout/hooks/useUpdatePageLayoutWidgetsIsActive';
 
-const handleMetadataError = jest.fn();
+const handleMetadataError = vi.fn();
 
-jest.mock('@/metadata-error-handler/hooks/useMetadataErrorHandler', () => ({
+vi.mock('@/metadata-error-handler/hooks/useMetadataErrorHandler', () => ({
   useMetadataErrorHandler: () => ({ handleMetadataError }),
 }));
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  useToast: () => ({ enqueueToast: jest.fn() }),
+vi.mock('twenty-ui/components/feedback', () => ({
+  useToast: () => ({ enqueueToast: vi.fn() }),
 }));
 
-const updatePageLayoutWidgetIsActiveResult = jest.fn(
+const updatePageLayoutWidgetIsActiveResult = vi.fn(
   (variables: { id: string; isActive: boolean }) => ({
     data: {
       updatePageLayoutWidget: {
@@ -56,7 +56,7 @@ describe('useUpdatePageLayoutWidgetsIsActive', () => {
   let store: ReturnType<typeof createStore>;
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     store = createStore();
     store.set(metadataStoreState.atomFamily('pageLayoutWidgets'), {
       current: [

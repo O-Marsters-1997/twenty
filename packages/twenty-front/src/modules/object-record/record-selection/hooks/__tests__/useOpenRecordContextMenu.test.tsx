@@ -20,21 +20,21 @@ const isRecordSelectedAtom = isRecordSelectedComponentFamilyState.atomFamily({
   familyKey: recordId,
 });
 
-const mockOpenDropdown = jest.fn();
+const mockOpenDropdown = vi.fn();
 // Closing the side panel in layout customization mode resets the selection
-const mockCloseSidePanelMenu = jest.fn(() =>
+const mockCloseSidePanelMenu = vi.fn(() =>
   jotaiStore.set(isRecordSelectedAtom, false),
 );
 
-jest.mock('@/ui/layout/dropdown/hooks/useOpenDropdown', () => ({
+vi.mock('@/ui/layout/dropdown/hooks/useOpenDropdown', () => ({
   useOpenDropdown: () => ({ openDropdown: mockOpenDropdown }),
 }));
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({ closeSidePanelMenu: mockCloseSidePanelMenu }),
 }));
 
-jest.mock('@/ui/layout/hooks/useWorkspaceSurface', () => ({
+vi.mock('@/ui/layout/hooks/useWorkspaceSurface', () => ({
   useWorkspaceSurface: () => ({ type: 'main' }),
 }));
 
@@ -53,14 +53,14 @@ const Wrapper = ({ children }: { children: ReactNode }) => (
 describe('useOpenRecordContextMenu', () => {
   beforeEach(() => {
     resetJotaiStore();
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should keep the right-clicked record selected once the side panel has closed', () => {
     const { result } = renderHook(() => useOpenRecordContextMenu(), {
       wrapper: Wrapper,
     });
-    const preventDefault = jest.fn();
+    const preventDefault = vi.fn();
 
     act(() => {
       result.current.openRecordContextMenu({

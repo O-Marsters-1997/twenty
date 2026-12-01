@@ -12,7 +12,7 @@ describe('useUserTimezone', () => {
   beforeAll(() => {
     global.Intl = {
       ...originalIntl,
-      DateTimeFormat: jest.fn().mockImplementation(() => ({
+      DateTimeFormat: vi.fn().mockImplementation(() => ({
         resolvedOptions: () => ({ timeZone: mockSystemTimezone }),
       })),
     } as any;

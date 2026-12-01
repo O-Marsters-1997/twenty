@@ -18,8 +18,8 @@ import { getMentionTagContent } from '@/mention/utils/getMentionTagContent';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 
-jest.mock('@tiptap/react', () => ({
-  mergeAttributes: jest.requireActual('@tiptap/react').mergeAttributes,
+vi.mock('@tiptap/react', async () => ({
+  mergeAttributes: (await vi.importActual('@tiptap/react')).mergeAttributes,
   ReactNodeViewRenderer: () => () => ({}),
 }));
 

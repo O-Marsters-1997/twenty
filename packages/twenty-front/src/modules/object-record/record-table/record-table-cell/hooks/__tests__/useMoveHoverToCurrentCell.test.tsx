@@ -16,13 +16,13 @@ import { useMoveHoverToCurrentCell } from '@/object-record/record-table/record-t
 import { recordTableHoverPositionComponentState } from '@/object-record/record-table/states/recordTableHoverPositionComponentState';
 import { jotaiStore } from '@/ui/utilities/state/jotai/jotaiStore';
 
-jest.mock('twenty-ui/utilities', () => ({
-  ...jest.requireActual('twenty-ui/utilities'),
-  useIsTouchDevice: jest.fn(),
+vi.mock('twenty-ui/utilities', async () => ({
+  ...(await vi.importActual('twenty-ui/utilities')),
+  useIsTouchDevice: vi.fn(),
 }));
 
 const mockIsTouchDevice = (isTouchDevice: boolean) => {
-  jest.mocked(useIsTouchDevice).mockReturnValue(isTouchDevice);
+  vi.mocked(useIsTouchDevice).mockReturnValue(isTouchDevice);
 };
 
 const createWrapper =

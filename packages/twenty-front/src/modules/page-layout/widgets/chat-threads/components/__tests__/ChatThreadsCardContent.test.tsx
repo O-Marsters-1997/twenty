@@ -10,13 +10,13 @@ import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMeta
 
 const NETWORK_ERROR = new Error('Failed to fetch');
 
-const openRecordInSidePanel = jest.fn();
+const openRecordInSidePanel = vi.fn();
 
-jest.mock('@/side-panel/hooks/useOpenRecordInSidePanel', () => ({
+vi.mock('@/side-panel/hooks/useOpenRecordInSidePanel', () => ({
   useOpenRecordInSidePanel: () => ({ openRecordInSidePanel }),
 }));
 
-jest.mock('@/ai/components/AiChatThreadActionsDropdown', () => ({
+vi.mock('@/ai/components/AiChatThreadActionsDropdown', () => ({
   AiChatThreadActionsDropdown: () => null,
 }));
 
@@ -33,7 +33,7 @@ const THREAD: AgentChatThreadRecord = {
 const renderContent = ({
   loading = false,
   error,
-  onRetry = jest.fn(),
+  onRetry = vi.fn(),
   threads = [],
 }: {
   loading?: boolean;
@@ -48,7 +48,7 @@ const renderContent = ({
           loading={loading}
           error={error}
           onRetry={onRetry}
-          onDetachThread={jest.fn()}
+          onDetachThread={vi.fn()}
           threads={threads}
         />
       </MemoryRouter>
@@ -60,7 +60,7 @@ const renderContent = ({
 
 describe('ChatThreadsCardContent', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('opens a chat on top of the side panel, so back returns to the record', async () => {
@@ -84,7 +84,7 @@ describe('ChatThreadsCardContent', () => {
   });
 
   it('reports a failed load rather than an empty record, and retries', async () => {
-    const onRetry = jest.fn();
+    const onRetry = vi.fn();
 
     renderContent({ error: NETWORK_ERROR, onRetry });
 

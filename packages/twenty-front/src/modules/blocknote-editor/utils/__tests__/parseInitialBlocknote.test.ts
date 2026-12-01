@@ -24,7 +24,7 @@ describe('parseInitialBlocknote', () => {
   });
 
   it('should return undefined for invalid JSON', () => {
-    const consoleSpy = jest.spyOn(console, 'warn').mockImplementation();
+    const consoleSpy = vi.spyOn(console, 'warn').mockImplementation(() => {});
     expect(parseInitialBlocknote('invalid json')).toBeUndefined();
     expect(consoleSpy).toHaveBeenCalled();
     consoleSpy.mockRestore();
@@ -39,7 +39,7 @@ describe('parseInitialBlocknote', () => {
   });
 
   it('should use custom log context when parsing fails', () => {
-    const consoleSpy = jest.spyOn(console, 'warn').mockImplementation();
+    const consoleSpy = vi.spyOn(console, 'warn').mockImplementation(() => {});
     parseInitialBlocknote('invalid', 'Custom context');
     expect(consoleSpy).toHaveBeenCalledWith('Custom context');
     consoleSpy.mockRestore();

@@ -69,7 +69,7 @@ describe('AutocompleteRoot', () => {
   it('dismisses a picker before activating the outside target on a later click', async () => {
     const user = userEvent.setup();
     const store = createStore();
-    const onOutsideClick = jest.fn();
+    const onOutsideClick = vi.fn();
 
     render(
       <JotaiProvider store={store}>
@@ -98,7 +98,7 @@ describe('AutocompleteRoot', () => {
   it('allows an outside target to activate after keyboard dismissal', async () => {
     const user = userEvent.setup();
     const store = createStore();
-    const onOutsideClick = jest.fn();
+    const onOutsideClick = vi.fn();
 
     render(
       <JotaiProvider store={store}>
@@ -220,7 +220,7 @@ describe('AutocompleteRoot', () => {
   it('keeps the highlighted item when the same items are passed again', async () => {
     const user = userEvent.setup();
     const store = createStore();
-    const onItemHighlightedByUser = jest.fn();
+    const onItemHighlightedByUser = vi.fn();
 
     const { rerender } = render(
       <JotaiProvider store={store}>

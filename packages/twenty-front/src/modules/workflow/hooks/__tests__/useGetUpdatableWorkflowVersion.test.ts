@@ -1,8 +1,9 @@
 import { renderHook } from '@testing-library/react';
 import { useGetUpdatableWorkflowVersionOrThrow } from '@/workflow/hooks/useGetUpdatableWorkflowVersionOrThrow';
+import { useWorkflowWithCurrentVersion } from '@/workflow/hooks/useWorkflowWithCurrentVersion';
 import type { WorkflowWithCurrentVersion } from '@/workflow/types/Workflow';
 
-const mockCreateDraftFromWorkflowVersion = jest.fn().mockResolvedValue('457');
+const mockCreateDraftFromWorkflowVersion = vi.fn().mockResolvedValue('457');
 const mockWorkflowId = '123';
 const mockWorkflow = {
   id: mockWorkflowId,
@@ -12,28 +13,25 @@ const mockWorkflow = {
   },
 } as WorkflowWithCurrentVersion;
 
-jest.mock('@/workflow/hooks/useCreateDraftFromWorkflowVersion', () => ({
+vi.mock('@/workflow/hooks/useCreateDraftFromWorkflowVersion', () => ({
   useCreateDraftFromWorkflowVersion: () => ({
     createDraftFromWorkflowVersion: mockCreateDraftFromWorkflowVersion,
   }),
 }));
 
-jest.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue',
-  () => ({
-    useAtomComponentStateValue: jest.fn(() => mockWorkflowId),
-  }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomComponentStateValue', () => ({
+  useAtomComponentStateValue: vi.fn(() => mockWorkflowId),
+}));
 
-jest.mock('@/workflow/hooks/useWorkflowWithCurrentVersion', () => ({
-  useWorkflowWithCurrentVersion: jest.fn((workflowId) =>
+vi.mock('@/workflow/hooks/useWorkflowWithCurrentVersion', () => ({
+  useWorkflowWithCurrentVersion: vi.fn((workflowId) =>
     workflowId === mockWorkflowId ? mockWorkflow : undefined,
   ),
 }));
 
 describe('useGetUpdatableWorkflowVersionOrThrow', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should return draft version id when current version is draft', async () => {
@@ -56,10 +54,9 @@ describe('useGetUpdatableWorkflowVersionOrThrow', () => {
       },
     } as WorkflowWithCurrentVersion;
 
-    const {
-      useWorkflowWithCurrentVersion,
-    } = require('@/workflow/hooks/useWorkflowWithCurrentVersion');
-    useWorkflowWithCurrentVersion.mockReturnValue(mockActiveWorkflow);
+    vi.mocked(useWorkflowWithCurrentVersion).mockReturnValue(
+      mockActiveWorkflow,
+    );
 
     const { result } = renderHook(() =>
       useGetUpdatableWorkflowVersionOrThrow(),
@@ -75,10 +72,7 @@ describe('useGetUpdatableWorkflowVersionOrThrow', () => {
   });
 
   it('should throw an error when workflow is not found', async () => {
-    const {
-      useWorkflowWithCurrentVersion,
-    } = require('@/workflow/hooks/useWorkflowWithCurrentVersion');
-    useWorkflowWithCurrentVersion.mockReturnValue(undefined);
+    vi.mocked(useWorkflowWithCurrentVersion).mockReturnValue(undefined);
 
     const { result } = renderHook(() =>
       useGetUpdatableWorkflowVersionOrThrow(),

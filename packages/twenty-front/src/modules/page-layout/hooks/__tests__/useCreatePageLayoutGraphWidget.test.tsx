@@ -24,9 +24,9 @@ import {
   PageLayoutTestWrapper,
 } from './PageLayoutTestWrapper';
 
-jest.mock('uuid', () => ({
-  ...jest.requireActual('uuid'),
-  v4: jest.fn(() => 'mock-uuid'),
+vi.mock('uuid', async () => ({
+  ...(await vi.importActual('uuid')),
+  v4: vi.fn(() => 'mock-uuid'),
 }));
 
 const TAB_LIST_INSTANCE_ID = getTabListInstanceIdFromPageLayoutId(

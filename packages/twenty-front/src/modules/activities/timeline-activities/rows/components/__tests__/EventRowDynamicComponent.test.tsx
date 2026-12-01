@@ -6,7 +6,7 @@ import { EventRowDynamicComponent } from '@/activities/timeline-activities/rows/
 import type { TimelineActivity } from '@/activities/timeline-activities/types/TimelineActivity';
 import type { EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 
-jest.mock(
+vi.mock(
   '@/activities/timeline-activities/rows/main-object/components/EventRowMainObject',
   () => ({ EventRowMainObject: () => <div>Native timeline row</div> }),
 );

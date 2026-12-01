@@ -4,14 +4,14 @@ import { act, renderHook } from '@testing-library/react';
 
 import { useCopyToClipboard } from '~/hooks/useCopyToClipboard';
 
-const mockEnqueueToast = jest.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
-const mockWriteText = jest.fn();
+const mockWriteText = vi.fn();
 
 const setIsSecureContext = (isSecureContext: boolean) => {
   Object.defineProperty(window, 'isSecureContext', {
@@ -27,7 +27,7 @@ const renderUseCopyToClipboard = () =>
 
 describe('useCopyToClipboard', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockWriteText.mockResolvedValue(undefined);
     // jsdom ships no clipboard implementation
     Object.defineProperty(navigator, 'clipboard', {

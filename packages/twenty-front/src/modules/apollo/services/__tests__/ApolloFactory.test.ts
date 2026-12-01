@@ -1,6 +1,6 @@
 import { gql, InMemoryCache } from '@apollo/client';
 import { CombinedGraphQLErrors } from '@apollo/client/errors';
-import fetchMock, { enableFetchMocks } from 'jest-fetch-mock';
+import createFetchMock from 'vitest-fetch-mock';
 
 import { ApolloFactory, type Options } from '@/apollo/services/ApolloFactory';
 import { clearSessionGeneration } from '@/auth/utils/clearSessionGeneration';
@@ -13,10 +13,11 @@ import {
   WorkspaceDiscoverability,
 } from '~/generated-metadata/graphql';
 
-enableFetchMocks();
+const fetchMock = createFetchMock(vi);
+fetchMock.enableMocks();
 
-jest.mock('~/utils/sleep', () => ({
-  sleep: jest.fn().mockResolvedValue(undefined),
+vi.mock('~/utils/sleep', () => ({
+  sleep: vi.fn().mockResolvedValue(undefined),
 }));
 
 const UNAUTHENTICATED_RESPONSE = JSON.stringify({
@@ -34,10 +35,10 @@ const PERMISSION_DENIED_RESPONSE = JSON.stringify({
   ],
 });
 
-const mockOnError = jest.fn();
-const mockOnNetworkError = jest.fn();
-const mockOnPayloadTooLarge = jest.fn();
-const mockOnUnauthenticatedError = jest.fn();
+const mockOnError = vi.fn();
+const mockOnNetworkError = vi.fn();
+const mockOnPayloadTooLarge = vi.fn();
+const mockOnUnauthenticatedError = vi.fn();
 
 const mockWorkspaceMember = {
   id: 'workspace-member-id',
@@ -126,7 +127,7 @@ const makeRequest = async () => makeRequestWithContext();
 
 describe('ApolloFactory', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     fetchMock.resetMocks();
     clearSessionGeneration();
   });

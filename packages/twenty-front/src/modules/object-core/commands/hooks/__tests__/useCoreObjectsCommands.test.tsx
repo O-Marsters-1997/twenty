@@ -17,9 +17,9 @@ import { messages } from '~/locales/generated/en';
 i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
-const mockHasPermission = jest.fn();
+const mockHasPermission = vi.fn();
 
-jest.mock('@/settings/roles/hooks/useHasPermissionFlag', () => ({
+vi.mock('@/settings/roles/hooks/useHasPermissionFlag', () => ({
   useHasPermissionFlag: () => mockHasPermission(),
 }));
 

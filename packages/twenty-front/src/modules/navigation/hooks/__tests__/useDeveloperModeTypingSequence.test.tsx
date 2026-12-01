@@ -5,8 +5,8 @@ import type { ReactNode } from 'react';
 
 import { useDeveloperModeTypingSequence } from '@/navigation/hooks/useDeveloperModeTypingSequence';
 
-jest.mock('framer-motion', () => ({
-  ...jest.requireActual('framer-motion'),
+vi.mock('framer-motion', async () => ({
+  ...(await vi.importActual('framer-motion')),
   useReducedMotion: () => false,
 }));
 

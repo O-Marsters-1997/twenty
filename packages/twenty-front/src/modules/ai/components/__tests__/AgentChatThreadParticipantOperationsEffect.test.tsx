@@ -17,19 +17,16 @@ const PARTICIPANT_OBJECT_METADATA_ITEM = {
   nameSingular: CoreObjectNameSingular.AgentChatThreadParticipant,
 };
 
-jest.mock('@/sse-db-event/hooks/useListenToEventsForQuery', () => ({
-  useListenToEventsForQuery: jest.fn(),
+vi.mock('@/sse-db-event/hooks/useListenToEventsForQuery', () => ({
+  useListenToEventsForQuery: vi.fn(),
 }));
 
-jest.mock(
-  '@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue',
-  () => ({
-    useAtomFamilySelectorValue: (selector: unknown) =>
-      selector === objectMetadataItemFamilySelector
-        ? PARTICIPANT_OBJECT_METADATA_ITEM
-        : undefined,
-  }),
-);
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomFamilySelectorValue', () => ({
+  useAtomFamilySelectorValue: (selector: unknown) =>
+    selector === objectMetadataItemFamilySelector
+      ? PARTICIPANT_OBJECT_METADATA_ITEM
+      : undefined,
+}));
 
 const THREAD_ID = '20202020-0000-4000-8000-0000000000aa';
 const PARTICIPANT_ID = '20202020-0000-4000-8000-0000000000bb';

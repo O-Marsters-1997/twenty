@@ -15,37 +15,37 @@ import { settingsRolesIsLoadingState } from '@/settings/roles/states/settingsRol
 import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 import { RoutedFlowStateScopeContext } from '@/ui/utilities/state/contexts/RoutedFlowStateScopeContext';
 
-const mockSaveDraftRoleToDB = jest.fn();
-const mockLoadCurrentUser = jest.fn();
-const mockEnqueueToast = jest.fn();
-const mockNavigateSettings = jest.fn();
+const mockSaveDraftRoleToDB = vi.fn();
+const mockLoadCurrentUser = vi.fn();
+const mockEnqueueToast = vi.fn();
+const mockNavigateSettings = vi.fn();
 
-jest.mock('@/settings/roles/components/SettingsRolesQueryEffect', () => ({
+vi.mock('@/settings/roles/components/SettingsRolesQueryEffect', () => ({
   SettingsRolesQueryEffect: () => null,
 }));
 
-jest.mock('@/ui/layout/page/components/WorkspaceRouteUnavailable', () => ({
+vi.mock('@/ui/layout/page/components/WorkspaceRouteUnavailable', () => ({
   WorkspaceRouteUnavailable: () => <div>Role unavailable</div>,
 }));
 
-jest.mock('@/settings/roles/role/hooks/useSaveDraftRoleToDB', () => ({
+vi.mock('@/settings/roles/role/hooks/useSaveDraftRoleToDB', () => ({
   useSaveDraftRoleToDB: () => ({ saveDraftRoleToDB: mockSaveDraftRoleToDB }),
 }));
 
-jest.mock('@/users/hooks/useLoadCurrentUser', () => ({
+vi.mock('@/users/hooks/useLoadCurrentUser', () => ({
   useLoadCurrentUser: () => ({ loadCurrentUser: mockLoadCurrentUser }),
 }));
 
-jest.mock('~/hooks/useNavigateSettings', () => ({
+vi.mock('~/hooks/useNavigateSettings', () => ({
   useNavigateSettings: () => mockNavigateSettings,
 }));
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
-jest.mock('@/settings/components/layout/SettingsPageLayout', () => ({
+vi.mock('@/settings/components/layout/SettingsPageLayout', () => ({
   SettingsPageLayout: ({
     actionButton,
     children,
@@ -60,28 +60,25 @@ jest.mock('@/settings/components/layout/SettingsPageLayout', () => ({
   ),
 }));
 
-jest.mock('@/settings/components/layout/SettingsTabBar', () => ({
+vi.mock('@/settings/components/layout/SettingsTabBar', () => ({
   SettingsTabBar: () => null,
 }));
 
-jest.mock(
-  '@/settings/roles/role/components/SettingsRoleLabelContainer',
-  () => ({
-    SettingsRoleLabelContainer: () => null,
-  }),
-);
+vi.mock('@/settings/roles/role/components/SettingsRoleLabelContainer', () => ({
+  SettingsRoleLabelContainer: () => null,
+}));
 
-jest.mock(
+vi.mock(
   '@/settings/roles/role-assignment/components/SettingsRoleAssignment',
   () => ({ SettingsRoleAssignment: () => null }),
 );
 
-jest.mock(
+vi.mock(
   '@/settings/roles/role-permissions/components/SettingsRolePermissions',
   () => ({ SettingsRolePermissions: () => null }),
 );
 
-jest.mock(
+vi.mock(
   '@/settings/roles/role-settings/components/SettingsRoleSettings',
   () => ({ SettingsRoleSettings: () => null }),
 );
@@ -151,7 +148,7 @@ const renderSettingsRole = ({
 
 describe('SettingsRole', () => {
   afterEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it.each([null, 'role-creation-flow'])(

@@ -14,7 +14,7 @@ describe('sanitizeAndValidateInput', () => {
   });
 
   it('should skip validation for empty input', () => {
-    const validateInput = jest.fn(() => ({
+    const validateInput = vi.fn(() => ({
       isValid: false,
       errorMessage: 'fail',
     }));
@@ -26,7 +26,7 @@ describe('sanitizeAndValidateInput', () => {
   });
 
   it('should validate the trimmed input and propagate the result', () => {
-    const validateInput = jest.fn(() => ({
+    const validateInput = vi.fn(() => ({
       isValid: false,
       errorMessage: 'Invalid format',
     }));

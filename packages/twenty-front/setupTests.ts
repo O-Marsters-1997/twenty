@@ -1,4 +1,4 @@
-import '@testing-library/jest-dom';
+import '@testing-library/jest-dom/vitest';
 import {
   ReadableStream as NodeReadableStream,
   TransformStream as NodeTransformStream,
@@ -32,6 +32,17 @@ if (globalWithWebStreams.WritableStream === undefined) {
   globalWithWebStreams.WritableStream = NodeWritableStream;
 }
 
+const testingLibraryFakeTimerAdapter = {
+  advanceTimersByTime: (milliseconds: number) =>
+    vi.advanceTimersByTime(milliseconds),
+};
+
+globalWithWebStreams.jest = testingLibraryFakeTimerAdapter;
+
+if (typeof window !== 'undefined' && !('AnimationEvent' in window)) {
+  Object.defineProperty(window, 'AnimationEvent', { value: Event });
+}
+
 if (typeof window !== 'undefined') {
   Object.defineProperty(window, 'scrollTo', {
     value: () => {},
@@ -51,14 +62,29 @@ if (globalThis.ResizeObserver === undefined) {
     ResizeObserverMock as unknown as typeof ResizeObserver;
 }
 
-declare global {
-  namespace jest {
-    interface Matchers<R> {
-      toThrowError(error?: string | RegExp | Error): R;
-      toMatchSnapshot(propertyMatchers?: any): R;
-    }
-  }
+if (typeof window !== 'undefined' && window.localStorage === undefined) {
+  const storageEntries = new Map<string, string>();
 
+  Object.defineProperty(globalThis, 'localStorage', {
+    configurable: true,
+    value: {
+      getItem: (key: string) => storageEntries.get(key) ?? null,
+      setItem: (key: string, value: string) => {
+        storageEntries.set(key, String(value));
+      },
+      removeItem: (key: string) => {
+        storageEntries.delete(key);
+      },
+      clear: () => storageEntries.clear(),
+      key: (index: number) => [...storageEntries.keys()][index] ?? null,
+      get length() {
+        return storageEntries.size;
+      },
+    },
+  });
+}
+
+declare global {
   namespace Vi {
     interface Assertion {
       toMatchSnapshot(propertyMatchers?: any): void;

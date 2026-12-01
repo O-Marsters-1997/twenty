@@ -3,9 +3,9 @@ import { I18nProvider } from '@lingui/react';
 import { render, screen } from '@testing-library/react';
 import type { getDefaultStore } from 'jotai';
 import { MemoryRouter } from 'react-router-dom';
+import type * as ActualModule0 from 'twenty-shared/types';
 import { SidePanelPages } from 'twenty-shared/types';
 import { IconTable } from 'twenty-ui/icon';
-
 import { MAIN_CONTEXT_STORE_INSTANCE_ID } from '@/context-store/constants/MainContextStoreInstanceId';
 import { contextStoreCurrentObjectMetadataItemIdComponentState } from '@/context-store/states/contextStoreCurrentObjectMetadataItemIdComponentState';
 import { contextStoreTargetedRecordsRuleComponentState } from '@/context-store/states/contextStoreTargetedRecordsRuleComponentState';
@@ -17,6 +17,7 @@ import {
   makeWidget,
 } from '@/page-layout/testing/pageLayoutDraftFixtures';
 import { SidePanelRouter } from '@/side-panel/components/SidePanelRouter';
+import type * as ActualModule1 from '@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings';
 import { isSidePanelOpenedState } from '@/side-panel/states/isSidePanelOpenedState';
 import { sidePanelNavigationStackState } from '@/side-panel/states/sidePanelNavigationStackState';
 import { sidePanelSubPageStackComponentState } from '@/side-panel/states/sidePanelSubPageStackComponentState';
@@ -29,10 +30,14 @@ import {
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
-// The full page configs pull in the BlockNote editor, which jest cannot parse
-jest.mock('@/side-panel/constants/SidePanelPagesConfig', () => {
-  const { SidePanelPages: Pages } = jest.requireActual('twenty-shared/types');
-  const { SidePanelDashboardRecordTableSettings } = jest.requireActual(
+// The full page configs pull in the BlockNote editor, which the unit environment cannot parse
+vi.mock('@/side-panel/constants/SidePanelPagesConfig', async () => {
+  const { SidePanelPages: Pages } = await vi.importActual<typeof ActualModule0>(
+    'twenty-shared/types',
+  );
+  const { SidePanelDashboardRecordTableSettings } = await vi.importActual<
+    typeof ActualModule1
+  >(
     '@/side-panel/pages/page-layout/components/dashboard/SidePanelDashboardRecordTableSettings',
   );
 
@@ -46,7 +51,7 @@ jest.mock('@/side-panel/constants/SidePanelPagesConfig', () => {
   };
 });
 
-jest.mock(
+vi.mock(
   '@/object-record/record-field/ui/form-types/components/FormRecordRichTextFieldInput',
   () => ({ FormRecordRichTextFieldInput: () => null }),
 );

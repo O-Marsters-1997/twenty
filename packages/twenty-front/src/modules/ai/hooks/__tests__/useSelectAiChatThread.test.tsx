@@ -12,8 +12,8 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 
-jest.mock('@/ai/hooks/useProjectAiChatThreadToUrl', () => ({
-  useProjectAiChatThreadToUrl: () => ({ projectAiChatThreadToUrl: jest.fn() }),
+vi.mock('@/ai/hooks/useProjectAiChatThreadToUrl', () => ({
+  useProjectAiChatThreadToUrl: () => ({ projectAiChatThreadToUrl: vi.fn() }),
 }));
 
 const Wrapper = ({ children }: { children: ReactNode }) => (

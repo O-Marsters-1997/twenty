@@ -5,6 +5,7 @@ import { renderHook } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
 import { AppPath } from 'twenty-shared/types';
+import type { Mock } from 'vitest';
 import { useAuth } from '@/auth/hooks/useAuth';
 import { useVerifyLogin } from '@/auth/hooks/useVerifyLogin';
 import {
@@ -14,19 +15,19 @@ import {
 import { useNavigateApp } from '~/hooks/useNavigateApp';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 
-jest.mock('../useAuth', () => ({
-  useAuth: jest.fn(),
+vi.mock('../useAuth', () => ({
+  useAuth: vi.fn(),
 }));
 
-const mockEnqueueToast = jest.fn();
+const mockEnqueueToast = vi.fn();
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast: mockEnqueueToast }),
 }));
 
-jest.mock('~/hooks/useNavigateApp', () => ({
-  useNavigateApp: jest.fn(),
+vi.mock('~/hooks/useNavigateApp', () => ({
+  useNavigateApp: vi.fn(),
 }));
 
 dynamicActivate(SOURCE_LOCALE);
@@ -43,20 +44,20 @@ const renderHooks = () => {
 };
 
 describe('useVerifyLogin', () => {
-  const mockGetAuthTokensFromLoginToken = jest.fn();
+  const mockGetAuthTokensFromLoginToken = vi.fn();
 
-  const mockNavigate = jest.fn();
+  const mockNavigate = vi.fn();
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     localStorage.clear();
     resetJotaiStore();
 
-    (useAuth as jest.Mock).mockReturnValue({
+    (useAuth as Mock).mockReturnValue({
       getAuthTokensFromLoginToken: mockGetAuthTokensFromLoginToken,
     });
 
-    (useNavigateApp as jest.Mock).mockReturnValue(mockNavigate);
+    (useNavigateApp as Mock).mockReturnValue(mockNavigate);
   });
 
   it('should verify login token', async () => {

@@ -32,9 +32,9 @@ import {
 i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
-const navigate = jest.fn();
+const navigate = vi.fn();
 
-jest.mock('~/hooks/useNavigateApp', () => ({
+vi.mock('~/hooks/useNavigateApp', () => ({
   useNavigateApp: () => navigate,
 }));
 
@@ -79,7 +79,7 @@ const renderTriage = ({
 
 describe('NavigationDrawerAiChatTriageSection', () => {
   beforeEach(() => {
-    localStorage.clear();
+    window.localStorage.clear();
     resetJotaiStore();
     navigate.mockClear();
 
@@ -99,7 +99,7 @@ describe('NavigationDrawerAiChatTriageSection', () => {
     renderTriage({ summary: { ...READ_SUMMARY, hasUnreadOpenThread: true } });
 
     expect(
-      await screen.findByRole('button', { name: /^Open\s*, unread · 2$/ }),
+      await screen.findByRole('button', { name: /^Open\s*, unread\s*·\s*2$/ }),
     ).toBeVisible();
     expect(screen.getByRole('button', { name: 'Snoozed' })).toBeVisible();
     expect(screen.getByRole('button', { name: 'Done' })).toBeVisible();
@@ -109,7 +109,7 @@ describe('NavigationDrawerAiChatTriageSection', () => {
     renderTriage();
 
     expect(
-      await screen.findByRole('button', { name: 'Open · 2' }),
+      await screen.findByRole('button', { name: /^Open\s*·\s*2$/ }),
     ).toBeVisible();
   });
 
@@ -147,7 +147,7 @@ describe('NavigationDrawerAiChatTriageSection', () => {
     renderTriage({ summary: { ...READ_SUMMARY, needsInputThreadCount: 1 } });
 
     expect(
-      await screen.findByRole('button', { name: 'Needs input · 1' }),
+      await screen.findByRole('button', { name: /^Needs input\s*·\s*1$/ }),
     ).toBeVisible();
   });
 

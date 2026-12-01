@@ -14,16 +14,16 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 
-const updateAgentChatThreadInboxState = jest.fn();
-const closeSidePanelMenu = jest.fn();
+const updateAgentChatThreadInboxState = vi.fn();
+const closeSidePanelMenu = vi.fn();
 
-jest.mock('@/ai/hooks/useUpdateAgentChatThreadInboxState', () => ({
+vi.mock('@/ai/hooks/useUpdateAgentChatThreadInboxState', () => ({
   useUpdateAgentChatThreadInboxState: () => ({
     updateAgentChatThreadInboxState,
   }),
 }));
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({ closeSidePanelMenu }),
 }));
 
@@ -43,9 +43,9 @@ const Wrapper = ({ children }: { children: ReactNode }) => (
 
 describe('SidePanelSnoozeAiChatPage', () => {
   beforeEach(() => {
-    jest.useFakeTimers();
-    jest.setSystemTime(new Date(2026, 9, 1, 17, 59));
-    jest.clearAllMocks();
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date(2026, 9, 1, 17, 59));
+    vi.clearAllMocks();
     resetJotaiStore();
     jotaiStore.set(
       snoozeAiChatThreadIdsComponentState.atomFamily({ instanceId: PAGE_ID }),
@@ -54,7 +54,7 @@ describe('SidePanelSnoozeAiChatPage', () => {
   });
 
   afterEach(() => {
-    jest.useRealTimers();
+    vi.useRealTimers();
   });
 
   it('snoozes the chats until the picked time', () => {
@@ -77,7 +77,7 @@ describe('SidePanelSnoozeAiChatPage', () => {
   });
 
   it('opens the day and time picker for the chat in a dropdown', async () => {
-    const user = userEvent.setup({ advanceTimers: jest.advanceTimersByTime });
+    const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
 
     render(<SidePanelSnoozeAiChatPage />, { wrapper: Wrapper });
 
@@ -96,7 +96,7 @@ describe('SidePanelSnoozeAiChatPage', () => {
     render(<SidePanelSnoozeAiChatPage />, { wrapper: Wrapper });
 
     act(() => {
-      jest.setSystemTime(new Date(2026, 9, 1, 18, 1));
+      vi.setSystemTime(new Date(2026, 9, 1, 18, 1));
     });
     fireEvent.click(screen.getByText('This evening'));
 

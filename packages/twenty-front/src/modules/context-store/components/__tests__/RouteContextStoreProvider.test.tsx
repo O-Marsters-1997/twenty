@@ -7,21 +7,21 @@ import type { WorkspaceRouteObject } from '@/app/routing/types/WorkspaceRouteObj
 import { getWorkspaceRouteObjectsForSurface } from '@/app/routing/utils/getWorkspaceRouteObjectsForSurface';
 import { RouteContextStoreProvider } from '@/context-store/components/RouteContextStoreProvider';
 
-jest.mock('@/navigation/hooks/useLastVisitedView', () => ({
+vi.mock('@/navigation/hooks/useLastVisitedView', () => ({
   useLastVisitedView: () => ({
     getLastVisitedViewIdFromObjectNamePlural: () => undefined,
   }),
 }));
 
-jest.mock('@/object-metadata/states/objectMetadataItemsSelector', () => ({
+vi.mock('@/object-metadata/states/objectMetadataItemsSelector', () => ({
   objectMetadataItemsSelector: { key: 'object-metadata-items' },
 }));
 
-jest.mock('@/views/states/selectors/viewsSelector', () => ({
+vi.mock('@/views/states/selectors/viewsSelector', () => ({
   viewsSelector: { key: 'views' },
 }));
 
-jest.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', () => ({
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', () => ({
   useAtomStateValue: ({ key }: { key: string }) =>
     key === 'object-metadata-items'
       ? [
@@ -71,11 +71,11 @@ jest.mock('@/ui/utilities/state/jotai/hooks/useAtomStateValue', () => ({
         ],
 }));
 
-jest.mock('@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue', () => ({
+vi.mock('@/ui/utilities/state/jotai/hooks/useAtomFamilyStateValue', () => ({
   useAtomFamilyStateValue: () => ({ status: 'up-to-date' }),
 }));
 
-jest.mock('@/context-store/components/RouteContextStoreProviderEffect', () => ({
+vi.mock('@/context-store/components/RouteContextStoreProviderEffect', () => ({
   RouteContextStoreProviderEffect: ({
     viewId,
     objectMetadataItem,

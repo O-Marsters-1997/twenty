@@ -10,7 +10,7 @@ import { messages } from '~/locales/generated/en';
 i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
-jest.mock('@/ui/layout/page/components/PageCardHeader', () => ({
+vi.mock('@/ui/layout/page/components/PageCardHeader', () => ({
   PageCardHeader: ({ title }: { title: ReactNode }) => <div>{title}</div>,
 }));
 

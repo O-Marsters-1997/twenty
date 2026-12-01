@@ -17,11 +17,11 @@ i18n.activate(SOURCE_LOCALE);
 
 let mockFeatureFlagsMap: Record<string, boolean> = {};
 
-jest.mock('@/workspace/hooks/useWorkspaceFeatureFlagsMap', () => ({
+vi.mock('@/workspace/hooks/useWorkspaceFeatureFlagsMap', () => ({
   useWorkspaceFeatureFlagsMap: () => mockFeatureFlagsMap,
 }));
 
-jest.mock(
+vi.mock(
   '@/side-panel/pages/workflow/action/components/WorkflowActionMenuItems',
   () => ({
     WorkflowActionMenuItems: ({
@@ -42,7 +42,7 @@ const renderPicker = () =>
   render(
     <JotaiProvider store={jotaiStore}>
       <I18nProvider i18n={i18n}>
-        <SidePanelWorkflowSelectAction onActionSelected={jest.fn()} />
+        <SidePanelWorkflowSelectAction onActionSelected={vi.fn()} />
       </I18nProvider>
     </JotaiProvider>,
   );

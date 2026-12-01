@@ -23,35 +23,35 @@ const buildExistingLinks = (linkIds: string[]) => ({
   },
 });
 
-const query = jest.fn();
-const refetchQueries = jest.fn();
-const createManyRecords = jest.fn();
-const enqueueToast = jest.fn();
+const query = vi.fn();
+const refetchQueries = vi.fn();
+const createManyRecords = vi.fn();
+const enqueueToast = vi.fn();
 
-jest.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
+vi.mock('@/object-metadata/hooks/useApolloCoreClient', () => ({
   useApolloCoreClient: () => ({ query, refetchQueries }),
 }));
 
-jest.mock('@/object-record/hooks/useFindManyRecordsQuery', () => ({
+vi.mock('@/object-record/hooks/useFindManyRecordsQuery', () => ({
   useFindManyRecordsQuery: () => ({ findManyRecordsQuery: {} }),
 }));
 
-jest.mock('@/object-record/hooks/useCreateManyRecords', () => ({
+vi.mock('@/object-record/hooks/useCreateManyRecords', () => ({
   useCreateManyRecords: () => ({ createManyRecords }),
 }));
 
-jest.mock('twenty-ui/components/feedback', () => ({
-  ...jest.requireActual('twenty-ui/components/feedback'),
+vi.mock('twenty-ui/components/feedback', async () => ({
+  ...(await vi.importActual('twenty-ui/components/feedback')),
   useToast: () => ({ enqueueToast }),
 }));
 
-jest.mock('@/object-metadata/hooks/useObjectMetadataItems', () => ({
+vi.mock('@/object-metadata/hooks/useObjectMetadataItems', () => ({
   useObjectMetadataItems: () => ({
     objectMetadataItems: [companyObjectMetadataItem, personObjectMetadataItem],
   }),
 }));
 
-jest.mock(
+vi.mock(
   '@/object-record/record-field/ui/hooks/useObjectMorphJunctionConfig',
   () => ({
     useObjectMorphJunctionConfig: () => ({
@@ -79,7 +79,7 @@ const attachTo = async (objectNameSingular = 'company') => {
 
 describe('useAttachChatThreadToRecord', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     query.mockResolvedValue(buildExistingLinks([]));
     createManyRecords.mockResolvedValue([]);
     refetchQueries.mockResolvedValue([]);

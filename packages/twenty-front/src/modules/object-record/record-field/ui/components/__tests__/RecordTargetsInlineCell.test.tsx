@@ -10,11 +10,11 @@ import { recordStoreFamilyState } from '@/object-record/record-store/states/reco
 import { getJestMetadataAndApolloMocksWrapper } from '~/testing/jest/getJestMetadataAndApolloMocksWrapper';
 
 // Opening the picker searches records over the network, unreachable through MockedProvider.
-jest.mock(
+vi.mock(
   '@/object-record/record-picker/multiple-record-picker/hooks/useMultipleRecordPickerPerformSearch',
   () => ({
     useMultipleRecordPickerPerformSearch: () => ({
-      performSearch: jest.fn(),
+      performSearch: vi.fn(),
     }),
   }),
 );

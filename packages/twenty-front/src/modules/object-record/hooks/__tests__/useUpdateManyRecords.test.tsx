@@ -2,6 +2,7 @@ import { InMemoryCache } from '@apollo/client';
 import type { MockedResponse } from '@apollo/client/testing';
 import { renderHook, waitFor } from '@testing-library/react';
 import { act } from 'react';
+import type { Mock } from 'vitest';
 import { getRecordFromCache } from '@/object-record/cache/utils/getRecordFromCache';
 import { updateRecordFromCache } from '@/object-record/cache/utils/updateRecordFromCache';
 import { generateDepthRecordGqlFieldsFromRecord } from '@/object-record/graphql/record-gql-fields/utils/generateDepthRecordGqlFieldsFromRecord';
@@ -28,7 +29,7 @@ const getDefaultMocks = (
       query,
       variables,
     },
-    result: jest.fn(() => ({
+    result: vi.fn(() => ({
       data: {
         updatePeople: responseData,
       },
@@ -37,9 +38,9 @@ const getDefaultMocks = (
   },
 ];
 
-jest.mock('@/object-record/hooks/useRefetchAggregateQueries');
-const mockRefetchAggregateQueries = jest.fn();
-(useRefetchAggregateQueries as jest.Mock).mockReturnValue({
+vi.mock('@/object-record/hooks/useRefetchAggregateQueries');
+const mockRefetchAggregateQueries = vi.fn();
+(useRefetchAggregateQueries as Mock).mockReturnValue({
   refetchAggregateQueries: mockRefetchAggregateQueries,
 });
 
@@ -85,7 +86,7 @@ describe('useUpdateManyRecords', () => {
     );
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     cache = new InMemoryCache();
   });
 
@@ -208,7 +209,7 @@ describe('useUpdateManyRecords', () => {
             recordIdsToUpdate: personIds,
             updateOneRecordInput: updateInput,
           });
-          fail('Should have thrown an error');
+          expect.unreachable('Should have thrown an error');
         } catch (e) {
           expect(e).toMatchInlineSnapshot(`[Error: Internal server error]`);
           assertCachedRecordsMatch(personRecords);

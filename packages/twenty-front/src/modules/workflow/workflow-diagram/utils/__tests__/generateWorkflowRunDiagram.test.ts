@@ -1,23 +1,24 @@
 import { FieldMetadataType } from 'twenty-shared/types';
 import { StepStatus, type WorkflowRunStepInfos } from 'twenty-shared/workflow';
 import { v4 as uuidv4 } from 'uuid';
+import type { Mock } from 'vitest';
 import type { WorkflowStep, WorkflowTrigger } from '@/workflow/types/Workflow';
 import { generateWorkflowRunDiagram } from '@/workflow/workflow-diagram/utils/generateWorkflowRunDiagram';
 
-jest.mock('uuid', () => ({
-  ...jest.requireActual('uuid'),
-  v4: jest.fn(),
+vi.mock('uuid', async () => ({
+  ...(await vi.importActual('uuid')),
+  v4: vi.fn(),
 }));
 
 beforeEach(() => {
   let counter = 0;
-  (uuidv4 as jest.Mock).mockImplementation(
+  (uuidv4 as Mock).mockImplementation(
     () => `8f3b2121-f194-4ba4-9fbf-${counter++}`,
   );
 });
 
 afterAll(() => {
-  jest.resetAllMocks();
+  vi.resetAllMocks();
 });
 
 describe('generateWorkflowRunDiagram', () => {

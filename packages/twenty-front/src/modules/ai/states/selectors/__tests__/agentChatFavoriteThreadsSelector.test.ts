@@ -7,7 +7,7 @@ import { recordStoreFamilyState } from '@/object-record/record-store/states/reco
 
 const CHAT_OBJECT_METADATA_ID = 'chat-object-metadata-id';
 
-jest.mock('@/object-metadata/states/objectMetadataItemFamilySelector', () => ({
+vi.mock('@/object-metadata/states/objectMetadataItemFamilySelector', () => ({
   objectMetadataItemFamilySelector: {
     type: 'FamilySelector',
     selectorFamily: () =>

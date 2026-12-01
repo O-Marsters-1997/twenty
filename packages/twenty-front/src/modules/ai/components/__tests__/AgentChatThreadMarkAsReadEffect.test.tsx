@@ -11,9 +11,9 @@ import {
   resetJotaiStore,
 } from '@/ui/utilities/state/jotai/jotaiStore';
 
-const updateAgentChatThreadInboxState = jest.fn();
+const updateAgentChatThreadInboxState = vi.fn();
 
-jest.mock('@/ai/hooks/useUpdateAgentChatThreadInboxState', () => ({
+vi.mock('@/ai/hooks/useUpdateAgentChatThreadInboxState', () => ({
   useUpdateAgentChatThreadInboxState: () => ({
     updateAgentChatThreadInboxState,
   }),
@@ -30,7 +30,7 @@ const renderChatView = () =>
 
 describe('AgentChatThreadMarkAsReadEffect', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
     setAgentChatThreadList(jotaiStore, [
       {

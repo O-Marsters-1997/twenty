@@ -22,27 +22,27 @@ import { selectedItemIdComponentState } from '@/ui/layout/selectable-list/states
 import { focusStackState } from '@/ui/utilities/focus/states/focusStackState';
 import { FocusComponentType } from '@/ui/utilities/focus/types/FocusComponentType';
 
-jest.mock('@/side-panel/components/SidePanelTopBarInputFocusEffect', () => ({
+vi.mock('@/side-panel/components/SidePanelTopBarInputFocusEffect', () => ({
   SidePanelTopBarInputFocusEffect: () => null,
 }));
 
-jest.mock('@/side-panel/components/SidePanelTopBarRightCornerIcon', () => ({
+vi.mock('@/side-panel/components/SidePanelTopBarRightCornerIcon', () => ({
   SidePanelTopBarRightCornerIcon: () => null,
 }));
 
-jest.mock('@/side-panel/components/SidePanelExpandButton', () => ({
+vi.mock('@/side-panel/components/SidePanelExpandButton', () => ({
   SidePanelExpandButton: () => null,
 }));
 
-const mockCloseSidePanelMenu = jest.fn();
+const mockCloseSidePanelMenu = vi.fn();
 
 let mockContextChips: SidePanelContextChipProps[] = [];
 
-jest.mock('@/side-panel/hooks/useSidePanelContextChips', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelContextChips', () => ({
   useSidePanelContextChips: () => ({ contextChips: mockContextChips }),
 }));
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({
     closeSidePanelMenu: mockCloseSidePanelMenu,
   }),
@@ -50,7 +50,7 @@ jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
 
 let mockIsMobile = false;
 
-jest.mock('twenty-ui/utilities', () => ({
+vi.mock('twenty-ui/utilities', () => ({
   useIsMobile: () => mockIsMobile,
 }));
 
@@ -189,7 +189,7 @@ describe('SidePanelTopBar', () => {
   });
 
   it('handles Escape before the underlying page hotkeys', () => {
-    const underlyingPageEscapeHandler = jest.fn();
+    const underlyingPageEscapeHandler = vi.fn();
 
     document.addEventListener('keydown', underlyingPageEscapeHandler);
 

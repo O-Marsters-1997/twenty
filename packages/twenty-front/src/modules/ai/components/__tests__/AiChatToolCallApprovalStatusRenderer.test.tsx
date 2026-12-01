@@ -6,7 +6,7 @@ import type { ToolUIPart } from 'ai';
 import { AiChatToolCallApprovalStatusRenderer } from '@/ai/components/AiChatToolCallApprovalStatusRenderer';
 import type { ChatReferenceMatch } from '@/ai/types/ChatReferenceMatch';
 
-jest.mock('@/ai/components/ChatReferenceChip', () => ({
+vi.mock('@/ai/components/ChatReferenceChip', () => ({
   ChatReferenceChip: ({ reference }: { reference: ChatReferenceMatch }) => (
     <span data-testid="chat-reference-chip">{reference.displayName}</span>
   ),

@@ -16,7 +16,7 @@ const SIDE_PANEL_SURFACE: WorkspaceSurfaceContextValue = {
 };
 
 const renderSelect = (surface?: WorkspaceSurfaceContextValue) => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
 
   const Wrapper = ({ children }: { children: ReactNode }) => (
     <JotaiProvider store={createStore()}>

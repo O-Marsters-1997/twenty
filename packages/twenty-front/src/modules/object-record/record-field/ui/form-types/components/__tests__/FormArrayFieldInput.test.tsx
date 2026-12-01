@@ -26,7 +26,7 @@ const renderArrayField = ({
 }: {
   defaultValue?: string[];
 } = {}) => {
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   renderWithProviders(
     <>
       <button>Before</button>
@@ -140,7 +140,7 @@ it('keeps a blank first item draft in place without adding it when Tab leaves th
 
 it('adds the typed secondary link when Tab leaves the links field', async () => {
   const user = userEvent.setup();
-  const onChange = jest.fn();
+  const onChange = vi.fn();
   renderWithProviders(
     <>
       <FormLinksFieldInput

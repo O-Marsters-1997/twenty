@@ -4,6 +4,7 @@ import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createStore, Provider } from 'jotai';
 import type { ReactNode } from 'react';
+import type { Mocked } from 'vitest';
 
 import { EditLinkDropdown } from '@/advanced-text-editor/components/EditLinkDropdown';
 import type { EditLinkEditor } from '@/advanced-text-editor/types/EditLinkEditor';
@@ -25,18 +26,18 @@ const renderWithStore = (children: ReactNode) => {
 };
 
 const createEditor = () => {
-  const commands: jest.Mocked<ReturnType<EditLinkEditor['chain']>> = {
-    focus: jest.fn().mockImplementation(() => {
+  const commands: Mocked<ReturnType<EditLinkEditor['chain']>> = {
+    focus: vi.fn().mockImplementation(() => {
       setTimeout(
         () => screen.getByRole('textbox', { name: 'Editor' }).focus(),
         0,
       );
       return commands;
     }),
-    extendMarkRange: jest.fn().mockReturnThis(),
-    setLink: jest.fn().mockReturnThis(),
-    unsetLink: jest.fn().mockReturnThis(),
-    run: jest.fn().mockReturnValue(true),
+    extendMarkRange: vi.fn().mockReturnThis(),
+    setLink: vi.fn().mockReturnThis(),
+    unsetLink: vi.fn().mockReturnThis(),
+    run: vi.fn().mockReturnValue(true),
   };
 
   const editor: EditLinkEditor = {

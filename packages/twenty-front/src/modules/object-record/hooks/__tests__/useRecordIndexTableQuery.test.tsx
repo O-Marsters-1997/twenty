@@ -83,7 +83,7 @@ const mocks: MockedResponse[] = [
         limit: QUERY_DEFAULT_LIMIT_RECORDS,
       },
     },
-    result: jest.fn(() => ({
+    result: vi.fn(() => ({
       data: {
         people: generateMockRecordConnection({
           objectNameSingular: 'person',
@@ -98,9 +98,9 @@ const HookMockWrapper = getJestMetadataAndApolloMocksWrapper({
   apolloMocks: mocks,
 });
 
-jest.mock('react-router-dom', () => ({
-  ...jest.requireActual('react-router-dom'),
-  useLocation: jest.fn().mockReturnValue({
+vi.mock('react-router-dom', async () => ({
+  ...(await vi.importActual('react-router-dom')),
+  useLocation: vi.fn().mockReturnValue({
     pathname: '/',
     search: '',
     hash: '',

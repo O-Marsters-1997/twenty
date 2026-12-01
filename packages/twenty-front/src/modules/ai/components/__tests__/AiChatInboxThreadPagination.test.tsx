@@ -15,9 +15,9 @@ import { messages } from '~/locales/generated/en';
 i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
-const fetchMoreAgentChatThreads = jest.fn();
+const fetchMoreAgentChatThreads = vi.fn();
 
-jest.mock('@/ai/hooks/useRefreshAgentChatThreads', () => ({
+vi.mock('@/ai/hooks/useRefreshAgentChatThreads', () => ({
   useRefreshAgentChatThreads: () => ({ fetchMoreAgentChatThreads }),
 }));
 
@@ -26,7 +26,7 @@ const THREADS = [{ id: 'thread-1' }, { id: 'thread-2' }, { id: 'thread-3' }];
 const renderPagination = ({
   threadId,
   hasNextPage,
-  onThreadSelect = jest.fn(),
+  onThreadSelect = vi.fn(),
 }: {
   threadId: string;
   hasNextPage: boolean;
@@ -58,7 +58,7 @@ describe('AiChatInboxThreadPagination', () => {
   });
 
   it('moves to the previous and next chats', () => {
-    const onThreadSelect = jest.fn();
+    const onThreadSelect = vi.fn();
 
     renderPagination({
       threadId: 'thread-2',
@@ -82,7 +82,7 @@ describe('AiChatInboxThreadPagination', () => {
   });
 
   it('loads more chats when moving onto the last loaded one', () => {
-    const onThreadSelect = jest.fn();
+    const onThreadSelect = vi.fn();
 
     renderPagination({
       threadId: 'thread-2',
@@ -98,7 +98,7 @@ describe('AiChatInboxThreadPagination', () => {
   });
 
   it('loads more chats from the last loaded one while more exist', () => {
-    const onThreadSelect = jest.fn();
+    const onThreadSelect = vi.fn();
 
     renderPagination({
       threadId: 'thread-3',

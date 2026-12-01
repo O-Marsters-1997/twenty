@@ -1,5 +1,6 @@
 import { renderHook, waitFor } from '@testing-library/react';
 import { act } from 'react';
+import type { Mock } from 'vitest';
 import { useLazyFetchAllRecords } from '@/object-record/hooks/useLazyFetchAllRecords';
 import { useRecordIndexLazyFetchRecords } from '@/object-record/record-index/export/hooks/useRecordIndexLazyFetchRecords';
 import { ViewType } from '@/views/types/ViewType';
@@ -66,8 +67,8 @@ const Wrapper = getJestMetadataAndApolloMocksAndCommandMenuWrapper({
   contextStoreCurrentObjectMetadataNameSingular: 'person',
 });
 
-jest.mock('@/object-record/hooks/useLazyFetchAllRecords', () => ({
-  useLazyFetchAllRecords: jest.fn(),
+vi.mock('@/object-record/hooks/useLazyFetchAllRecords', () => ({
+  useLazyFetchAllRecords: vi.fn(),
 }));
 
 describe('useRecordData', () => {
@@ -75,11 +76,11 @@ describe('useRecordData', () => {
   const objectMetadataItem = getTestEnrichedObjectMetadataItemsMock().find(
     (item) => item.nameSingular === 'person',
   );
-  let mockFetchAllRecords: jest.Mock;
+  let mockFetchAllRecords: Mock;
 
   beforeEach(() => {
-    mockFetchAllRecords = jest.fn();
-    (useLazyFetchAllRecords as jest.Mock).mockReturnValue({
+    mockFetchAllRecords = vi.fn();
+    (useLazyFetchAllRecords as Mock).mockReturnValue({
       progress: 100,
       isDownloading: false,
       fetchAllRecords: mockFetchAllRecords, // Mock the function
@@ -91,7 +92,7 @@ describe('useRecordData', () => {
 
   describe('data fetching', () => {
     it('should handle no records', async () => {
-      const callback = jest.fn();
+      const callback = vi.fn();
 
       mockFetchAllRecords.mockReturnValue([]);
 
@@ -120,7 +121,7 @@ describe('useRecordData', () => {
     });
 
     it('should call the callback function with fetched data', async () => {
-      const callback = jest.fn();
+      const callback = vi.fn();
       mockFetchAllRecords.mockReturnValue([mockPerson]);
 
       const { result } = renderHook(

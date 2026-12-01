@@ -31,7 +31,7 @@ const TestWrapper = ({
 
 describe('useSignInUpForm', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     resetJotaiStore();
   });
 

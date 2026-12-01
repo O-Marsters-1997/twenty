@@ -44,8 +44,8 @@ const renderArrowKeyNavigation = ({
   activeRecordId?: string;
   container?: HTMLElement | null;
 }) => {
-  const onActiveRecordChange = jest.fn();
-  const onEndReached = jest.fn();
+  const onActiveRecordChange = vi.fn();
+  const onEndReached = vi.fn();
   const { result } = renderHook(
     () =>
       useRecordSelectionArrowKeyNavigation({
@@ -72,7 +72,7 @@ const renderSelectableItems = (recordIds: string[]) => {
     const item = document.createElement('div');
 
     item.dataset.selectableId = recordId;
-    item.scrollIntoView = jest.fn();
+    item.scrollIntoView = vi.fn();
     container.appendChild(item);
   }
 

@@ -8,12 +8,12 @@ import { settingsPersistedRoleFamilyState } from '@/settings/roles/states/settin
 import type { RoleWithPartialMembers } from '@/settings/roles/types/RoleWithPartialMembers';
 import { CreateOneRoleDocument } from '~/generated-metadata/graphql';
 
-const mockUseMutation = jest.fn();
-const mockCreateRole = jest.fn();
-const mockOtherMutation = jest.fn();
+const mockUseMutation = vi.fn();
+const mockCreateRole = vi.fn();
+const mockOtherMutation = vi.fn();
 
-jest.mock('@apollo/client/react', () => ({
-  ...jest.requireActual('@apollo/client/react'),
+vi.mock('@apollo/client/react', async () => ({
+  ...(await vi.importActual('@apollo/client/react')),
   useMutation: (...args: unknown[]) => mockUseMutation(...args),
 }));
 
@@ -100,11 +100,11 @@ describe('useSaveDraftRoleToDB', () => {
   });
 
   afterEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it('should call onSuccess once with the created role id when creating a role', async () => {
-    const onSuccess = jest.fn();
+    const onSuccess = vi.fn();
 
     const { result } = renderUseSaveDraftRoleToDB({
       isCreateMode: true,
@@ -134,7 +134,7 @@ describe('useSaveDraftRoleToDB', () => {
   });
 
   it('should not call onSuccess when the role creation returns no data', async () => {
-    const onSuccess = jest.fn();
+    const onSuccess = vi.fn();
 
     mockCreateRole.mockResolvedValue({ data: undefined });
 
@@ -153,7 +153,7 @@ describe('useSaveDraftRoleToDB', () => {
   });
 
   it('should call onSuccess once with the role id when updating a role', async () => {
-    const onSuccess = jest.fn();
+    const onSuccess = vi.fn();
 
     const { result } = renderUseSaveDraftRoleToDB({
       isCreateMode: false,

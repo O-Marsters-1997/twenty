@@ -33,7 +33,7 @@ const mockFilterValueDependencies: RecordFilterValueDependencies = {
   timeZone: 'Europe/Paris',
 };
 
-jest.useFakeTimers().setSystemTime(new Date('2020-01-01'));
+vi.useFakeTimers().setSystemTime(new Date('2020-01-01'));
 
 describe('computeViewRecordGqlOperationFilter', () => {
   it('should work as expected for single filter', () => {

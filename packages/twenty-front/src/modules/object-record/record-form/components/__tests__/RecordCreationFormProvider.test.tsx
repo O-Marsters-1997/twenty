@@ -12,10 +12,10 @@ import {
 } from '@/side-panel/states/sidePanelNavigationStackState';
 import { getMockObjectMetadataItemOrThrow } from '~/testing/utils/getMockObjectMetadataItemOrThrow';
 
-const mockNavigateSidePanelMenu = jest.fn();
-const mockCloseSidePanelMenu = jest.fn();
+const mockNavigateSidePanelMenu = vi.fn();
+const mockCloseSidePanelMenu = vi.fn();
 
-jest.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
+vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({
     navigateSidePanelMenu: mockNavigateSidePanelMenu,
     closeSidePanelMenu: mockCloseSidePanelMenu,
@@ -44,12 +44,12 @@ const setup = () => {
   };
 };
 
-beforeEach(() => jest.clearAllMocks());
+beforeEach(() => vi.clearAllMocks());
 
 it('removes the form from deeper in the history when the user moved on before creation finished', async () => {
   const { result, store } = setup();
   let completeCreation: (record: ObjectRecord) => void = () => {};
-  const createRecord = jest.fn(
+  const createRecord = vi.fn(
     () =>
       new Promise<ObjectRecord>((resolve) => {
         completeCreation = resolve;
@@ -106,7 +106,7 @@ it('resolves with the error the server rejected the draft with and keeps the for
       },
     ],
   });
-  const createRecord = jest.fn(() => Promise.reject(rejection));
+  const createRecord = vi.fn(() => Promise.reject(rejection));
   act(() => {
     void result.current.requestRecordCreation({
       objectMetadataItem: getMockObjectMetadataItemOrThrow('company'),
@@ -134,7 +134,7 @@ it('keeps the open creation form of the same object instead of stacking another'
   act(() => {
     void result.current.requestRecordCreation({
       objectMetadataItem: getMockObjectMetadataItemOrThrow('company'),
-      createRecord: jest.fn(),
+      createRecord: vi.fn(),
     });
   });
 
@@ -142,7 +142,7 @@ it('keeps the open creation form of the same object instead of stacking another'
   act(() => {
     secondCreation = result.current.requestRecordCreation({
       objectMetadataItem: getMockObjectMetadataItemOrThrow('company'),
-      createRecord: jest.fn(),
+      createRecord: vi.fn(),
     });
   });
 
@@ -155,14 +155,14 @@ it('opens a creation form for another object on top of the open one', () => {
   act(() => {
     void result.current.requestRecordCreation({
       objectMetadataItem: getMockObjectMetadataItemOrThrow('company'),
-      createRecord: jest.fn(),
+      createRecord: vi.fn(),
     });
   });
 
   act(() => {
     void result.current.requestRecordCreation({
       objectMetadataItem: getMockObjectMetadataItemOrThrow('person'),
-      createRecord: jest.fn(),
+      createRecord: vi.fn(),
     });
   });
 

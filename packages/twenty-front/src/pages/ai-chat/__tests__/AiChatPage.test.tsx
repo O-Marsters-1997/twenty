@@ -2,10 +2,13 @@ import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
 import { render } from '@testing-library/react';
 import { Provider as JotaiProvider } from 'jotai';
+import type * as ActualModule0 from 'react';
 import type { ReactNode } from 'react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { SOURCE_LOCALE } from 'twenty-shared/translations';
 import { AppPath } from 'twenty-shared/types';
+import type * as ActualModule2 from 'twenty-ui/utilities';
+import type * as ActualModule1 from '@/ai/contexts/AiChatSurfaceContext';
 
 import { currentAiChatThreadState } from '@/ai/states/currentAiChatThreadState';
 import { shouldContinueAiChatInSidePanelState } from '@/ai/states/shouldContinueAiChatInSidePanelState';
@@ -20,9 +23,9 @@ import { AiChatPage } from '~/pages/ai-chat/AiChatPage';
 i18n.load({ [SOURCE_LOCALE]: messages });
 i18n.activate(SOURCE_LOCALE);
 
-jest.mock('@/ai/components/AiChatTab', () => {
-  const { useContext } = jest.requireActual('react');
-  const { AiChatSurfaceContext } = jest.requireActual(
+vi.mock('@/ai/components/AiChatTab', async () => {
+  const { useContext } = await vi.importActual<typeof ActualModule0>('react');
+  const { AiChatSurfaceContext } = await vi.importActual<typeof ActualModule1>(
     '@/ai/contexts/AiChatSurfaceContext',
   );
   return {
@@ -32,34 +35,34 @@ jest.mock('@/ai/components/AiChatTab', () => {
   };
 });
 
-jest.mock('@/ai/components/AiChatPageHeader', () => ({
+vi.mock('@/ai/components/AiChatPageHeader', () => ({
   AiChatPageHeader: () => <div>Chat header</div>,
 }));
 
-jest.mock('@/ai/components/AiChatPageThreadUrlSyncEffect', () => ({
+vi.mock('@/ai/components/AiChatPageThreadUrlSyncEffect', () => ({
   AiChatPageThreadUrlSyncEffect: () => null,
 }));
 
-jest.mock('@/ai/components/AiChatPageCloseSidePanelChatEffect', () => ({
+vi.mock('@/ai/components/AiChatPageCloseSidePanelChatEffect', () => ({
   AiChatPageCloseSidePanelChatEffect: () => null,
 }));
 
 let mockIsMobile = false;
 
-jest.mock('twenty-ui/utilities', () => ({
-  ...jest.requireActual('twenty-ui/utilities'),
+vi.mock('twenty-ui/utilities', async () => ({
+  ...(await vi.importActual<typeof ActualModule2>('twenty-ui/utilities')),
   useIsMobile: () => mockIsMobile,
 }));
 
-jest.mock('@/ai/components/AiChatCloseButton', () => ({
+vi.mock('@/ai/components/AiChatCloseButton', () => ({
   AiChatCloseButton: () => <button>Close chat</button>,
 }));
 
-jest.mock('@/information-banner/components/InformationBannerWrapper', () => ({
+vi.mock('@/information-banner/components/InformationBannerWrapper', () => ({
   InformationBannerWrapper: () => null,
 }));
 
-jest.mock('~/pages/object-record/RecordShowPageContent', () => ({
+vi.mock('~/pages/object-record/RecordShowPageContent', () => ({
   RecordShowPageContent: ({
     parameters,
     headerActions,
@@ -97,7 +100,7 @@ const renderAt = (path: string) =>
 
 describe('AiChatPage', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockIsMobile = false;
     sessionStorage.clear();
     resetJotaiStore();

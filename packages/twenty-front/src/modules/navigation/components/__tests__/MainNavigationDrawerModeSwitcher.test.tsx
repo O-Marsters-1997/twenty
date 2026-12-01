@@ -20,25 +20,25 @@ import {
 } from '~/generated-metadata/graphql';
 import { mockedUserData } from '~/testing/mock-data/users';
 
-jest.mock('@/navigation/hooks/useActiveNavigationDrawerMode');
-jest.mock(
+vi.mock('@/navigation/hooks/useActiveNavigationDrawerMode');
+vi.mock(
   '@/ui/navigation/navigation-drawer/hooks/useIsNavigationDrawerContentExpanded',
 );
-jest.mock('@/navigation/hooks/useNavigationDrawerModes');
-jest.mock('@/navigation/hooks/useSwitchNavigationDrawerMode');
+vi.mock('@/navigation/hooks/useNavigationDrawerModes');
+vi.mock('@/navigation/hooks/useSwitchNavigationDrawerMode');
 
 let mockIsAiChatInboxEnabled = true;
 
-jest.mock('@/workspace/hooks/useIsFeatureEnabled', () => ({
+vi.mock('@/workspace/hooks/useIsFeatureEnabled', () => ({
   useIsFeatureEnabled: () => mockIsAiChatInboxEnabled,
 }));
 
-jest.mock('twenty-ui/utilities', () => ({
-  ...jest.requireActual('twenty-ui/utilities'),
+vi.mock('twenty-ui/utilities', async () => ({
+  ...(await vi.importActual('twenty-ui/utilities')),
   useIsMobile: () => false,
 }));
 
-const mockSwitchNavigationDrawerMode = jest.fn();
+const mockSwitchNavigationDrawerMode = vi.fn();
 
 const buildOpenThreadsSummaryMock = (hasUnreadOpenThread: boolean) => ({
   request: { query: GetAgentChatOpenThreadsSummaryDocument },
@@ -95,10 +95,10 @@ const waitForOpenThreadsSummary = () =>
 
 describe('MainNavigationDrawerModeSwitcher', () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
     mockIsAiChatInboxEnabled = true;
 
-    jest.mocked(useNavigationDrawerModes).mockReturnValue([
+    vi.mocked(useNavigationDrawerModes).mockReturnValue([
       {
         Icon: IconHome,
         label: 'Home',
@@ -115,17 +115,17 @@ describe('MainNavigationDrawerModeSwitcher', () => {
         mode: NAVIGATION_DRAWER_TABS.SETTINGS,
       },
     ]);
-    jest
-      .mocked(useActiveNavigationDrawerMode)
-      .mockReturnValue(NAVIGATION_DRAWER_TABS.NAVIGATION_MENU);
-    jest.mocked(useSwitchNavigationDrawerMode).mockReturnValue({
+    vi.mocked(useActiveNavigationDrawerMode).mockReturnValue(
+      NAVIGATION_DRAWER_TABS.NAVIGATION_MENU,
+    );
+    vi.mocked(useSwitchNavigationDrawerMode).mockReturnValue({
       switchNavigationDrawerMode: mockSwitchNavigationDrawerMode,
     });
-    jest.mocked(useIsNavigationDrawerContentExpanded).mockReturnValue(true);
+    vi.mocked(useIsNavigationDrawerContentExpanded).mockReturnValue(true);
   });
 
   it('switches mode from the collapsed icon rail', async () => {
-    jest.mocked(useIsNavigationDrawerContentExpanded).mockReturnValue(false);
+    vi.mocked(useIsNavigationDrawerContentExpanded).mockReturnValue(false);
 
     renderModeSwitcher();
 
@@ -156,9 +156,9 @@ describe('MainNavigationDrawerModeSwitcher', () => {
   ] as const)(
     'disables navigation while editing layout with expanded=%s and mode=%s and restores it afterward',
     async (isExpanded, label, mode) => {
-      jest
-        .mocked(useIsNavigationDrawerContentExpanded)
-        .mockReturnValue(isExpanded);
+      vi.mocked(useIsNavigationDrawerContentExpanded).mockReturnValue(
+        isExpanded,
+      );
       const { store } = renderModeSwitcher({
         isLayoutCustomizationModeEnabled: true,
       });
@@ -213,9 +213,9 @@ describe('MainNavigationDrawerModeSwitcher', () => {
   });
 
   it('does not mark the inbox while it is open', async () => {
-    jest
-      .mocked(useActiveNavigationDrawerMode)
-      .mockReturnValue(NAVIGATION_DRAWER_TABS.AI_CHAT_HISTORY);
+    vi.mocked(useActiveNavigationDrawerMode).mockReturnValue(
+      NAVIGATION_DRAWER_TABS.AI_CHAT_HISTORY,
+    );
     renderModeSwitcher({ hasUnreadOpenThread: true });
     await waitForOpenThreadsSummary();
 
@@ -223,7 +223,7 @@ describe('MainNavigationDrawerModeSwitcher', () => {
   });
 
   it('renders nothing when no mode is available', () => {
-    jest.mocked(useNavigationDrawerModes).mockReturnValue([]);
+    vi.mocked(useNavigationDrawerModes).mockReturnValue([]);
 
     renderModeSwitcher();
 
