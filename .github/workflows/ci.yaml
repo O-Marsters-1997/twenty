@@ -212,6 +212,7 @@ jobs:
       PG_DATABASE_URL: postgres://postgres:postgres@localhost:5432/default
       SERVER_URL: http://localhost:3000
       APP_SECRET: e2e-only-secret-not-for-production
+      ENCRYPTION_KEY: fixture-encryption-key
       FRONTEND_BASE_URL: http://localhost:3000
     services:
       postgres:
@@ -263,11 +264,20 @@ jobs:
           FRONT_DIR: ${{ github.workspace }}/packages/twenty-front/build
         run: |
           go run ./cmd/migrate up
+          psql "$PG_DATABASE_URL" -v ON_ERROR_STOP=1 -f ../twenty-e2e-testing/ci-seed.sql
           ./bin/api > "$RUNNER_TEMP/api.log" 2>&1 &
           curl -sf --retry 30 --retry-delay 1 --retry-connrefused http://localhost:3000/healthz
       - name: Run the login page smoke test
         working-directory: packages/twenty-e2e-testing
         run: bunx playwright test --project=smoke
+      - name: Run the login, record and workflow specs
+        working-directory: packages/twenty-e2e-testing
+        run: |
+          start=$SECONDS
+          status=0
+          bunx playwright test --project=chrome tests/create-record.spec.ts tests/workflow-creation.spec.ts || status=$?
+          echo "Spec step run time: $((SECONDS - start))s" >> "$GITHUB_STEP_SUMMARY"
+          exit $status
       - name: API logs
         if: failure()
         run: cat "$RUNNER_TEMP/api.log"
