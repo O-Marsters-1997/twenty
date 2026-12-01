@@ -215,6 +215,7 @@ func run() error {
 			frontdoor.EndpointMetadata:  slices.Concat(frontdoor.SessionOperations, frontdoor.PasswordLoginOperations, frontdoor.PublicWorkspaceOperations),
 			frontdoor.EndpointWorkspace: frontdoor.LoginOperations,
 		}).
+		WithSessions(stack.sessions).
 		WithMCP(toolRegistry).
 		WithSubscriber(frontdoor.RouteSubscriptions(aigql.NewSubscriber(broker), map[string]frontdoor.Subscriber{
 			eventstream.RootField: eventstream.NewSubscriber(hub),
