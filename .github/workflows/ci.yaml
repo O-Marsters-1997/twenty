@@ -128,7 +128,7 @@ jobs:
         with:
           key-prefix: moon-front-test-${{ matrix.shard }}
       - run: npx moon run twenty-front:reset-env
-      - run: npx moon run twenty-front:test -- --shard=${{ matrix.shard }}/4
+      - run: npx moon run twenty-front:test -- --shard=${{ matrix.shard }}/4 --maxWorkers=$(nproc)
 
   ui:
     needs: changes

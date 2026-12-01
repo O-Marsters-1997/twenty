@@ -10,6 +10,10 @@ const loadLogConsoleActiveSourceId = async () => {
 };
 
 describe('logConsoleActiveSourceIdState localStorage hydration', () => {
+  beforeAll(async () => {
+    await loadLogConsoleActiveSourceId();
+  }, 120_000);
+
   afterEach(() => {
     localStorage.clear();
   });
