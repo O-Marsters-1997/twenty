@@ -31,6 +31,8 @@ vi.mock('uuid', async () => ({
   v4: vi.fn(),
 }));
 
+const mockedV4 = vi.mocked(v4 as () => string);
+
 vi.mock('@/side-panel/hooks/useSidePanelMenu', () => ({
   useSidePanelMenu: () => ({
     closeSidePanelMenu: vi.fn(),
@@ -166,7 +168,7 @@ describe('useDuplicatePageLayoutTab', () => {
   });
 
   it('should clone record-table widget views when duplicating a tab', () => {
-    vi.mocked(v4)
+    mockedV4
       .mockReturnValueOnce('new-tab-id')
       .mockReturnValueOnce('new-widget-id')
       .mockReturnValueOnce('new-view-id')
@@ -229,7 +231,7 @@ describe('useDuplicatePageLayoutTab', () => {
   });
 
   it('should clone record-table widget views from metadata when source draft is not initialized', () => {
-    vi.mocked(v4)
+    mockedV4
       .mockReturnValueOnce('new-tab-id')
       .mockReturnValueOnce('new-widget-id')
       .mockReturnValueOnce('new-view-id')

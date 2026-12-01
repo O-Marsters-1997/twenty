@@ -21,13 +21,15 @@ vi.mock('uuid', async () => ({
   v4: vi.fn(),
 }));
 
+const mockedV4 = vi.mocked(v4 as () => string);
+
 describe('useCreatePageLayoutTab', () => {
   beforeEach(() => {
     vi.clearAllMocks();
   });
 
   it('should create a new tab with default title', () => {
-    vi.mocked(v4).mockReturnValue('mock-uuid');
+    mockedV4.mockReturnValue('mock-uuid');
 
     const { result } = renderHook(
       () => ({
@@ -71,7 +73,7 @@ describe('useCreatePageLayoutTab', () => {
   });
 
   it('should create a new tab with custom title', () => {
-    vi.mocked(v4).mockReturnValue('mock-uuid');
+    mockedV4.mockReturnValue('mock-uuid');
 
     const { result } = renderHook(
       () => ({
@@ -101,7 +103,7 @@ describe('useCreatePageLayoutTab', () => {
   });
 
   it('should increment position for subsequent tabs', () => {
-    vi.mocked(v4)
+    mockedV4
       .mockReturnValueOnce('mock-uuid-1')
       .mockReturnValueOnce('mock-uuid-2');
 
@@ -141,7 +143,7 @@ describe('useCreatePageLayoutTab', () => {
   });
 
   it('should default icon to IconPerspective for new RECORD_PAGE tabs', () => {
-    vi.mocked(v4).mockReturnValue('mock-uuid');
+    mockedV4.mockReturnValue('mock-uuid');
 
     const { result } = renderHook(
       () => {
@@ -185,7 +187,7 @@ describe('useCreatePageLayoutTab', () => {
   });
 
   it('should leave icon as null for new DASHBOARD tabs', () => {
-    vi.mocked(v4).mockReturnValue('mock-uuid');
+    mockedV4.mockReturnValue('mock-uuid');
 
     const { result } = renderHook(
       () => ({
@@ -213,7 +215,7 @@ describe('useCreatePageLayoutTab', () => {
   });
 
   it('should default layoutMode to VERTICAL_LIST for record page layouts', () => {
-    vi.mocked(v4).mockReturnValue('mock-uuid');
+    mockedV4.mockReturnValue('mock-uuid');
 
     const { result } = renderHook(
       () => {
@@ -260,7 +262,7 @@ describe('useCreatePageLayoutTab', () => {
   });
 
   it('should create isolated layouts for multiple tabs', () => {
-    vi.mocked(v4)
+    mockedV4
       .mockReturnValueOnce('mock-uuid-1')
       .mockReturnValueOnce('mock-uuid-2');
 
@@ -307,7 +309,7 @@ describe('useCreatePageLayoutTab', () => {
   });
 
   it('should set newly created tab as active', () => {
-    vi.mocked(v4).mockReturnValue('mock-uuid');
+    mockedV4.mockReturnValue('mock-uuid');
 
     const { result } = renderHook(
       () => {
@@ -340,7 +342,7 @@ describe('useCreatePageLayoutTab', () => {
   });
 
   it('should handle creating tab when draft already has tabs', () => {
-    vi.mocked(v4).mockReturnValue('mock-uuid-new');
+    mockedV4.mockReturnValue('mock-uuid-new');
 
     const { result } = renderHook(
       () => {
