@@ -24,7 +24,7 @@ COPY ./packages/twenty-front /app/packages/twenty-front
 COPY ./packages/twenty-ui /app/packages/twenty-ui
 COPY ./packages/twenty-shared /app/packages/twenty-shared
 ENV MOON_TOOLCHAIN_FORCE_GLOBALS=true
-RUN npx moon run twenty-front:lingui-extract twenty-front:lingui-compile
+RUN npx moon run twenty-front:lingui-compile
 RUN npx moon run twenty-front:build
 
 
