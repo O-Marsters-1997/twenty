@@ -29,6 +29,7 @@ jobs:
       utils: ${{ steps.affected.outputs.utils }}
       knip: ${{ steps.affected.outputs.knip }}
       e2e: ${{ steps.affected.outputs.e2e }}
+      front_test_shards: ${{ steps.affected.outputs.front_test_shards }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
@@ -51,6 +52,13 @@ jobs:
             test_only='\.(test|spec)\.tsx?$|\.stories\.tsx$|_test\.go$'
             non_test=$(npx moon query changed-files | jq --arg pattern "$test_only" '[.files[] | select(test($pattern) | not)] | length > 0')
             affected=$(npx moon query projects --affected --downstream deep | jq -r '.projects[].id')
+            front_config='^packages/twenty-front/(package\.json|vite\.config\.ts|vitest\.config\.ts|setupTests\.ts)$'
+            front_full=$(npx moon query changed-files | jq --arg pattern "$front_config" '[.files[] | select(test($pattern))] | length > 0')
+          fi
+          if [ "$everything" = true ] || [ "$front_full" = true ]; then
+            echo 'front_test_shards=[1,2,3,4]' >> "$GITHUB_OUTPUT"
+          else
+            echo 'front_test_shards=[1]' >> "$GITHUB_OUTPUT"
           fi
           emit() {
             output=$1
@@ -158,7 +166,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: ${{ fromJSON(needs.changes.outputs.front_test_shards) }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
@@ -169,7 +177,10 @@ jobs:
         with:
           key-prefix: moon-front-test-${{ matrix.shard }}
       - run: npx moon run twenty-front:reset-env
-      - run: npx moon run twenty-front:test -- --shard=${{ matrix.shard }}/4 --maxWorkers=$(nproc)
+      - if: needs.changes.outputs.front_test_shards == '[1,2,3,4]'
+        run: npx moon run twenty-front:test -- --shard=${{ matrix.shard }}/4 --maxWorkers=$(nproc)
+      - if: needs.changes.outputs.front_test_shards == '[1]'
+        run: npx moon run twenty-front:test -- --changed=${{ github.event.pull_request.base.sha }} --passWithNoTests --maxWorkers=$(nproc)
 
   ui:
     needs: changes
