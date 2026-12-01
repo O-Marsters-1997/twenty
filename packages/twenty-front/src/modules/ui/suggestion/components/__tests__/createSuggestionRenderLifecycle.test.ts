@@ -6,7 +6,7 @@ const mockDestroy = vi.fn();
 let mockElement: HTMLElement;
 
 vi.mock('@tiptap/react', () => ({
-  ReactRenderer: vi.fn().mockImplementation(() => {
+  ReactRenderer: vi.fn().mockImplementation(function () {
     mockElement = document.createElement('div');
     return {
       element: mockElement,
