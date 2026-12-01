@@ -117,6 +117,8 @@ type Workspace {
   eventLogRetentionDays: Float!
   editableProfileFields: [String!]
   isInternalMessagesImportEnabled: Boolean!
+  hasValidSignedEnterpriseKey: Boolean!
+  hasValidEnterpriseValidityToken: Boolean!
 }
 
 type FullName {
@@ -192,6 +194,7 @@ type TwoFactorAuthenticationMethodSummary {
 
 type UserWorkspace {
   id: UUID!
+  isImpersonating: Boolean!
   permissionFlags: [String!]
   objectsPermissions: [ObjectPermission!]
   twoFactorAuthenticationMethodSummary: [TwoFactorAuthenticationMethodSummary!]
@@ -203,6 +206,8 @@ type User {
   lastName: String!
   email: String!
   hasPassword: Boolean!
+  canAccessFullAdminPanel: Boolean!
+  canImpersonate: Boolean!
   supportUserHash: String
   onboardingStatus: OnboardingStatus
   previousOnboardingStatus: OnboardingStatus

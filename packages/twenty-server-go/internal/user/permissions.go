@@ -9,8 +9,9 @@ import (
 )
 
 type UserWorkspace struct {
-	ID          string
-	WorkspaceID string
+	ID              string
+	WorkspaceID     string
+	IsImpersonating bool
 }
 
 type ObjectPermission struct {

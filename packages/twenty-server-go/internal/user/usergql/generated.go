@@ -148,6 +148,8 @@ type ComplexityRoot struct {
 
 	User struct {
 		AvailableWorkspaces      func(childComplexity int) int
+		CanAccessFullAdminPanel  func(childComplexity int) int
+		CanImpersonate           func(childComplexity int) int
 		CurrentUserWorkspace     func(childComplexity int) int
 		CurrentWorkspace         func(childComplexity int) int
 		DeletedWorkspaceMembers  func(childComplexity int) int
@@ -167,6 +169,7 @@ type ComplexityRoot struct {
 
 	UserWorkspace struct {
 		ID                                   func(childComplexity int) int
+		IsImpersonating                      func(childComplexity int) int
 		ObjectsPermissions                   func(childComplexity int) int
 		PermissionFlags                      func(childComplexity int) int
 		TwoFactorAuthenticationMethodSummary func(childComplexity int) int
@@ -184,6 +187,8 @@ type ComplexityRoot struct {
 		EditableProfileFields             func(childComplexity int) int
 		EventLogRetentionDays             func(childComplexity int) int
 		FeatureFlags                      func(childComplexity int) int
+		HasValidEnterpriseValidityToken   func(childComplexity int) int
+		HasValidSignedEnterpriseKey       func(childComplexity int) int
 		ID                                func(childComplexity int) int
 		InstalledApplications             func(childComplexity int) int
 		InviteHash                        func(childComplexity int) int
@@ -715,6 +720,18 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.User.AvailableWorkspaces(childComplexity), true
+	case "User.canAccessFullAdminPanel":
+		if e.ComplexityRoot.User.CanAccessFullAdminPanel == nil {
+			break
+		}
+
+		return e.ComplexityRoot.User.CanAccessFullAdminPanel(childComplexity), true
+	case "User.canImpersonate":
+		if e.ComplexityRoot.User.CanImpersonate == nil {
+			break
+		}
+
+		return e.ComplexityRoot.User.CanImpersonate(childComplexity), true
 	case "User.currentUserWorkspace":
 		if e.ComplexityRoot.User.CurrentUserWorkspace == nil {
 			break
@@ -812,6 +829,12 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.UserWorkspace.ID(childComplexity), true
+	case "UserWorkspace.isImpersonating":
+		if e.ComplexityRoot.UserWorkspace.IsImpersonating == nil {
+			break
+		}
+
+		return e.ComplexityRoot.UserWorkspace.IsImpersonating(childComplexity), true
 	case "UserWorkspace.objectsPermissions":
 		if e.ComplexityRoot.UserWorkspace.ObjectsPermissions == nil {
 			break
@@ -897,6 +920,18 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.Workspace.FeatureFlags(childComplexity), true
+	case "Workspace.hasValidEnterpriseValidityToken":
+		if e.ComplexityRoot.Workspace.HasValidEnterpriseValidityToken == nil {
+			break
+		}
+
+		return e.ComplexityRoot.Workspace.HasValidEnterpriseValidityToken(childComplexity), true
+	case "Workspace.hasValidSignedEnterpriseKey":
+		if e.ComplexityRoot.Workspace.HasValidSignedEnterpriseKey == nil {
+			break
+		}
+
+		return e.ComplexityRoot.Workspace.HasValidSignedEnterpriseKey(childComplexity), true
 	case "Workspace.id":
 		if e.ComplexityRoot.Workspace.ID == nil {
 			break
@@ -1418,6 +1453,10 @@ func (ec *executionContext) childFields_User(ctx context.Context, field graphql.
 		return ec.fieldContext_User_email(ctx, field)
 	case "hasPassword":
 		return ec.fieldContext_User_hasPassword(ctx, field)
+	case "canAccessFullAdminPanel":
+		return ec.fieldContext_User_canAccessFullAdminPanel(ctx, field)
+	case "canImpersonate":
+		return ec.fieldContext_User_canImpersonate(ctx, field)
 	case "supportUserHash":
 		return ec.fieldContext_User_supportUserHash(ctx, field)
 	case "onboardingStatus":
@@ -1448,6 +1487,8 @@ func (ec *executionContext) childFields_UserWorkspace(ctx context.Context, field
 	switch field.Name {
 	case "id":
 		return ec.fieldContext_UserWorkspace_id(ctx, field)
+	case "isImpersonating":
+		return ec.fieldContext_UserWorkspace_isImpersonating(ctx, field)
 	case "permissionFlags":
 		return ec.fieldContext_UserWorkspace_permissionFlags(ctx, field)
 	case "objectsPermissions":
@@ -1522,6 +1563,10 @@ func (ec *executionContext) childFields_Workspace(ctx context.Context, field gra
 		return ec.fieldContext_Workspace_editableProfileFields(ctx, field)
 	case "isInternalMessagesImportEnabled":
 		return ec.fieldContext_Workspace_isInternalMessagesImportEnabled(ctx, field)
+	case "hasValidSignedEnterpriseKey":
+		return ec.fieldContext_Workspace_hasValidSignedEnterpriseKey(ctx, field)
+	case "hasValidEnterpriseValidityToken":
+		return ec.fieldContext_Workspace_hasValidEnterpriseValidityToken(ctx, field)
 	}
 	return nil, fmt.Errorf("no field named %q was found under type Workspace", field.Name)
 }
@@ -3615,6 +3660,52 @@ func (ec *executionContext) fieldContext_User_hasPassword(_ context.Context, fie
 	return graphql.NewScalarFieldContext("User", field, false, false, "Boolean")
 }
 
+func (ec *executionContext) _User_canAccessFullAdminPanel(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_User_canAccessFullAdminPanel(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.CanAccessFullAdminPanel, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_User_canAccessFullAdminPanel(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("User", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _User_canImpersonate(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_User_canImpersonate(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.CanImpersonate, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_User_canImpersonate(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("User", field, false, false, "Boolean")
+}
+
 func (ec *executionContext) _User_supportUserHash(ctx context.Context, field graphql.CollectedField, obj *user.User) (ret graphql.Marshaler) {
 	return graphql.ResolveField(
 		ctx,
@@ -3943,6 +4034,29 @@ func (ec *executionContext) _UserWorkspace_id(ctx context.Context, field graphql
 }
 func (ec *executionContext) fieldContext_UserWorkspace_id(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
 	return graphql.NewScalarFieldContext("UserWorkspace", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _UserWorkspace_isImpersonating(ctx context.Context, field graphql.CollectedField, obj *user.UserWorkspace) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_UserWorkspace_isImpersonating(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.IsImpersonating, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_UserWorkspace_isImpersonating(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("UserWorkspace", field, false, false, "Boolean")
 }
 
 func (ec *executionContext) _UserWorkspace_permissionFlags(ctx context.Context, field graphql.CollectedField, obj *user.UserWorkspace) (ret graphql.Marshaler) {
@@ -4787,6 +4901,52 @@ func (ec *executionContext) _Workspace_isInternalMessagesImportEnabled(ctx conte
 	)
 }
 func (ec *executionContext) fieldContext_Workspace_isInternalMessagesImportEnabled(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("Workspace", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _Workspace_hasValidSignedEnterpriseKey(ctx context.Context, field graphql.CollectedField, obj *user.Workspace) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_Workspace_hasValidSignedEnterpriseKey(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.HasValidSignedEnterpriseKey, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_Workspace_hasValidSignedEnterpriseKey(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("Workspace", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _Workspace_hasValidEnterpriseValidityToken(ctx context.Context, field graphql.CollectedField, obj *user.Workspace) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_Workspace_hasValidEnterpriseValidityToken(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.HasValidEnterpriseValidityToken, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_Workspace_hasValidEnterpriseValidityToken(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
 	return graphql.NewScalarFieldContext("Workspace", field, false, false, "Boolean")
 }
 
@@ -6988,6 +7148,16 @@ func (ec *executionContext) _User(ctx context.Context, sel ast.SelectionSet, obj
 			if out.Values[i] == graphql.Null {
 				atomic.AddUint32(&out.Invalids, 1)
 			}
+		case "canAccessFullAdminPanel":
+			out.Values[i] = ec._User_canAccessFullAdminPanel(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "canImpersonate":
+			out.Values[i] = ec._User_canImpersonate(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
 		case "supportUserHash":
 			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
 				true, false,
@@ -7084,6 +7254,11 @@ func (ec *executionContext) _UserWorkspace(ctx context.Context, sel ast.Selectio
 			out.Values[i] = graphql.MarshalString("UserWorkspace")
 		case "id":
 			out.Values[i] = ec._UserWorkspace_id(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "isImpersonating":
+			out.Values[i] = ec._UserWorkspace_isImpersonating(ctx, field, obj)
 			if out.Values[i] == graphql.Null {
 				atomic.AddUint32(&out.Invalids, 1)
 			}
@@ -7292,6 +7467,16 @@ func (ec *executionContext) _Workspace(ctx context.Context, sel ast.SelectionSet
 			}
 		case "isInternalMessagesImportEnabled":
 			out.Values[i] = ec._Workspace_isInternalMessagesImportEnabled(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "hasValidSignedEnterpriseKey":
+			out.Values[i] = ec._Workspace_hasValidSignedEnterpriseKey(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "hasValidEnterpriseValidityToken":
+			out.Values[i] = ec._Workspace_hasValidEnterpriseValidityToken(ctx, field, obj)
 			if out.Values[i] == graphql.Null {
 				atomic.AddUint32(&out.Invalids, 1)
 			}
