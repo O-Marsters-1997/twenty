@@ -7,7 +7,7 @@ import (
 )
 
 const (
-	containerName = "twenty-pgtest-v1"
+	containerName = "twenty-pgtest-v2"
 	image         = "postgres:16-alpine"
 )
 
