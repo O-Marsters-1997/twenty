@@ -15,11 +15,13 @@ import (
 )
 
 type User struct {
-	ID          string
-	FirstName   string
-	LastName    string
-	Email       string
-	HasPassword bool
+	ID                      string
+	FirstName               string
+	LastName                string
+	Email                   string
+	HasPassword             bool
+	CanAccessFullAdminPanel bool
+	CanImpersonate          bool
 }
 
 type Workspace struct {
@@ -51,6 +53,8 @@ type Workspace struct {
 	EventLogRetentionDays             float64
 	EditableProfileFields             []string
 	IsInternalMessagesImportEnabled   bool
+	HasValidSignedEnterpriseKey       bool
+	HasValidEnterpriseValidityToken   bool
 }
 
 type FeatureFlag struct {

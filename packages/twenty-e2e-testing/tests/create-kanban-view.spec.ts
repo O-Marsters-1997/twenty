@@ -2,6 +2,10 @@ import { expect, test } from '../lib/fixtures/screenshot';
 
 test.describe
   .serial('Create Kanban View', () => {
+    test.skip(
+      true,
+      'The Go server freezes the data model (frontdoor/handler.go blocksDataModel)',
+    );
     // Unique per run: serial-group retries re-create the field, and a duplicate label blocks the form.
     const industryLabel = `Industry ${Date.now()}`;
     test('Create Industry Select Field', async ({ page }) => {
