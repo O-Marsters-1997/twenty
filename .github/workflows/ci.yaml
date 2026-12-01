@@ -21,6 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       go: ${{ steps.affected.outputs.go }}
+      go-full: ${{ steps.affected.outputs.go-full }}
       front: ${{ steps.affected.outputs.front }}
       ui: ${{ steps.affected.outputs.ui }}
       shared: ${{ steps.affected.outputs.shared }}
@@ -60,6 +61,7 @@ jobs:
             echo "$output=$result" >> "$GITHUB_OUTPUT"
           }
           emit go twenty-server-go twenty-front
+          emit go-full twenty-server-go
           emit front twenty-front
           emit ui twenty-ui
           emit shared twenty-shared
@@ -86,8 +88,13 @@ jobs:
       - uses: ./.github/actions/moon-cache
         with:
           key-prefix: moon-go
-      - run: npx moon run twenty-server-go:generated-check
-      - run: npx moon run twenty-server-go:build twenty-server-go:vet twenty-server-go:test
+      - if: needs.changes.outputs.go-full == 'true'
+        run: npx moon run twenty-server-go:generated-check
+      - if: needs.changes.outputs.go-full == 'true'
+        run: npx moon run twenty-server-go:build twenty-server-go:vet twenty-server-go:test
+      - if: needs.changes.outputs.go-full != 'true'
+        working-directory: packages/twenty-server-go
+        run: go test ./internal/frontdoor/... ./internal/metadata/metadatagql/...
 
   front-static:
     needs: changes
