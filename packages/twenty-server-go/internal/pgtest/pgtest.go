@@ -125,7 +125,6 @@ func runAndConnect(ctx context.Context) (*server, error) {
 		testcontainers.WithReuseByName(containerName),
 		testcontainers.WithEntrypoint("sh", "-c", entrypoint, "pgtest"),
 		testcontainers.WithCmd("postgres", "-c", "fsync=off", "-c", "max_connections=500"),
-		testcontainers.WithTmpfs(map[string]string{"/var/lib/postgresql/data": "rw"}),
 		testcontainers.WithHostConfigModifier(func(hc *container.HostConfig) { hc.AutoRemove = true }),
 		postgres.BasicWaitStrategies(),
 	)
