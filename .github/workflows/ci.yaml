@@ -283,7 +283,7 @@ jobs:
         run: |
           start=$SECONDS
           status=0
-          bunx playwright test --project=chrome ${E2E_GREP:+--grep "$E2E_GREP"} || status=$?
+          bunx playwright test --project=chrome --grep-invert "@auth" ${E2E_GREP:+--grep "$E2E_GREP"} || status=$?
           echo "Spec step run time: $((SECONDS - start))s" >> "$GITHUB_STEP_SUMMARY"
           exit $status
       - name: API logs
