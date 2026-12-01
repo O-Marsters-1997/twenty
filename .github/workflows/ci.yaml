@@ -117,7 +117,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3]
+        shard: [1, 2, 3, 4]
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
@@ -128,7 +128,7 @@ jobs:
         with:
           key-prefix: moon-front-test-${{ matrix.shard }}
       - run: npx moon run twenty-front:reset-env
-      - run: npx moon run twenty-front:test -- --maxWorkers=1 --shard=${{ matrix.shard }}/3
+      - run: npx moon run twenty-front:test -- --maxWorkers=1 --shard=${{ matrix.shard }}/4
 
   ui:
     needs: changes
