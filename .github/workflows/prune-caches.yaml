@@ -1,0 +1,28 @@
+name: Prune caches
+
+on:
+  schedule:
+    - cron: '0 3 * * 0'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Delete all but the newest main cache per key prefix
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh api --paginate "repos/${GH_REPO}/actions/caches?ref=refs/heads/main&per_page=100" \
+            --jq '.actions_caches[] | {id, created_at, prefix: (.key | sub("(-[0-9a-f]{40,64})+$"; ""))}' |
+            jq -rs 'group_by(.prefix) | .[] | sort_by(.created_at) | reverse | .[1:][] | .id' |
+            while read -r id; do
+              echo "deleting cache ${id}"
+              gh api -X DELETE "repos/${GH_REPO}/actions/caches/${id}" || true
+            done
