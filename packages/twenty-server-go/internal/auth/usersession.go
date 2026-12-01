@@ -197,17 +197,20 @@ func (s *UserSession) Authenticate(ctx context.Context, r *http.Request) (Princi
 	if !found || scope.workspaceID == "" {
 		return Principal{}, ErrUnauthenticated
 	}
-	if _, err := s.pool.Exec(ctx,
-		`UPDATE core."userSession" SET "lastActiveAt" = now(), "updatedAt" = now()
-		 WHERE "tokenHash" = $1 AND "lastActiveAt" < now() - interval '1 minute'`, hashSessionToken(token),
-	); err != nil {
-		return Principal{}, fmt.Errorf("touch user session: %w", err)
-	}
 	principal, err := resolvePrincipal(ctx, s.pool, scope.userID, scope.workspaceID, scope.authProvider)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return Principal{}, ErrUnauthenticated
 	}
-	return principal, err
+	if err != nil {
+		return Principal{}, err
+	}
+	if _, err := s.pool.Exec(ctx,
+		`UPDATE core."userSession" SET "lastActiveAt" = now(), "updatedAt" = now()
+		 WHERE "tokenHash" = $1 AND "lastActiveAt" < now() - interval '1 minute'`, hashSessionToken(token),
+	); err != nil {
+		s.logger.Warn("touch user session", "err", err)
+	}
+	return principal, nil
 }
 
 func (s *UserSession) revokeByToken(ctx context.Context, token, reason string) error {
