@@ -11,6 +11,10 @@ models:
     model: github.com/99designs/gqlgen/graphql.String
   DateTime:
     model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/metadata.Timestamp
+  JSON:
+    model: github.com/99designs/gqlgen/graphql.Any
+  PageLayoutType:
+    model: github.com/99designs/gqlgen/graphql.String
   EngineComponentKey:
     model: github.com/99designs/gqlgen/graphql.String
   CommandMenuItemAvailabilityType:

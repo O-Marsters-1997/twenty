@@ -142,6 +142,12 @@ type ComplexityRoot struct {
 		FieldMetadataID   func(childComplexity int) int
 	}
 
+	FrontComponentConfiguration struct {
+		ConfigurationType                         func(childComplexity int) int
+		FrontComponentID                          func(childComplexity int) int
+		HeaderCommandMenuItemUniversalIdentifiers func(childComplexity int) int
+	}
+
 	GridPosition struct {
 		Column     func(childComplexity int) int
 		ColumnSpan func(childComplexity int) int
@@ -796,6 +802,25 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.FormFieldConfiguration.FieldMetadataID(childComplexity), true
+
+	case "FrontComponentConfiguration.configurationType":
+		if e.ComplexityRoot.FrontComponentConfiguration.ConfigurationType == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponentConfiguration.ConfigurationType(childComplexity), true
+	case "FrontComponentConfiguration.frontComponentId":
+		if e.ComplexityRoot.FrontComponentConfiguration.FrontComponentID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponentConfiguration.FrontComponentID(childComplexity), true
+	case "FrontComponentConfiguration.headerCommandMenuItemUniversalIdentifiers":
+		if e.ComplexityRoot.FrontComponentConfiguration.HeaderCommandMenuItemUniversalIdentifiers == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponentConfiguration.HeaderCommandMenuItemUniversalIdentifiers(childComplexity), true
 
 	case "GridPosition.column":
 		if e.ComplexityRoot.GridPosition.Column == nil {
@@ -3755,6 +3780,75 @@ func (ec *executionContext) _FormFieldConfiguration_fieldMetadataId(ctx context.
 }
 func (ec *executionContext) fieldContext_FormFieldConfiguration_fieldMetadataId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
 	return graphql.NewScalarFieldContext("FormFieldConfiguration", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponentConfiguration_configurationType(ctx context.Context, field graphql.CollectedField, obj *FrontComponentConfiguration) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponentConfiguration_configurationType(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ConfigurationType, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v WidgetConfigurationType) graphql.Marshaler {
+			return ec.marshalNWidgetConfigurationType2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋpagelayoutᚋpagelayoutgqlᚐWidgetConfigurationType(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponentConfiguration_configurationType(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponentConfiguration", field, false, false, "WidgetConfigurationType")
+}
+
+func (ec *executionContext) _FrontComponentConfiguration_frontComponentId(ctx context.Context, field graphql.CollectedField, obj *FrontComponentConfiguration) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponentConfiguration_frontComponentId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.FrontComponentID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNUUID2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponentConfiguration_frontComponentId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponentConfiguration", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _FrontComponentConfiguration_headerCommandMenuItemUniversalIdentifiers(ctx context.Context, field graphql.CollectedField, obj *FrontComponentConfiguration) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponentConfiguration_headerCommandMenuItemUniversalIdentifiers(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.HeaderCommandMenuItemUniversalIdentifiers, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []string) graphql.Marshaler {
+			return ec.marshalOUUID2ᚕstringᚄ(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponentConfiguration_headerCommandMenuItemUniversalIdentifiers(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponentConfiguration", field, false, false, "UUID")
 }
 
 func (ec *executionContext) _GridPosition_row(ctx context.Context, field graphql.CollectedField, obj *GridPosition) (ret graphql.Marshaler) {
@@ -8566,6 +8660,13 @@ func (ec *executionContext) _WidgetConfiguration(ctx context.Context, sel ast.Se
 			return graphql.Null
 		}
 		return ec._IframeConfiguration(ctx, sel, obj)
+	case FrontComponentConfiguration:
+		return ec._FrontComponentConfiguration(ctx, sel, &obj)
+	case *FrontComponentConfiguration:
+		if obj == nil {
+			return graphql.Null
+		}
+		return ec._FrontComponentConfiguration(ctx, sel, obj)
 	case FormFieldConfiguration:
 		return ec._FormFieldConfiguration(ctx, sel, &obj)
 	case *FormFieldConfiguration:
@@ -9343,6 +9444,49 @@ func (ec *executionContext) _FormFieldConfiguration(ctx context.Context, sel ast
 		case "fieldMetadataId":
 			out.Values[i] = ec._FormFieldConfiguration_fieldMetadataId(ctx, field, obj)
 			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var frontComponentConfigurationImplementors = []string{"FrontComponentConfiguration", "WidgetConfiguration"}
+
+func (ec *executionContext) _FrontComponentConfiguration(ctx context.Context, sel ast.SelectionSet, obj *FrontComponentConfiguration) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, frontComponentConfigurationImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("FrontComponentConfiguration")
+		case "configurationType":
+			out.Values[i] = ec._FrontComponentConfiguration_configurationType(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "frontComponentId":
+			out.Values[i] = ec._FrontComponentConfiguration_frontComponentId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "headerCommandMenuItemUniversalIdentifiers":
+			out.Values[i] = ec._FrontComponentConfiguration_headerCommandMenuItemUniversalIdentifiers(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
 				out.Invalids++
 			}
 		default:
@@ -11870,6 +12014,41 @@ func (ec *executionContext) marshalOString2ᚖstring(ctx context.Context, sel as
 	_ = ctx
 	res := graphql.MarshalString(*v)
 	return res
+}
+
+func (ec *executionContext) unmarshalOUUID2ᚕstringᚄ(ctx context.Context, v any) ([]string, error) {
+	if v == nil {
+		return nil, nil
+	}
+	vSlice := graphql.CoerceList(v)
+	var err error
+	res := make([]string, len(vSlice))
+	for i := range vSlice {
+		ctx := graphql.WithPathContext(ctx, graphql.NewPathWithIndex(i))
+		res[i], err = ec.unmarshalNUUID2string(ctx, vSlice[i])
+		if err != nil {
+			return nil, err
+		}
+	}
+	return res, nil
+}
+
+func (ec *executionContext) marshalOUUID2ᚕstringᚄ(ctx context.Context, sel ast.SelectionSet, v []string) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	ret := make(graphql.Array, len(v))
+	for i := range v {
+		ret[i] = ec.marshalNUUID2string(ctx, sel, v[i])
+	}
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
 }
 
 func (ec *executionContext) unmarshalOUUID2ᚖstring(ctx context.Context, v any) (*string, error) {

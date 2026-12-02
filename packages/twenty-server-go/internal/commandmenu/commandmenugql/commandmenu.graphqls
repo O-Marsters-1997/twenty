@@ -1,5 +1,6 @@
 scalar UUID
 scalar DateTime
+scalar JSON
 
 enum CommandMenuItemAvailabilityType {
   GLOBAL
@@ -107,6 +108,40 @@ type ObjectMetadataCommandMenuItemPayload {
 
 union CommandMenuItemPayload = PathCommandMenuItemPayload | ObjectMetadataCommandMenuItemPayload
 
+enum PageLayoutType {
+  DASHBOARD
+  RECORD_FORM
+  RECORD_INDEX
+  RECORD_PAGE
+  STANDALONE_PAGE
+}
+
+type FrontComponentWidgetAvailability {
+  objectMetadataId: UUID
+  pageLayoutType: PageLayoutType!
+}
+
+type FrontComponent {
+  id: UUID!
+  name: String!
+  description: String
+  sourceComponentPath: String!
+  builtComponentPath: String!
+  componentName: String!
+  builtComponentChecksum: String!
+  universalIdentifier: UUID
+  applicationId: UUID!
+  applicationName: String
+  applicationGrantedCapabilities: [String!]
+  applicationVariables: JSON
+  frontComponentSharedDependenciesChecksum: String
+  isHeadless: Boolean!
+  usesSdkClient: Boolean!
+  widgetAvailability: [FrontComponentWidgetAvailability!]!
+  createdAt: DateTime!
+  updatedAt: DateTime!
+}
+
 type CommandMenuItem {
   id: UUID!
   workflowVersionId: UUID
@@ -125,6 +160,8 @@ type CommandMenuItem {
   availabilityObjectMetadataId: UUID
   navigationTargetObjectMetadataId: UUID
   pageLayoutId: UUID
+  frontComponentId: UUID
+  frontComponent: FrontComponent
   universalIdentifier: UUID
   applicationId: UUID
   isActive: Boolean!

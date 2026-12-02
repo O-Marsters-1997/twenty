@@ -149,6 +149,14 @@ type FormFieldConfiguration struct {
 
 func (FormFieldConfiguration) IsWidgetConfiguration() {}
 
+type FrontComponentConfiguration struct {
+	ConfigurationType                         WidgetConfigurationType `json:"configurationType"`
+	FrontComponentID                          string                  `json:"frontComponentId"`
+	HeaderCommandMenuItemUniversalIdentifiers []string                `json:"headerCommandMenuItemUniversalIdentifiers,omitempty"`
+}
+
+func (FrontComponentConfiguration) IsWidgetConfiguration() {}
+
 type GridPosition struct {
 	Row        float64 `json:"row"`
 	Column     float64 `json:"column"`

@@ -68,7 +68,7 @@ func routedOperations() []string {
 		viewOperations, WorkflowAuthoringOperations, agentOperations, MessagingOperations, GeoOperations,
 		EventStreamOperations, LoginOperations, AccessOperations, TwoFactorOperations, SessionOperations,
 		SessionManagementOperations, InvitationOperations, UserOperations, OnboardingOperations, PageLayoutOperations,
-		CommandMenuOperations, ChartOperations, ApplicationOperations, FileOperations, PasswordLoginOperations,
+		CommandMenuOperations, NavigationOperations, ChartOperations, ApplicationOperations, FileOperations, PasswordLoginOperations,
 		AccountOperations, PublicWorkspaceOperations, WorkspaceDataOperations, WorkspaceSettingsOperations,
 	)
 	for _, singular := range RuntimeBuiltObjects {

@@ -138,6 +138,8 @@ var PageLayoutOperations = []string{
 
 var CommandMenuOperations = []string{"FindManyCommandMenuItems", "UpdateCommandMenuItem", "ResetCommandMenuItem"}
 
+var NavigationOperations = []string{"FindManyNavigationMenuItems"}
+
 var ChartOperations = []string{"BarChartData", "LineChartData", "PieChartData"}
 
 var ApplicationOperations = []string{"FindManyApplications", "FindManyApplicationsForToolTable", "FindManyTimelineActivityTypes"}

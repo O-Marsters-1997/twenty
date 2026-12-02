@@ -2,8 +2,38 @@
 
 package commandmenugql
 
+import (
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/metadata"
+)
+
 type CommandMenuItemPayload interface {
 	IsCommandMenuItemPayload()
+}
+
+type FrontComponent struct {
+	ID                                       string                              `json:"id"`
+	Name                                     string                              `json:"name"`
+	Description                              *string                             `json:"description,omitempty"`
+	SourceComponentPath                      string                              `json:"sourceComponentPath"`
+	BuiltComponentPath                       string                              `json:"builtComponentPath"`
+	ComponentName                            string                              `json:"componentName"`
+	BuiltComponentChecksum                   string                              `json:"builtComponentChecksum"`
+	UniversalIdentifier                      *string                             `json:"universalIdentifier,omitempty"`
+	ApplicationID                            string                              `json:"applicationId"`
+	ApplicationName                          *string                             `json:"applicationName,omitempty"`
+	ApplicationGrantedCapabilities           []string                            `json:"applicationGrantedCapabilities,omitempty"`
+	ApplicationVariables                     any                                 `json:"applicationVariables,omitempty"`
+	FrontComponentSharedDependenciesChecksum *string                             `json:"frontComponentSharedDependenciesChecksum,omitempty"`
+	IsHeadless                               bool                                `json:"isHeadless"`
+	UsesSdkClient                            bool                                `json:"usesSdkClient"`
+	WidgetAvailability                       []*FrontComponentWidgetAvailability `json:"widgetAvailability"`
+	CreatedAt                                metadata.Timestamp                  `json:"createdAt"`
+	UpdatedAt                                metadata.Timestamp                  `json:"updatedAt"`
+}
+
+type FrontComponentWidgetAvailability struct {
+	ObjectMetadataID *string `json:"objectMetadataId,omitempty"`
+	PageLayoutType   string  `json:"pageLayoutType"`
 }
 
 type Mutation struct {
