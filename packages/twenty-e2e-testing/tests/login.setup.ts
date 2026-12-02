@@ -9,7 +9,7 @@ const test = base.extend<{ loginPage: LoginPage }>({
   },
 });
 
-test('Login test', async ({ loginPage, page }) => {
+test('Login test', { tag: '@login' }, async ({ loginPage, page }) => {
   await test.step('Navigated to login page', async () => {
     await page.goto('/');
   });

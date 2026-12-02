@@ -29,6 +29,7 @@ jobs:
       utils: ${{ steps.affected.outputs.utils }}
       knip: ${{ steps.affected.outputs.knip }}
       e2e: ${{ steps.affected.outputs.e2e }}
+      e2e_grep: ${{ steps.affected.outputs.e2e_grep }}
       front_test_shards: ${{ steps.affected.outputs.front_test_shards }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
@@ -84,6 +85,11 @@ jobs:
           else
             echo "e2e=false" >> "$GITHUB_OUTPUT"
           fi
+          e2e_grep=
+          if [ "$everything" != true ]; then
+            e2e_grep=$(npx moon query changed-files | jq -r --slurpfile map packages/twenty-e2e-testing/area-map.json '(.files | any(startswith("packages/twenty-e2e-testing/"))) as $self | if $self then "" else ["@login"] + ([.files[] as $f | $map[0][] as $area | select($f | startswith($area.prefix)) | $area.tag] | unique) | join("|") end')
+          fi
+          echo "e2e_grep=$e2e_grep" >> "$GITHUB_OUTPUT"
           image=true
           if [ "$GITHUB_EVENT_NAME" != push ]; then
             image=$(npx moon query changed-files | jq 'any(.files[]; startswith("packages/twenty-docker/"))')
@@ -155,7 +161,7 @@ jobs:
           test -z "$(git status --porcelain -- packages/twenty-front/src/locales)"
       - name: UI lint, generate-check, typecheck and test
         if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.ui == 'true' }}
-        run: npx moon run twenty-ui:lint twenty-ui:generate-check twenty-ui:typecheck twenty-ui:test
+        run: npx moon run twenty-ui:generate-check && npx moon run twenty-ui:lint twenty-ui:typecheck twenty-ui:test
       - name: Knip
         if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.knip == 'true' }}
         run: npx moon run twenty-front:knip twenty-ui:knip --concurrency 1
@@ -270,12 +276,14 @@ jobs:
       - name: Run the login page smoke test
         working-directory: packages/twenty-e2e-testing
         run: bunx playwright test --project=smoke
-      - name: Run the login, record and workflow specs
+      - name: Run the e2e specs for the changed areas
         working-directory: packages/twenty-e2e-testing
+        env:
+          E2E_GREP: ${{ needs.changes.outputs.e2e_grep }}
         run: |
           start=$SECONDS
           status=0
-          bunx playwright test --project=chrome tests/create-record.spec.ts tests/workflow-creation.spec.ts || status=$?
+          bunx playwright test --project=chrome --grep-invert "@auth" ${E2E_GREP:+--grep "$E2E_GREP"} || status=$?
           echo "Spec step run time: $((SECONDS - start))s" >> "$GITHUB_STEP_SUMMARY"
           exit $status
       - name: API logs

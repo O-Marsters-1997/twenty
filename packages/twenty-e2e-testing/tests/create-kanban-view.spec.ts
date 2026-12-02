@@ -1,7 +1,7 @@
 import { expect, test } from '../lib/fixtures/screenshot';
 
 test.describe
-  .serial('Create Kanban View', () => {
+  .serial('Create Kanban View', { tag: '@records' }, () => {
     test.skip(
       true,
       'The Go server freezes the data model (frontdoor/handler.go blocksDataModel)',

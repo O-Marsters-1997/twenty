@@ -1,0 +1,19 @@
+schema:
+  - "*.graphqls"
+exec:
+  filename: generated.go
+  package: navigationgql
+model:
+  filename: models_gen.go
+  package: navigationgql
+models:
+  UUID:
+    model: github.com/99designs/gqlgen/graphql.String
+  DateTime:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/metadata.Timestamp
+  NavigationMenuItemType:
+    model: github.com/99designs/gqlgen/graphql.String
+  NavigationMenuItem:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/navigation.Item
+  RecordIdentifier:
+    model: github.com/twentyhq/twenty/packages/twenty-server-go/internal/navigation.RecordIdentifier

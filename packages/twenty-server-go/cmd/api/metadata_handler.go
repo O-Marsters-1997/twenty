@@ -10,7 +10,7 @@ import (
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/frontdoor"
 )
 
-func metadataHandler(objects, chat, skills, views, agents, messaging, access, twoFactor, workspace, invitations, pageLayouts, applications, geo, eventStream, files, onboarding, charts, commandMenu, users http.Handler, agentOperations []string) http.Handler {
+func metadataHandler(objects, chat, skills, views, agents, messaging, access, twoFactor, workspace, invitations, pageLayouts, applications, geo, eventStream, files, onboarding, charts, commandMenu, navigation, users http.Handler, agentOperations []string) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		body, err := io.ReadAll(r.Body)
 		if err != nil {
@@ -55,6 +55,8 @@ func metadataHandler(objects, chat, skills, views, agents, messaging, access, tw
 			charts.ServeHTTP(w, r)
 		case slices.Contains(frontdoor.CommandMenuOperations, request.OperationName):
 			commandMenu.ServeHTTP(w, r)
+		case slices.Contains(frontdoor.NavigationOperations, request.OperationName):
+			navigation.ServeHTTP(w, r)
 		case slices.Contains(frontdoor.ApplicationOperations, request.OperationName):
 			applications.ServeHTTP(w, r)
 		case slices.Contains(frontdoor.GeoOperations, request.OperationName):

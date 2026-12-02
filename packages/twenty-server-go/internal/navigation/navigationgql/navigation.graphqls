@@ -1,0 +1,41 @@
+scalar UUID
+scalar DateTime
+
+enum NavigationMenuItemType {
+  FOLDER
+  LINK
+  OBJECT
+  PAGE_LAYOUT
+  RECORD
+  VIEW
+}
+
+type RecordIdentifier {
+  id: UUID!
+  labelIdentifier: String!
+  imageIdentifier: String
+}
+
+type NavigationMenuItem {
+  id: UUID!
+  userWorkspaceId: UUID
+  targetRecordId: UUID
+  targetObjectMetadataId: UUID
+  viewId: UUID
+  type: NavigationMenuItemType!
+  name: String
+  link: String
+  icon: String
+  color: String
+  folderId: UUID
+  pageLayoutId: UUID
+  position: Float!
+  applicationId: UUID
+  createdAt: DateTime!
+  updatedAt: DateTime!
+  targetRecordIdentifier: RecordIdentifier
+}
+
+type Query {
+  navigationMenuItems: [NavigationMenuItem!]!
+}

@@ -47,6 +47,8 @@ type ComplexityRoot struct {
 		CoreWorkflowVersionID             func(childComplexity int) int
 		CreatedAt                         func(childComplexity int) int
 		EngineComponentKey                func(childComplexity int) int
+		FrontComponent                    func(childComplexity int) int
+		FrontComponentID                  func(childComplexity int) int
 		HotKeys                           func(childComplexity int) int
 		ID                                func(childComplexity int) int
 		Icon                              func(childComplexity int) int
@@ -61,6 +63,32 @@ type ComplexityRoot struct {
 		UniversalIdentifier               func(childComplexity int) int
 		UpdatedAt                         func(childComplexity int) int
 		WorkflowVersionID                 func(childComplexity int) int
+	}
+
+	FrontComponent struct {
+		ApplicationGrantedCapabilities           func(childComplexity int) int
+		ApplicationID                            func(childComplexity int) int
+		ApplicationName                          func(childComplexity int) int
+		ApplicationVariables                     func(childComplexity int) int
+		BuiltComponentChecksum                   func(childComplexity int) int
+		BuiltComponentPath                       func(childComplexity int) int
+		ComponentName                            func(childComplexity int) int
+		CreatedAt                                func(childComplexity int) int
+		Description                              func(childComplexity int) int
+		FrontComponentSharedDependenciesChecksum func(childComplexity int) int
+		ID                                       func(childComplexity int) int
+		IsHeadless                               func(childComplexity int) int
+		Name                                     func(childComplexity int) int
+		SourceComponentPath                      func(childComplexity int) int
+		UniversalIdentifier                      func(childComplexity int) int
+		UpdatedAt                                func(childComplexity int) int
+		UsesSdkClient                            func(childComplexity int) int
+		WidgetAvailability                       func(childComplexity int) int
+	}
+
+	FrontComponentWidgetAvailability struct {
+		ObjectMetadataID func(childComplexity int) int
+		PageLayoutType   func(childComplexity int) int
 	}
 
 	Mutation struct {
@@ -87,6 +115,8 @@ type ComplexityRoot struct {
 
 type CommandMenuItemResolver interface {
 	Payload(ctx context.Context, obj *commandmenu.Item) (CommandMenuItemPayload, error)
+
+	FrontComponent(ctx context.Context, obj *commandmenu.Item) (*FrontComponent, error)
 }
 type MutationResolver interface {
 	UpdateCommandMenuItem(ctx context.Context, input map[string]any) (*commandmenu.Item, error)
@@ -162,6 +192,18 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.CommandMenuItem.EngineComponentKey(childComplexity), true
+	case "CommandMenuItem.frontComponent":
+		if e.ComplexityRoot.CommandMenuItem.FrontComponent == nil {
+			break
+		}
+
+		return e.ComplexityRoot.CommandMenuItem.FrontComponent(childComplexity), true
+	case "CommandMenuItem.frontComponentId":
+		if e.ComplexityRoot.CommandMenuItem.FrontComponentID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.CommandMenuItem.FrontComponentID(childComplexity), true
 	case "CommandMenuItem.hotKeys":
 		if e.ComplexityRoot.CommandMenuItem.HotKeys == nil {
 			break
@@ -246,6 +288,128 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.CommandMenuItem.WorkflowVersionID(childComplexity), true
+
+	case "FrontComponent.applicationGrantedCapabilities":
+		if e.ComplexityRoot.FrontComponent.ApplicationGrantedCapabilities == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.ApplicationGrantedCapabilities(childComplexity), true
+	case "FrontComponent.applicationId":
+		if e.ComplexityRoot.FrontComponent.ApplicationID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.ApplicationID(childComplexity), true
+	case "FrontComponent.applicationName":
+		if e.ComplexityRoot.FrontComponent.ApplicationName == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.ApplicationName(childComplexity), true
+	case "FrontComponent.applicationVariables":
+		if e.ComplexityRoot.FrontComponent.ApplicationVariables == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.ApplicationVariables(childComplexity), true
+	case "FrontComponent.builtComponentChecksum":
+		if e.ComplexityRoot.FrontComponent.BuiltComponentChecksum == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.BuiltComponentChecksum(childComplexity), true
+	case "FrontComponent.builtComponentPath":
+		if e.ComplexityRoot.FrontComponent.BuiltComponentPath == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.BuiltComponentPath(childComplexity), true
+	case "FrontComponent.componentName":
+		if e.ComplexityRoot.FrontComponent.ComponentName == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.ComponentName(childComplexity), true
+	case "FrontComponent.createdAt":
+		if e.ComplexityRoot.FrontComponent.CreatedAt == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.CreatedAt(childComplexity), true
+	case "FrontComponent.description":
+		if e.ComplexityRoot.FrontComponent.Description == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.Description(childComplexity), true
+	case "FrontComponent.frontComponentSharedDependenciesChecksum":
+		if e.ComplexityRoot.FrontComponent.FrontComponentSharedDependenciesChecksum == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.FrontComponentSharedDependenciesChecksum(childComplexity), true
+	case "FrontComponent.id":
+		if e.ComplexityRoot.FrontComponent.ID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.ID(childComplexity), true
+	case "FrontComponent.isHeadless":
+		if e.ComplexityRoot.FrontComponent.IsHeadless == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.IsHeadless(childComplexity), true
+	case "FrontComponent.name":
+		if e.ComplexityRoot.FrontComponent.Name == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.Name(childComplexity), true
+	case "FrontComponent.sourceComponentPath":
+		if e.ComplexityRoot.FrontComponent.SourceComponentPath == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.SourceComponentPath(childComplexity), true
+	case "FrontComponent.universalIdentifier":
+		if e.ComplexityRoot.FrontComponent.UniversalIdentifier == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.UniversalIdentifier(childComplexity), true
+	case "FrontComponent.updatedAt":
+		if e.ComplexityRoot.FrontComponent.UpdatedAt == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.UpdatedAt(childComplexity), true
+	case "FrontComponent.usesSdkClient":
+		if e.ComplexityRoot.FrontComponent.UsesSdkClient == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.UsesSdkClient(childComplexity), true
+	case "FrontComponent.widgetAvailability":
+		if e.ComplexityRoot.FrontComponent.WidgetAvailability == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponent.WidgetAvailability(childComplexity), true
+
+	case "FrontComponentWidgetAvailability.objectMetadataId":
+		if e.ComplexityRoot.FrontComponentWidgetAvailability.ObjectMetadataID == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponentWidgetAvailability.ObjectMetadataID(childComplexity), true
+	case "FrontComponentWidgetAvailability.pageLayoutType":
+		if e.ComplexityRoot.FrontComponentWidgetAvailability.PageLayoutType == nil {
+			break
+		}
+
+		return e.ComplexityRoot.FrontComponentWidgetAvailability.PageLayoutType(childComplexity), true
 
 	case "Mutation.resetCommandMenuItem":
 		if e.ComplexityRoot.Mutation.ResetCommandMenuItem == nil {
@@ -432,6 +596,10 @@ func (ec *executionContext) childFields_CommandMenuItem(ctx context.Context, fie
 		return ec.fieldContext_CommandMenuItem_navigationTargetObjectMetadataId(ctx, field)
 	case "pageLayoutId":
 		return ec.fieldContext_CommandMenuItem_pageLayoutId(ctx, field)
+	case "frontComponentId":
+		return ec.fieldContext_CommandMenuItem_frontComponentId(ctx, field)
+	case "frontComponent":
+		return ec.fieldContext_CommandMenuItem_frontComponent(ctx, field)
 	case "universalIdentifier":
 		return ec.fieldContext_CommandMenuItem_universalIdentifier(ctx, field)
 	case "applicationId":
@@ -444,6 +612,58 @@ func (ec *executionContext) childFields_CommandMenuItem(ctx context.Context, fie
 		return ec.fieldContext_CommandMenuItem_updatedAt(ctx, field)
 	}
 	return nil, fmt.Errorf("no field named %q was found under type CommandMenuItem", field.Name)
+}
+
+func (ec *executionContext) childFields_FrontComponent(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "id":
+		return ec.fieldContext_FrontComponent_id(ctx, field)
+	case "name":
+		return ec.fieldContext_FrontComponent_name(ctx, field)
+	case "description":
+		return ec.fieldContext_FrontComponent_description(ctx, field)
+	case "sourceComponentPath":
+		return ec.fieldContext_FrontComponent_sourceComponentPath(ctx, field)
+	case "builtComponentPath":
+		return ec.fieldContext_FrontComponent_builtComponentPath(ctx, field)
+	case "componentName":
+		return ec.fieldContext_FrontComponent_componentName(ctx, field)
+	case "builtComponentChecksum":
+		return ec.fieldContext_FrontComponent_builtComponentChecksum(ctx, field)
+	case "universalIdentifier":
+		return ec.fieldContext_FrontComponent_universalIdentifier(ctx, field)
+	case "applicationId":
+		return ec.fieldContext_FrontComponent_applicationId(ctx, field)
+	case "applicationName":
+		return ec.fieldContext_FrontComponent_applicationName(ctx, field)
+	case "applicationGrantedCapabilities":
+		return ec.fieldContext_FrontComponent_applicationGrantedCapabilities(ctx, field)
+	case "applicationVariables":
+		return ec.fieldContext_FrontComponent_applicationVariables(ctx, field)
+	case "frontComponentSharedDependenciesChecksum":
+		return ec.fieldContext_FrontComponent_frontComponentSharedDependenciesChecksum(ctx, field)
+	case "isHeadless":
+		return ec.fieldContext_FrontComponent_isHeadless(ctx, field)
+	case "usesSdkClient":
+		return ec.fieldContext_FrontComponent_usesSdkClient(ctx, field)
+	case "widgetAvailability":
+		return ec.fieldContext_FrontComponent_widgetAvailability(ctx, field)
+	case "createdAt":
+		return ec.fieldContext_FrontComponent_createdAt(ctx, field)
+	case "updatedAt":
+		return ec.fieldContext_FrontComponent_updatedAt(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type FrontComponent", field.Name)
+}
+
+func (ec *executionContext) childFields_FrontComponentWidgetAvailability(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+	switch field.Name {
+	case "objectMetadataId":
+		return ec.fieldContext_FrontComponentWidgetAvailability_objectMetadataId(ctx, field)
+	case "pageLayoutType":
+		return ec.fieldContext_FrontComponentWidgetAvailability_pageLayoutType(ctx, field)
+	}
+	return nil, fmt.Errorf("no field named %q was found under type FrontComponentWidgetAvailability", field.Name)
 }
 
 func (ec *executionContext) childFields___Directive(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
@@ -1069,6 +1289,61 @@ func (ec *executionContext) fieldContext_CommandMenuItem_pageLayoutId(_ context.
 	return graphql.NewScalarFieldContext("CommandMenuItem", field, false, false, "UUID")
 }
 
+func (ec *executionContext) _CommandMenuItem_frontComponentId(ctx context.Context, field graphql.CollectedField, obj *commandmenu.Item) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_CommandMenuItem_frontComponentId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.FrontComponentID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOUUID2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_CommandMenuItem_frontComponentId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("CommandMenuItem", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _CommandMenuItem_frontComponent(ctx context.Context, field graphql.CollectedField, obj *commandmenu.Item) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_CommandMenuItem_frontComponent(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return ec.Resolvers.CommandMenuItem().FrontComponent(ctx, obj)
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *FrontComponent) graphql.Marshaler {
+			return ec.marshalOFrontComponent2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋcommandmenuᚋcommandmenugqlᚐFrontComponent(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_CommandMenuItem_frontComponent(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "CommandMenuItem",
+		Field:      field,
+		IsMethod:   true,
+		IsResolver: true,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_FrontComponent(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
 func (ec *executionContext) _CommandMenuItem_universalIdentifier(ctx context.Context, field graphql.CollectedField, obj *commandmenu.Item) (ret graphql.Marshaler) {
 	return graphql.ResolveField(
 		ctx,
@@ -1182,6 +1457,475 @@ func (ec *executionContext) _CommandMenuItem_updatedAt(ctx context.Context, fiel
 }
 func (ec *executionContext) fieldContext_CommandMenuItem_updatedAt(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
 	return graphql.NewScalarFieldContext("CommandMenuItem", field, false, false, "DateTime")
+}
+
+func (ec *executionContext) _FrontComponent_id(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_id(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNUUID2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_id(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _FrontComponent_name(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_name(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Name, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_name(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponent_description(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_description(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.Description, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_description(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponent_sourceComponentPath(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_sourceComponentPath(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.SourceComponentPath, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_sourceComponentPath(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponent_builtComponentPath(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_builtComponentPath(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.BuiltComponentPath, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_builtComponentPath(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponent_componentName(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_componentName(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ComponentName, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_componentName(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponent_builtComponentChecksum(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_builtComponentChecksum(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.BuiltComponentChecksum, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNString2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_builtComponentChecksum(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponent_universalIdentifier(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_universalIdentifier(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UniversalIdentifier, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOUUID2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_universalIdentifier(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _FrontComponent_applicationId(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_applicationId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ApplicationID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNUUID2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_applicationId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _FrontComponent_applicationName(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_applicationName(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ApplicationName, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_applicationName(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponent_applicationGrantedCapabilities(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_applicationGrantedCapabilities(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ApplicationGrantedCapabilities, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []string) graphql.Marshaler {
+			return ec.marshalOString2ᚕstringᚄ(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_applicationGrantedCapabilities(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponent_applicationVariables(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_applicationVariables(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ApplicationVariables, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v any) graphql.Marshaler {
+			return ec.marshalOJSON2interface(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_applicationVariables(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "JSON")
+}
+
+func (ec *executionContext) _FrontComponent_frontComponentSharedDependenciesChecksum(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_frontComponentSharedDependenciesChecksum(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.FrontComponentSharedDependenciesChecksum, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOString2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_frontComponentSharedDependenciesChecksum(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "String")
+}
+
+func (ec *executionContext) _FrontComponent_isHeadless(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_isHeadless(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.IsHeadless, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_isHeadless(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _FrontComponent_usesSdkClient(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_usesSdkClient(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UsesSdkClient, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v bool) graphql.Marshaler {
+			return ec.marshalNBoolean2bool(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_usesSdkClient(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "Boolean")
+}
+
+func (ec *executionContext) _FrontComponent_widgetAvailability(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_widgetAvailability(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.WidgetAvailability, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v []*FrontComponentWidgetAvailability) graphql.Marshaler {
+			return ec.marshalNFrontComponentWidgetAvailability2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋcommandmenuᚋcommandmenugqlᚐFrontComponentWidgetAvailabilityᚄ(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_widgetAvailability(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	fc = &graphql.FieldContext{
+		Object:     "FrontComponent",
+		Field:      field,
+		IsMethod:   false,
+		IsResolver: false,
+		Child: func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.childFields_FrontComponentWidgetAvailability(ctx, field)
+		},
+	}
+	return fc, nil
+}
+
+func (ec *executionContext) _FrontComponent_createdAt(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_createdAt(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.CreatedAt, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v metadata.Timestamp) graphql.Marshaler {
+			return ec.marshalNDateTime2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋmetadataᚐTimestamp(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_createdAt(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "DateTime")
+}
+
+func (ec *executionContext) _FrontComponent_updatedAt(ctx context.Context, field graphql.CollectedField, obj *FrontComponent) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponent_updatedAt(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.UpdatedAt, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v metadata.Timestamp) graphql.Marshaler {
+			return ec.marshalNDateTime2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋmetadataᚐTimestamp(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponent_updatedAt(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponent", field, false, false, "DateTime")
+}
+
+func (ec *executionContext) _FrontComponentWidgetAvailability_objectMetadataId(ctx context.Context, field graphql.CollectedField, obj *FrontComponentWidgetAvailability) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponentWidgetAvailability_objectMetadataId(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ObjectMetadataID, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v *string) graphql.Marshaler {
+			return ec.marshalOUUID2ᚖstring(ctx, selections, v)
+		},
+		true,
+		false,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponentWidgetAvailability_objectMetadataId(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponentWidgetAvailability", field, false, false, "UUID")
+}
+
+func (ec *executionContext) _FrontComponentWidgetAvailability_pageLayoutType(ctx context.Context, field graphql.CollectedField, obj *FrontComponentWidgetAvailability) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_FrontComponentWidgetAvailability_pageLayoutType(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.PageLayoutType, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v string) graphql.Marshaler {
+			return ec.marshalNPageLayoutType2string(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_FrontComponentWidgetAvailability_pageLayoutType(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("FrontComponentWidgetAvailability", field, false, false, "PageLayoutType")
 }
 
 func (ec *executionContext) _Mutation_updateCommandMenuItem(ctx context.Context, field graphql.CollectedField) (ret graphql.Marshaler) {
@@ -2744,6 +3488,17 @@ func (ec *executionContext) _CommandMenuItem(ctx context.Context, sel ast.Select
 			if out.Values[i] == graphql.RequiredNull {
 				atomic.AddUint32(&out.Invalids, 1)
 			}
+		case "frontComponentId":
+			out.Values[i] = ec._CommandMenuItem_frontComponentId(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				atomic.AddUint32(&out.Invalids, 1)
+			}
+		case "frontComponent":
+			out.ResolveConcurrently(ec.OperationContext, &deferred, i,
+				true, false,
+				func(ctx context.Context) graphql.Marshaler {
+					return ec._CommandMenuItem_frontComponent(ctx, field, obj)
+				})
 		case "universalIdentifier":
 			out.Values[i] = ec._CommandMenuItem_universalIdentifier(ctx, field, obj)
 			if out.Values[i] == graphql.RequiredNull {
@@ -2768,6 +3523,162 @@ func (ec *executionContext) _CommandMenuItem(ctx context.Context, sel ast.Select
 			out.Values[i] = ec._CommandMenuItem_updatedAt(ctx, field, obj)
 			if out.Values[i] == graphql.Null {
 				atomic.AddUint32(&out.Invalids, 1)
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var frontComponentImplementors = []string{"FrontComponent"}
+
+func (ec *executionContext) _FrontComponent(ctx context.Context, sel ast.SelectionSet, obj *FrontComponent) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, frontComponentImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("FrontComponent")
+		case "id":
+			out.Values[i] = ec._FrontComponent_id(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "name":
+			out.Values[i] = ec._FrontComponent_name(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "description":
+			out.Values[i] = ec._FrontComponent_description(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "sourceComponentPath":
+			out.Values[i] = ec._FrontComponent_sourceComponentPath(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "builtComponentPath":
+			out.Values[i] = ec._FrontComponent_builtComponentPath(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "componentName":
+			out.Values[i] = ec._FrontComponent_componentName(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "builtComponentChecksum":
+			out.Values[i] = ec._FrontComponent_builtComponentChecksum(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "universalIdentifier":
+			out.Values[i] = ec._FrontComponent_universalIdentifier(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "applicationId":
+			out.Values[i] = ec._FrontComponent_applicationId(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "applicationName":
+			out.Values[i] = ec._FrontComponent_applicationName(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "applicationGrantedCapabilities":
+			out.Values[i] = ec._FrontComponent_applicationGrantedCapabilities(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "applicationVariables":
+			out.Values[i] = ec._FrontComponent_applicationVariables(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "frontComponentSharedDependenciesChecksum":
+			out.Values[i] = ec._FrontComponent_frontComponentSharedDependenciesChecksum(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "isHeadless":
+			out.Values[i] = ec._FrontComponent_isHeadless(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "usesSdkClient":
+			out.Values[i] = ec._FrontComponent_usesSdkClient(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "widgetAvailability":
+			out.Values[i] = ec._FrontComponent_widgetAvailability(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "createdAt":
+			out.Values[i] = ec._FrontComponent_createdAt(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		case "updatedAt":
+			out.Values[i] = ec._FrontComponent_updatedAt(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var frontComponentWidgetAvailabilityImplementors = []string{"FrontComponentWidgetAvailability"}
+
+func (ec *executionContext) _FrontComponentWidgetAvailability(ctx context.Context, sel ast.SelectionSet, obj *FrontComponentWidgetAvailability) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, frontComponentWidgetAvailabilityImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("FrontComponentWidgetAvailability")
+		case "objectMetadataId":
+			out.Values[i] = ec._FrontComponentWidgetAvailability_objectMetadataId(ctx, field, obj)
+			if out.Values[i] == graphql.RequiredNull {
+				out.Invalids++
+			}
+		case "pageLayoutType":
+			out.Values[i] = ec._FrontComponentWidgetAvailability_pageLayoutType(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
 			}
 		default:
 			panic("unknown field " + strconv.Quote(field.Name))
@@ -3410,6 +4321,44 @@ func (ec *executionContext) marshalNFloat2float64(ctx context.Context, sel ast.S
 	return graphql.WrapContextMarshaler(ctx, res)
 }
 
+func (ec *executionContext) marshalNFrontComponentWidgetAvailability2ᚕᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋcommandmenuᚋcommandmenugqlᚐFrontComponentWidgetAvailabilityᚄ(ctx context.Context, sel ast.SelectionSet, v []*FrontComponentWidgetAvailability) graphql.Marshaler {
+	ret := graphql.MarshalSliceConcurrently(ctx, len(v), 0, false, func(ctx context.Context, i int) graphql.Marshaler {
+		fc := graphql.GetFieldContext(ctx)
+		fc.Result = &v[i]
+		return ec.marshalNFrontComponentWidgetAvailability2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋcommandmenuᚋcommandmenugqlᚐFrontComponentWidgetAvailability(ctx, sel, v[i])
+	})
+
+	for _, e := range ret {
+		if e == graphql.Null {
+			return graphql.Null
+		}
+	}
+
+	return ret
+}
+
+func (ec *executionContext) marshalNFrontComponentWidgetAvailability2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋcommandmenuᚋcommandmenugqlᚐFrontComponentWidgetAvailability(ctx context.Context, sel ast.SelectionSet, v *FrontComponentWidgetAvailability) graphql.Marshaler {
+	if v == nil {
+		graphql.AddInvalidNullError(ctx, "FrontComponentWidgetAvailability!")
+		return graphql.Null
+	}
+	return ec._FrontComponentWidgetAvailability(ctx, sel, v)
+}
+
+func (ec *executionContext) unmarshalNPageLayoutType2string(ctx context.Context, v any) (string, error) {
+	res, err := graphql.UnmarshalString(v)
+	return res, graphql.ErrorOnPath(ctx, err)
+}
+
+func (ec *executionContext) marshalNPageLayoutType2string(ctx context.Context, sel ast.SelectionSet, v string) graphql.Marshaler {
+	_ = sel
+	res := graphql.MarshalString(v)
+	if res == graphql.Null {
+		graphql.AddInvalidNullFromMarshaler(ctx, "PageLayoutType!")
+	}
+	return res
+}
+
 func (ec *executionContext) unmarshalNString2string(ctx context.Context, v any) (string, error) {
 	res, err := graphql.UnmarshalString(v)
 	return res, graphql.ErrorOnPath(ctx, err)
@@ -3673,6 +4622,31 @@ func (ec *executionContext) marshalOFloat2ᚖfloat64(ctx context.Context, sel as
 	_ = sel
 	res := graphql.MarshalFloatContext(*v)
 	return graphql.WrapContextMarshaler(ctx, res)
+}
+
+func (ec *executionContext) marshalOFrontComponent2ᚖgithubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋcommandmenuᚋcommandmenugqlᚐFrontComponent(ctx context.Context, sel ast.SelectionSet, v *FrontComponent) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	return ec._FrontComponent(ctx, sel, v)
+}
+
+func (ec *executionContext) unmarshalOJSON2interface(ctx context.Context, v any) (any, error) {
+	if v == nil {
+		return nil, nil
+	}
+	res, err := graphql.UnmarshalAny(v)
+	return res, graphql.ErrorOnPath(ctx, err)
+}
+
+func (ec *executionContext) marshalOJSON2interface(ctx context.Context, sel ast.SelectionSet, v any) graphql.Marshaler {
+	if v == nil {
+		return graphql.Null
+	}
+	_ = sel
+	_ = ctx
+	res := graphql.MarshalAny(v)
+	return res
 }
 
 func (ec *executionContext) unmarshalOString2ᚕstringᚄ(ctx context.Context, v any) ([]string, error) {

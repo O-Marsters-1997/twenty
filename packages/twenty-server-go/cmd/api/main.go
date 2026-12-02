@@ -49,6 +49,8 @@ import (
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/metadata/metagql"
 	metadatastore "github.com/twentyhq/twenty/packages/twenty-server-go/internal/metadata/store"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/model"
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/navigation"
+	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/navigation/navigationgql"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/onboarding"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/onboarding/onboardinggql"
 	"github.com/twentyhq/twenty/packages/twenty-server-go/internal/pagelayout/pagelayoutgql"
@@ -206,6 +208,7 @@ func run() error {
 			},
 		}}, logger),
 		commandmenugql.NewHandler(&commandmenugql.Resolver{Store: commandmenu.New(pool), Permissions: pagelayoutstore.New(pool)}, logger),
+		navigationgql.NewHandler(&navigationgql.Resolver{Items: navigation.NewItems(pool, false)}, logger),
 		userHandler(pool, cfg, passwordLogins, logger),
 		agentgql.Operations,
 	))

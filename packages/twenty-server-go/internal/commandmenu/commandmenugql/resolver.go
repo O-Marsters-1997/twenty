@@ -97,6 +97,10 @@ func (r *itemResolver) Payload(_ context.Context, item *commandmenu.Item) (Comma
 	return item.Payload, nil
 }
 
+func (r *itemResolver) FrontComponent(context.Context, *commandmenu.Item) (*FrontComponent, error) {
+	return nil, nil
+}
+
 func (r *Resolver) CommandMenuItem() CommandMenuItemResolver { return &itemResolver{r} }
 func (r *Resolver) Query() QueryResolver                     { return &queryResolver{r} }
 func (r *Resolver) Mutation() MutationResolver               { return &mutationResolver{r} }

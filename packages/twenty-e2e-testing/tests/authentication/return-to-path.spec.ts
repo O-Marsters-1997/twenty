@@ -38,7 +38,7 @@ const loginAndSelectWorkspace = async (loginPage: LoginPage, page: any) => {
   );
 };
 
-test.describe('Return-to-path after login', () => {
+test.describe('Return-to-path after login', { tag: '@auth' }, () => {
   test.use({ storageState: { cookies: [], origins: [] } });
 
   test('should redirect to deep link after login', async ({

@@ -8,7 +8,7 @@ test.use({
   baseURL: process.env.FRONTEND_BASE_URL ?? 'http://localhost:3001',
 });
 
-test('New workspace signup goes through every onboarding stage', async ({
+test('New workspace signup goes through every onboarding stage', { tag: '@auth' }, async ({
   page,
   loginPage,
 }) => {

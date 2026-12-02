@@ -47,8 +47,13 @@ var objectRelationTargets = map[string]string{"agentMessagePart.message": "agent
 
 var childRelationTargets = map[string]string{
 	"workflow.versions": "workflowVersion", "workflow.runs": "workflowRun", "workflow.automatedTriggers": "workflowAutomatedTrigger",
-	"workflowVersion.runs":     "workflowRun",
-	"agentChatThread.messages": "agentMessage", "agentChatThread.participants": "agentChatThreadParticipant",
+	"workflowVersion.runs":                     "workflowRun",
+	"workspaceMember.accountOwnerForCompanies": "company", "workspaceMember.assignedAgentChatThreads": "agentChatThread",
+	"workspaceMember.assignedTasks": "task", "workspaceMember.blocklist": "blocklist", "workspaceMember.ownedOpportunities": "opportunity",
+	"person.listMemberships": "messageListMember", "person.pointOfContactForOpportunities": "opportunity",
+	"messageList.members": "messageListMember", "messageList.campaigns": "messageCampaign",
+	"messageChannelMessageAssociation.messageFolders": "messageChannelMessageAssociationMessageFolder",
+	"agentChatThread.messages":                        "agentMessage", "agentChatThread.participants": "agentChatThreadParticipant",
 	"agentChatThread.recordTargets": "agentChatThreadTarget", "agentChatThread.turns": "agentTurn",
 	"agentMessage.parts": "agentMessagePart", "agentTurn.messages": "agentMessage",
 }

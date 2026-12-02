@@ -1,0 +1,11 @@
+[
+  { "prefix": "packages/twenty-front/src/modules/object-record/", "tag": "@records" },
+  { "prefix": "packages/twenty-front/src/modules/views/", "tag": "@records" },
+  { "prefix": "packages/twenty-server-go/internal/records/", "tag": "@records" },
+  { "prefix": "packages/twenty-front/src/modules/workflow/", "tag": "@workflows" },
+  { "prefix": "packages/twenty-server-go/internal/workflow/", "tag": "@workflows" },
+  { "prefix": "packages/twenty-front/src/modules/auth/", "tag": "@auth" },
+  { "prefix": "packages/twenty-front/src/modules/onboarding/", "tag": "@auth" },
+  { "prefix": "packages/twenty-server-go/internal/frontdoor/", "tag": "@auth" },
+  { "prefix": "packages/twenty-server-go/internal/auth/", "tag": "@auth" }
+]

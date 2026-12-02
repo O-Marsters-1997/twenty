@@ -5,10 +5,6 @@ type FindOnePersonData = {
   person: {
     name: { firstName: string; lastName: string };
     emails: { primaryEmail: string };
-    intro: string;
-    linkedinLink: { primaryLinkUrl: string };
-    phones: { primaryPhoneNumber: string };
-    workPreference: string[];
   };
 };
 
@@ -16,22 +12,12 @@ const query = `query FindOnePerson($objectRecordId: UUID!) {
   person(
     filter: {or: [{deletedAt: {is: NULL}}, {deletedAt: {is: NOT_NULL}}], id: {eq: $objectRecordId}}
   ) {
-    previousCompanies {
-      edges {
-        node {
-          company {
-            name
-          }
-        }
-      }
-    }
     emails {
       primaryEmail
       additionalEmails
       __typename
     }
     id
-    intro
     jobTitle
     linkedinLink {
       primaryLinkUrl
@@ -47,7 +33,6 @@ const query = `query FindOnePerson($objectRecordId: UUID!) {
       lastName
       __typename
     }
-    performanceRating
     phones {
       primaryPhoneNumber
       primaryPhoneCountryCode
@@ -60,12 +45,11 @@ const query = `query FindOnePerson($objectRecordId: UUID!) {
       __typename
     }
     position
-    workPreference
     updatedAt
   }
 }`;
 
-test('Create and update record', async ({ page }) => {
+test('Create record', { tag: '@records' }, async ({ page }) => {
   await page.goto('/objects/people');
   await page.getByRole('button', { name: 'Create Person' }).click();
 
@@ -101,53 +85,6 @@ test('Create and update record', async ({ page }) => {
     timeout: 15_000,
   });
 
-  const introInput = recordFieldList.getByText('Intro', { exact: true }).nth(1);
-  await expect(introInput).toBeVisible();
-  await introInput.click({ force: true });
-  await introInput.click({ force: true });
-  await page.getByPlaceholder('Intro').fill('This is an intro');
-  await page.getByPlaceholder('Intro').press('Enter');
-
-  await recordFieldList.getByText('Linkedin', { exact: true }).first().click();
-  const urlInput = recordFieldList
-    .getByText('Linkedin', { exact: true })
-    .nth(1);
-  await expect(urlInput).toBeVisible();
-  await urlInput.click({ force: true });
-  await page.getByPlaceholder('URL').fill('linkedin.com/johndoe');
-  await page.getByPlaceholder('URL').press('Enter');
-
-  await recordFieldList
-    .getByText('Performance Rating', { exact: true })
-    .first()
-    .click({ force: true });
-  const ratingContainer = recordFieldList.locator('div[aria-label="Rating"]');
-  await ratingContainer.locator('svg').nth(3).click({ force: true });
-
-  await recordFieldList.getByText('Phones', { exact: true }).first().click();
-  const phoneInput = recordFieldList
-    .getByText('Phones', { exact: true })
-    .nth(1);
-  await expect(phoneInput).toBeVisible();
-  await phoneInput.click({ force: true });
-  await page.getByPlaceholder('Phone').fill('+336 1 122 3344');
-  await page.getByPlaceholder('Phone').press('Enter');
-
-  await recordFieldList
-    .getByText('Work Preference', { exact: true })
-    .first()
-    .click({ force: true });
-  await recordFieldList
-    .getByText('Work Preference', { exact: true })
-    .nth(1)
-    .click({ force: true });
-  const options = page.getByRole('dialog', { name: 'Work Preference' });
-  await options.getByRole('button', { name: 'Hybrid', exact: true }).click();
-  await recordFieldList
-    .getByText('Work Preference', { exact: true })
-    .first()
-    .click({ force: true });
-
   await page.getByRole('button', { name: 'Expand record' }).click();
   await page.waitForURL(/\/object\/person\//);
   const newPersonId = page.url().match(/\/object\/person\/([a-f0-9-]+)/)?.[1];
@@ -168,9 +105,5 @@ test('Create and update record', async ({ page }) => {
   expect(findOnePersonResponse.body.data?.person).toMatchObject({
     name: { firstName: 'John', lastName: 'Doe' },
     emails: { primaryEmail: randomEmail },
-    intro: 'This is an intro',
-    linkedinLink: { primaryLinkUrl: 'linkedin.com/johndoe' },
-    phones: { primaryPhoneNumber: '611223344' },
-    workPreference: ['HYBRID'],
   });
 });

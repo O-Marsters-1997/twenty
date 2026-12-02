@@ -32,6 +32,7 @@ type Item struct {
 	AvailabilityObjectMetadataID      *string
 	NavigationTargetObjectMetadataID  *string
 	PageLayoutID                      *string
+	FrontComponentID                  *string
 	IsActive                          bool
 	CreatedAt                         metadata.Timestamp
 	UpdatedAt                         metadata.Timestamp
