@@ -21,7 +21,7 @@ test('Create workflow', { tag: '@workflows' }, async ({ page }) => {
       return requestBody.operationName === 'CreateCoreWorkflow';
     }),
 
-    page.getByText('New Workflow').click(),
+    page.getByRole('button', { name: 'Create Workflow' }).click(),
   ]);
 
   const body = await createWorkflowResponse.json();
