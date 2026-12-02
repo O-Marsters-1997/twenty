@@ -6,6 +6,8 @@ enum WidgetConfigurationType {
   AGGREGATE_CHART
   BAR_CHART
   CALENDAR
+  CALL_RECORDING_SUMMARY
+  CALL_RECORDING_TRANSCRIPT
   CHAT
   CHAT_THREADS
   EMAILS
@@ -34,6 +36,8 @@ enum WidgetConfigurationType {
 
 enum WidgetType {
   CALENDAR
+  CALL_RECORDING_SUMMARY
+  CALL_RECORDING_TRANSCRIPT
   CHAT
   CHAT_THREADS
   EMAILS
@@ -194,6 +198,14 @@ type BarChartConfiguration {
 }
 
 type CalendarConfiguration {
+  configurationType: WidgetConfigurationType!
+}
+
+type CallRecordingSummaryConfiguration {
+  configurationType: WidgetConfigurationType!
+}
+
+type CallRecordingTranscriptConfiguration {
   configurationType: WidgetConfigurationType!
 }
 
@@ -370,7 +382,7 @@ type WorkflowVersionConfiguration {
   configurationType: WidgetConfigurationType!
 }
 
-union WidgetConfiguration = AggregateChartConfiguration | BarChartConfiguration | CalendarConfiguration | ChatConfiguration | ChatThreadsConfiguration | EmailThreadConfiguration | EmailsConfiguration | FieldConfiguration | FieldRichTextConfiguration | FieldsConfiguration | FilesConfiguration | FormFieldConfiguration | FrontComponentConfiguration | IframeConfiguration | LineChartConfiguration | MessageCampaignBodyConfiguration | MessageCampaignDetailsConfiguration | NotesConfiguration | PieChartConfiguration | RecordTableConfiguration | StandaloneRichTextConfiguration | TasksConfiguration | TimelineConfiguration | ViewConfiguration | WorkflowConfiguration | WorkflowRunConfiguration | WorkflowVersionConfiguration
+union WidgetConfiguration = AggregateChartConfiguration | BarChartConfiguration | CalendarConfiguration | CallRecordingSummaryConfiguration | CallRecordingTranscriptConfiguration | ChatConfiguration | ChatThreadsConfiguration | EmailThreadConfiguration | EmailsConfiguration | FieldConfiguration | FieldRichTextConfiguration | FieldsConfiguration | FilesConfiguration | FormFieldConfiguration | FrontComponentConfiguration | IframeConfiguration | LineChartConfiguration | MessageCampaignBodyConfiguration | MessageCampaignDetailsConfiguration | NotesConfiguration | PieChartConfiguration | RecordTableConfiguration | StandaloneRichTextConfiguration | TasksConfiguration | TimelineConfiguration | ViewConfiguration | WorkflowConfiguration | WorkflowRunConfiguration | WorkflowVersionConfiguration
 
 type PageLayoutWidgetGridPosition {
   layoutMode: PageLayoutTabLayoutMode!

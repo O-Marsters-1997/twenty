@@ -77,6 +77,18 @@ type CalendarConfiguration struct {
 
 func (CalendarConfiguration) IsWidgetConfiguration() {}
 
+type CallRecordingSummaryConfiguration struct {
+	ConfigurationType WidgetConfigurationType `json:"configurationType"`
+}
+
+func (CallRecordingSummaryConfiguration) IsWidgetConfiguration() {}
+
+type CallRecordingTranscriptConfiguration struct {
+	ConfigurationType WidgetConfigurationType `json:"configurationType"`
+}
+
+func (CallRecordingTranscriptConfiguration) IsWidgetConfiguration() {}
+
 type ChatConfiguration struct {
 	ConfigurationType WidgetConfigurationType `json:"configurationType"`
 }
@@ -1104,39 +1116,43 @@ func (e PageLayoutWidgetVerticalListHeightBehavior) MarshalJSON() ([]byte, error
 type WidgetConfigurationType string
 
 const (
-	WidgetConfigurationTypeAggregateChart         WidgetConfigurationType = "AGGREGATE_CHART"
-	WidgetConfigurationTypeBarChart               WidgetConfigurationType = "BAR_CHART"
-	WidgetConfigurationTypeCalendar               WidgetConfigurationType = "CALENDAR"
-	WidgetConfigurationTypeChat                   WidgetConfigurationType = "CHAT"
-	WidgetConfigurationTypeChatThreads            WidgetConfigurationType = "CHAT_THREADS"
-	WidgetConfigurationTypeEmails                 WidgetConfigurationType = "EMAILS"
-	WidgetConfigurationTypeEmailThread            WidgetConfigurationType = "EMAIL_THREAD"
-	WidgetConfigurationTypeField                  WidgetConfigurationType = "FIELD"
-	WidgetConfigurationTypeFields                 WidgetConfigurationType = "FIELDS"
-	WidgetConfigurationTypeFieldRichText          WidgetConfigurationType = "FIELD_RICH_TEXT"
-	WidgetConfigurationTypeFiles                  WidgetConfigurationType = "FILES"
-	WidgetConfigurationTypeFormField              WidgetConfigurationType = "FORM_FIELD"
-	WidgetConfigurationTypeFrontComponent         WidgetConfigurationType = "FRONT_COMPONENT"
-	WidgetConfigurationTypeIframe                 WidgetConfigurationType = "IFRAME"
-	WidgetConfigurationTypeLineChart              WidgetConfigurationType = "LINE_CHART"
-	WidgetConfigurationTypeMessageCampaignBody    WidgetConfigurationType = "MESSAGE_CAMPAIGN_BODY"
-	WidgetConfigurationTypeMessageCampaignDetails WidgetConfigurationType = "MESSAGE_CAMPAIGN_DETAILS"
-	WidgetConfigurationTypeNotes                  WidgetConfigurationType = "NOTES"
-	WidgetConfigurationTypePieChart               WidgetConfigurationType = "PIE_CHART"
-	WidgetConfigurationTypeRecordTable            WidgetConfigurationType = "RECORD_TABLE"
-	WidgetConfigurationTypeStandaloneRichText     WidgetConfigurationType = "STANDALONE_RICH_TEXT"
-	WidgetConfigurationTypeTasks                  WidgetConfigurationType = "TASKS"
-	WidgetConfigurationTypeTimeline               WidgetConfigurationType = "TIMELINE"
-	WidgetConfigurationTypeView                   WidgetConfigurationType = "VIEW"
-	WidgetConfigurationTypeWorkflow               WidgetConfigurationType = "WORKFLOW"
-	WidgetConfigurationTypeWorkflowRun            WidgetConfigurationType = "WORKFLOW_RUN"
-	WidgetConfigurationTypeWorkflowVersion        WidgetConfigurationType = "WORKFLOW_VERSION"
+	WidgetConfigurationTypeAggregateChart          WidgetConfigurationType = "AGGREGATE_CHART"
+	WidgetConfigurationTypeBarChart                WidgetConfigurationType = "BAR_CHART"
+	WidgetConfigurationTypeCalendar                WidgetConfigurationType = "CALENDAR"
+	WidgetConfigurationTypeCallRecordingSummary    WidgetConfigurationType = "CALL_RECORDING_SUMMARY"
+	WidgetConfigurationTypeCallRecordingTranscript WidgetConfigurationType = "CALL_RECORDING_TRANSCRIPT"
+	WidgetConfigurationTypeChat                    WidgetConfigurationType = "CHAT"
+	WidgetConfigurationTypeChatThreads             WidgetConfigurationType = "CHAT_THREADS"
+	WidgetConfigurationTypeEmails                  WidgetConfigurationType = "EMAILS"
+	WidgetConfigurationTypeEmailThread             WidgetConfigurationType = "EMAIL_THREAD"
+	WidgetConfigurationTypeField                   WidgetConfigurationType = "FIELD"
+	WidgetConfigurationTypeFields                  WidgetConfigurationType = "FIELDS"
+	WidgetConfigurationTypeFieldRichText           WidgetConfigurationType = "FIELD_RICH_TEXT"
+	WidgetConfigurationTypeFiles                   WidgetConfigurationType = "FILES"
+	WidgetConfigurationTypeFormField               WidgetConfigurationType = "FORM_FIELD"
+	WidgetConfigurationTypeFrontComponent          WidgetConfigurationType = "FRONT_COMPONENT"
+	WidgetConfigurationTypeIframe                  WidgetConfigurationType = "IFRAME"
+	WidgetConfigurationTypeLineChart               WidgetConfigurationType = "LINE_CHART"
+	WidgetConfigurationTypeMessageCampaignBody     WidgetConfigurationType = "MESSAGE_CAMPAIGN_BODY"
+	WidgetConfigurationTypeMessageCampaignDetails  WidgetConfigurationType = "MESSAGE_CAMPAIGN_DETAILS"
+	WidgetConfigurationTypeNotes                   WidgetConfigurationType = "NOTES"
+	WidgetConfigurationTypePieChart                WidgetConfigurationType = "PIE_CHART"
+	WidgetConfigurationTypeRecordTable             WidgetConfigurationType = "RECORD_TABLE"
+	WidgetConfigurationTypeStandaloneRichText      WidgetConfigurationType = "STANDALONE_RICH_TEXT"
+	WidgetConfigurationTypeTasks                   WidgetConfigurationType = "TASKS"
+	WidgetConfigurationTypeTimeline                WidgetConfigurationType = "TIMELINE"
+	WidgetConfigurationTypeView                    WidgetConfigurationType = "VIEW"
+	WidgetConfigurationTypeWorkflow                WidgetConfigurationType = "WORKFLOW"
+	WidgetConfigurationTypeWorkflowRun             WidgetConfigurationType = "WORKFLOW_RUN"
+	WidgetConfigurationTypeWorkflowVersion         WidgetConfigurationType = "WORKFLOW_VERSION"
 )
 
 var AllWidgetConfigurationType = []WidgetConfigurationType{
 	WidgetConfigurationTypeAggregateChart,
 	WidgetConfigurationTypeBarChart,
 	WidgetConfigurationTypeCalendar,
+	WidgetConfigurationTypeCallRecordingSummary,
+	WidgetConfigurationTypeCallRecordingTranscript,
 	WidgetConfigurationTypeChat,
 	WidgetConfigurationTypeChatThreads,
 	WidgetConfigurationTypeEmails,
@@ -1165,7 +1181,7 @@ var AllWidgetConfigurationType = []WidgetConfigurationType{
 
 func (e WidgetConfigurationType) IsValid() bool {
 	switch e {
-	case WidgetConfigurationTypeAggregateChart, WidgetConfigurationTypeBarChart, WidgetConfigurationTypeCalendar, WidgetConfigurationTypeChat, WidgetConfigurationTypeChatThreads, WidgetConfigurationTypeEmails, WidgetConfigurationTypeEmailThread, WidgetConfigurationTypeField, WidgetConfigurationTypeFields, WidgetConfigurationTypeFieldRichText, WidgetConfigurationTypeFiles, WidgetConfigurationTypeFormField, WidgetConfigurationTypeFrontComponent, WidgetConfigurationTypeIframe, WidgetConfigurationTypeLineChart, WidgetConfigurationTypeMessageCampaignBody, WidgetConfigurationTypeMessageCampaignDetails, WidgetConfigurationTypeNotes, WidgetConfigurationTypePieChart, WidgetConfigurationTypeRecordTable, WidgetConfigurationTypeStandaloneRichText, WidgetConfigurationTypeTasks, WidgetConfigurationTypeTimeline, WidgetConfigurationTypeView, WidgetConfigurationTypeWorkflow, WidgetConfigurationTypeWorkflowRun, WidgetConfigurationTypeWorkflowVersion:
+	case WidgetConfigurationTypeAggregateChart, WidgetConfigurationTypeBarChart, WidgetConfigurationTypeCalendar, WidgetConfigurationTypeCallRecordingSummary, WidgetConfigurationTypeCallRecordingTranscript, WidgetConfigurationTypeChat, WidgetConfigurationTypeChatThreads, WidgetConfigurationTypeEmails, WidgetConfigurationTypeEmailThread, WidgetConfigurationTypeField, WidgetConfigurationTypeFields, WidgetConfigurationTypeFieldRichText, WidgetConfigurationTypeFiles, WidgetConfigurationTypeFormField, WidgetConfigurationTypeFrontComponent, WidgetConfigurationTypeIframe, WidgetConfigurationTypeLineChart, WidgetConfigurationTypeMessageCampaignBody, WidgetConfigurationTypeMessageCampaignDetails, WidgetConfigurationTypeNotes, WidgetConfigurationTypePieChart, WidgetConfigurationTypeRecordTable, WidgetConfigurationTypeStandaloneRichText, WidgetConfigurationTypeTasks, WidgetConfigurationTypeTimeline, WidgetConfigurationTypeView, WidgetConfigurationTypeWorkflow, WidgetConfigurationTypeWorkflowRun, WidgetConfigurationTypeWorkflowVersion:
 		return true
 	}
 	return false
@@ -1209,34 +1225,38 @@ func (e WidgetConfigurationType) MarshalJSON() ([]byte, error) {
 type WidgetType string
 
 const (
-	WidgetTypeCalendar               WidgetType = "CALENDAR"
-	WidgetTypeChat                   WidgetType = "CHAT"
-	WidgetTypeChatThreads            WidgetType = "CHAT_THREADS"
-	WidgetTypeEmails                 WidgetType = "EMAILS"
-	WidgetTypeEmailThread            WidgetType = "EMAIL_THREAD"
-	WidgetTypeField                  WidgetType = "FIELD"
-	WidgetTypeFields                 WidgetType = "FIELDS"
-	WidgetTypeFieldRichText          WidgetType = "FIELD_RICH_TEXT"
-	WidgetTypeFiles                  WidgetType = "FILES"
-	WidgetTypeFormField              WidgetType = "FORM_FIELD"
-	WidgetTypeFrontComponent         WidgetType = "FRONT_COMPONENT"
-	WidgetTypeGraph                  WidgetType = "GRAPH"
-	WidgetTypeIframe                 WidgetType = "IFRAME"
-	WidgetTypeMessageCampaignBody    WidgetType = "MESSAGE_CAMPAIGN_BODY"
-	WidgetTypeMessageCampaignDetails WidgetType = "MESSAGE_CAMPAIGN_DETAILS"
-	WidgetTypeNotes                  WidgetType = "NOTES"
-	WidgetTypeRecordTable            WidgetType = "RECORD_TABLE"
-	WidgetTypeStandaloneRichText     WidgetType = "STANDALONE_RICH_TEXT"
-	WidgetTypeTasks                  WidgetType = "TASKS"
-	WidgetTypeTimeline               WidgetType = "TIMELINE"
-	WidgetTypeView                   WidgetType = "VIEW"
-	WidgetTypeWorkflow               WidgetType = "WORKFLOW"
-	WidgetTypeWorkflowRun            WidgetType = "WORKFLOW_RUN"
-	WidgetTypeWorkflowVersion        WidgetType = "WORKFLOW_VERSION"
+	WidgetTypeCalendar                WidgetType = "CALENDAR"
+	WidgetTypeCallRecordingSummary    WidgetType = "CALL_RECORDING_SUMMARY"
+	WidgetTypeCallRecordingTranscript WidgetType = "CALL_RECORDING_TRANSCRIPT"
+	WidgetTypeChat                    WidgetType = "CHAT"
+	WidgetTypeChatThreads             WidgetType = "CHAT_THREADS"
+	WidgetTypeEmails                  WidgetType = "EMAILS"
+	WidgetTypeEmailThread             WidgetType = "EMAIL_THREAD"
+	WidgetTypeField                   WidgetType = "FIELD"
+	WidgetTypeFields                  WidgetType = "FIELDS"
+	WidgetTypeFieldRichText           WidgetType = "FIELD_RICH_TEXT"
+	WidgetTypeFiles                   WidgetType = "FILES"
+	WidgetTypeFormField               WidgetType = "FORM_FIELD"
+	WidgetTypeFrontComponent          WidgetType = "FRONT_COMPONENT"
+	WidgetTypeGraph                   WidgetType = "GRAPH"
+	WidgetTypeIframe                  WidgetType = "IFRAME"
+	WidgetTypeMessageCampaignBody     WidgetType = "MESSAGE_CAMPAIGN_BODY"
+	WidgetTypeMessageCampaignDetails  WidgetType = "MESSAGE_CAMPAIGN_DETAILS"
+	WidgetTypeNotes                   WidgetType = "NOTES"
+	WidgetTypeRecordTable             WidgetType = "RECORD_TABLE"
+	WidgetTypeStandaloneRichText      WidgetType = "STANDALONE_RICH_TEXT"
+	WidgetTypeTasks                   WidgetType = "TASKS"
+	WidgetTypeTimeline                WidgetType = "TIMELINE"
+	WidgetTypeView                    WidgetType = "VIEW"
+	WidgetTypeWorkflow                WidgetType = "WORKFLOW"
+	WidgetTypeWorkflowRun             WidgetType = "WORKFLOW_RUN"
+	WidgetTypeWorkflowVersion         WidgetType = "WORKFLOW_VERSION"
 )
 
 var AllWidgetType = []WidgetType{
 	WidgetTypeCalendar,
+	WidgetTypeCallRecordingSummary,
+	WidgetTypeCallRecordingTranscript,
 	WidgetTypeChat,
 	WidgetTypeChatThreads,
 	WidgetTypeEmails,
@@ -1264,7 +1284,7 @@ var AllWidgetType = []WidgetType{
 
 func (e WidgetType) IsValid() bool {
 	switch e {
-	case WidgetTypeCalendar, WidgetTypeChat, WidgetTypeChatThreads, WidgetTypeEmails, WidgetTypeEmailThread, WidgetTypeField, WidgetTypeFields, WidgetTypeFieldRichText, WidgetTypeFiles, WidgetTypeFormField, WidgetTypeFrontComponent, WidgetTypeGraph, WidgetTypeIframe, WidgetTypeMessageCampaignBody, WidgetTypeMessageCampaignDetails, WidgetTypeNotes, WidgetTypeRecordTable, WidgetTypeStandaloneRichText, WidgetTypeTasks, WidgetTypeTimeline, WidgetTypeView, WidgetTypeWorkflow, WidgetTypeWorkflowRun, WidgetTypeWorkflowVersion:
+	case WidgetTypeCalendar, WidgetTypeCallRecordingSummary, WidgetTypeCallRecordingTranscript, WidgetTypeChat, WidgetTypeChatThreads, WidgetTypeEmails, WidgetTypeEmailThread, WidgetTypeField, WidgetTypeFields, WidgetTypeFieldRichText, WidgetTypeFiles, WidgetTypeFormField, WidgetTypeFrontComponent, WidgetTypeGraph, WidgetTypeIframe, WidgetTypeMessageCampaignBody, WidgetTypeMessageCampaignDetails, WidgetTypeNotes, WidgetTypeRecordTable, WidgetTypeStandaloneRichText, WidgetTypeTasks, WidgetTypeTimeline, WidgetTypeView, WidgetTypeWorkflow, WidgetTypeWorkflowRun, WidgetTypeWorkflowVersion:
 		return true
 	}
 	return false

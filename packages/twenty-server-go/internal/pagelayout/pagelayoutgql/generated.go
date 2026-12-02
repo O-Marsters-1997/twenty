@@ -88,6 +88,14 @@ type ComplexityRoot struct {
 		ConfigurationType func(childComplexity int) int
 	}
 
+	CallRecordingSummaryConfiguration struct {
+		ConfigurationType func(childComplexity int) int
+	}
+
+	CallRecordingTranscriptConfiguration struct {
+		ConfigurationType func(childComplexity int) int
+	}
+
 	ChatConfiguration struct {
 		ConfigurationType func(childComplexity int) int
 	}
@@ -648,6 +656,20 @@ func (e *executableSchema) Complexity(ctx context.Context, typeName, field strin
 		}
 
 		return e.ComplexityRoot.CalendarConfiguration.ConfigurationType(childComplexity), true
+
+	case "CallRecordingSummaryConfiguration.configurationType":
+		if e.ComplexityRoot.CallRecordingSummaryConfiguration.ConfigurationType == nil {
+			break
+		}
+
+		return e.ComplexityRoot.CallRecordingSummaryConfiguration.ConfigurationType(childComplexity), true
+
+	case "CallRecordingTranscriptConfiguration.configurationType":
+		if e.ComplexityRoot.CallRecordingTranscriptConfiguration.ConfigurationType == nil {
+			break
+		}
+
+		return e.ComplexityRoot.CallRecordingTranscriptConfiguration.ConfigurationType(childComplexity), true
 
 	case "ChatConfiguration.configurationType":
 		if e.ComplexityRoot.ChatConfiguration.ConfigurationType == nil {
@@ -3228,6 +3250,52 @@ func (ec *executionContext) _CalendarConfiguration_configurationType(ctx context
 }
 func (ec *executionContext) fieldContext_CalendarConfiguration_configurationType(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
 	return graphql.NewScalarFieldContext("CalendarConfiguration", field, false, false, "WidgetConfigurationType")
+}
+
+func (ec *executionContext) _CallRecordingSummaryConfiguration_configurationType(ctx context.Context, field graphql.CollectedField, obj *CallRecordingSummaryConfiguration) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_CallRecordingSummaryConfiguration_configurationType(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ConfigurationType, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v WidgetConfigurationType) graphql.Marshaler {
+			return ec.marshalNWidgetConfigurationType2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋpagelayoutᚋpagelayoutgqlᚐWidgetConfigurationType(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_CallRecordingSummaryConfiguration_configurationType(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("CallRecordingSummaryConfiguration", field, false, false, "WidgetConfigurationType")
+}
+
+func (ec *executionContext) _CallRecordingTranscriptConfiguration_configurationType(ctx context.Context, field graphql.CollectedField, obj *CallRecordingTranscriptConfiguration) (ret graphql.Marshaler) {
+	return graphql.ResolveField(
+		ctx,
+		ec.OperationContext,
+		field,
+		func(ctx context.Context, field graphql.CollectedField) (*graphql.FieldContext, error) {
+			return ec.fieldContext_CallRecordingTranscriptConfiguration_configurationType(ctx, field)
+		},
+		func(ctx context.Context) (any, error) {
+			return obj.ConfigurationType, nil
+		},
+		nil,
+		func(ctx context.Context, selections ast.SelectionSet, v WidgetConfigurationType) graphql.Marshaler {
+			return ec.marshalNWidgetConfigurationType2githubᚗcomᚋtwentyhqᚋtwentyᚋpackagesᚋtwentyᚑserverᚑgoᚋinternalᚋpagelayoutᚋpagelayoutgqlᚐWidgetConfigurationType(ctx, selections, v)
+		},
+		true,
+		true,
+	)
+}
+func (ec *executionContext) fieldContext_CallRecordingTranscriptConfiguration_configurationType(_ context.Context, field graphql.CollectedField) (fc *graphql.FieldContext, err error) {
+	return graphql.NewScalarFieldContext("CallRecordingTranscriptConfiguration", field, false, false, "WidgetConfigurationType")
 }
 
 func (ec *executionContext) _ChatConfiguration_configurationType(ctx context.Context, field graphql.CollectedField, obj *ChatConfiguration) (ret graphql.Marshaler) {
@@ -8730,6 +8798,20 @@ func (ec *executionContext) _WidgetConfiguration(ctx context.Context, sel ast.Se
 			return graphql.Null
 		}
 		return ec._ChatConfiguration(ctx, sel, obj)
+	case CallRecordingTranscriptConfiguration:
+		return ec._CallRecordingTranscriptConfiguration(ctx, sel, &obj)
+	case *CallRecordingTranscriptConfiguration:
+		if obj == nil {
+			return graphql.Null
+		}
+		return ec._CallRecordingTranscriptConfiguration(ctx, sel, obj)
+	case CallRecordingSummaryConfiguration:
+		return ec._CallRecordingSummaryConfiguration(ctx, sel, &obj)
+	case *CallRecordingSummaryConfiguration:
+		if obj == nil {
+			return graphql.Null
+		}
+		return ec._CallRecordingSummaryConfiguration(ctx, sel, obj)
 	case CalendarConfiguration:
 		return ec._CalendarConfiguration(ctx, sel, &obj)
 	case *CalendarConfiguration:
@@ -9043,6 +9125,72 @@ func (ec *executionContext) _CalendarConfiguration(ctx context.Context, sel ast.
 			out.Values[i] = graphql.MarshalString("CalendarConfiguration")
 		case "configurationType":
 			out.Values[i] = ec._CalendarConfiguration_configurationType(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var callRecordingSummaryConfigurationImplementors = []string{"CallRecordingSummaryConfiguration", "WidgetConfiguration"}
+
+func (ec *executionContext) _CallRecordingSummaryConfiguration(ctx context.Context, sel ast.SelectionSet, obj *CallRecordingSummaryConfiguration) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, callRecordingSummaryConfigurationImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("CallRecordingSummaryConfiguration")
+		case "configurationType":
+			out.Values[i] = ec._CallRecordingSummaryConfiguration_configurationType(ctx, field, obj)
+			if out.Values[i] == graphql.Null {
+				out.Invalids++
+			}
+		default:
+			panic("unknown field " + strconv.Quote(field.Name))
+		}
+	}
+	out.Dispatch(ctx)
+	if out.Invalids > 0 {
+		return graphql.Null
+	}
+
+	if n := len(deferred.Defers); n > 0 {
+		atomic.AddInt32(&ec.Deferred, int32(min(n, math.MaxInt32)))
+		ec.ProcessDeferredGroup(deferred)
+	}
+
+	return out
+}
+
+var callRecordingTranscriptConfigurationImplementors = []string{"CallRecordingTranscriptConfiguration", "WidgetConfiguration"}
+
+func (ec *executionContext) _CallRecordingTranscriptConfiguration(ctx context.Context, sel ast.SelectionSet, obj *CallRecordingTranscriptConfiguration) graphql.Marshaler {
+	fields := graphql.CollectFields(ec.OperationContext, sel, callRecordingTranscriptConfigurationImplementors)
+
+	out := graphql.NewFieldSet(fields)
+	deferred := graphql.NewDeferredGroup(ctx)
+	for i, field := range fields {
+		switch field.Name {
+		case "__typename":
+			out.Values[i] = graphql.MarshalString("CallRecordingTranscriptConfiguration")
+		case "configurationType":
+			out.Values[i] = ec._CallRecordingTranscriptConfiguration_configurationType(ctx, field, obj)
 			if out.Values[i] == graphql.Null {
 				out.Invalids++
 			}
