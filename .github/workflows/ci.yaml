@@ -161,7 +161,7 @@ jobs:
           test -z "$(git status --porcelain -- packages/twenty-front/src/locales)"
       - name: UI lint, generate-check, typecheck and test
         if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.ui == 'true' }}
-        run: npx moon run twenty-ui:lint twenty-ui:generate-check twenty-ui:typecheck twenty-ui:test
+        run: npx moon run twenty-ui:generate-check && npx moon run twenty-ui:lint twenty-ui:typecheck twenty-ui:test
       - name: Knip
         if: ${{ !cancelled() && steps.install.outcome == 'success' && needs.changes.outputs.knip == 'true' }}
         run: npx moon run twenty-front:knip twenty-ui:knip --concurrency 1
